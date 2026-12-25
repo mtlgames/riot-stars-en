@@ -406,17 +406,36 @@ horse_hook:			; KEIBA: a0 = horse number -> OUTROW, as conv_hook
 .endif
 .if NAMEEND
 ; Name entry stores one letter per cell ("C ", "a ", ...). Once the name is confirmed (v0 = 1), pack it into letter pairs;
-; the rest is blank cells (0x8140), where every reader of the name stops.
+; the rest is blank cells (0x8140), where every reader of the name stops. An odd name gets its blank in front, so that text
+; can put a comma or "!" right after it.
 name_hook:
 	addiu	t0, zero, 1
 	bne	v0, t0, @@out
 	nop
 	li	t0, HERO
 	move	t1, t0
+	addiu	t2, zero, 7
+	move	t6, zero
+@@count:			; t6 = number of letters
+	lhu	t3, 0(t0)
+	addiu	t2, t2, -1
+	srl	t3, t3, 15
+	xori	t3, t3, 1
+	addu	t6, t6, t3
+	bnez	t2, @@count
+	addiu	t0, t0, 2
+	andi	t6, t6, 1
+	sll	t6, t6, 1
+	subu	t0, t1, t6		; odd: start one cell early, that cell counts as blank
 	addiu	t2, zero, 4
 @@pair:
 	lhu	t3, 0(t0)
 	lhu	t4, 2(t0)
+	beqz	t6, @@even
+	nop
+	ori	t3, zero, 0x8140
+	move	t6, zero
+@@even:
 	srl	t5, t3, 15
 	beqz	t5, @@one
 	srl	t3, t3, 8

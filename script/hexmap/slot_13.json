@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ククク、{nl}カーライン精鋭と{nl}呼ばれた宮廷５軍も{nl}この程度か、他愛もない。",
-  "en": "",
+  "en": "Heh heh heh. So this is{nl}the 5th, the pride of{nl}Carline's Royal Army?{nl}How pitiful.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "その方、{nl}クレスと申したな。{page}{nl}女隊長と聞いておったから{nl}どんなものかと{nl}思っていたが、なかなかの{nl}上玉ではないか。{page}{nl}さんざんいたぶった後、{nl}ギルフォード将軍に{nl}献上してやる。{nl}楽しみにしておれ。",
-  "en": "",
+  "en": "You there. Cress, was{nl}it?{page}{nl}I'd heard their captain{nl}was a woman and wondered{nl}what I'd find. You're{nl}quite the beauty.{page}{nl}Once I've had my fun{nl}tormenting you, I'll{nl}make a gift of you to{nl}General Gilford.{page}{nl}Look forward to it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ・・・",
-  "en": "",
+  "en": "Ngh...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アーバイン様！{nl}敵襲です！！",
-  "en": "",
+  "en": "Lord Irvine! We're under{nl}attack!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何っ！？{page}{nl}情報では、カーライン軍は{nl}皆、コーカサスへ{nl}向かったのでは{nl}なかったのか！？",
-  "en": "",
+  "en": "What!?{page}{nl}Our reports had all of{nl}Carline's army going to{nl}Caucasus, did they not!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}しかし、{nl}現にあそこに・・・",
-  "en": "",
+  "en": "Yes, sir! But they're{nl}right over there...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まあよい、{nl}よく見れば、先ほどの{nl}５軍の半分ほどの{nl}兵力ではないか。{page}{nl}叩き潰してやれ！！",
-  "en": "",
+  "en": "No matter. Look, they{nl}have barely half the{nl}strength of that 5th{nl}Army.{page}{nl}Crush them!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ははっ！",
-  "en": "",
+  "en": "Yes, sir!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれは、９軍？{nl}なぜ、９軍がここに・・・",
-  "en": "",
+  "en": "Is that the 9th? What is{nl}the 9th doing here...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}なぜ、ここに来た？{nl}９軍はコーカサスへ{nl}向かっているはずだろう。",
-  "en": "",
+  "en": "{player:0000}, why are you{nl}here? The 9th should be{nl}on its way to Caucasus.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "仲間を見捨てては{nl}おけなかったからね。",
-  "en": "",
+  "en": "We couldn't just abandon{nl}our friends.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "馬鹿者！{nl}軍の命令を{nl}何だと思っている！{nl}",
-  "en": "",
+  "en": "You fool! Do orders mean{nl}nothing to you!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら、{nl}ひどい言いわれようね。",
-  "en": "",
+  "en": "Well! That's a fine way{nl}to say thanks!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・。{nl}とにかく{nl}私は、一旦、{nl}レバークへ戻る。{page}{nl}帝国は、{nl}予想していたよりも{nl}はるかに　強い。{nl}油断はするな。{page}{nl}それから・・・・{nl}ひと言、礼を言っておく。{nl}助けてもらったことは{nl}事実だからな。{page}{nl}では、さらばだ。{nl}いいか、{player:0000}{nl}くれぐれも{nl}無理はするなよ。",
-  "en": "",
+  "en": "... In any case, I am{nl}returning to Rebaque for{nl}now.{page}{nl}The Empire is far{nl}stronger than we{nl}expected. Stay on your{nl}guard.{page}{nl}And... let me offer a{nl}word of thanks. You did{nl}save me, after all.{page}{nl}Now, farewell. And{nl}{player:0000}, do not do{nl}anything reckless. Is{nl}that clear?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "分かってる・・・",
-  "en": "",
+  "en": "Got it...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "助かりました！！{nl}私は、この国の国王です。{nl}もうダメかと{nl}諦めておったのです。{page}{nl}援軍を求めて旅立った{nl}我が国の騎士団も{nl}行方知れずのまま。{nl}{page}あなた方の助けが{nl}なかったら{nl}この国は　どうなって{nl}いたことやら・・・・。{page}{nl}我が国は　これからも{nl}あなた方を歓迎します！{nl}いつでも{nl}立ち寄って下さい。",
-  "en": "",
+  "en": "You've saved us! I am{nl}the king of this{nl}country. I had given up{nl}all hope.{page}{nl}Our knights who rode out{nl}to seek help have not{nl}been heard from since.{page}{nl}Without you, I dread to{nl}think what would have{nl}become of this{nl}country...{page}{nl}You will always be{nl}welcome here, my{nl}friends! Do visit us any{nl}time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カワイイとこ{nl}あんじゃねえの。",
-  "en": "",
+  "en": "She's got a cute side,{nl}hasn't she?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "助かりました！！{nl}私は、この国の国王です。{nl}もうダメかと{nl}諦めておったのです。{page}{nl}援軍を求めて旅立った{nl}我が国の騎士団も{nl}行方知れずのまま。{nl}{page}あなた方の助けが{nl}なかったら{nl}この国は　どうなって{nl}いたことやら・・・・。{page}{nl}我が国は　これからも{nl}あなた方を歓迎します！{nl}いつでも{nl}立ち寄って下さい。",
-  "en": "",
+  "en": "You've saved us! I am{nl}the king of this{nl}country. I had given up{nl}all hope.{page}{nl}Our knights who rode out{nl}to seek help have not{nl}been heard from since.{page}{nl}Without you, I dread to{nl}think what would have{nl}become of this{nl}country...{page}{nl}You will always be{nl}welcome here, my{nl}friends! Do visit us any{nl}time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "早く大人になりたいなぁ。{nl}そしたら　馬に乗って{nl}帝国軍を{nl}やっつけてやるんだ。{page}{nl}お兄ちゃんたちは{nl}カーラインの人？{nl}だったら、味方だね。{nl}これ、あげるよ。{page}{nl}これで　僕の代わりに{nl}帝国の奴ら{nl}やっつけておくれよ。{nl}",
-  "en": "",
+  "en": "I wanna grow up fast!{nl}Then I'll ride a horse{nl}and beat up the Imperial{nl}Army!{page}{nl}Are you from Carline,{nl}mister? Then you're on{nl}our side! Here, take{nl}this.{page}{nl}Use it to beat up those{nl}Empire guys for me!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなたは、{nl}ルクレールの兵士じゃ{nl}ないのかい？{nl}",
-  "en": "",
+  "en": "Aren't you a soldier of{nl}Leclere?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私がどこの兵士であろうと{nl}そっちには　関係ない。{page}{nl}お前たちを倒さないと{nl}囚われの身となった{nl}我がルクレール国王を{nl}危険にさらすことになる。{page}{nl}さあ、つべこべ言わず{nl}剣を抜けっ！！",
-  "en": "",
+  "en": "Whose soldier I am is no{nl}concern of yours.{page}{nl}If I don't defeat you,{nl}our captive King of{nl}Leclere will be in{nl}danger.{page}{nl}Now stop talking and{nl}draw your sword!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そういう訳にはいかない。{nl}俺たちは　この国の{nl}解放のために戦ってる。{nl}この国の兵士は仲間だ。{page}{nl}あいにく　仲間とは{nl}戦わない主義なんでね。{nl}仲間同士で争うより{nl}手を組んだ方が得だぜ。{page}{nl}国王は　必ず助け出す！{nl}約束する。{nl}だから、{nl}力を貸してくれないか？",
-  "en": "",
+  "en": "I can't do that. We're{nl}fighting to free this{nl}country. Its soldiers{nl}are our friends.{page}{nl}And I make a point of{nl}not fighting friends.{nl}We'd do better to team{nl}up.{page}{nl}We'll rescue your king,{nl}I promise! So, will you{nl}lend us a hand?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,9 +874,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかった・・・・。{nl}確かに、君の言うことも{nl}もっともだ。{nl}君の指揮下に入ろう。",
-  "en": "",
+  "en": "Very well... What you{nl}say makes sense. I'll{nl}put myself under your{nl}command.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

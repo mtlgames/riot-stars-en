@@ -45,6 +45,7 @@ def test_patch_touches_only_known_places(tmp_path):
         eq = {**insert.HOOKS[key], **insert.SMALL[key]}
         ok = [(eq["CAVE"], insert.CAVE_SIZE), (eq["CAVE2"], 920), (eq["CAVE3"], 668), (eq["CALL1"], 4), (eq["CALL2"], 4),
               (eq["CONV"], 8), (0x80026374, 8), (0x800279C0, 8)]
+        ok += [(a, 4) for a in insert.TEXT_CODE.get(key, {})]
         ok = [(a - insert.LOAD, a - insert.LOAD + n) for a, n in ok if a]
         stray = [i for i in range(len(old)) if old[i] != new[i] and not any(a <= i < b for a, b in ok)]
         assert not stray, f"{exe}: writes at {[hex(i + insert.LOAD) for i in stray[:5]]}"
@@ -55,6 +56,23 @@ def test_overlong_fixed_text_is_refused():
     assert len(insert.fixed(e, "Long Sword")) == 10
     with pytest.raises(AssertionError):
         insert.fixed(e, "A sword name over 18")
+
+
+def test_window_messages_are_closed_and_full_rows_need_no_break():
+    e = {"jp": "剣{sep}"}
+    assert insert.message(e, "Ten lettrs{nl}{nl}then{nl}more", 10) == "Ten lettrs{nl}then{nl}more{sep}"
+    assert insert.message(e, "Nine lett{nl}more", 10) == "Nine lett more{sep}"
+    assert insert.message(e, "Kept{sep}", 10) == "Kept{sep}"
+    e = {"id": "x", "jp": "いいですか？{nl}　はい　　いいえ{sep}"}  # a full row, so the choice is on the third
+    assert insert.message(e, "OK?{nl}  Yes No", 12) == "OK?{nl}{nl}  Yes No{sep}"
+
+
+def test_terrain_effects_keep_their_keyword():
+    """KOUSEI 80028404 decides evade bonus and ambush by the letters 11-16 of this text (insert.TEXT_CODE)."""
+    for e in insert.load_script()["exe/kousei.json"]:
+        if e.get("table") == "terrain_info" and e["en"]:
+            for jp, en in (("回避", "Evad"), ("待伏せ", "Ambush")):
+                assert (jp in e["jp"][5:]) == e["en"][10:].startswith(en), e["id"]
 
 
 def test_every_string_has_a_box():

@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお！{nl}よく　来てくれたノロ。{nl}最近、オークに襲われて{nl}困ってたノロよ。{page}{nl}さっそくノロが、{nl}食料庫の警備を{nl}よろしく　頼むノロ。{nl}",
-  "en": "",
+  "en": "Oh! Glad you came. Orcs{nl}have been at us lately,{nl}yup.{page}{nl}Hate to rush you, but{nl}please guard our food{nl}store, yup.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "初仕事が　ホビットくんの{nl}食料庫の　けーびぃ？{nl}何か　さえないなあ。",
-  "en": "",
+  "en": "Our first job is{nl}guarding a hobbit's{nl}pantry? How lame is{nl}that?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "言ったろう。{nl}９軍の任務なんて{nl}こんなもんだ。{nl}",
-  "en": "",
+  "en": "Told you. That's the{nl}sort of job the 9th{nl}gets.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おや？{nl}",
-  "en": "",
+  "en": "Eh?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さっそく{nl}来たみたいノロ。{nl}よろしく頼んだノロよ。{nl}",
-  "en": "",
+  "en": "Looks like they're here{nl}already. Counting on{nl}you, yup.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "数では、向こうの方が{nl}上だな。",
-  "en": "",
+  "en": "They've got the numbers{nl}on us.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}それにしても、{nl}９軍ってのは{nl}これで全部なのか？",
-  "en": "",
+  "en": "Yeah. Say, is this{nl}really all there is to{nl}the 9th?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、あと１隊、{nl}魔術師の部隊がいる。",
-  "en": "",
+  "en": "Nah, there's one more{nl}squad. Mages.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "魔術師の・・・？{nl}今、何してるんだ？{nl}",
-  "en": "",
+  "en": "Mages...? What are they{nl}up to?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "分隊長が上官を殴って、{nl}謹慎処分を受けてる。{nl}",
-  "en": "",
+  "en": "Their leader's{nl}suspended. Punched a{nl}superior.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・{nl}",
-  "en": "",
+  "en": "...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ううっ・・・{nl}なんか、だんだん{nl}不安になってきた・・・{nl}",
-  "en": "",
+  "en": "Urgh... I'm getting{nl}kinda worried here...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "数では、向こうの方が{nl}上だな。",
-  "en": "",
+  "en": "They've got the numbers{nl}on us.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}それにしても、{nl}９軍てのは{nl}これで全部なのか？",
-  "en": "",
+  "en": "Yeah. Say, is this{nl}really all there is to{nl}the 9th?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、あと１隊、{nl}魔術師の部隊がいる。",
-  "en": "",
+  "en": "Nah, there's one more{nl}squad. Mages.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "魔術師の・・・？{nl}今、何してるんだ？{nl}",
-  "en": "",
+  "en": "Mages...? What are they{nl}up to?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "分隊長が上官を殴って、{nl}謹慎処分を受けてる。{nl}",
-  "en": "",
+  "en": "Their leader's{nl}suspended. Punched a{nl}superior.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・{nl}",
-  "en": "",
+  "en": "...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "たいした宮廷軍だな・・・{nl}",
-  "en": "",
+  "en": "Some Royal Army...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・。{nl}つべこべ言ってねえで、{nl}行くぞ。{nl}",
-  "en": "",
+  "en": "...Quit your damn{nl}griping and let's go.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "作戦は？{nl}",
-  "en": "",
+  "en": "What's the plan?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "たかがオーク。{nl}なぎ倒すまでだ。",
-  "en": "",
+  "en": "They're only orcs. We{nl}mow 'em down.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "戦闘でＨＰが減ったら、{nl}「村」の上で「待機」を{nl}すれば、回復させることが{nl}できるよ。{page}{nl}ＨＰが０になった{nl}キャラクターは{nl}戦闘に　参加できなく{nl}なっちゃうけど、{page}{nl}ユニットの中に１人でも{nl}生き残りがいれば、{nl}村で回復させられるから、{nl}あきらめないでね。{page}{nl}ユニットの中の{nl}キャラクターのＨＰが{nl}全員　０になると、{nl}{page}もう　そのキャラクターを{nl}助けることは{nl}できないから、{nl}くれぐれも　気をつけて！",
-  "en": "",
+  "en": "If you lose HP in a{nl}fight, 'Wait' on a{nl}'Village' to get it{nl}back! A character with 0{page}{nl}HP can't fight anymore,{nl}but as long as one{nl}member of the unit is{nl}left, a village can heal{page}{nl}them. So don't give up!{nl}If everyone in a unit{nl}drops to 0 HP, there's{nl}no saving them anymore.{page}{nl}So be super careful!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ブヒ。{nl}この俺様に手向かおうとは{nl}バカなやつらめ。{nl}",
-  "en": "",
+  "en": "Oink! Only fools pick a{nl}fight with the likes of{nl}me!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ブヒィィィィ。{nl}そんな　バカな・・・。{nl}",
-  "en": "",
+  "en": "Oiiiiink! No way...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -986,9 +986,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いやいや、助かったノロ。{page}{nl}前々から　宮廷軍に{nl}出動を　頼んでたけど、{nl}全然　来てくれなくて{nl}ほとほと困ってたノロよ。{page}{nl}お前たちは、{nl}よくやってくれたノロ。{nl}また　いつでも{nl}遊びに来てくれノロ。",
-  "en": "",
+  "en": "My, what a help you{nl}were.{page}{nl}We've been asking the{nl}Royal Army to come for{nl}ages, but nobody ever{nl}did.{page}{nl}We were at our wits'{nl}end, yup.{page}{nl}You folks did a fine{nl}job. Come back and visit{nl}anytime.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

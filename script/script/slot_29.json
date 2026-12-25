@@ -42,9 +42,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "家の中は{nl}静まり返っている・・・。{page}",
-  "en": "",
+  "en": "The house is dead{nl}quiet...{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どうやら、{nl}留守みたいね。",
-  "en": "",
+  "en": "Looks like nobody's{nl}home.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}{nl}あら？{nl}でも、{nl}鍵が　あいてる・・・。{nl}不用心ね～。{page}{nl}ね、{player_s:0000}、{nl}家探し　してみようか？{nl}",
-  "en": "",
+  "en": "{page}{nl}Huh? But it's{nl}unlocked... How{nl}careless!{page}{nl}Hey, {player_s:0000}, wanna{nl}search the place?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　してみる{nl}　やめとく",
-  "en": "",
+  "en": "  Let's do it{nl}  Better not",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうよね、やっぱ、{nl}タンスとか本棚があったら{nl}しらべてみるのが{nl}基本ってもんよね。{page}{nl}よ～し、{nl}家探し、家探しっと。",
-  "en": "",
+  "en": "Yeah! If there's a{nl}dresser or a bookcase,{nl}you've gotta check it.{nl}That's Rule One! Okaaay!{page}{nl}Search, search, search!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "・・・・・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何だか、珍しいものは{nl}いっぱい　あったけど、{nl}役に立ちそうなものは{nl}少なかったなあ。{page}",
-  "en": "",
+  "en": "There was lots of{nl}unusual stuff, but not{nl}much that looked useful.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{nl}とりあえず、{nl}『こおりのゆびわ』を{nl}見つけたから、{nl}もらっとこうね。",
-  "en": "",
+  "en": "Well, we did find an{nl}'Ice Ring', so let's{nl}keep it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ん～、確かに、{nl}見つかったりしたら{nl}大変だもんね。{nl}やめとこっか。",
-  "en": "",
+  "en": "Hmm, yeah, we'd be in{nl}big trouble if we got{nl}caught. Let's not.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "でも、アイテムが{nl}いっぱいみたいだよ。{nl}また今度にしようよ。{nl}",
-  "en": "",
+  "en": "But it looks like we{nl}can't carry any more{nl}items. Let's do it some{nl}other time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よう　{player_s:0000}、{nl}よく来たな。{page}",
-  "en": "",
+  "en": "Hey, {player_s:0000}, good to{nl}see you.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "で、用件は　何だ？{nl}",
-  "en": "",
+  "en": "So, how can I help you?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　探してる物がある{nl}　最近の情報を聞きたい{nl}　特にない",
-  "en": "",
+  "en": "  Looking for something{nl}  Any news?{nl}  Not really",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "他に、聞きたいことは？{nl}",
-  "en": "",
+  "en": "Anything else to ask?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうか。{nl}じゃ、またな。",
-  "en": "",
+  "en": "All right. See you{nl}around, pal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何を　探してるんだ？{page}",
-  "en": "",
+  "en": "What are you looking{nl}for?{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　『妖精のケーキ』{nl}　その他",
-  "en": "",
+  "en": "  'Fairy Cake'{nl}  Something else",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　『妖精のケーキ』{nl}　『北風のシロップ』{nl}　その他",
-  "en": "",
+  "en": "  'Fairy Cake'{nl}  'Northwind Syrup'{nl}  Something else",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　『妖精のケーキ』{nl}　『北風のシロップ』{nl}　『極上のワイン』{nl}　その他",
-  "en": "",
+  "en": "  'Fairy Cake'{nl}  'Northwind Syrup'{nl}  'Finest Wine'{nl}  Something else",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　『火の水晶』{nl}　その他",
-  "en": "",
+  "en": "  'Fire Crystal'{nl}  Something else",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　武器の材料{nl}　何か珍しいもの{nl}　特にない",
-  "en": "",
+  "en": "  Weapon materials{nl}  Something rare{nl}  Not really",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『妖精のケーキ』？{nl}おう、俺も　１度{nl}食ったことがあるが、{nl}ありゃなかなかいけるぞ。{page}{nl}妖精の村に　行きゃあ{nl}手に入るんだけど、{page}{nl}あそこは{nl}普通の人間は{nl}めったに　入れて{nl}もらえないんだよな。",
-  "en": "",
+  "en": "'Fairy Cake'? Yeah, I{nl}had some once. It's{nl}pretty damn good.{page}{nl}You can get it in the{nl}fairy village,{page}{nl}but they hardly ever let{nl}ordinary humans in.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それなら、昨日乗った船に{nl}積んでたぞ。{nl}今　港に行けば、{nl}まだ　あるんじゃねえか？",
-  "en": "",
+  "en": "The ship I took{nl}yesterday had some{nl}aboard.{page}{nl}Head to the harbor now{nl}and it might still be{nl}there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -986,9 +986,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『極上のワイン』？{nl}あの　幻の酒か。{nl}俺も　お目にかかった{nl}ことはねえな。{page}{nl}まあ、ここの街の港には{nl}あちこちから　珍しい物が{nl}集まってくるから、{nl}どうしても　探す気なら、{page}{nl}港に　行けば、{nl}運がよけりゃ{nl}手にはいるかも{nl}しれねえな。",
-  "en": "",
+  "en": "'Finest Wine'? That{nl}fabled drink? Even I've{nl}never laid eyes on it.{page}{nl}Well, rare goods from{nl}all over end up at the{nl}harbor here.{page}{nl}So if you're dead set on{nl}finding it,{page}{nl}go to the harbor. With{nl}some luck, you might{nl}just get hold of it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "うーん、{nl}新しい情報は　ねえなあ。",
-  "en": "",
+  "en": "Hmm, nothing new, pal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『火の水晶』？{nl}確かに噂は聞いちゃいるが{nl}情報料は高くつくぜ？{page}{nl}　はい{nl}　いいえ",
-  "en": "",
+  "en": "The 'Fire Crystal'?{nl}Heard rumors, sure, but{nl}my info doesn't come{nl}cheap. Still want it?{page}{nl}  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1114,9 +1114,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "嘘だよ。お前から金を{nl}ふんだくろうとは{nl}思ってねえさ。{nl}{page}",
-  "en": "",
+  "en": "Kidding! I'm not out to{nl}squeeze money from you.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "で、その火の水晶だが、{nl}あれは、{nl}メルザリオの平原に{nl}隠されてるらしい。{page}{nl}一時期、俺たちの間でも{nl}評判になってたんだが、{page}{nl}あの辺は、ちょっと{nl}やっかいなモンスターが{nl}うろついてて、なかなか{nl}手を出せねえんだ。{page}{nl}まあ、でも、{nl}{player_s:0000}たちなら、{nl}何とかなるかも{nl}しれねえな。",
-  "en": "",
+  "en": "So, this Fire Crystal.{nl}They say it's hidden on{nl}the plains of Merzario.{nl}It was the talk of the{page}{nl}trade for a while, but{nl}there are some nasty{nl}monsters prowling around{nl}there, so nobody can get{page}{nl}at it. Still, {player_s:0000},{nl}you guys might just{nl}manage it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "もう少し詳しい情報は{nl}ないの？{nl}",
-  "en": "",
+  "en": "Don't you know any more{nl}than that?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "確か、川辺の小さな森の中{nl}に埋めてあるって話だ。{nl}俺が知ってるのは、{nl}そんなところだな。",
-  "en": "",
+  "en": "I heard it's buried in a{nl}small wood by the river.{nl}That's about all I've{nl}got.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1242,9 +1242,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "メルザリオの平原、{nl}川辺の小さな森の中、か。{nl}ありがとう、コーネフ。{nl}",
-  "en": "",
+  "en": "The plains of Merzario,{nl}a small wood by the{nl}river, huh? Thanks,{nl}Konev.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "なに、いいってことさ。{nl}うまく見つかったら、{nl}俺にも一目{nl}拝ませてくれよ。",
-  "en": "",
+  "en": "Hey, don't mention it.{nl}If you do find it, let{nl}me have a look too, pal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『カルボナイト』とか{nl}『ジェムストーン』の{nl}ことか？{page}{nl}やっぱり　山の近くで{nl}採れることが　多いから、{nl}山岳での任務が　あったら{nl}探してみることだな。",
-  "en": "",
+  "en": "You mean stuff like{nl}'Carbonite' and{nl}'Gemstones'?{page}{nl}You mostly dig them up{nl}near mountains. If you{nl}get a mission up there,{nl}have a look around.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,9 +1370,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "メルザリオの川辺では、{nl}『してんこう』っていう{nl}珍しい石が{nl}採れるらしいぜ。",
-  "en": "",
+  "en": "They say you can find a{nl}rare stone called{nl}'Seraph Ore' by the{nl}river in Merzario.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1434,9 +1434,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『進化の木の実』って{nl}知ってるか？{page}{nl}モンスターに食わせると、{nl}レベルに関わらず{nl}上級のモンスターに{nl}進化させられるんだ。{page}{nl}めったにお目に{nl}かかれないような{nl}モンスターに進化する{nl}こともあるらしいぜ。",
-  "en": "",
+  "en": "Ever heard of 'Evolution{nl}Fruit'?{page}{nl}Feed it to a monster and{nl}it evolves into a higher{nl}monster, whatever its{nl}level.{page}{nl}Sometimes, they say, it{nl}even turns into a{nl}monster you hardly ever{nl}get to see.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『スーパージュエル』を{nl}使えば、自分の好きな{nl}ＳＳ技能を身に{nl}つけることができるんだ。{page}{nl}かなり役に立つ分、{nl}手に入れるのは{nl}難しいけどな。{nl}",
-  "en": "",
+  "en": "With a 'Super Jewel',{nl}you can learn any SS{nl}skill you like.{page}{nl}It's pretty damn useful,{nl}so of course it's hard{nl}to get.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1530,9 +1530,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『バニシュジュエル』は、{nl}人に技能を忘れさせちまう{nl}ろくでもない{nl}宝石なんだが、{page}{nl}『スーパージュエル』と{nl}組み合わせて使うと、{nl}それなりに{nl}役に立つらしいな。",
-  "en": "",
+  "en": "A 'Vanish Jewel' is a{nl}rotten stone that makes{nl}people forget a skill,{nl}but I hear it's pretty{page}{nl}handy when you use it{nl}with a 'Super Jewel'.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,9 +1594,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そういやーよ、{nl}この前、うちに泥棒が{nl}入りやがったんだ。{page}{nl}『こおりのゆびわ』を{nl}盗っていったんだが、{nl}捕まえたら、{nl}タダじゃおかねえ。{page}{nl}{player_s:0000}も、{nl}何か情報をつかんだら、{nl}教えてくれよ。{nl}たのむぜ。",
-  "en": "",
+  "en": "Come to think of it,{nl}some thief broke into my{nl}place the other day.{page}{nl}Took my 'Ice Ring'. If I{nl}ever catch him, he's{nl}going to pay.{page}{nl}{player_s:0000}, if you hear{nl}anything, let me know,{nl}okay? I'm counting on{nl}you, pal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,9 +1642,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ん～、特におもしろい話は{nl}ねえなあ。{nl}今度までに　ネタを{nl}仕入れとくよ。",
-  "en": "",
+  "en": "Hmm, nothing all that{nl}interesting. I'll dig{nl}something up for next{nl}time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1690,9 +1690,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "私、ケーキ作りの{nl}名人なのよ。{nl}今度、ごちそうして{nl}あげるね。",
-  "en": "",
+  "en": "I'm a master at baking{nl}cakes! I'll treat you to{nl}one someday.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1738,9 +1738,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "え、ケーキ？{nl}ごめんなさい。{nl}今、材料　切らしてるの。{nl}{page}あーあ、{nl}『北風のシロップ』が{nl}あればなあ・・・。{nl}",
-  "en": "",
+  "en": "Oh, a cake? Sorry, I'm{nl}out of ingredients right{nl}now.{page}{nl}Ahh, if only I had some{nl}'Northwind Syrup'...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,9 +1786,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "・・・あら？{nl}それ、『北風のシロップ』{nl}じゃない？{nl}{page}なあんだ。{nl}材料　持ってんじゃない。{nl}ちょっと　待っててね。{nl}すぐ　作るから。{page}",
-  "en": "",
+  "en": "...Oh? Isn't that{nl}'Northwind Syrup'?{page}{nl}Well, look at that! You{nl}do have the ingredients.{nl}Wait right there. I'll{nl}bake it in no time.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1818,9 +1818,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ほら　できた！！{nl}よーく　冷やして{nl}食べてね。{nl}",
-  "en": "",
+  "en": "There, all done! Chill{nl}it well before you eat{nl}it.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1866,9 +1866,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "わたしの　ケーキ、{nl}どうだった？{nl}おいしかったでしょ？",
-  "en": "",
+  "en": "How was my cake? Yummy,{nl}wasn't it?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1930,9 +1930,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}{nl}あら？{nl}また{nl}材料持ってきてくれたの？{page}{nl}じゃ、今度は　かぜ薬を{nl}作ってあげるね。{nl}最近、{nl}はやってるらしいから。{page}",
-  "en": "",
+  "en": "{page}{nl}Oh? You brought me more{nl}ingredients?{page}{nl}Then I'll make you some{nl}Cold Medicine this time.{nl}I hear there's a cold{nl}going around.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1962,9 +1962,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "はい、どうぞ！！{nl}きっと{nl}役に立つ時がくるよ。{nl}",
-  "en": "",
+  "en": "Here you go! I'm sure{nl}it'll come in handy{nl}someday.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2010,9 +2010,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あら、おひさしぶり。{nl}ケーキの材料があったら、{nl}また　持ってきてね。{nl}{page}腕に　よりをかけて{nl}作ってあげるから。",
-  "en": "",
+  "en": "Oh, long time no see. If{nl}you get any cake{nl}ingredients, bring them{nl}to me again.{page}{nl}I'll put my heart into{nl}it and bake you{nl}something special.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2058,9 +2058,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この島の　どこかに{nl}魔術師以外　入れない{nl}聖堂が　あるって{nl}聞いたけど　本当かな。",
-  "en": "",
+  "en": "They say this island has{nl}a hall that only mages{nl}can enter. I wonder if{nl}that's true.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2106,9 +2106,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おや、わしに質問かな？{nl}",
-  "en": "",
+  "en": "Well now, a question for{nl}me, eh?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2170,9 +2170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "他に聞きたいことは？{nl}",
-  "en": "",
+  "en": "Anything else, sonny?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2202,9 +2202,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　戦術講座第１回を聞く{nl}　特に聞きたいことはない",
-  "en": "",
+  "en": "  Hear Lesson 1{nl}  No questions",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2234,9 +2234,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、まずは、{nl}『ジェム』についてじゃ。{nl}{page}",
-  "en": "",
+  "en": "Now then, let's start{nl}with 'Gems'.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2266,9 +2266,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　戦術講座第２回を聞く{nl}　前回の話を聞く{nl}　特に聞きたいことはない",
-  "en": "",
+  "en": "  Hear Lesson 2{nl}  Repeat last lesson{nl}  No questions",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2298,9 +2298,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、今回は、{nl}戦闘の時のクラスの{nl}相性についてじゃ。{nl}{page}",
-  "en": "",
+  "en": "Now then, this time{nl}we'll cover how classes{nl}match up in battle.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2330,9 +2330,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　戦術講座第３回を聞く{nl}　前回の話を聞く{nl}　特に聞きたいことはない",
-  "en": "",
+  "en": "  Hear Lesson 3{nl}  Repeat last lesson{nl}  No questions",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2362,9 +2362,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、今回は、{nl}ユニットのウエイト値に{nl}ついてじゃ。{nl}{page}",
-  "en": "",
+  "en": "Now then, this time it's{nl}a unit's Wait value.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2394,9 +2394,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　戦術講座第４回を聞く{nl}　前回の話を聞く{nl}　特に聞きたいことはない",
-  "en": "",
+  "en": "  Hear Lesson 4{nl}  Repeat last lesson{nl}  No questions",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2426,9 +2426,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、今回は、{nl}戦闘の時の{nl}包囲効果と支援効果に{nl}ついてじゃ。{page}",
-  "en": "",
+  "en": "Now then, this time it's{nl}the encirclement bonus{nl}and support bonus in{nl}battle.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2458,9 +2458,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　戦術講座第５回を聞く{nl}　前回の話を聞く{nl}　特に聞きたいことはない",
-  "en": "",
+  "en": "  Hear Lesson 5{nl}  Repeat last lesson{nl}  No questions",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2490,9 +2490,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、今回は、{nl}ゲストユニットに{nl}ついてじゃ。{nl}{page}",
-  "en": "",
+  "en": "Now then, this time it's{nl}guest units.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2522,9 +2522,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　戦術講座第６回を聞く{nl}　前回の話を聞く{nl}　特に聞きたいことはない",
-  "en": "",
+  "en": "  Hear Lesson 6{nl}  Repeat last lesson{nl}  No questions",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2554,9 +2554,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、今回は、{nl}中立ユニットに{nl}ついてじゃ。{nl}{page}",
-  "en": "",
+  "en": "Now then, this time it's{nl}neutral units.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2586,9 +2586,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　今までの話を聞く{nl}　特に聞きたいことはない",
-  "en": "",
+  "en": "  Hear past lessons{nl}  No questions",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2634,9 +2634,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{nl}　講座１：ジェム／育成{nl}　特にない",
-  "en": "",
+  "en": "What shall it be, eh?{nl}  1: Gems & Training{nl}  Nothing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2682,9 +2682,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{nl}　講座１：ジェム／育成{nl}　講座２：戦闘の相性{nl}　特にない",
-  "en": "",
+  "en": "What shall it be, eh?{nl}  1: Gems & Training{nl}  2: Class Matchups{nl}  Nothing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2730,9 +2730,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{page}",
-  "en": "",
+  "en": "What shall it be, eh?{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2762,9 +2762,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　講座１：ジェム／育成{nl}　講座２：戦闘の相性{nl}　講座３：ウエイト／回復{nl}　特にない",
-  "en": "",
+  "en": "  1: Gems & Training{nl}  2: Class Matchups{nl}  3: Wait & Recovery{nl}  Nothing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2810,9 +2810,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{page}",
-  "en": "",
+  "en": "What shall it be, eh?{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2842,9 +2842,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　講座１：ジェム／育成{nl}　講座２：戦闘の相性{nl}　講座３：ウエイト／回復{nl}　その他",
-  "en": "",
+  "en": "  1: Gems & Training{nl}  2: Class Matchups{nl}  3: Wait & Recovery{nl}  Other lessons",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2874,9 +2874,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　講座４：包囲と支援{nl}　特にない",
-  "en": "",
+  "en": "  4: Encircle & Support{nl}  Nothing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2922,9 +2922,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{page}",
-  "en": "",
+  "en": "What shall it be, eh?{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2954,9 +2954,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　講座１：ジェム／育成{nl}　講座２：戦闘の相性{nl}　講座３：ウエイト／回復{nl}　その他",
-  "en": "",
+  "en": "  1: Gems & Training{nl}  2: Class Matchups{nl}  3: Wait & Recovery{nl}  Other lessons",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2986,9 +2986,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　講座４：包囲と支援{nl}　講座５：ゲストユニット{nl}　特にない",
-  "en": "",
+  "en": "  4: Encircle & Support{nl}  5: Guest Units{nl}  Nothing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3034,9 +3034,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{page}",
-  "en": "",
+  "en": "What shall it be, eh?{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3066,9 +3066,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　講座１：ジェム／育成{nl}　講座２：戦闘の相性{nl}　講座３：ウエイト／回復{nl}　その他",
-  "en": "",
+  "en": "  1: Gems & Training{nl}  2: Class Matchups{nl}  3: Wait & Recovery{nl}  Other lessons",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3098,9 +3098,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　講座４：包囲と支援{nl}　講座５：ゲストユニット{nl}　講座６：中立ユニット{nl}　特にない",
-  "en": "",
+  "en": "  4: Encircle & Support{nl}  5: Guest Units{nl}  6: Neutral Units{nl}  Nothing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3146,9 +3146,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何か　聞きたいことが{nl}あったら、{nl}また　来なさい。",
-  "en": "",
+  "en": "If there's anything you{nl}want to know, come{nl}again, sonny.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3194,9 +3194,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "・本当は、ここで{nl}　ゲームシステムの説明{nl}　などを　聞くことが{nl}　できます。　　　　　{page}",
-  "en": "",
+  "en": "* This is where you{nl}should be able to hear{nl}about the game system{nl}and so on.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3242,9 +3242,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『ジェム』があれば、{nl}パーティアタックで{nl}敵に大ダメージを{nl}与えることができるし、{page}{nl}パワーストーンに変えて{nl}貯めておけば、{nl}いざという時に　必殺技を{nl}出すこともできる。{page}{nl}『ジェム』は、戦闘の中で{nl}非常に重要な役割を{nl}果たすのじゃ。{nl}",
-  "en": "",
+  "en": "With 'Gems', you can do{nl}big damage to the enemy{nl}with a Party Attack.{page}{nl}Or turn them into Power{nl}Stones, save those up,{nl}and use specials when it{nl}counts.{page}{nl}'Gems' play a very{nl}important part in{nl}battle, you see.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3290,9 +3290,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『ジェム』があれば、{nl}パーティアタックで{nl}敵に大ダメージを{nl}与えることができるし、{page}{nl}パワーストーンに変えて{nl}貯めておけば、{nl}いざという時に　必殺技を{nl}出すこともできる。{page}{nl}『ジェム』は、戦闘の中で{nl}非常に重要な役割を{nl}果たすのじゃ。{nl}{page}",
-  "en": "",
+  "en": "With 'Gems', you can do{nl}big damage to the enemy{nl}with a Party Attack.{page}{nl}Or turn them into Power{nl}Stones, save those up,{nl}and use specials when it{nl}counts.{page}{nl}'Gems' play a very{nl}important part in{nl}battle, you see.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3322,9 +3322,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さて、『ジェム』には、{nl}緑・赤・青の３色がある。{page}{nl}どの色のジェムを出すかは{nl}そのユニットのリーダーの{nl}『ジェムタイプ』によって{nl}決まるのじゃ。{page}{nl}『ジェムタイプ』は、{nl}編成画面でステータスを{nl}見ている時に、{nl}{page}さらに△ボタンを{nl}押すことによって、{nl}確認することができるぞ。{nl}{page}また、色による効果の違い{nl}じゃが、これは基本的に{nl}緑→赤→青の順で強くなる{nl}と考えておけばよい。{page}{nl}ただし、赤や青のジェムは{nl}緑のジェムよりも{nl}『貯まり』が遅いので、{nl}注意が必要じゃな。{page}{nl}あと、特殊な武器を{nl}装備することによって、{nl}ジェムタイプを変える{nl}ことも可能なのじゃが、{page}{nl}その辺のところは、{nl}おいおい覚えていけば{nl}よいじゃろう。{nl}",
-  "en": "",
+  "en": "Now, 'Gems' come in{nl}three colors: green, red{nl}and blue.{page}{nl}Which color a unit makes{nl}depends on the 'Gem{nl}Type' of its leader. To{nl}check a 'Gem Type', look{page}{nl}at a character's status{nl}on the Army screen, then{nl}press the triangle{nl}button.{page}{nl}As for how the colors{nl}differ, they basically{nl}get stronger from green{nl}to red to blue.{page}{nl}But mind you, red and{nl}blue Gems 'build up'{nl}slower than green ones.{nl}You can also change a{page}{nl}Gem Type by equipping{nl}certain special weapons,{nl}but you can pick that up{nl}as you go along, eh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3354,9 +3354,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さて、もう少し、{nl}話を聞いていくか？{nl}　はい{nl}　いいえ",
-  "en": "",
+  "en": "Now then, care to hear{nl}a little more?{nl}  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3402,9 +3402,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、次は、{nl}キャラクター育成のコツに{nl}ついてじゃ。{page}{nl}キャラクターの能力を上げ{nl}るには、レベルアップと{nl}パラメータの個別アップの{nl}２つの方法があるが、{page}{nl}パラメータの個別アップは{nl}通常のレベルアップよりも{nl}かなり　割高に{nl}なってしまうのじゃ。{page}{nl}だから、普段は{nl}通常のレベルアップ{nl}を使っておいて、{nl}{page}どうしても必要な時だけ{nl}パラメータの個別アップを{nl}使うのが、{nl}賢いやり方じゃな。{page}{nl}また、武器などの装備を{nl}買って攻撃力を上げるのも{nl}レベルアップに比べて{nl}割高になるから、{page}{nl}序盤は武器・防具の購入は{nl}少なめにして、{nl}レベルアップに費やした{nl}方がよいじゃろう。",
-  "en": "",
+  "en": "Next, the knack of{nl}training characters.{page}{nl}There are two ways to{nl}raise abilities: level{nl}up, or raise single{nl}parameters.{page}{nl}But raising single{nl}parameters costs a good{nl}deal more than a normal{nl}level-up. So the wise{page}{nl}way is to use normal{nl}level-ups most of the{nl}time, and raise single{nl}parameters only when you{page}{nl}really must.{page}{nl}Buying weapons and other{nl}gear to raise attack{nl}power also costs more{nl}than leveling up.{page}{nl}So early on, go easy on{nl}weapons and armor, and{nl}spend on leveling up{nl}instead.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3450,9 +3450,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "キャラクターには、{nl}相性がある。{nl}犬猿の仲と言うくらいで{nl}向き不向きがあるんじゃ。{page}{nl}例えば、{nl}騎兵は剣士には強いが、{nl}武闘家のように{nl}小回りがきく相手は苦手、{page}{nl}重剣士は弓兵の攻撃を{nl}ほとんど受け付けないが、{nl}魔術師には歯が立たない、{nl}といった具合だ。{page}",
-  "en": "",
+  "en": "Characters have good and{nl}bad matchups. Some just{nl}don't mix, like cats and{nl}dogs.{page}{nl}For example, cavalry{nl}beat a Swordsman, but{nl}not nimble foes like a{nl}Martial Artist.{page}{nl}A Heavy Blade hardly{nl}feels an archer's{nl}attacks, but is no match{nl}for a Mage, and so on.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3482,9 +3482,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "代表的な相性をまとめると{nl}次のようになる。{page}{nl}騎兵（ナイト）→　剣士{nl}剣士　　→　武闘家{nl}武闘家　→　騎兵{nl}{page}重剣士　→　弓兵{nl}弓兵　　→　魔術師{nl}魔術師　→　重剣士{nl}{page}相性がよければ、{nl}多少の能力の差は{nl}逆転することが可能だ。{nl}{page}特に、前衛同士の相性は{nl}重要じゃから、{nl}戦闘の時は　相性のことを{nl}心に留めておくとよいぞ。",
-  "en": "",
+  "en": "These are the main{nl}matchups.{page}{nl}Cavalry (Knight){nl}beats Swordsman.{nl}Swordsman{nl}beats Martial Artist.{page}{nl}Martial Artist{nl}beats Cavalry.{page}{nl}Heavy Blade{nl}beats Archer.{nl}Archer{nl}beats Mage.{page}{nl}Mage{nl}beats Heavy Blade.{page}{nl}With a good matchup, you{nl}can overcome a small gap{nl}in ability.{page}{nl}The matchups between the{nl}front rows matter most,{nl}so keep them in mind{nl}when you fight.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3530,9 +3530,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ユニットには、{nl}『ウエイト値』と{nl}いうものがある。{page}{nl}これはユニットの{nl}「待ち時間」を{nl}示すもので、{nl}{page}この値が小さいほど、{nl}そのユニットは{nl}素早く行動できる{nl}ことを表すのじゃ。{page}{nl}ウエイトは、ユニットを{nl}構成するキャラクターが{nl}素早い（ＡＧＬが高い）{nl}ほど　短くなり、{page}{nl}また、ユニットを構成する{nl}人数が少ないほど{nl}短くなる。{nl}{page}「ＥＮＴＥＲ」地点の{nl}争奪などで{nl}敵よりも素早く行動する{nl}必要がある場合は、{page}{nl}素早いキャラクター{nl}１人だけで構成した{nl}ユニットを作ってみるのも{nl}１つの手じゃな。",
-  "en": "",
+  "en": "Every unit has something{nl}called a 'Wait value'.{page}{nl}It shows how long the{nl}unit has to \"wait\" for{nl}its turn.{page}{nl}The smaller it is, the{nl}sooner that unit can{nl}act.{page}{nl}The quicker the{nl}characters in a unit{nl}(the higher their AGL),{nl}the shorter its Wait.{page}{nl}And the fewer characters{nl}in the unit, the shorter{nl}its Wait.{page}{nl}Say you have to act{nl}faster than the enemy,{nl}as in a race for an{nl}\"ENTER\" spot.{page}{nl}One trick is to make a{nl}unit of just one quick{nl}character, eh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3562,9 +3562,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さて、もう少し、{nl}話を聞いていくか？{nl}　はい{nl}　いいえ",
-  "en": "",
+  "en": "Now then, care to hear{nl}a little more?{nl}  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3610,9 +3610,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、次は、{nl}戦闘で減ってしまった{nl}ＨＰの回復についてじゃ。{page}",
-  "en": "",
+  "en": "Next, how to recover the{nl}HP you lose in battle.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3642,9 +3642,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "戦闘で、ＨＰが０になって{nl}しまったキャラクターは{nl}インターミッションで{nl}ジュエルを費やすことで{page}{nl}回復させることができるが、{nl}１回出撃を休ませれば、{nl}ジュエルを使わずとも{nl}回復させることができる。{page}{nl}だから、キャラクターの{nl}数に　余裕があれば、{nl}ローテーションを組んで{nl}出撃させればいい。{page}{nl}そうすると、{nl}回復の費用が{nl}かからなくて済むぞ。{nl}まさに棚からぼた餅じゃ。{page}{nl}それともう一つ、{nl}マップクリアー時に{nl}少しでも{nl}ＨＰが残っていれば、{page}{nl}インターミッションに{nl}戻ってきた時に{nl}ＨＰは全快するから、{nl}{page}村や泉などの回復ポイント{nl}があるマップでは、{nl}少しＨＰを回復させてから{nl}クリアするのも手じゃな。",
-  "en": "",
+  "en": "If a character's HP hits{nl}0 in battle, you can{nl}heal them with Jewels in{nl}the intermission.{page}{nl}But let them sit out one{nl}battle and they recover{nl}without costing you any{nl}Jewels.{page}{nl}So if you have{nl}characters to spare,{nl}send them out in{nl}rotation.{page}{nl}That way, healing costs{nl}you nothing. Like{nl}finding money in the{nl}street, eh?{page}{nl}And one more thing. If a{nl}character has any HP{nl}left at all when you{nl}clear the map, it's{page}{nl}fully restored once{nl}you're back at the{nl}intermission.{page}{nl}So if a map has recovery{nl}points, like villages or{nl}springs, heal a little{nl}before you clear it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3690,9 +3690,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "敵ユニットを自軍ユニット{nl}のＺＯＣ（支配地域）で{nl}囲むと、包囲効果が{nl}発生する。{page}{nl}戦闘開始時から　ジェムが{nl}たまった状態になり、{nl}有利に　戦闘を{nl}進めることができるぞ。{page}{nl}逆に　包囲されてしまうと{nl}攻撃の命中率と回避率が{nl}極端に下がってしまうから{nl}注意が必要じゃ。{page}{nl}また、攻撃時に{nl}隣接するヘクスに{nl}味方のユニットがいれば、{nl}『支援効果』が生まれる。{page}{nl}『支援効果』があれば、{nl}ジェムの溜まるスピードが{nl}早くなり、戦闘を有利に{nl}進めることが可能になる。{page}{nl}急がば回れと言うじゃろ。{nl}こういった効果は{nl}地味ながらも侮れんぞ。{nl}肝に銘じておくといい。",
-  "en": "",
+  "en": "Surround an enemy unit{nl}with your units' ZOC{nl}(zone of control) for{nl}the encirclement bonus.{page}{nl}You start the battle{nl}with Gems already built{nl}up, and that gives you{nl}the edge.{page}{nl}But if you're{nl}surrounded, your hit and{nl}evasion rates drop{nl}terribly, so take care.{page}{nl}Also, if a friendly unit{nl}is on an adjacent hex{nl}when you attack, you get{nl}the 'support bonus'.{page}{nl}With the 'support{nl}bonus', Gems build up{nl}faster, and that helps{nl}you win the battle.{page}{nl}Slow and steady wins the{nl}race, eh? Bonuses like{nl}these look modest, but{nl}never scoff at them.{page}{nl}Mark my words.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3738,9 +3738,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "前衛に戦士系、{nl}後衛に遠隔系のキャラを{nl}置くのが基本じゃ。{nl}{page}さらに、クラスの相性を{nl}考え合わせて編成を行えば{nl}非常に強力なユニットを{nl}作ることができるぞ。{page}{nl}例えば、前衛に重剣士、{nl}後衛に魔術師を置くと{nl}魔術師の弓に弱いという{nl}欠点をカバーできる。{page}{nl}バカとハサミは使いようと{nl}言うじゃろ。キャラを{nl}有用にするも無用にするも{nl}使い方次第じゃな。",
-  "en": "",
+  "en": "Fighters in the front{nl}row, ranged characters{nl}in the back row. That's{nl}the basic rule.{page}{nl}Form units with class{nl}matchups in mind too,{nl}and you can make some{nl}very strong ones.{page}{nl}For example, a Heavy{nl}Blade in front of a Mage{nl}makes up for the Mage's{nl}weakness to bows.{page}{nl}Even a blunt knife has{nl}its use, they say.{nl}Useful or useless, it's{nl}all in how you use them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3786,9 +3786,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『ＧＵＥＳＴ　ＵＮＩＴ』{nl}と書かれたユニットは、{nl}マップをクリアしても、{nl}仲間にはならん。{page}{nl}しかし、マップ終了まで{nl}生き残らせれば、{nl}アイテムをもらえたり、{nl}{page}あとあと、有益な{nl}情報をもらえたりなど、{nl}何かと{nl}得なことがあるのじゃ。{page}{nl}また、ゲストが倒されると{nl}ゲームオーバーになる{nl}場合もあるから、{nl}気を付けることじゃな。",
-  "en": "",
+  "en": "Units marked 'GUEST{nl}UNIT' don't join you,{nl}even if you clear the{nl}map. But if they survive{page}{nl}to the end of the map,{nl}you may be given an{nl}item, or useful{nl}information later on,{page}{nl}and so forth. It pays{nl}off in all sorts of{nl}ways.{page}{nl}And sometimes it's game{nl}over if a guest is{nl}beaten, so take care.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3834,9 +3834,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "「ＥＮＴＥＲ」と{nl}表示されてる地点に入れば{nl}アイテムがもらえたり、{nl}情報が聞けたりするぞ。{page}{nl}モンスターや機械兵が{nl}リーダーのユニットは、{nl}入ることができないから、{nl}注意した方がいい。{page}{nl}逆もしかりじゃ、{nl}敵の中でも、モンスターや{nl}機械兵がリーダーの{nl}ユニットには、{page}{nl}ＥＮＴＥＲ地点を{nl}取られることはないから、{nl}ケアしなくても{nl}いいということじゃな。",
-  "en": "",
+  "en": "Go into a spot marked{nl}\"ENTER\" and you may get{nl}an item or hear some{nl}information.{page}{nl}But a unit whose leader{nl}is a monster or an{nl}automaton can't go in,{nl}so take care.{page}{nl}It works the other way,{nl}too. Enemy units whose{nl}leader is a monster or{nl}an automaton can never{page}{nl}take an ENTER spot from{nl}you, so you needn't{nl}worry about those.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3882,9 +3882,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "マップ上で□ボタンを{nl}押すと、味方は青、{nl}敵は赤で　表示されるが、{nl}{page}この時に{nl}黄色で表示されるのが{nl}中立ユニットじゃ。{nl}{page}中立ユニットには{nl}攻撃をすることもできるが{nl}『説得』ができる場合も{nl}多いのじゃ。{page}{nl}特に、中立のモンスターは{nl}『ビーストテイム』技能を{nl}持っているユニットで、{nl}説得することができるぞ。{page}{nl}相手構わず攻撃するだけ{nl}ではなくて、時には{nl}石橋を叩いて渡るつもりで{nl}話し掛けてみるのもいい。",
-  "en": "",
+  "en": "Press the square button{nl}on the map and your side{nl}is shown in blue, the{nl}enemy in red.{page}{nl}The ones shown in yellow{nl}are neutral units.{page}{nl}You can attack neutral{nl}units, but many of them{nl}can be 'persuaded', too.{page}{nl}Neutral monsters in{nl}particular can be{nl}persuaded by a unit with{nl}the 'Beast Tame' skill.{page}{nl}Don't just attack all{nl}comers. Look before you{nl}leap, eh? Sometimes, try{nl}talking to them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

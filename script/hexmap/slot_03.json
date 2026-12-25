@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "シャスタさん、{nl}援軍を連れてきました。{nl}",
-  "en": "",
+  "en": "Shasta-san, I've brought{nl}reinforcements.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうですか。{nl}ありがとうございます、{nl}マーベルさん。{page}",
-  "en": "",
+  "en": "You did? Thank you,{nl}Marvel-san.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ファイバーも、ご苦労様。",
-  "en": "",
+  "en": "Nice work to you too,{nl}Fiver.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれ・・・？{nl}シャスタじゃねえか。{nl}お前、何やってんだ、{nl}こんな所で。",
-  "en": "",
+  "en": "Huh...? If it ain't{nl}Shasta. What the hell{nl}are you doing out here?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "げっ、援軍って、{nl}もしかして、{nl}９軍のこと？{nl}",
-  "en": "",
+  "en": "Ack! Reinforcements...{nl}Don't tell me it's the{nl}9th?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "サイクス、{nl}知り合いなのか？",
-  "en": "",
+  "en": "You know him, Sykes?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "知り合いも何も、{nl}こいつだよ、{nl}例の謹慎中の{nl}９軍のメンバーってのは。",
-  "en": "",
+  "en": "Know him? He's the one I{nl}told you about. The{nl}suspended guy from the{nl}9th.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ？",
-  "en": "",
+  "en": "Huh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、謹慎がとけたから{nl}合流しようと思ったら、{nl}途中で、村の人に{nl}お願いされちゃってさ。{page}{nl}それがまた{nl}女の子だったから、{nl}断れなかったんだ。{nl}",
-  "en": "",
+  "en": "So, yeah, my{nl}suspension's over and I{nl}was on my way to join{nl}you, but then a villager{page}{nl}asked me for help.{page}{nl}And, well, it was a{nl}girl, so I couldn't say{nl}no.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ、君が新しい隊長さん？{nl}僕、シャスタ。{nl}よろしくね。{nl}",
-  "en": "",
+  "en": "Oh, are you the new{nl}captain? I'm Shasta.{nl}Nice to meet you.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}だ。{nl}よろしくシャスタ。{nl}",
-  "en": "",
+  "en": "I'm {player:0000}. Good to{nl}meet you, Shasta.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}我々もいっしょに{nl}戦いたいノロ。",
-  "en": "",
+  "en": "{player:0000}, we want to{nl}fight with you, yup.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、じゃあ、{nl}ファイバーたちは、{nl}僕の隊に入ってくれ。{nl}",
-  "en": "",
+  "en": "All right, Fiver -- you{nl}and your pals join my{nl}squad.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "了解ノロ！{nl}",
-  "en": "",
+  "en": "Yup, got it!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それじゃ、{nl}マーベルさんは、{nl}しばらく{nl}避難していて下さい。",
-  "en": "",
+  "en": "Then you'd better take{nl}shelter for a while,{nl}Marvel-san.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかりました。{nl}よろしくお願いします、{nl}シャスタさん、{nl}{player:0000}さん。",
-  "en": "",
+  "en": "I will. I'm counting on{nl}you, Shasta-san,{nl}{player:0000}-san.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さあ、{player:0000}、{nl}行こうか！",
-  "en": "",
+  "en": "Come on, {player:0000},{nl}let's go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかし、敵は{nl}けっこう大部隊だな。{nl}こいつは{nl}ちょっとヘビーだぜ。",
-  "en": "",
+  "en": "That's one big force,{nl}though. This could get{nl}damn heavy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{page}{nl}洞窟や　赤い屋根の家に{nl}「入る」と、アイテムが{nl}もらえたり、情報が{nl}聞けたりするよ。{page}{nl}洞窟は{nl}急がなくてもいいけど、{nl}赤い屋根の建物は{nl}敵もねらってくるから、{page}{nl}先をこされないように{nl}気をつけてね。",
-  "en": "",
+  "en": "{player:0000},{page}{nl}if you 'Enter' caves or{nl}houses with red roofs,{nl}you can get items or{nl}hear useful stuff! Caves{page}{nl}can wait, but the enemy{nl}wants the red-roofed{nl}houses too, so don't let{nl}them beat you to it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ホビットたちを助ける{nl}ために出動するなんて、{nl}宮廷軍の中にも{nl}物好きがいるもんだな。{page}{nl}でも、そういう物好きは{nl}けっこう好きだぜ。{page}",
-  "en": "",
+  "en": "Turning out to save a{nl}bunch of hobbits? So{nl}even the Royal Army has{nl}its oddballs.{page}{nl}Hey, I like oddballs{nl}like that.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺は、探検家のコーネフ。{page}{nl}マーベラスに{nl}俺の家がある。{nl}よかったら、{nl}後でよっていってくれ。{page}{nl}こいつはプレゼントだ。{nl}また会おうぜ。",
-  "en": "",
+  "en": "Konev's the name.{nl}Explorer.{page}{nl}I've got a house in{nl}Marvelas. Drop by later{nl}if you like.{page}{nl}Here, a present. See you{nl}around, pal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお！助けに{nl}来てくれたノロか！{nl}助かったノロ、{nl}恩にきるノロ。{page}{nl}力にはなれないノロが、{nl}せめてこれを{nl}持っていってくれノロ。{nl}きっと役に立つノロ。",
-  "en": "",
+  "en": "Oh! You came to save us,{nl}eh? Much obliged, we owe{nl}you one, yup!{page}{nl}We're no use in a fight,{nl}but at least take this.{nl}It's sure to come in{nl}handy, yup.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アイテムを{nl}奪われました。",
-  "en": "",
+  "en": "The item was stolen.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "宮廷軍のみなさん、{nl}本当に助かりました。{nl}何とお礼を{nl}言ったらいいのか。",
-  "en": "",
+  "en": "You really saved us,{nl}everyone. I don't know{nl}how to thank the Royal{nl}Army enough.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お礼なんて、いいわ。{nl}それよりこれから大丈夫？{nl}",
-  "en": "",
+  "en": "Aw, no need for thanks.{nl}But will you be OK from{nl}now on?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "危険なことには{nl}慣れっこノロよ。{nl}村のみんなで力を合わせて{nl}がんばっていくノロ！",
-  "en": "",
+  "en": "We're used to danger,{nl}yup. The whole village{nl}will pull together and{nl}get by!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "また、この近くを{nl}通ることがあったら{nl}遊びに寄って下さい。{nl}",
-  "en": "",
+  "en": "If you're ever passing{nl}by again, please come{nl}and visit.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとう。{nl}よし、城に戻ろうか！",
-  "en": "",
+  "en": "Thanks. All right, back{nl}to the castle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ファイバーたちは{nl}これからどうする？",
-  "en": "",
+  "en": "What'll you guys do now,{nl}Fiver?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "我々は、{nl}一緒についていくノロ。",
-  "en": "",
+  "en": "We're coming along with{nl}you, yup.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それは助かるよ。{nl}よし、じゃ城に戻ろうか！",
-  "en": "",
+  "en": "That'd be a big help.{nl}All right, back to the{nl}castle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

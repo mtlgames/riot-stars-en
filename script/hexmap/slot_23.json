@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リオン隊長、{nl}このままでは持ちません！{page}{nl}東のヒミコ分隊、{nl}西のアルフレッド少尉、{nl}ともに、壊滅状態です！{nl}",
-  "en": "",
+  "en": "Captain Lyon, we can't{nl}hold on much longer!{page}{nl}Himiko's squad in the{nl}east and Lieutenant{nl}Alfred in the west are{nl}both all but wiped out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "読みを誤った・・・。{nl}まさか、フェルナンドが{nl}これほど早く事を{nl}起こすとは。{page}{nl}せめて、もう少し{nl}城に駐留部隊を{nl}残しておけば・・・{nl}",
-  "en": "",
+  "en": "I misjudged... I never{nl}thought Fernando would{nl}act this soon.{page}{nl}If only I had left a few{nl}more troops at the{nl}castle...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "すごいですな、{nl}機械兵の威力は・・・。{nl}あの１軍と７軍が、{nl}ほとんど壊滅状態ですぞ。",
-  "en": "",
+  "en": "Remarkable, the power of{nl}these automatons... Even{nl}the 1st and the 7th are{nl}all but destroyed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったくだ。{nl}リオンの奴め、{nl}いい気味だ。{page}",
-  "en": "",
+  "en": "Indeed! Serves that Lyon{nl}right!{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "イワン将軍、{nl}私は、城内の方を{nl}片づけてくる。{nl}ここの守備は頼んだぞ。",
-  "en": "",
+  "en": "General Ivan, I'll go{nl}clean up inside the{nl}castle. See to the{nl}defense here.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おやすいご用です。{nl}",
-  "en": "",
+  "en": "With pleasure.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、アルベール、{nl}ギルフォード将軍に、{nl}『船』の手配をしておけ。{nl}",
-  "en": "",
+  "en": "Hey, Albert, have{nl}General Gilford arrange{nl}the 'ship'.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}『船』・・・ですか？{nl}",
-  "en": "",
+  "en": "Yes, sir! The... 'ship',{nl}sir?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "バウアーの砦が{nl}突破されたという{nl}情報が入っているのだ。{page}{nl}もし、１軍の主力部隊が{nl}駆けつけでもしたら、{nl}ここは持たん。{nl}{page}いざという時は、{nl}イワンに罪をかぶせて、{nl}脱出するぞ。{nl}",
-  "en": "",
+  "en": "We have word that Fort{nl}Bauer has been breached.{page}{nl}If the main force of the{nl}1st comes running, we{nl}can't hold this place.{page}{nl}If it comes to that, we{nl}pin it all on Ivan and{nl}make our escape!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ、わかりました！{nl}",
-  "en": "",
+  "en": "Yes, sir! Understood!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ここ数日、城の周りでは{nl}争いごとばかりじゃ。{nl}早く　この騒ぎを{nl}終らせてくれんかのう。{page}{nl}終らせてくれるんなら{nl}これをやってもいいぞ。{nl}ワシが　昔{nl}使っていたものじゃ。",
-  "en": "",
+  "en": "It's been nothing but{nl}fighting around the{nl}castle these past few{nl}days.{page}{nl}Won't somebody put an{nl}end to it, eh?{page}{nl}If you'll do that for{nl}me, you can have this. I{nl}used it myself in the{nl}old days, sonny.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "塔の中は{nl}静まり返っている・・・。{nl}足元に　鍵を{nl}発見した・・・！！{page}{nl}どうやら、{nl}武器倉庫の鍵のようだ。{nl}鍵は一つだが、{nl}武器倉庫は二つある。{page}{nl}一つだけ開けられる。{nl}どちらを開けますか？{nl}　右側の汚い武器倉庫{nl}　左側の新しい武器倉庫",
-  "en": "",
+  "en": "It is dead silent inside{nl}the tower... You found a{nl}key at your feet!{page}{nl}It seems to be the key{nl}to an armory. There is{nl}one key, but there are{nl}two armories.{page}{nl}You can open only one.{nl}Which will it be?{nl}  Right: the dirty one{nl}  Left: the new one",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "納庫の奥で　何かが{nl}小さく光っている・・・。",
-  "en": "",
+  "en": "Something is glinting{nl}faintly at the back of{nl}the storeroom...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "納庫の奥に　何かが{nl}大きく光っている・・・。",
-  "en": "",
+  "en": "Something is shining{nl}brightly at the back of{nl}the storeroom...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "塔が襲われました。",
-  "en": "",
+  "en": "The tower was attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "サイクス、{nl}後のことは頼んだぞ・・・{nl}",
-  "en": "",
+  "en": "Sykes, I leave the rest{nl}to you...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これまでか・・・",
-  "en": "",
+  "en": "So this is the end...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まさか、{nl}お前たち９軍と{nl}剣を交えることに{nl}なろうとはな。{page}{nl}かかってくるがいい。{nl}骨は拾ってやる。",
-  "en": "",
+  "en": "I never thought I would{nl}cross swords with you of{nl}the 9th Army.{page}{nl}Come at me. I will see{nl}you decently buried.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ぬおっ、バカな・・・",
-  "en": "",
+  "en": "Gwah! Impossible...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、まだか！{nl}帝国の『船』は{nl}まだ、来んのかっ！{nl}",
-  "en": "",
+  "en": "Well!? Isn't it here{nl}yet!? Where is that{nl}Imperial 'ship'!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あっ、き、来ました！{nl}",
-  "en": "",
+  "en": "Ah, th-there it is!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}宮廷軍の間抜けども！{nl}さらばだ！{nl}",
-  "en": "",
+  "en": "{player:0000}! And all you{nl}Royal Army halfwits!{nl}Farewell!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンド将軍、{nl}ご無事でしたか。{nl}",
-  "en": "",
+  "en": "General Fernando, are{nl}you unharmed, sir?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うむ、助かった。{nl}",
-  "en": "",
+  "en": "Mm. You saved me.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それでは、早速{nl}本国へ向かいます。{nl}ギルフォード将軍が{nl}お待ちですよ。",
-  "en": "",
+  "en": "Then we'll head straight{nl}for the Empire. General{nl}Gilford is waiting for{nl}you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうか、よろしく頼む。",
-  "en": "",
+  "en": "Is he? Good, do carry{nl}on.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンド将軍、{nl}私も、ついていって{nl}いいですか？{nl}",
-  "en": "",
+  "en": "General Fernando, may I{nl}come along, too?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "む、アリエスか・・・{nl}よいだろう、{nl}ついてまいれ。{nl}",
-  "en": "",
+  "en": "Hm, Aries... Very well,{nl}you may come with me.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとう、{nl}フェルナンド将軍！{nl}",
-  "en": "",
+  "en": "Oh, thank you, General{nl}Fernando!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "逃げられたか・・・{nl}",
-  "en": "",
+  "en": "They got away...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あの船・・・{nl}どうやら、{nl}帝国がバックに{nl}いたみたいだな。",
-  "en": "",
+  "en": "That ship... Looks like{nl}the damn Empire was{nl}behind it all.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "サイクス、{nl}俺には、このシナリオが{nl}フェルナンドひとりの手で{nl}仕組まれたとは思えない。",
-  "en": "",
+  "en": "Sykes, I don't believe{nl}Fernando wrote this{nl}script all by himself.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "確かにそうだ。{nl}奴は　悪知恵にかけちゃ{nl}ちょっとしたもんだが、{nl}しょせん小悪党にすぎん。{page}{nl}今回のように{nl}帝国が絡んでいるとなりゃ{nl}奴の器じゃ荷が重過ぎる。{nl}{page}奴の交友関係を{nl}洗ってみても{nl}いいかもな。{nl}",
-  "en": "",
+  "en": "You've got a point.{nl}Guy's got a gift for{nl}dirty tricks, but he's{nl}small fry at heart.{page}{nl}With the Empire mixed up{nl}in it, this one's too{nl}big for him.{page}{nl}Might be worth a look at{nl}the company he keeps.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし。とりあえず{nl}王子を迎えにいこう。{nl}作戦はそれからだ。{nl}",
-  "en": "",
+  "en": "All right. Let's go get{nl}the prince first. We'll{nl}plan after that.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1402,9 +1402,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "サイクス！{nl}すまなかったな。{nl}助かったぞ。{nl}",
-  "en": "",
+  "en": "Sykes! I'm sorry about{nl}this. You saved us.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1434,9 +1434,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお、リオン。{nl}ひどいことになったな。",
-  "en": "",
+  "en": "Lyon! Hell of a mess,{nl}this.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,9 +1466,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったくだ。{nl}城内の不穏な動きには{nl}気づいてはいたが、{nl}ここまでになるとはな。",
-  "en": "",
+  "en": "Indeed.{page}{nl}I had noticed trouble{nl}stirring in the castle,{nl}but I never thought it{nl}would come to this.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1498,9 +1498,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だが、リオン。{nl}俺には、このシナリオが{nl}フェルナンドひとりの手で{nl}仕組まれたとは思えない。",
-  "en": "",
+  "en": "Thing is, Lyon, I can't{nl}believe Fernando cooked{nl}this up all on his own.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1530,9 +1530,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "確かにそうだろう。{nl}奴は　悪知恵は働くが{nl}しょせん小悪党にすぎん。{nl}{page}今回のように{nl}帝国が絡んでいるとなれば{nl}奴の器では荷が重過ぎる。{nl}{page}奴の交友関係を{nl}洗っておく{nl}必要がありそうだな。{nl}",
-  "en": "",
+  "en": "No doubt you're right.{nl}He has a gift for{nl}scheming, but he is a{nl}petty crook at heart.{page}{nl}With the Empire{nl}involved, this is more{nl}than he could handle.{page}{nl}We had better look into{nl}the company he keeps.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,9 +1562,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "サイクス、とりあえず{nl}王子を迎えにゆこう。{nl}作戦はそれからだ。{nl}",
-  "en": "",
+  "en": "Sykes, let's go get the{nl}prince first. We'll plan{nl}after that.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

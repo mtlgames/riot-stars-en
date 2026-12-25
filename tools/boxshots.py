@@ -82,7 +82,7 @@ def run(specs, args, save=False):
         return bad
     for name, (_, code, png) in zip(specs, got):
         if name not in bad:
-            shutil.copy(png.with_name("final.png"), ROOT / "work/qa/shots" / f"{name}.png")
+            shutil.copy(png.with_name("final.png"), ROOT / args.out / f"{name}.png")
     return bad
 
 
@@ -90,10 +90,11 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("boxes", nargs="*")
     ap.add_argument("--cue", default="build/riot-stars_marker.cue")
+    ap.add_argument("--out", default="work/qa/shots", help="another folder for shots of the English build")
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--keep-states", action="store_true", help="reuse work/ms (same build as last time)")
     a = ap.parse_args()
-    (ROOT / "work/qa/shots").mkdir(parents=True, exist_ok=True)
+    (ROOT / a.out).mkdir(parents=True, exist_ok=True)
     (ROOT / "work/ms").mkdir(parents=True, exist_ok=True)
     todo = {k: v for k, v in SHOTS.items() if not a.boxes or k in a.boxes}
     assert not a.boxes or len(todo) == len(set(a.boxes)), f"boxes are {', '.join(SHOTS)}"

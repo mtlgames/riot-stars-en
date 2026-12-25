@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あなた方に　神の恵みの{nl}あらんことを。",
-  "en": "",
+  "en": "May God's grace be with{nl}you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "神父のバトウと申します。{nl}あなた方に　神の恵みの{nl}あらんことを。",
-  "en": "",
+  "en": "I am Father Batou. May{nl}God's grace be with you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何か　様子がおかしいよ。{nl}早く　行った方が{nl}いいみたい。",
-  "en": "",
+  "en": "Something's funny here.{nl}I think we'd better{nl}hurry!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この前は　助かりました。{nl}ありがとうございます。",
-  "en": "",
+  "en": "You saved us the other{nl}day. Thank you so much.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、９軍のみなさん。{nl}ご活躍の　うわさは{nl}聞いております。",
-  "en": "",
+  "en": "Ah, everyone from the{nl}9th. I have heard of{nl}your great deeds.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "バトウ様の　ご意志を{nl}ついで、私たちが{nl}この教会を　復興して{nl}ゆくつもりです。",
-  "en": "",
+  "en": "We mean to carry on{nl}Father Batou's wishes{nl}and restore this church.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "私たちの　仲間の手で{nl}ファリーナの復興も{nl}かなり　進んでいるとか。{page}{nl}後は　神のご意志に{nl}任せるだけ。{nl}人間とは　なんと{nl}無力なのでしょう。",
-  "en": "",
+  "en": "I hear that, thanks to{nl}our brothers and{nl}sisters, Farina's{nl}recovery is well under{page}{nl}way too.{page}{nl}The rest is up to God's{nl}will. How powerless we{nl}humans are.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "伝説の　リース文明を{nl}証明する　文献が{nl}ファリーナで{nl}発見された　そうです。{page}{nl}文献によると{nl}リース文明は{nl}同種族の　戦いによって{nl}滅びたらしいのです。{page}{nl}クレウス司教の　ご先祖が{nl}命をかけて　民たちを{nl}守られたそうですが、{nl}だめだったようです。{page}{nl}歴史は{nl}繰り返される{nl}ものですね。{nl}",
-  "en": "",
+  "en": "I hear a document that{nl}proves the legendary Lys{nl}civilization existed was{nl}found in Farina.{page}{nl}According to it, the Lys{nl}were destroyed by war{nl}among their own race.{page}{nl}Bishop Creus's ancestor{nl}risked his life to{nl}protect the people, but{nl}it seems it was in vain.{page}{nl}History does repeat{nl}itself, doesn't it?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　０１：ＩＭ{nl}　０２：街の音楽{nl}　０３：城の音楽{nl}　その他",
-  "en": "",
+  "en": "  01: IM{nl}  02: Town Music{nl}  03: Castle Music{nl}  Other",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　０４：村の音楽{nl}　０５：カジノ{nl}　０６：マップＯＰ{nl}　その他",
-  "en": "",
+  "en": "  04: Village Music{nl}  05: Casino{nl}  06: Map Opening{nl}  Other",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　０７：マップの音楽１{nl}　０８：マップの音楽２{nl}　０９：マップの音楽３{nl}　その他",
-  "en": "",
+  "en": "  07: Map Music 1{nl}  08: Map Music 2{nl}  09: Map Music 3{nl}  Other",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　１０：マップの音楽４{nl}　１１：マップの音楽５{nl}　１２：マップの音楽６{nl}　その他",
-  "en": "",
+  "en": "  10: Map Music 4{nl}  11: Map Music 5{nl}  12: Map Music 6{nl}  Other",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　１３：マップクリア{nl}　１４：任務失敗{nl}　１５：ゲームオーバー{nl}　その他",
-  "en": "",
+  "en": "  13: Map Clear{nl}  14: Mission Failed{nl}  15: Game Over{nl}  Other",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　１６：バトル（ザコ戦）{nl}　１７：バトル（ボス戦）{nl}　１８：バトル（大ボス）{nl}　その他",
-  "en": "",
+  "en": "  16: Battle (Small Fry){nl}  17: Battle (Boss){nl}  18: Battle (Big Boss){nl}  Other",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　１９：村でのひととき{nl}　２０：仲間との会話{nl}　２１：新しい仲間{nl}　その他",
-  "en": "",
+  "en": "  19: Village Life{nl}  20: Talk with Friends{nl}  21: A New Friend{nl}  Other",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　２２：宿敵{nl}　２３：伝説の古代文明{nl}　２４：悲しい話{nl}　その他",
-  "en": "",
+  "en": "  22: Archenemy{nl}  23: Ancients of Legend{nl}  24: A Sad Tale{nl}  Other",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　２５：魔族{nl}　５０：新曲１{nl}　５１：新曲２{nl}　その他",
-  "en": "",
+  "en": "  25: Demons{nl}  50: New Song 1{nl}  51: New Song 2{nl}  Other",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　５２：新曲３{nl}　５３：新曲４{nl}　５４：新曲５{nl}　鑑賞モードを抜ける",
-  "en": "",
+  "en": "  52: New Song 3{nl}  53: New Song 4{nl}  54: New Song 5{nl}  Leave Music Mode",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０１：インターミッション{nl}",
-  "en": "",
+  "en": "01: Intermission{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０２：街の音楽{nl}",
-  "en": "",
+  "en": "02: Town Music{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０３：城の音楽{nl}",
-  "en": "",
+  "en": "03: Castle Music{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０４：村の音楽{nl}",
-  "en": "",
+  "en": "04: Village Music{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０５：カジノ{nl}",
-  "en": "",
+  "en": "05: Casino{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０６：マップＯＰ{nl}",
-  "en": "",
+  "en": "06: Map Opening{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０７：マップの音楽１{nl}",
-  "en": "",
+  "en": "07: Map Music 1{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1242,9 +1242,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０８：マップの音楽２{nl}",
-  "en": "",
+  "en": "08: Map Music 2{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０９：マップの音楽３{nl}",
-  "en": "",
+  "en": "09: Map Music 3{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1338,9 +1338,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１０：マップの音楽４{nl}",
-  "en": "",
+  "en": "10: Map Music 4{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１１：マップの音楽５{nl}",
-  "en": "",
+  "en": "11: Map Music 5{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1434,9 +1434,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１２：マップの音楽６{nl}",
-  "en": "",
+  "en": "12: Map Music 6{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１３：マップクリア{nl}",
-  "en": "",
+  "en": "13: Map Clear{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1530,9 +1530,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１４：任務失敗{nl}",
-  "en": "",
+  "en": "14: Mission Failed{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,9 +1578,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１５：ゲームオーバー{nl}",
-  "en": "",
+  "en": "15: Game Over{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1626,9 +1626,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１６：バトル（ザコ戦）{nl}",
-  "en": "",
+  "en": "16: Battle (Small Fry){nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,9 +1674,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１７：バトル（ボス戦）{nl}",
-  "en": "",
+  "en": "17: Battle (Boss){nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1722,9 +1722,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１８：バトル（大ボス）{nl}",
-  "en": "",
+  "en": "18: Battle (Big Boss){nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1770,9 +1770,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１９：村でのひととき{nl}",
-  "en": "",
+  "en": "19: Time in the Village{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1818,9 +1818,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２０：仲間との会話{nl}",
-  "en": "",
+  "en": "20: Talk with Friends{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1866,9 +1866,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２１：新しい仲間{nl}",
-  "en": "",
+  "en": "21: A New Friend{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1914,9 +1914,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２２：宿敵{nl}",
-  "en": "",
+  "en": "22: Archenemy{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1962,9 +1962,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２３：伝説の古代文明{nl}",
-  "en": "",
+  "en": "23: Ancients of Legend{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2010,9 +2010,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２４：悲しい話{nl}",
-  "en": "",
+  "en": "24: A Sad Tale{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2058,9 +2058,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２５：魔族{nl}",
-  "en": "",
+  "en": "25: Demons{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2106,9 +2106,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５０：新曲１{nl}",
-  "en": "",
+  "en": "50: New Song 1{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2154,9 +2154,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５１：新曲２{nl}",
-  "en": "",
+  "en": "51: New Song 2{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2202,9 +2202,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５２：新曲３{nl}",
-  "en": "",
+  "en": "52: New Song 3{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,9 +2250,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５３：新曲４{nl}",
-  "en": "",
+  "en": "53: New Song 4{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2298,9 +2298,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５４：新曲５{nl}",
-  "en": "",
+  "en": "54: New Song 5{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2346,9 +2346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それでは、{nl}失礼致します。{nl}",
-  "en": "",
+  "en": "Then please excuse me.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2394,9 +2394,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "まだ　要りますか？{nl}　はい{nl}　いいえ",
-  "en": "",
+  "en": "Do you need any more?{nl}  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2442,9 +2442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どのフラグを{nl}操作しますか？{nl}{page}",
-  "en": "",
+  "en": "Which flag will you{nl}change?{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2490,9 +2490,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　４（キエーザクリア）{nl}　５（コーカサスクリア）{nl}　６（ルクレールクリア）{nl}　その他",
-  "en": "",
+  "en": "  4 (Chiesa cleared){nl}  5 (Caucasus cleared){nl}  6 (Leclere cleared){nl}  Other",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2538,9 +2538,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　１２（マヤ逃がした）{nl}　２９（ほこら使用可能）{nl}　５４（アップミーズ）{nl}　操作しない",
-  "en": "",
+  "en": "  12 (Let Maya go){nl}  29 (Shrine open){nl}  54 (Upmeads){nl}  Change nothing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2586,9 +2586,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ４をＯＮにします。{nl}２章でキエーザ城に{nl}入れるようになります。",
-  "en": "",
+  "en": "Turning flag 4 ON. You{nl}can enter Chiesa Castle{nl}in Chapter 2.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2618,9 +2618,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ４を{nl}ＯＦＦにします。",
-  "en": "",
+  "en": "Turning flag 4 OFF.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2666,9 +2666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ５をＯＮにします。{nl}２章でコーカサスに{nl}入れるようになります。",
-  "en": "",
+  "en": "Turning flag 5 ON. You{nl}can enter Caucasus in{nl}Chapter 2.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2698,9 +2698,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ５を{nl}ＯＦＦにします。",
-  "en": "",
+  "en": "Turning flag 5 OFF.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2746,9 +2746,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ６をＯＮにします。{nl}２章でルクレール城に{nl}入れるようになります。",
-  "en": "",
+  "en": "Turning flag 6 ON. You{nl}can enter Leclere Castle{nl}in Chapter 2.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2778,9 +2778,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ６を{nl}ＯＦＦにします。",
-  "en": "",
+  "en": "Turning flag 6 OFF.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2826,9 +2826,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ１２をＯＮにします{nl}３章・マーベラスの街の{nl}「古びた館」でモンスター{nl}を買えるようになります。",
-  "en": "",
+  "en": "Turning flag 12 ON. You{nl}can buy monsters at the{nl}'Old Mansion' in{nl}Marvelas in Chapter 3.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2858,9 +2858,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ１２を{nl}ＯＦＦにします。",
-  "en": "",
+  "en": "Turning flag 12 OFF.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2906,9 +2906,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ２９を{nl}ＯＮにします。{nl}「森のほこら」で生き返り{nl}が使えるようになります。",
-  "en": "",
+  "en": "Turning flag 29 ON. You{nl}can use revival at the{nl}'Forest Shrine'.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2938,9 +2938,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ２９を{nl}ＯＦＦにします。",
-  "en": "",
+  "en": "Turning flag 29 OFF.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2986,9 +2986,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ５４をＯＮにします{nl}４章で{nl}「アップミーズの街」が{nl}出現するようになります。",
-  "en": "",
+  "en": "Turning flag 54 ON. The{nl}'town of Upmeads'{nl}appears in Chapter 4.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3018,9 +3018,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ５４を{nl}ＯＦＦにします。",
-  "en": "",
+  "en": "Turning flag 54 OFF.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3066,9 +3066,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "他に用はありますか？{nl}　はい{nl}　いいえ",
-  "en": "",
+  "en": "Is there anything else?{nl}  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3114,9 +3114,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おや、{nl}宮廷軍の方たちですか？{nl}バトウ神父なら、{nl}外出中ですが。",
-  "en": "",
+  "en": "Oh, are you from the{nl}Royal Army? Father Batou{nl}is out at the moment.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

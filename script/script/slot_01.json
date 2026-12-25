@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "町長は　ただいま{nl}外出しております。{nl}残念ですが、また{nl}お越しくださいませ。",
-  "en": "",
+  "en": "The mayor is out just{nl}now. I'm sorry, but{nl}please come again.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あんたたち{nl}宮廷防衛軍だね。{nl}大変だね。{page}{nl}この街は　小さいけど{nl}明るい街だ。{nl}まあ、ゆっくり{nl}休んで行きなさい。",
-  "en": "",
+  "en": "You folks are with the{nl}Royal Army, aren't you?{nl}You have it tough.{page}{nl}It's a small town, but a{nl}cheerful one. Well, stay{nl}and get a good rest.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "やあ、元気かね？{nl}大変なことになったが、{nl}我々は、君たちに{nl}全面協力させてもらうよ。",
-  "en": "",
+  "en": "Hello there, keeping{nl}well?{page}{nl}Things have taken a bad{nl}turn, but we'll give you{nl}all the help we can.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、元気かね！{nl}大変なことになったね。{nl}うちは　全面協力{nl}させてもらうよ。{page}{nl}船が出したいときは{nl}いつでも　言ってくれ。",
-  "en": "",
+  "en": "Oh, keeping well? Things{nl}have taken a bad turn,{nl}eh? We'll give you all{nl}the help we can.{page}{nl}Whenever you want to set{nl}sail, just say the word.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "やあ、元気かね！{nl}最近、あちこちの広場に{nl}出没する　詐欺師の{nl}噂を知ってるかね。{page}{nl}なんでも、{nl}行商のフリをして{nl}民衆から　モノを{nl}安く取引してるらしい。{page}{nl}まったく、{nl}困ったもんだ。",
-  "en": "",
+  "en": "Hello there, keeping{nl}well?{page}{nl}Have you heard about the{nl}swindler who's been{nl}popping up in town{nl}squares?{page}{nl}They say he poses as a{nl}peddler and buys things{nl}off people on the cheap.{page}{nl}Honestly, what a{nl}nuisance.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}さん、{nl}こちらです。",
-  "en": "",
+  "en": "{player_s:0000}-san, this way.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}どんなワナがあるか{nl}わからん。{nl}気を抜くなよ。",
-  "en": "",
+  "en": "{player_s:0000}, there's no{nl}telling what kind of{nl}trap this is. Stay{nl}sharp.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ、わかってる。{nl}",
-  "en": "",
+  "en": "Yeah, I know.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}大丈夫よ。{nl}そんなに警戒しなくても。{nl}",
-  "en": "",
+  "en": "{player_s:0000}, it's all{nl}right. You don't have to{nl}be so wary.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "キャビア王女！{nl}どうして、ここに？{nl}",
-  "en": "",
+  "en": "Princess Caviar! What{nl}are you doing here?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "君が{player_s:0000}君か。{nl}妹が、以前{nl}世話になったそうだね。{nl}",
-  "en": "",
+  "en": "So you are {player_s:0000}. I{nl}hear you once took good{nl}care of my sister.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ホアグ王子！{nl}",
-  "en": "",
+  "en": "Prince Foag!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ええっ！？{nl}お、王子様！？{nl}",
-  "en": "",
+  "en": "Whaaat!? A p-prince!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{nl}君たちが{nl}宮廷軍に追われている{nl}という話は聞いている。{page}{nl}しばらくは、{nl}この町に{nl}身を隠すといい。{nl}",
-  "en": "",
+  "en": "{player_s:0000}, I have heard{nl}that the Royal Army is{nl}after you.{page}{nl}You should lie low in{nl}this town for a while.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "えっ、でも・・・{nl}",
-  "en": "",
+  "en": "Huh? But...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この町の町長は、{nl}私の子供の頃からの{nl}知り合いでね、{nl}信頼できる人物だ。{page}{nl}ここは　城から遠いし、{nl}もし宮廷軍が捜索に来ても{nl}町長がうまく{nl}ごまかしてくれる。{page}{nl}宿や食料など、{nl}必要なものは{nl}今、用意をさせているから{nl}心配はしなくていい。{page}{nl}多少の不便は{nl}あるかもしれないが、{nl}身の安全は保障するよ。{nl}",
-  "en": "",
+  "en": "I have known the mayor{nl}of this town since I was{nl}a child. He is a man we{nl}can trust. It is far{page}{nl}from the castle here,{nl}and if the Royal Army{nl}comes searching, he will{nl}throw them off.{page}{nl}Lodging, food, whatever{nl}you need is being{nl}prepared, so please{nl}don't worry.{page}{nl}It may be a little{nl}inconvenient, but I{nl}guarantee your safety.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ありがとうございます。{nl}でも、どうして{nl}俺たちのために、{nl}そこまで・・・",
-  "en": "",
+  "en": "Thank you, Your{nl}Highness. But why go so{nl}far for us...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}言ったでしょ？{nl}王家の人間は決して{nl}恩を忘れないって。",
-  "en": "",
+  "en": "{player_s:0000}, didn't I tell{nl}you? The royal family{nl}never forgets a{nl}kindness.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王女様・・・",
-  "en": "",
+  "en": "Your Highness...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ホアグ王子、{nl}差し支えなければ{nl}聞かせて{nl}いただけませんか？{page}{nl}王子たちが、なぜ{nl}ここにいるのか。{nl}そして、今、城内で{nl}何が起こっているのかを。",
-  "en": "",
+  "en": "Prince Foag, if you{nl}don't mind, would you{nl}tell us something?{page}{nl}Why are you two here?{nl}And what's going on in{nl}the castle?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "うむ。確かに{nl}それを話さなければ{nl}いけないね。{nl}{page}",
-  "en": "",
+  "en": "Yes. You are right, I{nl}owe you an explanation.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "サイクス、私の父が{nl}今、カーラインを{nl}離れていることは{nl}知っているね？",
-  "en": "",
+  "en": "Sykes, you know that my{nl}father is away from{nl}Carline at present?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "確か、トリフ王子、{nl}ヘルファー司令官とともに{nl}レバークをご訪問中と{nl}聞いています。",
-  "en": "",
+  "en": "I've heard he's visiting{nl}Rebaque with Prince{nl}Truffe and Commander{nl}Helfer.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "その通りだ。そして、{nl}父の不在の間、国政は{nl}政務大臣のツェペリ卿を{nl}中心に取り行っていた。{page}{nl}しかし、{nl}ある日、異変が起こった。{page}{nl}宮廷第２軍の{nl}フェルナンド将軍が、{nl}『獅子の勲章』を持って{nl}現れたのだ。",
-  "en": "",
+  "en": "Quite so.{page}{nl}And in his absence, the{nl}Minister of State, Lord{nl}Zeppeli, saw to the{nl}affairs of the kingdom.{page}{nl}But one day, something{nl}strange happened.{page}{nl}General Fernando of the{nl}2nd Army appeared,{nl}carrying the \"Lion{nl}Medal\".",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "えっ・・・{nl}獅子の紋章・・・ですか？{nl}",
-  "en": "",
+  "en": "Huh... The Lion Medal?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ、緊急時にしか{nl}使われることのないもの{nl}だから、知っている者は{nl}少ないとは思うがね。{page}{nl}『獅子の勲章』は古くから{nl}王家に伝わる勲章で、{nl}国王のみが持ち出すことを{nl}許された勲章なんだ。{page}{nl}平時には友好同盟などに。{nl}戦時には国王から選ばれた{nl}指揮官のみが持つことを{nl}許されたという。{page}{nl}フェルナンド将軍は、{nl}国王から勲章を{nl}託されたと言って、{nl}宮廷軍の実権を握った。{page}{nl}そして、{nl}キャビアと私を{nl}軟禁状態に置いたのだ。{nl}",
-  "en": "",
+  "en": "Yes. It is only used in{nl}an emergency, so I{nl}imagine few people know{nl}of it.{page}{nl}The 'Lion Medal' has{nl}been handed down in the{nl}royal family since{nl}ancient times.{page}{nl}Only the king may take{nl}it out.{page}{nl}In peacetime it is used{nl}for alliances and the{nl}like.{page}{nl}In war, only a commander{nl}chosen by the king may{nl}hold it. General{nl}Fernando claimed that{page}{nl}the king had entrusted{nl}the medal to him, and{nl}seized control of the{nl}Royal Army.{page}{nl}Then he placed Caviar{nl}and me under house{nl}arrest.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "なぜ、そんなことを？{nl}",
-  "en": "",
+  "en": "Why would he do that?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -986,9 +986,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "正直なところ、{nl}将軍の真意はわからない。{nl}ただ、彼は私たちを使って{nl}何かを企んでいたようだ。",
-  "en": "",
+  "en": "To be honest, I do not{nl}know what the General is{nl}after.{page}{nl}But he seems to have{nl}been plotting to use us{nl}somehow.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ホアグ王子・・・{nl}この勲章を{nl}見てもらえますか。{nl}",
-  "en": "",
+  "en": "Prince Foag... Would you{nl}take a look at this{nl}medal?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "これは・・・{page}{nl}これは、まぎれもなく{nl}獅子の勲章だ！{nl}これを、いったいどこで？{nl}",
-  "en": "",
+  "en": "This is...{page}{nl}This is the Lion Medal,{nl}beyond any doubt! Where{nl}on earth did you get it?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ファリーナの秘宝を{nl}探してる時に{nl}見つけたものです。",
-  "en": "",
+  "en": "We found it while we{nl}were looking for{nl}Farina's treasure.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1114,9 +1114,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どういうこと？{nl}獅子の紋章って{nl}２つあるの？",
-  "en": "",
+  "en": "What does that mean? Are{nl}there two Lion Medals?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いや・・・{nl}これではっきりした。{nl}フェルナンド将軍の{nl}勲章は、偽物だ。{page}{nl}{player_s:0000}君、{nl}すまない。{nl}すぐに城へ{nl}向かってくれないか。{page}{nl}偽の勲章を使っていた{nl}ことがわかれば、{nl}フェルナンド将軍を{nl}取り押えることができる。{page}{nl}城へ行って、{nl}ツェペリ卿に{nl}勲章を手渡してくれ。{nl}{page}そうすれば、後は{nl}彼が取りはからって{nl}くれるはずだ。{nl}",
-  "en": "",
+  "en": "No... Now it is clear.{nl}General Fernando's medal{nl}is a fake.{page}{nl}{player_s:0000}, forgive me,{nl}but could you leave for{nl}the castle at once?{page}{nl}If it comes out that he{nl}has been using a fake{nl}medal, General Fernando{nl}can be arrested.{page}{nl}Go to the castle and{nl}hand the medal to Lord{nl}Zeppeli.{page}{nl}He should see to the{nl}rest.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "わかりました。{nl}",
-  "en": "",
+  "en": "Understood.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "城に戻る・・・か。{nl}ちょっとおおごとだが、{nl}やるしかないな。{nl}",
-  "en": "",
+  "en": "Back to the castle, eh?{nl}That's a tall order, but{nl}we've got no choice.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1242,9 +1242,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "えっ、おおごとって、{nl}どうして？{page}{nl}こっちには{nl}王子様がいるんだから、{nl}大手ふって城まで{nl}行けばいいんじゃないの？",
-  "en": "",
+  "en": "Huh? Why's it a tall{nl}order?{page}{nl}We've got a prince on{nl}our side! Can't we just{nl}march right up to the{nl}castle?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いや、だめだ。{nl}リオンやアルフレッドが{nl}相手なら大丈夫だろうが、{nl}宮廷軍の中でも、{page}{nl}フェルナンドの息の{nl}かかってる連中は、{nl}王子と勲章を{nl}血眼で探している。{page}{nl}王子を連れていけば、{nl}王子の身を危険に{nl}さらすことになる。{nl}{page}とにかく、{nl}信頼できる人間以外には、{nl}俺たちが王子の命で{nl}動いてることも、{page}{nl}勲章を持っていることも{nl}知られない方がいい。",
-  "en": "",
+  "en": "No, that won't work.{page}{nl}Lyon or Alfred would be{nl}fine, but not everyone{nl}in the Royal Army's like{nl}them. Fernando's got his{page}{nl}own damn lot in there,{nl}and they're hunting high{nl}and low for the prince{nl}and the medal.{page}{nl}If we take the prince{nl}along, we'd put his life{nl}in danger.{page}{nl}So outside of people we{nl}can trust, nobody should{nl}know we're acting on the{nl}prince's orders.{page}{nl}Or that we've got the{nl}medal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1306,9 +1306,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "結局、宮廷軍を{nl}敵に回すことに{nl}なるのか・・・。{nl}",
-  "en": "",
+  "en": "So we end up making an{nl}enemy of the Royal Army{nl}after all...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いいんじゃねえの？{nl}今までだって、{nl}似たようなもん{nl}だったんだし。",
-  "en": "",
+  "en": "So what? Relax. It's not{nl}like it's ever been much{nl}different.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1402,9 +1402,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ま、今までだって、{nl}似たようなもん{nl}だったけどね。{nl}",
-  "en": "",
+  "en": "Oh well, it's not like{nl}it's ever been much{nl}different.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{page}{nl}安全を保証すると{nl}言っておきながら{nl}こんな事態になって、{nl}申し訳ない。{page}{nl}だが、事は一刻を争う。{nl}フェルナンド将軍は、{nl}我々が逃げ出したことで{nl}あせっているはずだ。",
-  "en": "",
+  "en": "{player_s:0000},{page}{nl}I promised you safety,{nl}and now it has come to{nl}this. I am so sorry.{page}{nl}But every moment counts.{nl}Our escape must have{nl}thrown General Fernando{nl}into a panic.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "わかりました。{nl}確かに、勲章を{nl}城へ届けてきます。{nl}",
-  "en": "",
+  "en": "Understood. I'll get the{nl}medal to the castle, no{nl}matter what.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1530,9 +1530,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "国王が病に伏せられて{nl}いるのを　いいことに{nl}彼は　私と妹を監禁し、{nl}国王暗殺を企てた。{page}{nl}幸いなことに、{nl}間一髪のところで{nl}見知らぬ踊り子に{nl}助けられたのだ。",
-  "en": "",
+  "en": "Taking advantage of the{nl}king's illness, he{nl}locked up my sister and{nl}me and plotted to{page}{nl}assassinate the king.{page}{nl}Fortunately, in the nick{nl}of time, a dancer we had{nl}never met rescued us.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,9 +1562,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "踊り子？",
-  "en": "",
+  "en": "A dancer?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,9 +1594,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうよ。{nl}その踊り子が、{nl}あなたたちの事を{nl}話してくれたのよ。",
-  "en": "",
+  "en": "Yes. And that dancer{nl}told us all about you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1626,9 +1626,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アリエスだ。",
-  "en": "",
+  "en": "It's Aries.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1658,9 +1658,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "君たちも、城でひどい目に{nl}あったそうだが、{nl}あのとおり、今　城の中は{nl}騒然としている。{page}{nl}切り札であった{nl}我々が逃げ出したからね。",
-  "en": "",
+  "en": "I hear you had a{nl}terrible time at the{nl}castle, too. As you saw,{nl}it's in an uproar now.{page}{nl}After all, we were his{nl}trump card, and we{nl}escaped.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1690,9 +1690,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そんなことに{nl}なってたなんて・・・・",
-  "en": "",
+  "en": "I had no idea all that{nl}was going on...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1722,9 +1722,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さあ、これからが本題だ。{nl}その踊り子から聞いたよ。{nl}君たちが　あれを{nl}持っているそうだね。",
-  "en": "",
+  "en": "Now, to the real matter.{nl}That dancer told us. I{nl}hear you have it with{nl}you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1754,9 +1754,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あれ？",
-  "en": "",
+  "en": "It?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,9 +1786,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "本物の獅子の勲章よ。",
-  "en": "",
+  "en": "The real Lion Medal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1818,9 +1818,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "獅子の勲章・・・？{nl}もしかして{nl}この勲章のことですか？{nl}",
-  "en": "",
+  "en": "The Lion Medal...? You{nl}don't mean this medal,{nl}do you?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1850,9 +1850,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、やはり{nl}あの踊り子の言ったことは{nl}嘘ではなかったのだな！！{nl}",
-  "en": "",
+  "en": "Oh! So what the dancer{nl}said was no lie!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1882,9 +1882,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王子、この獅子の勲章と{nl}いうのは？",
-  "en": "",
+  "en": "Your Highness, what is{nl}this Lion Medal?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1914,9 +1914,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この勲章は　古くから{nl}王家に伝わる勲章で、{nl}国王のみが持ち出すことを{nl}許された勲章なの。{page}{nl}平時には友好同盟などに。{nl}戦時には国王から選ばれた{nl}指揮官のみが持つことを{nl}許されたというわ。{page}{nl}しかも　国王から、{nl}その勲章を託された{nl}指揮官は、絶対の権限を{nl}持つと言われるの。{page}{nl}ただ、お父様が{nl}即位されてからは{nl}たった一度、１０年前に{nl}使われたきりだそうよ。{page}{nl}そうでしょ、兄さん。",
-  "en": "",
+  "en": "The medal has been{nl}handed down in the royal{nl}family since ancient{nl}times.{page}{nl}Only the king may take{nl}it out.{page}{nl}In peacetime it's used{nl}for alliances and the{nl}like.{page}{nl}In war, only a commander{nl}chosen by the king may{nl}hold it.{page}{nl}And they say that a{nl}commander entrusted with{nl}it by the king has{nl}absolute authority.{page}{nl}But since Father took{nl}the throne, it's been{nl}used only once, ten{nl}years ago.{page}{nl}Isn't that right,{nl}Brother?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1946,9 +1946,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ。君たちは１０年前に{nl}カーラインがファリーナを{nl}占領した戦いのことを{nl}知っているかな。{page}{nl}その時、父から{nl}ファリーナの統括者だった{nl}クレウス司教に{nl}送られたんだ。{page}{nl}だが、その争いの終結直後{nl}司教一族が皆殺しに{nl}あうという悲惨な事件が{nl}起こったのだ。{page}{nl}まだ当時、幼い男の子{nl}だった司教のお孫さんまで{nl}殺されたという{nl}それは悲惨な事件だった。",
-  "en": "",
+  "en": "Yes. Do you know of the{nl}war ten years ago, when{nl}Carline occupied Farina?{page}{nl}At the time, my father{nl}gave it to Bishop Creus,{nl}the ruler of Farina.{page}{nl}But right after the{nl}fighting ended, a{nl}terrible thing happened.{page}{nl}The bishop's whole{nl}family was slaughtered.{page}{nl}Even his grandson, only{nl}a little boy at the{nl}time, was killed. It was{nl}that terrible.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1978,9 +1978,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "皆殺し・・・・{nl}どうして、そこまで？",
-  "en": "",
+  "en": "The whole family... Why{nl}would anybody go that{nl}far?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2010,9 +2010,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それは分からない・・・{nl}とにかく、その事件以来{nl}この勲章のことも{nl}忘れられていったのだ。",
-  "en": "",
+  "en": "That I do not know... In{nl}any case, after that the{nl}medal, too, was{nl}gradually forgotten.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2042,9 +2042,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "将軍は今、{nl}この勲章の偽物を掲げて{nl}クーデターを起こそうと{nl}しているのよ。",
-  "en": "",
+  "en": "And now the General is{nl}waving around a fake{nl}medal, trying to stage a{nl}coup.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2074,9 +2074,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{nl}そこでお願いがあるのだ。{nl}私と一緒に、城へ{nl}向かってもらえまいか。{page}{nl}フェルナンドが、暴走して{nl}父を殺してしまう{nl}ような事だけは、{nl}何とか避けたいのだ・・・",
-  "en": "",
+  "en": "{player_s:0000}, that is why I{nl}have a favor to ask.{nl}Would you come to the{nl}castle with me?{page}{nl}If Fernando loses{nl}control, he may kill my{nl}father.{page}{nl}I want to prevent that{nl}at all costs...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2106,9 +2106,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王子、フェルナンドの事は{nl}俺たちで何とかします。{nl}ですから、王子たちは{nl}ここにいてください。",
-  "en": "",
+  "en": "We'll deal with{nl}Fernando. So please,{nl}both of you, stay here.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2138,9 +2138,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "でも・・・・",
-  "en": "",
+  "en": "But...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2170,9 +2170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "彼の言うとおり{nl}かもないわ、兄さん。{nl}兄さんの身に{nl}もしもの事があったら。{page}{nl}だから、将軍のことは{nl}{player_s:0000}たちに{nl}任せましょう。{nl}きっと大丈夫よ。",
-  "en": "",
+  "en": "He may be right,{nl}Brother. What if{nl}something happened to{nl}you?{page}{nl}Let's leave the General{nl}to {player_s:0000} and the{nl}others. I'm sure it'll{nl}be all right.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2202,9 +2202,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうか・・・・{nl}では、頼んだよ。",
-  "en": "",
+  "en": "I see... Then I leave it{nl}to you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2234,9 +2234,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よし、{nl}カーライン城へ戻ろう！",
-  "en": "",
+  "en": "All right, back to{nl}Carline Castle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2282,9 +2282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ふむ、あなたたちは{nl}宮廷防衛軍だね。{nl}で、こんな港町の町長に{nl}どんなご用かな？",
-  "en": "",
+  "en": "Hm, you folks are with{nl}the Royal Army, aren't{nl}you?{page}{nl}So, what brings you to{nl}the mayor of a little{nl}port like this?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2314,9 +2314,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ファリーナの{nl}ノーマンさんから{nl}紹介されて来ました。{nl}",
-  "en": "",
+  "en": "Norman-san of Farina{nl}sent us to you.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2346,9 +2346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ふむ、なるほど、{nl}紹介状ですか・・・・{nl}何々、ムムッ！？{nl}これは、大変。{page}{nl}いやはや、{nl}事情は飲み込めました。{nl}私でよければ{nl}全面協力させてもらうよ。",
-  "en": "",
+  "en": "Hm, I see, a letter of{nl}introduction... Let's{nl}have a look... Hrm!? Oh,{nl}this is serious.{page}{nl}Well, well, now I{nl}understand. I'll give{nl}you all the help I can.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2378,9 +2378,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お世話になります。",
-  "en": "",
+  "en": "Thanks for your help.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2442,9 +2442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おや、またお客さんかな？",
-  "en": "",
+  "en": "Oh my, more visitors?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2474,9 +2474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王女様・・・！？{nl}どうしてここに？",
-  "en": "",
+  "en": "Your Highness...!? What{nl}are you doing here?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2506,9 +2506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お、王女様・・・・！？",
-  "en": "",
+  "en": "Y-Your Highness...!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2538,9 +2538,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "やっと、つかまったわ。{nl}お願い。すぐに{nl}ベルナール教会へ行って！{nl}兄が危ないの！",
-  "en": "",
+  "en": "I finally caught up with{nl}you! Please, go to{nl}Bernard Church at once!{nl}My brother's in danger!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2570,9 +2570,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王子が{nl}どうかしたんですか？",
-  "en": "",
+  "en": "Has something happened{nl}to the prince?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2602,9 +2602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "兄と私は捕まってたの。{nl}兄は私より少し前に{nl}抜け出して、今{nl}教会にいるそうなの。{page}{nl}私も、さっき{nl}見知らぬ踊り子さんに{nl}逃がしてもらったのよ。{nl}",
-  "en": "",
+  "en": "My brother and I were{nl}being held captive.{page}{nl}He got away a little{nl}before me, and I hear{nl}he's at the church now.{page}{nl}A dancer I'd never met{nl}helped me escape, too,{nl}just a while ago.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2634,9 +2634,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アリエスだ！",
-  "en": "",
+  "en": "It's Aries!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2666,9 +2666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "でも、{nl}どうして王子と王女が？",
-  "en": "",
+  "en": "But why would anyone{nl}lock up the prince and{nl}princess?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2698,9 +2698,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "詳しいことは{nl}教会へ行ってからよ。{nl}とにかく{nl}急がないと大変なの。",
-  "en": "",
+  "en": "I'll tell you more once{nl}we're at the church. We{nl}have to hurry, or it'll{nl}be too late!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2730,9 +2730,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "分かりました。{nl}すぐ、{nl}教会へ行きましょう。{nl}",
-  "en": "",
+  "en": "Understood. Let's go to{nl}the church right away.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

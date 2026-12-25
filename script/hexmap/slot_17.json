@@ -42,9 +42,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル様、奇襲です！{nl}西から、{nl}カーライン軍が{nl}現われました！",
-  "en": "",
+  "en": "Lady Rimul, a surprise{nl}attack! Carline's army{nl}has appeared from the{nl}west!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何？{nl}クロスリーの守備隊は{nl}何をしていた！",
-  "en": "",
+  "en": "What? What was the{nl}garrison at Crossley{nl}doing!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、クロスリーには{nl}動きはありませんでした。{nl}敵は別のルートから{nl}来たようです。",
-  "en": "",
+  "en": "My lady, nothing has{nl}stirred at Crossley. The{nl}enemy seems to have{nl}taken another route.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クロスリーを通らずに{nl}ここへ抜けるルートは、{nl}バージェス峡谷か{nl}南の砂漠・・・{page}{nl}まさか、奴らは{nl}バジリスクの砂漠を{nl}通ってきたのか？{nl}{page}カーラインにも、{nl}無茶な作戦を{nl}考えるやつが{nl}いるものだ。",
-  "en": "",
+  "en": "The only ways here that{nl}avoid Crossley are{nl}Burgess Gorge and the{nl}desert to the south...{page}{nl}Could they really have{nl}come through the desert{nl}of the Basilisk?{page}{nl}So even Carline has{nl}someone who thinks up{nl}reckless plans.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "レンドル、{nl}バージェスからの{nl}定期連絡は{nl}どうなっている！",
-  "en": "",
+  "en": "Lendl, what of the{nl}regular report from{nl}Burgess!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ、{nl}本日はまだ連絡員が{nl}到着しておりません！",
-  "en": "",
+  "en": "My lady, today's{nl}messenger has not{nl}arrived yet!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・イフリートが{nl}落とされたか。{page}{nl}なるほど、なまじ強力な{nl}ハードウェアが{nl}あっては、油断が生じる{nl}というわけだな。",
-  "en": "",
+  "en": "...So Ifrit has fallen.{page}{nl}I see. Powerful hardware{nl}only makes one careless.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル様、{nl}現在の戦力では、{nl}太刀打ちできません。{page}{nl}すぐに、{nl}クロスリーの守備隊を{nl}呼び戻しましょう。{nl}",
-  "en": "",
+  "en": "Lady Rimul, we are no{nl}match for them with our{nl}present strength.{page}{nl}Let us call back the{nl}garrison from Crossley{nl}at once.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、クロスリーまで{nl}伝令を送っていては、{nl}間にあわん。{nl}{page}ここにいる兵だけで、{nl}迎え撃つぞ。{page}{nl}クリッペン司令官に、{nl}兵士の招集と配備を{nl}要請しろ。{nl}{page}それから、{nl}オリジナル１号機、{nl}起動準備！{nl}",
-  "en": "",
+  "en": "No. If we send a{nl}messenger to Crossley,{nl}it will be too late.{page}{nl}We will meet them with{nl}the soldiers we have{nl}here.{page}{nl}Ask Commander Crippen to{nl}muster and deploy his{nl}men.{page}{nl}And prepare the original{nl}Unit 1 for activation!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}",
-  "en": "",
+  "en": "Yes, sir!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "レンドル、我々は{nl}城内の配備が整うまで{nl}時間稼ぎをするぞ。{nl}",
-  "en": "",
+  "en": "Lendl, we will buy time{nl}until the troops inside{nl}are in position.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "了解！{nl}",
-  "en": "",
+  "en": "Yes, my lady!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、紅の騎士団、出撃！{nl}カーラインの{nl}ネズミどもを{nl}迎え撃て！！",
-  "en": "",
+  "en": "Crimson Knights, move{nl}out! Meet those rats{nl}from Carline head-on!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれか？{nl}あんたの妹を{nl}殺した奴らってのは。{nl}",
-  "en": "",
+  "en": "That them? The ones who{nl}killed your sister?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうよ。{nl}カーライン第９軍・・・{nl}まちがいない。{nl}",
-  "en": "",
+  "en": "Yes. Carline's 9th{nl}Army... There's no{nl}mistake.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "安心しな。{nl}あんたの妹の仇は、{nl}このマムー様が{nl}とってやるぜ。",
-  "en": "",
+  "en": "Don't you worry. The{nl}great Mamu will avenge{nl}that sister of yours.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル様！{nl}南に新たな軍勢が！",
-  "en": "",
+  "en": "Lady Rimul! New troops{nl}to the south!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "敵か？",
-  "en": "",
+  "en": "The enemy?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、こちらには{nl}向かってきません。{nl}どうやら、カーライン軍と{nl}交戦に入るようです。",
-  "en": "",
+  "en": "No, they are not heading{nl}for us. It looks like{nl}they mean to engage{nl}Carline's army.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふっ、神はまだ我々を{nl}見捨てていないと{nl}いうことか。{page}{nl}ありがたい。{nl}せいぜい、{nl}時間をかせいでくれよ。{nl}",
-  "en": "",
+  "en": "Heh. So the gods have{nl}not abandoned us yet.{page}{nl}How kind. Do buy us as{nl}much time as you can.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ・・・{nl}そろそろ、退き時か。{page}{nl}レンドル、{nl}城内の様子はどうだ？",
-  "en": "",
+  "en": "Ngh... Is it time to{nl}pull back?{page}{nl}Lendl, how do things{nl}stand inside?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "迎撃態勢、{nl}完全に整っています。",
-  "en": "",
+  "en": "The defenses are fully{nl}in place, my lady.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふっ、我々の努力も、{nl}無駄ではなかったと{nl}いうことか。",
-  "en": "",
+  "en": "Heh. So our efforts were{nl}not in vain.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}全軍、要塞へ戻れ！{nl}奴らを迎え撃つぞ！！",
-  "en": "",
+  "en": "Good. All troops, back{nl}to the fortress! We will{nl}meet them there!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "迎撃態勢、{nl}ほぼ完了しています。",
-  "en": "",
+  "en": "The defenses are almost{nl}in place, my lady.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}全軍、要塞へ戻れ！{nl}奴らを迎え撃つぞ！！",
-  "en": "",
+  "en": "Good. All troops, back{nl}to the fortress! We will{nl}meet them there!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ダメです！{nl}まだ戦力が{nl}整っていません！{nl}",
-  "en": "",
+  "en": "It's no good, my lady!{nl}Our forces aren't ready{nl}yet!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クッ、{nl}読みが甘かったか。{nl}しかし、奴らの力が{nl}これほどまでとは・・・",
-  "en": "",
+  "en": "Ngh, I misjudged. But I{nl}never thought they would{nl}be this strong...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "全軍、直ちに要塞へ帰還！{nl}戦力を立て直して、{nl}迎撃態勢に入れ！！{nl}",
-  "en": "",
+  "en": "All troops, return to{nl}the fortress at once!{nl}Regroup and man the{nl}defenses!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ、リムル様・・・{nl}これ以上は　もちません！",
-  "en": "",
+  "en": "Ngh, Lady Rimul... We{nl}can't hold out any{nl}longer!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "レンドル、{nl}城内の様子は{nl}どうなっている。",
-  "en": "",
+  "en": "Lendl, how do things{nl}stand inside?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カーラインの兵隊さん？{nl}帝国以外の兵隊さんを{nl}見かけるなんて{nl}何年ぶりだろうね。{page}{nl}村のもんは　{nl}要塞が出来ちまってから{nl}すっかり{nl}気を落としちまってね。{page}{nl}期待してるよ、{nl}がんばっておくれ。{nl}あ、そうそう{nl}こいつ、持ってきな。{page}{nl}役に立つか分からないけど{nl}私たちに　出来ることと{nl}いったら{nl}これくらいだからね。",
-  "en": "",
+  "en": "Carline soldiers, are{nl}you? It must be years{nl}since we saw any but the{nl}Empire's.{page}{nl}Folks in the village{nl}have been so down ever{nl}since that fortress went{nl}up.{page}{nl}We're counting on you,{nl}so give it your best,{nl}dearies!{page}{nl}Oh, that's right, take{nl}this with you.{page}{nl}I don't know if it'll{nl}help, but it's about all{nl}we can do for you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,9 +1370,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちッ・・・{nl}やるじゃねえか・・・{nl}",
-  "en": "",
+  "en": "Tch... You're not half{nl}bad...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺には妹がいる。{nl}そいつも剣の使い手だ。{nl}彼女にあったら、{nl}グフッ・・・・・。",
-  "en": "",
+  "en": "I've got a little{nl}sister. She's good with{nl}a sword, too. If you{nl}ever meet her... Gah...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,9 +1466,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フッ、物好きな奴らめ。{nl}礼はいわんぞ。",
-  "en": "",
+  "en": "Heh, what a bunch of{nl}oddballs. Don't expect{nl}any thanks.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェミナ、ごめんね。{nl}あんたの仇、{nl}とれなかったよ・・・{nl}",
-  "en": "",
+  "en": "I'm sorry, Femina. I{nl}couldn't avenge you...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,9 +1594,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、要塞へ{nl}乗り込むぞ！！",
-  "en": "",
+  "en": "All right, into the{nl}fortress!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

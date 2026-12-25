@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、博士。{nl}実に　いいものを{nl}見物させてもらった。{nl}",
-  "en": "",
+  "en": "Well, Doctor, that was{nl}quite a sight. Quite a{nl}sight indeed!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この新型機械兵の前に{nl}カーライン軍など{nl}何個隊　来ようとも{nl}紙屑　同然。{page}{nl}この砦は、{nl}このクリミアに{nl}お任せ下さい。{nl}",
-  "en": "",
+  "en": "Before these new{nl}automatons, Carline can{nl}send as many units as it{nl}likes.{page}{nl}They are so much waste{nl}paper.{page}{nl}Leave this fort to Dr.{nl}Crimea.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、頼もしい限りだ。{nl}では、私はひとまず{nl}要塞へ帰るとしよう。{nl}",
-  "en": "",
+  "en": "Splendid, that's what I{nl}like to hear. Then I'll{nl}head back to the{nl}fortress for now.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、{nl}セネカは　まだ{nl}見つからんのか！？{nl}",
-  "en": "",
+  "en": "You there, have you{nl}still not found Seneca!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ、それが{nl}一度は保護したのですが{nl}敵軍の襲撃に会いまして。{nl}",
-  "en": "",
+  "en": "Well, sir, we had him in{nl}our care, but then the{nl}enemy attacked us.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クソッ・・・・。{nl}あれは我らにとって{nl}危険人物となる。{nl}早急に手を打つのだ！",
-  "en": "",
+  "en": "Blast...! He will become{nl}a danger to us. Deal{nl}with it at once!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ははっ・・・・！！",
-  "en": "",
+  "en": "Yes, sir...!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッド隊長、{nl}ダメです！{nl}囲まれました。{nl}",
-  "en": "",
+  "en": "Captain Alfred, it's no{nl}good! We're surrounded.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しまった・・・{nl}敵の新型の{nl}機械兵の威力が{nl}ここまでとは・・・",
-  "en": "",
+  "en": "Oh no... I never thought{nl}their new automatons{nl}would be this{nl}powerful...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "隊長！{nl}どうします？",
-  "en": "",
+  "en": "Captain! What do we do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "送った伝令が援軍を{nl}呼んでくるには、{nl}まだ時間がかかる・・・。{nl}降伏するしかないのか？",
-  "en": "",
+  "en": "It'll be a while yet{nl}before our messenger{nl}brings help...{page}{nl}Do we have no choice but{nl}to surrender?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "隊長！{nl}援軍です！！",
-  "en": "",
+  "en": "Captain! Reinforcements!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれは・・・９軍か？{page}{nl}驚いたな。{nl}どうやら、僕は{nl}彼らの力を{nl}見くびっていたようだ。",
-  "en": "",
+  "en": "Is that... the 9th Army?{page}{nl}Well, I'm amazed. It{nl}seems I underestimated{nl}them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかし、せっかくの援軍も{nl}９軍では・・・{nl}",
-  "en": "",
+  "en": "But what good are{nl}reinforcements if it's{nl}only the 9th...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、彼らは、{nl}あれだけの兵力で{nl}我々の後ろを{nl}守ってきてくれている。{page}{nl}それだけの力が{nl}あるということだ。",
-  "en": "",
+  "en": "No. They've guarded our{nl}rear all this way with{nl}just those few troops.{page}{nl}That's how strong they{nl}really are.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、望みが{nl}出てきたぞ。{nl}南の隊を切り崩そう。{nl}彼らと合流するんだ！",
-  "en": "",
+  "en": "Good, now there's hope.{nl}Let's cut through the{nl}unit to the south and{nl}join up with them!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお、{nl}カーラインの兵隊さんか。{nl}よく来てくださった。{page}{nl}見ての通り、{nl}帝国の奴らが{nl}毎日のように襲ってきて、{nl}村はボロボロじゃ。{page}{nl}あんたらの　お仲間も{nl}機械の兵器にやられて{nl}途方に暮れて{nl}おったところですじゃ。{page}{nl}わしらには何もできんが、{nl}せめて、これを{nl}持っていって下され。{nl}何かの役に立つはずじゃ。",
-  "en": "",
+  "en": "Oh, soldiers of Carline!{nl}Good of you to come.{page}{nl}As you can see, the{nl}Empire attacks us day{nl}after day. The village{nl}is in tatters.{page}{nl}Your friends got beaten{nl}by those machine weapons{nl}too, and they're at{nl}their wits' end.{page}{nl}There's nothing we can{nl}do, but at least take{nl}this along. It should be{nl}of some use, eh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら、カーラインの{nl}兵隊さんかい。{nl}悪いことは言わない。{nl}お帰りよ。{page}{nl}ここは　地獄だよ。{nl}要塞を目指した人が{nl}たびたび　ここを通るけど{nl}みんな　やられちゃうよ。{page}{nl}この村から{nl}逃げ出すのも大変だよ。{nl}これを持っていきな。{nl}何かの役に立つはずだよ。",
-  "en": "",
+  "en": "Oh, you're soldiers from{nl}Carline? Take my advice,{nl}dearies, and go home.{page}{nl}This place is hell.{page}{nl}People making for the{nl}fortress often come by{nl}here, and every one of{nl}them gets wiped out.{page}{nl}Even running away from{nl}this village is no easy{nl}thing. Here, take this.{nl}It should come in handy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "！！{nl}お前らは、あの時の・・・{page}{nl}ふっ、奇妙な縁というのは{nl}あるものだな。{page}{nl}しかし、その縁も{nl}ここで終わりだ。{nl}行くぞ！！{nl}",
-  "en": "",
+  "en": "!! You are the ones from{nl}back then...{page}{nl}Heh. Fate ties people{nl}together in strange{nl}ways.{page}{nl}But our ties end here.{nl}Have at you!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "久しぶりだな、{nl}紅の騎士！{nl}",
-  "en": "",
+  "en": "Long time no see,{nl}Crimson Knight!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は・・・！{nl}あの時の小僧か。{page}{nl}なるほど、{nl}カーライン軍にしては{nl}思い切った作戦を{nl}とると　思ったが・・・{page}{nl}いいだろう、{nl}かかってこい。{nl}今度こそ{nl}とどめをさしてやる。",
-  "en": "",
+  "en": "You...! The kid from{nl}back then.{page}{nl}I see. I thought this{nl}plan was rather bold for{nl}the army of Carline...{page}{nl}Very well, come at me.{nl}This time I will finish{nl}you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "危険な芽は{nl}早めに摘ませてもらおう。{nl}見事な奇襲だったよ。{nl}たいしたものだ。{nl}{page}しかし、{nl}私にかなうと{nl}思っているのか？{nl}",
-  "en": "",
+  "en": "A dangerous bud is best{nl}nipped early. It was a{nl}splendid ambush. I am{nl}impressed.{page}{nl}But do you really think{nl}you are a match for me?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "　はい{nl}　いいえ{nl}",
-  "en": "",
+  "en": "  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いいだろう。{nl}相手をしてやる。{nl}かかってこい！",
-  "en": "",
+  "en": "Very well. I will be{nl}your opponent. Come at{nl}me!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふっ、とぼけた小僧だ。{nl}しかし、剣を抜きながら{nl}言うセリフではないな。",
-  "en": "",
+  "en": "Heh, you play the fool{nl}well, kid.{page}{nl}But that is hardly{nl}something to say while{nl}drawing your sword.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1114,9 +1114,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォード将軍の手を{nl}借りるまでもない。{nl}このワシが{nl}始末してくれるわ！",
-  "en": "",
+  "en": "No need to trouble{nl}General Gilford. I'll{nl}finish you off myself!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "バッ、バカな！{nl}この新型の機械兵が{nl}敗れ去るとは・・・・。{nl}",
-  "en": "",
+  "en": "Im-Impossible! My new{nl}automatons,{nl}defeated...!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さん・・・・！！",
-  "en": "",
+  "en": "Father...!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ・・・！{nl}なるほど、{nl}お前の入れ知恵か。{nl}",
-  "en": "",
+  "en": "Seneca...! I see. So it{nl}was you who tipped them{nl}off.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さん、もうやめよう！{nl}帝国は、僕たちを{nl}利用しているだけだ。{page}{nl}また、昔みたいに{nl}飛行船の研究を{nl}しようよ！{nl}",
-  "en": "",
+  "en": "Father, let's stop this!{nl}The Empire is only using{nl}us.{page}{nl}Let's go back to{nl}researching airships,{nl}like we used to!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何を言っておる！{nl}軍事こそが{nl}科学を発達させる{nl}最大の要因なのだ。{page}{nl}それがわからぬ{nl}お前でも{nl}あるまい。{nl}",
-  "en": "",
+  "en": "What are you saying!?{nl}Nothing drives science{nl}forward like war.{page}{nl}Surely even you{nl}understand that.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だからと言って、{nl}人殺しの道具を{nl}作る理由には{nl}ならないよ！",
-  "en": "",
+  "en": "That's still no reason{nl}to build tools for{nl}killing people!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、{nl}いつまでたっても{nl}お前は、甘すぎる。{page}{nl}そんなことでは、{nl}永遠に{nl}この私を超えることは{nl}できんぞ！{page}{nl}次に会う時までには、{nl}もう少しマシなことを{nl}しゃべれるように{nl}なっておくんだな。{page}{nl}その時を{nl}楽しみにしておるぞ。{nl}さらばだ！{nl}",
-  "en": "",
+  "en": "Hmph! You are as soft as{nl}ever.{page}{nl}At this rate you will{nl}never surpass me!{page}{nl}By the time we next{nl}meet, learn to say{nl}something a little more{nl}sensible.{page}{nl}I look forward to it.{nl}Farewell!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さん・・・",
-  "en": "",
+  "en": "Father...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1434,9 +1434,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ、そろそろ{nl}話してくれないか？{nl}あの機械兵っていうのは、{nl}何なんだい？",
-  "en": "",
+  "en": "Seneca, isn't it time{nl}you told us? What are{nl}those automatons?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,9 +1466,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・{page}{nl}わかった。{nl}確かに{player:0000}には{nl}知っておいてもらった方が{nl}いいかもしれない。{page}",
-  "en": "",
+  "en": "...{page}{nl}All right. Maybe it's{nl}best that you know,{nl}{player:0000}.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1530,9 +1530,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}は、{nl}ハイランド文明って{nl}知ってるかい？",
-  "en": "",
+  "en": "{player:0000}, have you heard{nl}of the Highland{nl}civilization?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,9 +1562,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ハイランド・・・{nl}神話なんかに出てくる、{nl}エルフたちの国だな。",
-  "en": "",
+  "en": "Highland... The land of{nl}the elves, from the{nl}myths and all that.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,9 +1594,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そう。でも、{nl}あれは神話じゃない。{nl}実在した国なんだ。",
-  "en": "",
+  "en": "Yes. But it isn't a{nl}myth. It was a real{nl}country.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1626,9 +1626,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ？",
-  "en": "",
+  "en": "Huh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1658,9 +1658,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "今から１０年前、１人の{nl}男がハイランドの秘宝の{nl}ありかを記した古文書を{nl}帝国に持ち帰った。{page}{nl}周りは誰も{nl}取り合わなかったけど、{nl}その男は傭兵を雇って{nl}探索に乗り出した。{page}{nl}今から考えると、{nl}彼は、なぜか古文書が{nl}本物であることに{nl}確信があったらしい。{page}{nl}そして１年前、{nl}その男、ギルフォードは{nl}ついに、秘宝の発掘に{nl}成功したんだ。{page}{nl}機械兵という、{nl}恐ろしい力を持つ{nl}秘宝の発掘にね。{nl}",
-  "en": "",
+  "en": "Ten years ago, a man{nl}brought the Empire an{nl}old manuscript that told{nl}where Highland's{page}{nl}treasures lay.{page}{nl}Nobody took him{nl}seriously, but he hired{nl}mercenaries and set out{nl}to search.{page}{nl}Looking back, he somehow{nl}seemed certain that the{nl}old manuscript was{nl}genuine.{page}{nl}And one year ago that{nl}man, Gilford, finally{nl}succeeded in digging up{nl}a treasure.{page}{nl}A treasure of terrifying{nl}power: the automatons.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1690,9 +1690,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど、{nl}古代文明の遺産か・・・",
-  "en": "",
+  "en": "I see. Relics of an{nl}ancient civilization...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1722,9 +1722,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "でも、そのわりには、{nl}戦ってみれば{nl}何とかなるもんだね。{nl}",
-  "en": "",
+  "en": "Still, once we fought{nl}them, they weren't all{nl}that tough, huh?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1754,9 +1754,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、{player:0000}達が{nl}今相手にしているのは、{page}{nl}父さんが{nl}機械兵の残骸から{nl}心臓部を抜き出して{nl}造った、レプリカだ。",
-  "en": "",
+  "en": "No, {player:0000}. The ones{nl}you're fighting now are{nl}only replicas.{page}{nl}My father built them{nl}with cores taken from{nl}the wrecks of{nl}automatons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,9 +1786,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "じゃあ、{nl}オリジナルの機械兵って{nl}いうのは、{nl}もっと強いのか？",
-  "en": "",
+  "en": "So the original{nl}automatons are even{nl}stronger?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1818,9 +1818,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ、比べ物に{nl}ならないくらい、ね。{page}{nl}最初の発掘隊は、{nl}暴走した１号機に{nl}壊滅させられたんだ。{nl}{page}１個大隊が、{nl}たった１機の機械兵に。",
-  "en": "",
+  "en": "Yes. There's no{nl}comparison.{page}{nl}The first excavation{nl}team was wiped out when{nl}Unit 1 ran wild.{page}{nl}A whole battalion, by a{nl}single automaton.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1850,9 +1850,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それは、帝国には{nl}何台くらいあるんだ。",
-  "en": "",
+  "en": "How many of those does{nl}the Empire have?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1882,9 +1882,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "現在発掘されているのは、{nl}２台だ。{page}{nl}でも、古文書では{nl}あと２台、存在が{nl}確認されているらしい。{nl}",
-  "en": "",
+  "en": "So far they've dug up{nl}two.{page}{nl}But the old manuscript{nl}apparently says there{nl}are two more.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1914,9 +1914,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だか、薄ら寒い話だな。",
-  "en": "",
+  "en": "That sends a chill down{nl}my spine.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1946,9 +1946,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "要塞で、{nl}そのバケモノに{nl}はちあわせないことを{nl}祈るぜ。",
-  "en": "",
+  "en": "Let's hope we don't bump{nl}into one of those damn{nl}monsters in the{nl}fortress.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1994,9 +1994,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}！{nl}よく来てくれた！！",
-  "en": "",
+  "en": "{player:0000}! I'm so glad{nl}you came!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,9 +2026,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッド、{nl}大丈夫か？",
-  "en": "",
+  "en": "Alfred, are you all{nl}right?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2058,9 +2058,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}でも、かなりの犠牲を{nl}出してしまった。{nl}{page}とにかく、{nl}あの新型の機械兵だ。{nl}あれを打ち破らなければ、{nl}勝ち目はない。",
-  "en": "",
+  "en": "Yes. But we've suffered{nl}heavy losses.{page}{nl}The problem is those new{nl}automatons. Unless we{nl}break them, we can't{nl}win.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2106,9 +2106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ・・・{nl}手強いな。",
-  "en": "",
+  "en": "Ngh... They're tough.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2154,9 +2154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}あの型の機械兵は、{nl}関節の駆動部がちゃんと{nl}シールドされていない。{page}{nl}あの構造は、強い熱には{nl}耐えられないはずなんだ。{nl}炎で攻めれば、{nl}何とかなるかもしれない。",
-  "en": "",
+  "en": "{player:0000}, that type of{nl}automaton doesn't have{nl}proper shielding on its{nl}joint drives.{page}{nl}A design like that won't{nl}hold up to intense heat.{nl}If you attack with fire,{nl}you might have a chance.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2186,9 +2186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ？セネカ、{nl}なぜそんなことを・・・？",
-  "en": "",
+  "en": "Huh? Seneca, how do you{nl}know that...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2218,9 +2218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫。{nl}嘘は言ってない。{nl}僕を信じて。{nl}",
-  "en": "",
+  "en": "It's all right. I'm not{nl}lying. Please trust me.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

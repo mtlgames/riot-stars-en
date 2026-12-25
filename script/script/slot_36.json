@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "修行とは　これ、人生。{nl}んー、{nl}また　悟ってしまった。{nl}",
-  "en": "",
+  "en": "Training is life, and{nl}life is training. Mmm,{nl}enlightened again!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どう、がんばってる？{nl}どんな時でも、{nl}修行を　怠っちゃ{nl}だめだからね。",
-  "en": "",
+  "en": "Well, working hard?{nl}Never skip training, no{nl}matter what!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あら、来たわね。{nl}それじゃ、これが{nl}約束の魔道書よ。{nl}受け取りなさい。",
-  "en": "",
+  "en": "Oh, you came. Here's the{nl}magic book I promised.{nl}Take it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "なるほど、{nl}禁断のアンデッドを{nl}手に入れたいと{nl}いうわけね。{page}{nl}わかったわ。{nl}これが{nl}『闇の紋章』よ。{nl}受け取りなさい。",
-  "en": "",
+  "en": "I see. So you want to{nl}get your hands on the{nl}forbidden undead.{page}{nl}All right. This is the{nl}'Dark Crest'. Take it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『すごい魔術師に{nl}　　　　　　　なれる本』{nl}２冊セットを手に入れた。",
-  "en": "",
+  "en": "Got the 2-volume set of{nl}'How to Be an Amazing{nl}Mage'.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『すごい魔術師に{nl}　　　　　　　なれる本』{nl}を手に入れた。",
-  "en": "",
+  "en": "Got 'How to Be an{nl}Amazing Mage'.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アイテムが{nl}いっぱいみたいだから、{nl}とりあえず{nl}今回は１冊だけね。",
-  "en": "",
+  "en": "Your bag looks full, so{nl}it's just one volume for{nl}now.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『知識の書』を{nl}手に入れた。",
-  "en": "",
+  "en": "Got the 'Tome of Lore'.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『闇の紋章』を{nl}手に入れた。",
-  "en": "",
+  "en": "Got the 'Dark Crest'.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}{nl}・・・っと、{nl}なんだ、{nl}これ以上アイテムを{nl}持ち切れないじゃない。{page}{nl}いらないアイテムを{nl}処分してから、{nl}また来なさい。{nl}",
-  "en": "",
+  "en": "{page}{nl}...Oh, wait. You can't{nl}carry any more items!{page}{nl}Get rid of what you{nl}don't need, then come{nl}back.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "また魔道書が欲しいって？{nl}ダメよ、欲張っちゃ。{page}{nl}あれは、１人の人間が{nl}何冊も持ってて{nl}いいもんじゃないの。{nl}",
-  "en": "",
+  "en": "You want another magic{nl}book? No, no, don't be{nl}greedy.{page}{nl}One person has no{nl}business owning a pile{nl}of those.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いい？{nl}上級の魔術師になった{nl}からって、それで{nl}満足してちゃダメよ。{page}{nl}常に上を目指して、{nl}修練に{nl}はげまなきゃね。{nl}",
-  "en": "",
+  "en": "Listen. You're a higher{nl}mage now, but don't you{nl}dare settle for that.{page}{nl}Always aim higher, and{nl}train, train, train!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それじゃね。{nl}どんな時でも、{nl}修行を怠っちゃダメよ。",
-  "en": "",
+  "en": "See you, then. Never{nl}skip training, no matter{nl}what!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

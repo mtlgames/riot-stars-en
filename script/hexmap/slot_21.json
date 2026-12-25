@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "相変わらず、オークが{nl}うろついてやがる。",
-  "en": "",
+  "en": "Damn Orcs, still hanging{nl}around here.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "追っ手は？{nl}",
-  "en": "",
+  "en": "What about our pursuers?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ピッタリ{nl}くっついてきてやがる。{page}{nl}できることなら、{nl}宮廷軍相手に{nl}剣を交えたくはねえが・・{nl}",
-  "en": "",
+  "en": "Damn it, they're right{nl}on our tail.{page}{nl}I'd rather not cross{nl}swords with the Royal{nl}Army if I can help it...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、見て！{nl}教会にも宮廷軍がいる。",
-  "en": "",
+  "en": "{player:0000}, look! The{nl}Royal Army's at the{nl}church too!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれは・・・２軍か。{nl}",
-  "en": "",
+  "en": "That's... the 2nd Army?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "先回りされたのか？{nl}",
-  "en": "",
+  "en": "Did they get here ahead{nl}of us?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、奴らは、{nl}すでに交戦中だ。{nl}しかも、攻撃を受けてる{nl}のは、バトウ神父・・・",
-  "en": "",
+  "en": "No, they're already in a{nl}fight. And the one{nl}they're attacking is...{nl}Father Batou!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええっ！？{nl}",
-  "en": "",
+  "en": "Whaaat!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "バトウ神父は、確か、{nl}ファリーナ出身だったな。{nl}何やらキナ臭く{nl}なってきたぜ。",
-  "en": "",
+  "en": "Father Batou's from{nl}Farina, if I recall.{nl}Something stinks here.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いたぞ、捕まえろ！{nl}",
-  "en": "",
+  "en": "There they are! Seize{nl}them!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちっ、来やがったか。",
-  "en": "",
+  "en": "Tch, here they come.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、行くぞ。{page}{nl}森を南西へ抜ければ、{nl}街道へ出られる。{nl}そこまで逃げれば{nl}何とかなるだろう。",
-  "en": "",
+  "en": "{player:0000}, let's go.{page}{nl}If we cut southwest{nl}through the woods, we'll{nl}hit the main road.{page}{nl}Get that far and we{nl}should be all right.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "教会はどうする？{nl}",
-  "en": "",
+  "en": "What about the church?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺たちがファリーナの{nl}事件で追われてる所へ、{nl}ファリーナ出身の神父の{nl}元に宮廷軍が現れた・・{page}{nl}偶然とは思えん。{nl}できれば、立ち寄って{nl}いきたいが、現状では、{nl}逃げることが最優先だ。{page}{nl}{player:0000}、{nl}判断はお前に任せるぜ。{nl}　{nl}",
-  "en": "",
+  "en": "They're hunting us over{nl}that business in Farina,{nl}and now the Royal Army{nl}turns up at the door of{page}{nl}a priest from Farina...{page}{nl}That's no damn{nl}coincidence.{page}{nl}I'd like to stop by if{nl}we can, but as things{nl}stand, getting away{nl}comes first.{page}{nl}{player:0000}, it's your{nl}call.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ファリーナという国も{nl}昔は栄えとった・・・。{page}{nl}じゃが、１０年前に{nl}司教一族が　皆殺しに{nl}なって以来、死んだように{nl}静かになってしもうた。",
-  "en": "",
+  "en": "Farina was a thriving{nl}land once, you know...{nl}But ten years back, the{nl}bishop's whole family{page}{nl}was slaughtered, and{nl}it's been quiet as the{nl}grave ever since.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ぐおっ・・・{nl}フェルナンド将軍に{nl}報告せねば・・・",
-  "en": "",
+  "en": "Gwah... I must report to{nl}General Fernando...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ライアン少尉、{nl}待ってください！{page}{nl}俺たちは、{nl}戦うつもりなんて{nl}ありません！{nl}なのに、どうして・・・？",
-  "en": "",
+  "en": "Lieutenant Ryan, please{nl}wait!{page}{nl}We don't want to fight{nl}you! So why are you{nl}doing this...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、おかしいと{nl}思っていたのだ、{nl}９軍がワーウィックの{nl}要塞を落としたなどと。{page}{nl}しかし、最初から帝国と{nl}つるんでいたと聞けば、{nl}納得がいく。{nl}この裏切り者め。",
-  "en": "",
+  "en": "Hmph! I thought it was{nl}odd, the 9th Army taking{nl}the fortress of Warwick.{page}{nl}But if you were in{nl}league with the Empire{nl}from the start, it all{nl}makes sense.{page}{nl}You traitors!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ・・・{nl}話しても無駄か。{nl}",
-  "en": "",
+  "en": "Ngh... It's no use{nl}talking to him.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "神父、俺です。{nl}９軍の{nl}{player:0000}です。{nl}",
-  "en": "",
+  "en": "Father, it's me.{nl}{player:0000}, from the 9th{nl}Army.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお、あなたでしたか！",
-  "en": "",
+  "en": "Oh, it's you!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "神父、これはいったい{nl}どういうことですか？",
-  "en": "",
+  "en": "Father, what on earth is{nl}going on?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -986,9 +986,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "宮廷軍の方の話からすると{nl}ファリーナで{nl}起こった事件に{nl}何か関係があるようです。",
-  "en": "",
+  "en": "From what the Royal Army{nl}people said, it seems to{nl}have something to do{nl}with the incident in{page}{nl}Farina.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ファリーナ・・・？{nl}また、ファリーナか・・・{nl}ファリーナで　いったい{nl}何があったんですか？",
-  "en": "",
+  "en": "Farina...? Farina{nl}again... What on earth{nl}happened there?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それが{nl}私にも分からないのです。{nl}とにかく、そのことで{nl}この教会が疑われました。",
-  "en": "",
+  "en": "I do not know either. In{nl}any case, this church{nl}came under suspicion{nl}because of it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "神父、俺たちと一緒に{nl}ファリーナに{nl}行ってみましょう。{nl}",
-  "en": "",
+  "en": "Father, why don't you{nl}come to Farina with us?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1114,9 +1114,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いいでしょう。{nl}同行しましょう。",
-  "en": "",
+  "en": "Very well. I will go{nl}with you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これも、神の{nl}思し召しなのですか。{nl}クレウス司教・・・{nl}",
-  "en": "",
+  "en": "Is this, too, the will{nl}of God? Bishop Creus...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、バトウ神父を{nl}城へ連行するぞ！",
-  "en": "",
+  "en": "All right, take Father{nl}Batou to the castle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "チッ・・・・{nl}取り逃がしたか。{nl}フェルナンド将軍に{nl}報告せねば・・・",
-  "en": "",
+  "en": "Tch... They got away? I{nl}must report to General{nl}Fernando...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1306,9 +1306,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}ここまで来れば、{nl}何とか逃げ切れるだろう。",
-  "en": "",
+  "en": "All right, we've made it{nl}this far. We should be{nl}able to shake them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

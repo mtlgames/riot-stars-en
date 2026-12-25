@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "船を　出せだって！？{nl}宮廷軍の　兵隊さんが{nl}遠征でも　する{nl}つもりかい。帰んな！",
-  "en": "",
+  "en": "You want us to take a{nl}ship out!? What, is the{nl}Royal Army off on some{nl}expedition? Go home!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おっと　兄さん、{nl}そこにいると{nl}荷揚げの　じゃまだ。{nl}あっちへ　行ってくんな。",
-  "en": "",
+  "en": "Whoa, pal, you're in the{nl}way of the unloading{nl}there. Shove off.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よう、そこの兄さん、{nl}珍しいアイテムが{nl}あるんだが、買わないか？{nl}安くしとくぜ。{page}",
-  "en": "",
+  "en": "Hey, pal, got a rare{nl}item here. Wanna buy it?{nl}I'll give you a good{nl}price.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『北風のシロップ』だ。{nl}２００ジュエルでどうだ？{nl}",
-  "en": "",
+  "en": "It's 'Northwind Syrup'.{nl}How's 200 Jewels sound?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　買う{nl}　買わない",
-  "en": "",
+  "en": "  Buy it{nl}  No thanks",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうか、しかたねえな。{nl}他をあたると　するか。",
-  "en": "",
+  "en": "Yeah? Oh well. I'll try{nl}somebody else.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おっと、アイテムが{nl}いっぱいじゃねぇか。{nl}少し減らしてから{nl}出直してきな。",
-  "en": "",
+  "en": "Whoa, your bag's full.{nl}Dump some stuff and try{nl}again.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そう　こなくっちゃな。{nl}",
-  "en": "",
+  "en": "Now you're talking.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "毎度ありっ！！",
-  "en": "",
+  "en": "Pleasure doing{nl}business!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おっと、金がたりねえぜ。{nl}金が　たまってから、{nl}また来な。",
-  "en": "",
+  "en": "Whoa, you're short of{nl}cash. Save up and come{nl}back.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『極上のワイン』を{nl}入荷したかって？{page}{nl}そういや、先月　１本だけ{nl}入ってきたっけ。{nl}確か、どこかの街の市長が{nl}買っていったなあ。",
-  "en": "",
+  "en": "Did we get any 'Finest{nl}Wine' in?{page}{nl}Come to think of it, one{nl}bottle came in last{nl}month. The mayor of some{nl}town bought it, I think.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あんたたち、{nl}宮廷軍の　兵隊さんだろ？{nl}遠征の話は{nl}聞いてないぜ？",
-  "en": "",
+  "en": "You're Royal Army{nl}soldiers, right? Nobody{nl}told me about any{nl}expedition.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よう、{nl}{player_s:0000}さん！{nl}今なら、船が出せるぜ。{nl}{page}",
-  "en": "",
+  "en": "Hey there,{nl}{player_s:0000}-san! I can put{nl}out to sea right now.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フェリスランドへ{nl}行くかい？{nl}",
-  "en": "",
+  "en": "You folks headed{nl}for Ferrisland?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　はい{nl}　いいえ",
-  "en": "",
+  "en": "  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よし、{nl}早いとこ　乗りな！{nl}",
-  "en": "",
+  "en": "Right, hop aboard,{nl}quick!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうかい。{nl}じゃ、またな！{nl}",
-  "en": "",
+  "en": "No? See you around,{nl}then!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さあ、着いたぜ。{nl}俺は　この港にいるから、{nl}戻るときは、また声を{nl}かけてくんな。",
-  "en": "",
+  "en": "Here we are. I'll be in{nl}this harbor, so give me{nl}a shout when you're{nl}headin' back.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "タダ乗りさせる船長？{nl}まいったなぁ。{nl}もう噂が流れてますかあ。{nl}それは俺のことですぜ。{page}{nl}いやね、カーラインの人を{nl}見てると、ときどき{nl}可哀相になるんですよ。{nl}戦争続きですからね。{page}{nl}それで、つい{nl}乗っけちまうんでさ。{page}{nl}{player_s:0000}さんの{nl}知り合い？{nl}お安い御用でさ。{nl}いつでも協力しますぜ。",
-  "en": "",
+  "en": "A captain who gives free{nl}rides? Aw, heck. Word's{nl}out already, is it? Aye,{nl}that's me. See, when I{page}{nl}look at the folks of{nl}Carline, I get to{nl}feelin' sorry for 'em,{nl}what with all this war.{page}{nl}So before I know it,{nl}I've let 'em aboard.{page}{nl}You're friends of{nl}{player_s:0000}-san? Then it's{nl}no trouble at all. I'll{nl}help out anytime.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,9 +874,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}さん、{nl}こちらです。",
-  "en": "",
+  "en": "{player_s:0000}-san, this way.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "こんな港の倉庫で{nl}一体　何をしようって{nl}言うんだい？{nl}",
-  "en": "",
+  "en": "What on earth are we{nl}doing in a harbor{nl}warehouse like this?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}それに９軍のみなさん{nl}お久しぶりね。{nl}",
-  "en": "",
+  "en": "{player_s:0000}, and everyone{nl}from the 9th. It's been{nl}a while.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王女様・・・・！？{nl}",
-  "en": "",
+  "en": "Your Highness...!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "紹介するわ。{nl}カーラインの第１王子で{nl}私の兄でもある{nl}ホアグ王子よ。",
-  "en": "",
+  "en": "Let me introduce you.{nl}This is Prince Foag,{nl}first prince of Carline{nl}and my brother.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{nl}妹が、以前にずいぶん{nl}世話になったそうだね。{nl}",
-  "en": "",
+  "en": "{player_s:0000}, I hear you{nl}took good care of my{nl}sister a while ago.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ホアグ王子まで・・・！？{nl}でも、どうして・・・？",
-  "en": "",
+  "en": "Prince Foag too...!? But{nl}why...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ファリーナに行けば、{nl}きっと、あなた方に{nl}会えると聞いたの。{nl}{page}事は急を要します。{nl}ぜひ、私たちに{nl}力を貸して下さい。{nl}",
-  "en": "",
+  "en": "I was told we'd be sure{nl}to find you if we went{nl}to Farina.{page}{nl}It's urgent. Please, you{nl}must help us.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ちょ、ちょっと{nl}待って下さい・・・。{nl}順序立てて{nl}話してもらえませんか。{page}{nl}俺たちには{nl}何が起こってるのか{nl}さっぱり{nl}分からないんです。",
-  "en": "",
+  "en": "H-Hold on a moment,{nl}please... Could you{nl}start from the{nl}beginning?{page}{nl}We haven't got a clue{nl}what's going on.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "確かに、事は内密に{nl}行われただけに{nl}君たちの耳に入ってない{nl}のかもしれないね。{page}{nl}事は突然に起ったのだ。{nl}２軍のフェルナンド将軍が{nl}クーデターを{nl}起こそうとしたのだ。",
-  "en": "",
+  "en": "Yes, it was all done in{nl}secret, so you may not{nl}have heard.{page}{nl}It came without warning.{nl}General Fernando of the{nl}2nd Army tried to stage{nl}a coup.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フェルナンド将軍が！？",
-  "en": "",
+  "en": "General Fernando did!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "国王が病に伏せられて{nl}いるのを　いいことに{nl}彼は　私と妹を監禁し、{nl}国王暗殺を企てた。{page}{nl}幸いなことに、{nl}間一髪のところで{nl}見知らぬ踊り子に{nl}助けられたのだ。",
-  "en": "",
+  "en": "Taking advantage of the{nl}king's illness, he{nl}locked up my sister and{nl}me and plotted to{page}{nl}assassinate the king.{page}{nl}Fortunately, in the nick{nl}of time, a dancer we had{nl}never met rescued us.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "踊り子？",
-  "en": "",
+  "en": "A dancer?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうよ。{nl}その踊り子が、{nl}あなたたちの事を{nl}話してくれたのよ。",
-  "en": "",
+  "en": "Yes. And that dancer{nl}told us all about you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アリエスだ。",
-  "en": "",
+  "en": "It's Aries.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "君たちも、城でひどい目に{nl}あったそうだが、{nl}あのとおり、今　城の中は{nl}騒然としている。{page}{nl}切り札であった{nl}我々が逃げ出したからね。",
-  "en": "",
+  "en": "I hear you had a{nl}terrible time at the{nl}castle, too. As you saw,{nl}it's in an uproar now.{page}{nl}After all, we were his{nl}trump card, and we{nl}escaped.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そんなことに{nl}なってたなんて・・・・",
-  "en": "",
+  "en": "I had no idea all that{nl}was going on...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さあ、これからが本題だ。{nl}その踊り子から聞いたよ。{nl}君たちが　あれを{nl}持っているそうだね。",
-  "en": "",
+  "en": "Now, to the real matter.{nl}That dancer told us. I{nl}hear you have it with{nl}you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あれ？",
-  "en": "",
+  "en": "It?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "本物の獅子の勲章よ。",
-  "en": "",
+  "en": "The real Lion Medal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "獅子の勲章・・・？{nl}もしかして{nl}この勲章のことですか？{nl}",
-  "en": "",
+  "en": "The Lion Medal...? You{nl}don't mean this medal,{nl}do you?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1546,9 +1546,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、やはり{nl}あの踊り子の言ったことは{nl}嘘ではなかったのだな！！{nl}",
-  "en": "",
+  "en": "Oh! So what the dancer{nl}said was no lie!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,9 +1578,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王子、この獅子の勲章と{nl}いうのは？",
-  "en": "",
+  "en": "Your Highness, what is{nl}this Lion Medal?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1610,9 +1610,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この勲章は　古くから{nl}王家に伝わる勲章で、{nl}国王のみが持ち出すことを{nl}許された勲章なの。{page}{nl}平時には友好同盟などに。{nl}戦時には国王から選ばれた{nl}指揮官のみが持つことを{nl}許されたというわ。{page}{nl}しかも　国王から、{nl}その勲章を託された{nl}指揮官は、絶対の権限を{nl}持つと言われるの。{page}{nl}ただ、お父様が{nl}即位されてからは{nl}たった一度、１０年前に{nl}使われたきりだそうよ。{page}{nl}そうでしょ、兄さん。",
-  "en": "",
+  "en": "The medal has been{nl}handed down in the royal{nl}family since ancient{nl}times.{page}{nl}Only the king may take{nl}it out.{page}{nl}In peacetime it's used{nl}for alliances and the{nl}like.{page}{nl}In war, only a commander{nl}chosen by the king may{nl}hold it.{page}{nl}And they say that a{nl}commander entrusted with{nl}it by the king has{nl}absolute authority.{page}{nl}But since Father took{nl}the throne, it's been{nl}used only once, ten{nl}years ago.{page}{nl}Isn't that right,{nl}Brother?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,9 +1642,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ。君たちは１０年前に{nl}カーラインがファリーナを{nl}占領した戦いのことを{nl}知っているかな。{page}{nl}その時、父から{nl}ファリーナの統括者だった{nl}クレウス司教に{nl}送られたんだ。{page}{nl}だが、その争いの終結直後{nl}司教一族が皆殺しに{nl}あうという悲惨な事件が{nl}起こったのだ。{page}{nl}まだ当時、幼い男の子{nl}だった司教のお孫さんまで{nl}殺されたという{nl}それは悲惨な事件だった。",
-  "en": "",
+  "en": "Yes. Do you know of the{nl}war ten years ago, when{nl}Carline occupied Farina?{page}{nl}At the time, my father{nl}gave it to Bishop Creus,{nl}the ruler of Farina.{page}{nl}But right after the{nl}fighting ended, a{nl}terrible thing happened.{page}{nl}The bishop's whole{nl}family was slaughtered.{page}{nl}Even his grandson, only{nl}a little boy at the{nl}time, was killed. It was{nl}that terrible.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,9 +1674,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "皆殺し・・・・{nl}どうして、そこまで？",
-  "en": "",
+  "en": "The whole family... Why{nl}would anybody go that{nl}far?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1706,9 +1706,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それは分からない・・・{nl}とにかく、その事件以来{nl}この勲章のことも{nl}忘れられていったのだ。",
-  "en": "",
+  "en": "That I do not know... In{nl}any case, after that the{nl}medal, too, was{nl}gradually forgotten.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1738,9 +1738,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "将軍は今、{nl}この勲章の偽物を掲げて{nl}クーデターを起こそうと{nl}しているのよ。",
-  "en": "",
+  "en": "And now the General is{nl}waving around a fake{nl}medal, trying to stage a{nl}coup.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1770,9 +1770,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{nl}そこでお願いがあるのだ。{nl}私と一緒に、城へ{nl}向かってもらえまいか。{page}{nl}フェルナンドが、暴走して{nl}父を殺してしまう{nl}ような事だけは、{nl}何とか避けたいのだ・・・",
-  "en": "",
+  "en": "{player_s:0000}, that is why I{nl}have a favor to ask.{nl}Would you come to the{nl}castle with me?{page}{nl}If Fernando loses{nl}control, he may kill my{nl}father.{page}{nl}I want to prevent that{nl}at all costs...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,9 +1802,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王子、フェルナンドの事は{nl}俺たちで何とかします。{nl}ですから、王子たちは{nl}ここにいてください。",
-  "en": "",
+  "en": "We'll deal with{nl}Fernando. So please,{nl}both of you, stay here.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1834,9 +1834,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "でも・・・・",
-  "en": "",
+  "en": "But...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1866,9 +1866,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "彼の言うとおり{nl}かもないわ、兄さん。{nl}兄さんの身に{nl}もしもの事があったら。{page}{nl}だから、将軍のことは{nl}{player_s:0000}たちに{nl}任せましょう。{nl}きっと大丈夫よ。",
-  "en": "",
+  "en": "He may be right,{nl}Brother. What if{nl}something happened to{nl}you?{page}{nl}Let's leave the General{nl}to {player_s:0000} and the{nl}others. I'm sure it'll{nl}be all right.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1898,9 +1898,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうか・・・・{nl}では、頼んだよ。",
-  "en": "",
+  "en": "I see... Then I leave it{nl}to you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1930,9 +1930,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よし、{nl}カーライン城へ戻ろう！",
-  "en": "",
+  "en": "All right, back to{nl}Carline Castle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1978,9 +1978,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "このバトウも{nl}ご一緒しましょう",
-  "en": "",
+  "en": "I, Batou, will accompany{nl}you as well.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2010,9 +2010,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうか・・・・{nl}では、頼んだよ。",
-  "en": "",
+  "en": "I see... Then I leave it{nl}to you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2042,9 +2042,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よし、{nl}カーライン城へ戻ろう！",
-  "en": "",
+  "en": "All right, back to{nl}Carline Castle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2090,9 +2090,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "予想以上の混乱ぶりだな。",
-  "en": "",
+  "en": "It's an even bigger mess{nl}than I figured.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2122,9 +2122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "仕方ない・・・・。{nl}ある程度は{nl}予期していたことだ。{nl}",
-  "en": "",
+  "en": "Nothing we could do...{nl}We kind of saw this{nl}coming.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2154,9 +2154,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}さん！",
-  "en": "",
+  "en": "{player_s:0000}-san!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2186,9 +2186,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、マーシュ。{nl}無事だったか。",
-  "en": "",
+  "en": "Hey, Marsh! You're all{nl}right.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2218,9 +2218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "申し訳ねぇ！{nl}俺としたことが・・・。{nl}リムルに{nl}逃げられちまった。",
-  "en": "",
+  "en": "I'm awful sorry! I can't{nl}believe I let it{nl}happen... Rimul got{nl}away.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,9 +2250,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何だって！？",
-  "en": "",
+  "en": "What!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2282,9 +2282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "野郎、俺がちょっと{nl}目を離した隙に{nl}馬を盗んで・・・・。{nl}{page}城の方角だ。{nl}今ならまだ追いつけるぜ。",
-  "en": "",
+  "en": "Damn her, I took my eyes{nl}off her for a second and{nl}she stole a horse...{page}{nl}She's headin' for the{nl}castle. You can still{nl}catch her if you go now.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2314,9 +2314,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どうする、追うか？",
-  "en": "",
+  "en": "What now? Do we go after{nl}her?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2346,9 +2346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "奴を追ってる暇はない。{nl}いずれどこかで{nl}会うことになるだろう。{nl}それよりも・・・・",
-  "en": "",
+  "en": "We've got no time to{nl}chase her. We're bound{nl}to run into her{nl}somewhere.{page}{nl}More importantly...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2410,9 +2410,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アルフレッド！！",
-  "en": "",
+  "en": "Alfred!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2442,9 +2442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "やはり戻っていたのか！",
-  "en": "",
+  "en": "So you are back after{nl}all!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2474,9 +2474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{nl}クレスも一緒か！！",
-  "en": "",
+  "en": "Hey, Cress is here too!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2506,9 +2506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王子を連れて{nl}海に出たとは聞いていたが{nl}王子も一緒じゃないのか？{nl}",
-  "en": "",
+  "en": "I heard you had put to{nl}sea with the prince. Is{nl}he not with you?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2538,9 +2538,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いや、{nl}ホアグ王子は{nl}フェリスランドだ。{nl}{page}それより{nl}カーラインの状況は{nl}どうなってる？{nl}",
-  "en": "",
+  "en": "No, Prince Foag's on{nl}Ferrisland.{page}{nl}Never mind that. How are{nl}things in Carline?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2570,9 +2570,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ご覧のとおりの{nl}荒廃ぶりだ・・・・。{page}{nl}君たちが国を出てから{nl}ヘルファーが{nl}帝国と手を結び{nl}軍を掌握したんだ。{page}{nl}それだけじゃない。{nl}帝国とカーラインは{nl}同盟国として{nl}正式に調印がなされた。",
-  "en": "",
+  "en": "In ruins, as you can{nl}see... After you left{nl}the country, Helfer{nl}joined hands with the{page}{nl}Empire and seized{nl}control of the army.{page}{nl}And that's not all. The{nl}Empire and Carline have{nl}formally signed a treaty{nl}of alliance.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2602,9 +2602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "リムルの言ってた{nl}通りか・・・・・",
-  "en": "",
+  "en": "So it's just like Rimul{nl}said...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2634,9 +2634,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "じゃあ、宮廷軍が{nl}再編成されたって{nl}話も・・・・・{nl}",
-  "en": "",
+  "en": "Then the story about the{nl}Royal Army being{nl}reorganized...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2666,9 +2666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ。以前よりも{nl}強力になった・・・・{page}{nl}一部の反乱軍が{nl}抵抗を企てているが{nl}とてもじゃないが{nl}勝ち目はない。",
-  "en": "",
+  "en": "Is true. It's stronger{nl}than before...{page}{nl}A few rebels are trying{nl}to resist, but they{nl}haven't the slightest{nl}chance of winning.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2698,9 +2698,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}どうするの？",
-  "en": "",
+  "en": "{player_s:0000}, what do we do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2730,9 +2730,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ヘルファーは今どこに？",
-  "en": "",
+  "en": "Where's Helfer now?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2762,9 +2762,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン城だ。{nl}だが　帝国兵が各地を{nl}占拠しているため、{nl}とても近づけない。",
-  "en": "",
+  "en": "In Carline Castle. But{nl}Imperial troops hold the{nl}whole region. There is{nl}no getting near it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2794,9 +2794,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "敵がどれだけいようと{nl}俺たちには関係ない。{page}{nl}向かうところは{nl}初めから決まってる。{nl}な、そうだろ、{nl}{player_s:0000}？",
-  "en": "",
+  "en": "I don't give a damn how{nl}many of 'em there are.{page}{nl}We've known where we're{nl}headed from the start.{nl}Right, {player_s:0000}?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2826,9 +2826,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}カーライン城だ。",
-  "en": "",
+  "en": "Yeah. Carline Castle.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2858,9 +2858,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前たちなら{nl}そう言うと思った。{nl}分かった。{nl}我々が背後を守ろう。",
-  "en": "",
+  "en": "I knew you would say{nl}that. Very well. We will{nl}guard your rear.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2890,9 +2890,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "守りの手薄な{nl}メルザリオから{nl}北へ上がって行くのが{nl}いいだろう。",
-  "en": "",
+  "en": "It's best to head north{nl}through Merzario, where{nl}the defenses are thin.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2922,9 +2922,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よし、決まった！{nl}目指すはカーライン城だ！",
-  "en": "",
+  "en": "All right, that settles{nl}it! Next stop, Carline{nl}Castle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

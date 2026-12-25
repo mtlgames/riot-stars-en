@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "扉に札がかかっている・・{page}",
-  "en": "",
+  "en": "There's a sign on the{nl}door...{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{nl}　　　「本日休業」{nl}",
-  "en": "",
+  "en": "\"Closed Today\"{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いらっしゃいませ。{nl}こちらは{nl}保険屋で　ございます。{nl}{page}",
-  "en": "",
+  "en": "Welcome, sir. This is{nl}the insurance office.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どんな　ご用でしょうか。{nl}",
-  "en": "",
+  "en": "How may I help you?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　ジュエルを受け取る{nl}　説明を聞く{nl}　店を出る",
-  "en": "",
+  "en": "  Collect Jewels{nl}  Hear the details{nl}  Leave the shop",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかしながら、{nl}保険金の対象となった方は{nl}いらっしゃらない{nl}ようですね。{page}",
-  "en": "",
+  "en": "However, it would appear{nl}that nobody qualifies{nl}for a payment at{nl}present.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お受け取りで{nl}ございますね。{nl}かしこまりました。{nl}少々、お待ち下さいませ。{page}",
-  "en": "",
+  "en": "You wish to collect,{nl}sir? Certainly. One{nl}moment, if you please.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0001}ジュエルと{nl}スーパージュエル{player_s:0002}個に{nl}なります。{nl}お確かめ下さいませ。",
-  "en": "",
+  "en": "That comes to{nl}{player_s:0001} Jewels and{nl}{player_s:0002} Super{nl}Jewel(s).{page}{nl}Kindly check the amount.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0001}ジュエルに{nl}なります。{nl}お確かめ下さいませ。",
-  "en": "",
+  "en": "That comes to{nl}{player_s:0001} Jewels.{nl}Kindly check the amount.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "こちらでは、{nl}王国宮廷軍との{nl}提携により、{nl}{page}不幸にもこの世を去られた{nl}兵士の方々の　慰霊金を{nl}お支払いさせて{nl}いただいております。{page}{nl}金額は、{nl}その方のレベルに合わせて{nl}こちらの方で　自動的に{nl}算定いたします。{page}{nl}複数の方が　なくなられた{nl}場合には、合計金額のみを{nl}呈示させていただきます。{nl}ご了承下さい。{page}",
-  "en": "",
+  "en": "Here, in partnership{nl}with the kingdom's Royal{nl}Army, we pay condolence{nl}money for those soldiers{page}{nl}who have so sadly{nl}departed this world.{page}{nl}We calculate the amount{nl}automatically, according{nl}to the level of the{nl}departed.{page}{nl}Should more than one{nl}have passed away, we{nl}present only the total.{page}{nl}We beg your{nl}understanding.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お分かり{nl}いただけましたか？{nl}",
-  "en": "",
+  "en": "Was that quite clear,{nl}sir?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　はい{nl}　いいえ",
-  "en": "",
+  "en": "  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、もう一度{nl}説明いたします。{nl}{page}",
-  "en": "",
+  "en": "Then allow me to explain{nl}once more.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "他にご用はございますか？{nl}",
-  "en": "",
+  "en": "Anything else for you?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ありがとうございました。{nl}世の中、一寸先は闇。{nl}またの　お越しを{nl}お待ちしております。",
-  "en": "",
+  "en": "Thank you very much. One{nl}never knows what{nl}tomorrow brings, does{nl}one?{page}{nl}We look forward to your{nl}next visit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おや、お客様。{nl}持ち物が　いっぱいの{nl}ようですね。{nl}スーパージュエル＜個数＞個は{nl}引き続き　こちらの方で{nl}お預かりさせて{nl}いただきます。",
-  "en": "",
+  "en": "Oh dear, sir. Your bags{nl}appear to be full.{page}{nl}We will go on holding{nl}your <number> Super{nl}Jewel(s) for you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

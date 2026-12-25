@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そこには　もう{nl}誰も　いないわよ。",
-  "en": "",
+  "en": "There's nobody there{nl}anymore!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ご主人様がいなくなって、{nl}ここの塔も　心なしか{nl}さびしそうだね。",
-  "en": "",
+  "en": "With its masters gone,{nl}even this tower looks{nl}kinda lonely, huh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

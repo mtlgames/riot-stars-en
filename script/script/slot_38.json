@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "館の中は、{nl}静まり返っている。",
-  "en": "",
+  "en": "The mansion is dead{nl}quiet.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ごめん　ごめん。{nl}あんな　いたずらして、{nl}悪かった。{nl}反省してるから許してよ。",
-  "en": "",
+  "en": "Sorry, sorry. That was a{nl}mean trick to play on{nl}you. I've learned my{nl}lesson, so forgive me?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}{nl}そうだ。{nl}これあげるからさ、{nl}許してよね。{nl}",
-  "en": "",
+  "en": "{page}{nl}I know! I'll give you{nl}this, so let me off, OK?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『フォースシールド』を{nl}手に入れた。{nl}",
-  "en": "",
+  "en": "Got the 'Force Shield'.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

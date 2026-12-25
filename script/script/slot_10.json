@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ドルガンさんは{nl}いま　外出中だて。{nl}出直してきなされ。",
-  "en": "",
+  "en": "Dorgan-san's out right{nl}now. Best come back{nl}later, folks.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この通り、村はすっかり{nl}寂れてしまいました。{nl}何も力になれませんが、{nl}休んでいって下さい。",
-  "en": "",
+  "en": "As you see, our village{nl}has fallen on hard{nl}times.{page}{nl}We can't offer much{nl}help, but please rest{nl}here a while.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}！{nl}よく来てくれたな。{nl}私たちのことは心配ない。{nl}村の人はみな親切だ。{page}{nl}君たちにばかり{nl}辛い思いをさせるが、{nl}頑張ってくれたまえ。{nl}{page}ところで、キャビアが{nl}何か話があるそうだぞ。{nl}広場にいると思うから{nl}声をかけてやってくれ。",
-  "en": "",
+  "en": "Ah, {player_s:0000}! It's good{nl}to see you. Don't worry{nl}about us. The villagers{nl}are all very kind.{page}{nl}I'm sorry the hard part{nl}always falls to you.{nl}Please keep it up.{page}{nl}By the way, Caviar wants{nl}a word with you. She{nl}should be in the square.{nl}Do go and talk to her.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お父さん！",
-  "en": "",
+  "en": "Father!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アネット！{nl}無事だったのか！？",
-  "en": "",
+  "en": "Annette! You're safe!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お父さん、ホアグ王子が{nl}助けに来てくださったの。",
-  "en": "",
+  "en": "Father, Prince Foag came{nl}to help us.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ホアグ王子！{nl}これは{nl}ごぶさたしております。{nl}では、王子が娘を・・・",
-  "en": "",
+  "en": "Prince Foag! It has been{nl}far too long. Then it{nl}was you who saved my{nl}daughter...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "私にそんな力はないよ。{nl}紹介しよう。{nl}我が国の宮廷軍、{nl}第９軍の兵士達だ。{page}{nl}彼らがアネットを{nl}救ってくれたんだ。{nl}彼は　９軍隊長の{nl}{player_s:0000}だ。",
-  "en": "",
+  "en": "I don't have that kind{nl}of strength.{page}{nl}Let me introduce the{nl}soldiers of the 9th,{nl}from our Royal Army.{page}{nl}They are the ones who{nl}saved Annette. This is{nl}{player_s:0000}, commander of{nl}the 9th.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "はじめまして。",
-  "en": "",
+  "en": "Pleased to meet you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうでしたか・・・。{nl}ありがとうございました。{nl}私は　この娘の父親で{nl}ドルガンと申します。{page}{nl}もう娘には{nl}会えないと諦めていた{nl}ところだったのです。{nl}",
-  "en": "",
+  "en": "So that's how it was...{nl}Thank you so much. I'm{nl}Dorgan, this girl's{nl}father.{page}{nl}I had given up hope of{nl}ever seeing her again.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかし、{nl}久しぶりに島に訪れたが{nl}こんなに恐ろしいことに{nl}なっていようとは・・・。",
-  "en": "",
+  "en": "I haven't visited the{nl}island in a long time. I{nl}never imagined such{nl}horrors...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ええ・・・。{nl}私たちもこうして{nl}隠れ住むことが{nl}やっとの状態で・・・{page}{nl}東の島へ渡って{nl}助けを呼ぼうとも{nl}考えたんですが・・・{nl}",
-  "en": "",
+  "en": "Yes... It's all we can{nl}do to stay hidden like{nl}this...{page}{nl}We thought of crossing{nl}to the island in the{nl}east to call for help,{nl}but...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それなら{nl}俺たちがなんとか・・・",
-  "en": "",
+  "en": "Then maybe we can...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "誠にありがたいが{nl}人間の力では、{nl}奴ら２人を倒すことは{nl}まず　できないでしょう。",
-  "en": "",
+  "en": "I'm truly grateful, but{nl}no human has the{nl}strength to beat those{nl}two.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "他に手だてはないのか？",
-  "en": "",
+  "en": "Is there no other way?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうよ、お父さん。{nl}船なら、{nl}あと１そうあるじゃない。",
-  "en": "",
+  "en": "There is, Father. We{nl}still have one ship{nl}left, don't we?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかし、あの船は{nl}オークに襲われて、{nl}やつらの・・・{nl}",
-  "en": "",
+  "en": "But the orcs attacked{nl}it, and now that ship is{nl}their...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "大丈夫よ。{nl}{player_s:0000}さんたちが{nl}いれば、オークから{nl}船を取り返せるわ。",
-  "en": "",
+  "en": "It'll be fine. With{nl}{player_s:0000}-san and the{nl}others here, we can take{nl}it back from the orcs.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "オークなら、{nl}何とかなるだろう。",
-  "en": "",
+  "en": "Orcs we can handle.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ほら、{nl}{player_s:0000}さんたちに{nl}お願いしましょう。{nl}",
-  "en": "",
+  "en": "See? Let's ask{nl}{player_s:0000}-san for help.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "確かに、最後の望みでは{nl}あるが・・・",
-  "en": "",
+  "en": "It is our last hope,{nl}true, but...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "その船は、{nl}どこにあるんですか？",
-  "en": "",
+  "en": "So where is this ship?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "島の中央にある{nl}大渓谷を抜けた所に{nl}東の海岸があります。{nl}そこに最後の１そうが。{page}{nl}しかし　オークどもが{nl}住み着いて　奴らの{nl}砦と化しています。{nl}",
-  "en": "",
+  "en": "Past the great gorge in{nl}the middle of the island{nl}lies the east coast. The{nl}last ship is there.{page}{nl}But orcs have moved in{nl}and made it their{nl}fortress.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "分かりました。{nl}俺たちが取り返して{nl}来ましょう。{nl}",
-  "en": "",
+  "en": "Got it. We'll go and{nl}take it back.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "気をつけて下さい。{nl}魔族に会ったら、{nl}決して　相手にしては{nl}いけません。{page}{nl}人間では{nl}万に一つも{nl}勝ち目はありませんから。{nl}",
-  "en": "",
+  "en": "Please be careful. If{nl}you meet the demons, you{nl}must never fight them.{page}{nl}A human doesn't stand{nl}one chance in ten{nl}thousand.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "分かりました。{nl}心に留めておきましょう。",
-  "en": "",
+  "en": "Understood. We'll keep{nl}that in mind.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}さん！{nl}魔族もいなくなって{nl}村にも少しずつ{nl}活気が戻ってきました。{page}{nl}みんなあなた方に{nl}感謝しています。{nl}小さな村ですが、ゆっくり{nl}していって下さい。",
-  "en": "",
+  "en": "{player_s:0000}-san! With the{nl}demons gone, the village{nl}is coming back to life,{nl}bit by bit.{page}{nl}We are all grateful to{nl}you. It's a small place,{nl}but please stay as long{nl}as you like.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}{nl}ところで、{nl}東の森にあるという{nl}奇妙な聖堂のことは{nl}ご存じかな？{page}{nl}何でも、森に隠された{nl}その聖堂には、{nl}魔術師しか入れない{nl}ということです。",
-  "en": "",
+  "en": "{page}{nl}By the way, have you{nl}heard of the strange{nl}hall in the eastern{nl}forest?{page}{nl}They say it's hidden{nl}among the trees, and{nl}that only mages can{nl}enter.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君！{nl}戦況の方はどうだ？{nl}僕はときどき{nl}君たちが羨ましくなるよ。{page}{nl}父が亡くなって、{nl}カーラインは　今{nl}僕たち兄弟の手に{nl}かかっているというのに、{page}{nl}僕には、兄のような{nl}政治を動かす才能はない。{nl}僕にできることはないかと{nl}考えてはいるんだが・・・",
-  "en": "",
+  "en": "{player_s:0000}! How's the{nl}fighting going? You{nl}know, sometimes I envy{nl}you all.{page}{nl}Father is dead, and now{nl}Carline's future rests{nl}with us brothers.{page}{nl}But I don't have my{nl}brother's gift for{nl}politics.{page}{nl}I keep wondering if{nl}there's anything I can{nl}do...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}！{nl}よく来てくれたな。{nl}私たちのことは心配ない。{nl}村の人はみな親切だ。{page}{nl}君たちにばかり{nl}辛い思いをさせるが、{nl}頑張ってくれたまえ。{nl}{page}ところで、キャビアが{nl}何か話があるそうだぞ。{nl}広場にいると思うから{nl}声をかけてやってくれ。",
-  "en": "",
+  "en": "Ah, {player_s:0000}! It's good{nl}to see you. Don't worry{nl}about us. The villagers{nl}are all very kind.{page}{nl}I'm sorry the hard part{nl}always falls to you.{nl}Please keep it up.{page}{nl}By the way, Caviar wants{nl}a word with you. She{nl}should be in the square.{nl}Do go and talk to her.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}！{nl}よく来てくれたな。{nl}村の人たちにも{nl}ずいぶん世話になった。{page}{nl}カーラインに戻ったら、{nl}この島の復興にも{nl}尽力しなければな。{nl}",
-  "en": "",
+  "en": "Ah, {player_s:0000}! It's good{nl}to see you. The{nl}villagers have done so{nl}much for us.{page}{nl}Once we're back in{nl}Carline, I must do my{nl}part to rebuild this{nl}island too.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}城を出てからというもの{nl}君たちにも辛い思いばかり{nl}させている。今しばらく{nl}頑張ってくれたまえ。{page}{nl}ところで、キャビアが{nl}何か話があるそうだぞ。{nl}広場にいると思うから{nl}声をかけてやってくれ。",
-  "en": "",
+  "en": "{page}{nl}Ever since we left the{nl}castle, I've put you{nl}through nothing but{nl}hardship.{page}{nl}Please bear with it a{nl}little longer.{page}{nl}By the way, Caviar wants{nl}a word with you. She{nl}should be in the square.{nl}Do go and talk to her.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

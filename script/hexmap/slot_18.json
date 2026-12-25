@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待て、リムル。",
-  "en": "",
+  "en": "Wait, Rimul.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォード！{nl}戻っていたのか。{page}{nl}お前がいてくれれば、{nl}心強い。{nl}早速、貴官の隊も{nl}配備についてくれ。",
-  "en": "",
+  "en": "Gilford! You are back.{page}{nl}It is good to have you{nl}here. Get your men into{nl}position at once.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、私は{nl}クリッペン司令からの{nl}命令を伝えに来たのだ。{page}{nl}貴官には、{nl}クロスリーにいる{nl}クリミア博士を{nl}守ってほしいとのことだ。",
-  "en": "",
+  "en": "No, I only came to pass{nl}on an order from{nl}Commander Crippen.{page}{nl}He wants you to protect{nl}Dr. Crimea at Crossley.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クロスリーだと？{nl}しかし、それでは、{nl}ここの守備が・・・",
-  "en": "",
+  "en": "At Crossley? But then{nl}the defense here will...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ここは、{nl}私と１号機がいれば、{nl}何とかなる。{page}{nl}それよりも、すぐに{nl}紅の騎士団を連れて{nl}博士のもとに{nl}向かってほしい。{page}{nl}博士の身に何かあっては、{nl}帝国にとって{nl}ただならぬ損失だからな。{nl}",
-  "en": "",
+  "en": "Unit 1 and I can handle{nl}things here.{page}{nl}Better that you take the{nl}Crimson Knights to the{nl}doctor right away.{page}{nl}If anything were to{nl}happen to him, it would{nl}be a grave loss for the{nl}Empire.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "不服そうだな。",
-  "en": "",
+  "en": "You don't look pleased.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、わかった。{nl}すぐにクロスリーに{nl}向かうとしよう。",
-  "en": "",
+  "en": "No, I understand. I will{nl}leave for Crossley at{nl}once.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・ギルフォード、{nl}死ぬなよ。",
-  "en": "",
+  "en": "...Gilford. Do not die{nl}on me.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "貴官もな。",
-  "en": "",
+  "en": "Nor you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・{nl}さて、これで{nl}とりあえず手駒は{nl}確保したか。{page}{nl}あとは、{nl}クリッペン司令のご奮闘を{nl}拝見させてもらうと{nl}しよう。",
-  "en": "",
+  "en": "...Well now, that{nl}secures my piece for the{nl}time being.{page}{nl}All that's left is to{nl}sit back and watch{nl}Commander Crippen's{nl}heroic struggle.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル！リムルは{nl}どこへ行ったのだ！{page}{nl}ギルフォードも{nl}姿が見えんではないか！{nl}ええい、この非常時に。{nl}",
-  "en": "",
+  "en": "Rimul! Where has Rimul{nl}got to!?{page}{nl}And there's no sign of{nl}Gilford either! Blast{nl}it, at a time like this!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル様なら、{nl}先ほど{nl}ギルフォード将軍に{nl}促されて、外へ・・・。",
-  "en": "",
+  "en": "Lady Rimul left just{nl}now, sir. General{nl}Gilford urged her to{nl}go...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何っ！？{nl}ギルフォードめ。{nl}どういうつもりだ。",
-  "en": "",
+  "en": "What!? Blast that{nl}Gilford! What is he{nl}playing at?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・！{nl}まさか、裏切る気か？{page}{nl}馬鹿者め。{nl}１号機がある限り、{nl}私はそうやすやすとは{nl}負けん。{page}{nl}この私を裏切ったことを、{nl}後で死ぬほど{nl}後悔させてやるぞ！{nl}",
-  "en": "",
+  "en": "...! Does he mean to{nl}betray me!?{page}{nl}The fool! As long as I{nl}have Unit 1, I won't go{nl}down so easily!{page}{nl}He'll regret betraying{nl}me to his dying day!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クッ、ネズミども！{nl}かかってくるがいい。{nl}帝国の力のすべてを{nl}お前たちに見せてやる！",
-  "en": "",
+  "en": "Ngh, you rats! Come on,{nl}then! I'll show you{nl}everything the Empire's{nl}got!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォードめ・・・{nl}許しはせぬぞ・・・{nl}",
-  "en": "",
+  "en": "Blast you, Gilford...{nl}I'll never forgive{nl}you...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォード！{nl}これは{nl}どういうことだ！{nl}",
-  "en": "",
+  "en": "Gilford! What is the{nl}meaning of this!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふっ、心配いらん。{nl}全てはシナリオ通りだ。{nl}全ては、な・・・。{nl}",
-  "en": "",
+  "en": "Heh, not to worry. It's{nl}all going to script. All{nl}of it...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォード・・・。",
-  "en": "",
+  "en": "Gilford...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -56,9 +56,12 @@ EXE table offsets (file offsets, all covered in `tools/extract.py`):
 | `FFFF` | end of event / string | verified (KOUSEI's table) |
 | `FF00` | end of a slot's script | guess |
 | `FC30` | wait for a button | guess |
-| `FCC0` | new page | guess |
+| `FCC0` (`{page}`) | wait for a button only: the box scrolls line by line, so the text after it needs its own `FFFE` | verified (shots) |
 | `FC50` / `FC51` | switch speaker box (top/bottom) | guess |
-| `FCB0 a b`, `FCB1/2/4-8 a`, `FCA6-8 a`, `FCE0 a`, `FC03 a` | script commands | guess |
+| `FCB0 a b` | portrait `a` (index into `IMDATA/FACE.PXL`; names in `docs/faces.tsv`) on side `b`: who speaks | verified (`tools/speakers.py`) |
+| `FC40` ... | battle menu: the options stand on the last rows of the box, the cursor in the two blank cells before each | verified |
+| `FFFA 0 0`, `FFF7 00 n` | town text, then a menu of n options on the rows after it, counted from the top | verified |
+| `FCB1/2/4-8 a`, `FCA6-8 a`, `FCE0 a`, `FC03 a` | script commands | guess |
 | `FC00 a` | player's name in `HEXMAP.BIN` (`<FC00><0000>です`) | verified (extracted + tbl) |
 | `FFEC a` | player's name in `SCRIPT.BIN` (`<FFEC><0000>か。`) | verified (extracted + tbl) |
 | `FCA6 a b` | 2-word-arg command in `HEXMAP.BIN` (skipped by `FFFF` splitter) | verified (KOUSEI 0x800655A4) |
@@ -85,6 +88,14 @@ Translation replaces only runs of Shift-JIS characters and `FFFE`/`FCC0`; every 
   that outgrow their table move to its unused code (`KOUSEI_SPILL`) and every pointer is updated (`tools/exeptrs.py`).
 - **Player's name:** the entry grid stores one letter a cell; when it is confirmed the hook packs it into pairs, so
   a name is at most 7 letters and 8 columns wide with its padding.
+- An odd-length player's name is padded in FRONT, so `{player:N},` and `{player:N}-san` may follow it directly.
+- **More than 4 lines without a wait scroll past unread.** `tools/batches.py` lays the text out: it wraps, puts a wait
+  between boxes, ends a box with a sentence where it can, and keeps the two cursor cells of menu rows.
+- **Numbers drawn over blanks:** the status help box (`script_40_0110`, `0114`, `0118`, `0120`, `0144`, `0220`) prints
+  numbers into runs of 5 or more full-width spaces: those rows keep their Japanese width.
+- **Code that reads displayed text:** KOUSEI compares letters 11-16 of the terrain text (patched to `Evad` / `Ambush`,
+  `TEXT_CODE` in `insert.py`); one entered name is a cheat (わにさん, now `Wanisan`); the default test name is `Hero`.
+- `unit_names[455]` is one slot with two Japanese texts (レイス / ゴースト); both are `Wraith`.
 - **Memory card titles** (`save_title`) are read by the console's own menu: keep them in full-width Latin.
 - **Text inserted by code:** numbers are full-width digits (2 columns each). `{player_s:N}`: 0 player, 1/2/6 number, 3 weapon
   or item, 4 class, 5 unit. The found-item message is copied as exactly 12 words (24 bytes with codes).

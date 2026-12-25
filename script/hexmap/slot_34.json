@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "タシム、{nl}人間どもが{nl}やって来たぞ！！{nl}",
-  "en": "",
+  "en": "Tasim, humans are here!!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カシム、{nl}きっと俺たちを倒しに{nl}やって来たんだ！{nl}",
-  "en": "",
+  "en": "Kasim, I bet they came{nl}to beat us!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする、兄弟？",
-  "en": "",
+  "en": "What do we do, brother?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうしよう、兄弟？",
-  "en": "",
+  "en": "What DO we do, brother?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やっつけるか？",
-  "en": "",
+  "en": "Do we bash 'em?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やっつけよう！！",
-  "en": "",
+  "en": "Let's bash 'em!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺たちは　兄弟。{nl}何をするにも　一緒だ！{nl}生きるときも死ぬときも。{nl}",
-  "en": "",
+  "en": "We're brothers. We do{nl}everything together! We{nl}live together, we die{nl}together!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺たちは　兄弟。{nl}何をするにも　一緒だ！{nl}生きるときも死ぬときも。{nl}",
-  "en": "",
+  "en": "We're brothers. We do{nl}everything together! We{nl}live together, we die{nl}together!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "タシム、{nl}俺たちが{nl}負けるなんて・・・。{nl}",
-  "en": "",
+  "en": "Tasim, how could we{nl}lose...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カシム、{nl}不思議なことが{nl}あるもんだな・・・。{nl}",
-  "en": "",
+  "en": "Kasim, funny things do{nl}happen...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお！！{nl}この島で人間を見るなんて{nl}何年ぶりかのう。{nl}{page}あの塔に　バケモノが{nl}住みついてからというもの{nl}村人の数も{nl}すっかり減ってしまった。{page}{nl}奴ら　何度も{nl}村に　やって来ては{nl}荒らして返るんじゃ。{nl}{page}奴らに何もかも盗られて{nl}これが最後の財産じゃ。{nl}あんたらにやるから、{nl}奴らを退治してくれんか。",
-  "en": "",
+  "en": "Oh my! How many years{nl}has it been since I saw{nl}a human on this island,{nl}eh?{page}{nl}Ever since those{nl}monsters moved into the{nl}tower, there's hardly a{nl}villager left.{page}{nl}They come to the village{nl}again and again and{nl}wreck the place.{page}{nl}They've robbed us of{nl}everything. This is the{nl}last treasure I've got.{page}{nl}It's yours, sonny, so{nl}won't you get rid of{nl}them for us?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

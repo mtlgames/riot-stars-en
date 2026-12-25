@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それにしても{nl}砦の警備ってのは{nl}暇なもんだな。",
-  "en": "",
+  "en": "Man, guarding a fort{nl}sure is boring.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前ら　９軍だな？{nl}こんな所で油売ってないで{nl}さっさと　任務に{nl}ついたら　どうだ？",
-  "en": "",
+  "en": "You're the 9th, right?{nl}Quit loafing around here{nl}and get on with your{nl}mission!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前ら、こんな所で{nl}油を売ってないで、{nl}さっさと　王女様を{nl}捜しに　行かんか！！{page}",
-  "en": "",
+  "en": "Quit loafing around here{nl}and go look for the{nl}princess, now!{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ、こんな大変な時に{nl}９軍しか{nl}いないとは・・・{nl}",
-  "en": "",
+  "en": "Ugh, a crisis like this,{nl}and all we've got is the{nl}9th...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "貴官らが　王女様を{nl}救い出したというのは{nl}本当か？{page}",
-  "en": "",
+  "en": "Is it true that you{nl}rescued the princess?{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ふーむ、９軍も{nl}なかなか　やるもんだな。",
-  "en": "",
+  "en": "Hmm. Not bad at all for{nl}the 9th.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

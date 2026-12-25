@@ -35,6 +35,9 @@
   "movie ended" flag: SLPS 0x80020908, flag `$gp+0x108`.
 - **guess**: MAIN1 has the same wrapper at 0x8003DD4C, flag `$gp+0x12C` (same first four words, same code shape); the
   stub there has not fired yet. No match for the pattern in CASINO, KEIBA or KOUSEI.
+- Movie format (**verified**, `tools/mdec.py` gives sampled frames back byte for byte): MDEC bitstream version 3, 2016
+  payload bytes a sector, padded with 0xFF. The sector header repeats the frame's code count, magic, quantiser and version
+  at offset 20 and its size at 12. A changed frame must fit its old sectors; mkpsxiso computes the EDC/ECC again.
 - Movies: `MUSIC/*.STR`. OPENING, 3SHO_END, 4SHO_TOP, 4TO5, 5TO4 are 2336-byte XA sectors (`str2352.py`); END01-10
   are 2048-byte video only (`tools/str2048.py`). Japanese on screen: see `graphics.md`. Whether the XA audio has
   speech was not listened to.

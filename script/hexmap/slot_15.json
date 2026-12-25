@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ほう、カーライン軍が{nl}来おったか。{nl}ウシャシャシャシャシャ、{nl}おもしろい！！{page}{nl}帝国の技術の粋を集めた、{nl}この巨大砲台イフリートの{nl}前には、カーライン軍など{nl}風の前の塵に同じ！！{page}{nl}紅蓮の炎で{nl}焼き尽くしてくれるわっ！",
-  "en": "",
+  "en": "Oho, so Carline's army{nl}is here! Gya ha ha ha!{nl}How amusing! Before this{nl}giant gun Ifrit, the{page}{nl}pinnacle of Imperial{nl}science, Carline's army{nl}is dust in the wind!{page}{nl}Burn to ashes in my{nl}crimson flames!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "巨大砲台か・・・。",
-  "en": "",
+  "en": "So that's the giant{nl}gun...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、見ろ！{nl}あそこに誰か・・・。{nl}宮廷軍だぞ！！{nl}",
-  "en": "",
+  "en": "{player:0000}, look!{nl}Somebody's over there...{nl}It's the Royal Army!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だって！？{nl}よし、助け出そう！！",
-  "en": "",
+  "en": "What!? Then let's go and{nl}save them!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待てっ！　真っ向から{nl}砲台に向かうのは危険だ。{nl}ここは、敵を{nl}おびき出すのが定石だ。",
-  "en": "",
+  "en": "Wait! Charging straight{nl}at that gun's asking for{nl}it. Standard tactics:{nl}lure the enemy out.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だけど、それじゃ{nl}あの兵隊が・・・・。",
-  "en": "",
+  "en": "But then that{nl}soldier's...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ウシャシャシャシャシャ！{nl}我が炎熱騎士団に{nl}敵は無いっ！！{nl}",
-  "en": "",
+  "en": "Gya ha ha ha! Nothing{nl}can stand against my{nl}Blazing Knights!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふう、{nl}何とかなったか。",
-  "en": "",
+  "en": "Phew, we managed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}敵が要塞へ伝令を出した{nl}様子はねえ。{page}{nl}どうやら、多少は{nl}出て来たみたいだぜ、{nl}成功の目が。{nl}",
-  "en": "",
+  "en": "{player:0000}, no sign{nl}they've sent a messenger{nl}to the fortress.{page}{nl}Damn, looks like we{nl}might actually have a{nl}shot at this.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、ここまで来たら、{nl}一気に行こう。{nl}要塞はすぐそこだ。",
-  "en": "",
+  "en": "All right, we've come{nl}this far, so let's go{nl}all the way. The{nl}fortress is just ahead.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ねえ、あなたたち、{nl}カーラインの{nl}兵隊さんだよね？{nl}{page}お願い！{nl}私もいっしょに{nl}連れてって！{nl}私、妹の仇が取りたいの！",
-  "en": "",
+  "en": "Hey, you're soldiers{nl}from Carline, aren't{nl}you?{page}{nl}Please! Take me with{nl}you! I want to avenge my{nl}sister!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "助かったよ。{nl}僕は６軍のニール。{nl}この砲台の前に{nl}６軍は全滅さ。{page}{nl}君たちは９軍だね？{nl}ここから先は{nl}やめた方がいい。{nl}援軍を待とう。",
-  "en": "",
+  "en": "You saved me. I'm Neil,{nl}6th Army. That gun wiped{nl}out all the rest of us.{page}{nl}You're the 9th Army,{nl}right? Better not go any{nl}farther. Let's wait for{nl}reinforcements.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ニール、{nl}そういうワケには{nl}いかないんだ。{nl}俺たちは要塞へ行く。",
-  "en": "",
+  "en": "Can't do that, Neil.{nl}We're going to the{nl}fortress.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "無茶だよ！{nl}",
-  "en": "",
+  "en": "That's crazy!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それでも{nl}行かなきゃならん。",
-  "en": "",
+  "en": "We've still got to go.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "オーケー！　負けたよ。{nl}どうやら本気らしいね。{nl}じゃ、僕も{nl}一緒に連れてってくれ。",
-  "en": "",
+  "en": "OK, you win! I can see{nl}you mean it. In that{nl}case, take me along too.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そう言うことなら{nl}大歓迎だ！！{nl}さあ、あと一息だ！{nl}行くぞ！！",
-  "en": "",
+  "en": "Then you're more than{nl}welcome! Come on, we're{nl}nearly there! Let's go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それでも{nl}行かなきゃならん。",
-  "en": "",
+  "en": "We've still got to go.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "オーケー！　負けたよ。{nl}どうやら本気らしいね。{nl}じゃ、僕も{nl}一緒に連れてってくれ。",
-  "en": "",
+  "en": "OK, you win! I can see{nl}you mean it. In that{nl}case, take me along too.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そう言うことなら{nl}大歓迎だ！！{nl}さあ、あと一息だ！{nl}行くぞ！！",
-  "en": "",
+  "en": "Then you're more than{nl}welcome! Come on, we're{nl}nearly there! Let's go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

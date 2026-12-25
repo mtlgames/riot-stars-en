@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "探せっ！{nl}このあたりに{nl}逃げ込んだはずだ！{nl}",
-  "en": "",
+  "en": "Find it! It must have{nl}fled somewhere near{nl}here!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "な、何事だ！？{page}{nl}あ、あの旗印は、{nl}紅の騎士団・・・・？{nl}帝国生え抜きの{nl}精鋭部隊ではないかっ！{page}{nl}なぜ、奴らが{nl}こんな辺境にいるっ！？{nl}　{nl}",
-  "en": "",
+  "en": "Wh-What's going on!?{page}{nl}Th-That banner... The{nl}Crimson Knights? The{nl}Empire's own handpicked{nl}elite!?{page}{nl}What are they doing way{nl}out here!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "たすけて・・・",
-  "en": "",
+  "en": "Help me...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こ、今度は何だ！？",
-  "en": "",
+  "en": "N-Now what!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "妖精・・・・？",
-  "en": "",
+  "en": "A fairy...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こ、これを・・・{nl}お城にとどけて・・・",
-  "en": "",
+  "en": "T-Take this... to the{nl}castle...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、しっかりしろ。{nl}この指輪がどうした？",
-  "en": "",
+  "en": "Hey, hang in there. What{nl}about this ring?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "たのまれただけなの・・・{nl}わたしにも{nl}よくわからない。{nl}{page}だけど、この指輪を{nl}持ってた神父さんは、{nl}いのちがけで{nl}これを守ってた。{page}{nl}だから、お願い。{nl}ぜったいに、やつらには{nl}渡さないで・・・。{nl}",
-  "en": "",
+  "en": "Somebody asked me to...{nl}I don't really get it{nl}either.{page}{nl}But the priest who had{nl}this ring risked his{nl}life to protect it.{page}{nl}So please... Don't ever{nl}let them have it...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど、{nl}そういうことか。{page}{nl}こんな辺境に{nl}紅の騎士団とは{nl}おかしいと思ったんだ。{nl}{page}おい、お前。{nl}今、何を受け取った？{nl}　{nl}",
-  "en": "",
+  "en": "Aha. So that's it.{page}{nl}I thought it was odd,{nl}Crimson Knights out in{nl}the sticks.{page}{nl}You there! What did you{nl}just take?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だ、その態度は？{nl}新兵ふぜいが生意気な！{page}{nl}奴らは　それを{nl}探してるんだ！！{nl}よこせっ！{nl}早く　よこさんか！！",
-  "en": "",
+  "en": "What's with that{nl}attitude? Cheeky, for a{nl}raw recruit!{page}{nl}That's what they're{nl}after! Give it here!{nl}Hand it over, now!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ムムッ、指輪・・・・{nl}確かに　これだな？",
-  "en": "",
+  "en": "Hrm, a ring... So this{nl}is it, eh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・そうだ。",
-  "en": "",
+  "en": "...Yeah.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、お前！",
-  "en": "",
+  "en": "You there!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ・・・・？",
-  "en": "",
+  "en": "Sir...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうだ、お前だ。{nl}お前、名前は？",
-  "en": "",
+  "en": "Yes, you. What's your{nl}name?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}です。{nl}",
-  "en": "",
+  "en": "{player:0000}, sir.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{player:0000}。{nl}あとの指揮は{nl}お前に任せた！{nl}{page}私は　司令部に行って{nl}援軍を要請してくる。{nl}それまでここを守り抜け！{nl}いいな！！",
-  "en": "",
+  "en": "Right, {player:0000}. I'm{nl}leaving you in command!{page}{nl}I'm off to headquarters{nl}to ask for{nl}reinforcements. Hold{nl}this post till then!{page}{nl}Got it!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ、しかし・・・",
-  "en": "",
+  "en": "Yes, sir, but...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いいか、{nl}私が戻るまで{nl}持ち場を　離れるなよ！{nl}{page}敵を前にしての　逃亡は{nl}死罪だからな！！{nl}わかったなっ！！{nl}",
-  "en": "",
+  "en": "Listen, nobody leaves{nl}his post until I'm back!{page}{nl}Desertion in the face of{nl}the enemy means death!{nl}Is that clear!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "行っちまったな・・・{nl}",
-  "en": "",
+  "en": "And there he goes...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする？{nl}逃げれば　死罪、{nl}残れば　精鋭部隊の餌食。{nl}{page}いずれにしろ、{nl}死は免れないようだ・・・",
-  "en": "",
+  "en": "Now what? Run, and we{nl}hang. Stay, and we're{nl}meat for their elite.{page}{nl}Dead either way, looks{nl}like...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、まだわからないぜ。{nl}この嵐だ。{nl}敵も　充分な力は{nl}出せないはず・・・。{page}{nl}本隊にさえ{nl}ぶち当たらなければ{nl}なんとかなる・・・{nl}",
-  "en": "",
+  "en": "Not so fast. Look at{nl}this storm. They can't{nl}fight at full strength{nl}either...{page}{nl}As long as we don't run{nl}into their main force,{nl}we'll manage...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "本気か・・・・・",
-  "en": "",
+  "en": "You're serious...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "他に方法は？",
-  "en": "",
+  "en": "Got a better idea?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前・・・、{nl}{player:0000}とか{nl}言ったな・・・。{nl}",
-  "en": "",
+  "en": "You... {player:0000}, was{nl}it...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}そっちは？",
-  "en": "",
+  "en": "Yeah. And you?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カイン・・・・・。",
-  "en": "",
+  "en": "Cain...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "じゃ行こうか、カイン。",
-  "en": "",
+  "en": "All right, let's go,{nl}Cain.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ゲームがスタートすると、{nl}待ち時間（Ｗａｉｔ）の{nl}少ないユニットから順に{nl}行動可能になります。{page}{nl}順番が回って来た{nl}ユニットを動かして、{nl}敵を倒してください。{nl}",
-  "en": "",
+  "en": "Once the game starts,{nl}units get their turn in{nl}order, lowest Wait{nl}first.{page}{nl}When a unit's turn{nl}comes, move it and{nl}defeat the enemy.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "『パワーストーン』が{nl}あれば、戦闘中、{nl}○ボタンで必殺技を{nl}使うことができます。{page}{nl}ただし、必殺技を{nl}使うことができるのは、{nl}それぞれのユニットの{nl}リーダーだけです。{page}{nl}また、必殺技は使うたびに{nl}『パワーストーン』を{nl}消費するので、{nl}気をつけてください。",
-  "en": "",
+  "en": "If you have a 'Power{nl}Stone', you can press{nl}the circle button in{nl}battle to use a special.{page}{nl}Only the leader of each{nl}unit can use specials.{page}{nl}Each special uses up a{nl}'Power Stone', so be{nl}careful.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "戦闘中、敵に大きな{nl}ダメージを与えたり、{nl}攻撃が連続して{nl}ＨＩＴしたりすると、{page}{nl}赤や緑の小さな玉を{nl}落とします。{nl}これは、『ジェム』と{nl}呼びます。{page}{nl}『ジェム』は{nl}ある程度の数がたまると{nl}光り出し、{nl}{page}この状態の時に□ボタンを{nl}押すと、しばらくの間、{nl}一方的に　攻撃を{nl}仕掛けることができます。{page}{nl}また、『ジェム』が{nl}光ったままの状態で{nl}バトルを終了すると、{nl}{page}『ジェム』は{nl}『パワーストーン』に{nl}変わります。{nl}{page}『パワーストーン』が{nl}あれば、必殺技が{nl}使えるので、{nl}{page}後のことを考えて、{nl}『パワーストーン』を{nl}ためていくのも、{nl}有効な手段です。",
-  "en": "",
+  "en": "Deal heavy damage or{nl}land several hits in a{nl}row, and the enemy drops{nl}small red or green orbs.{page}{nl}These are called 'Gems'.{page}{nl}Collect enough 'Gems'{nl}and they start to glow.{page}{nl}Press the square button{nl}then, and for a while{nl}you can attack{nl}unopposed.{page}{nl}If you end the battle{nl}while your 'Gems' are{nl}still glowing,{page}{nl}they turn into a 'Power{nl}Stone'.{page}{nl}'Power Stones' let you{nl}use specials, so it can{nl}also pay to save them up{nl}for later.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、本隊が来る前に{nl}ここを離れよう！",
-  "en": "",
+  "en": "Right, let's get out of{nl}here before the main{nl}force shows up!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・！？{nl}",
-  "en": "",
+  "en": "...!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ドースンはどこだ？{nl}まさか、{nl}お前たちが・・・・{nl}",
-  "en": "",
+  "en": "Where is Dawson? Do not{nl}tell me you two...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前たちは{nl}ここの守備兵のようだな。{nl}ひとつ{nl}尋ねたいことがある。{page}{nl}ここへ　妖精が{nl}逃げ込んできただろう。",
-  "en": "",
+  "en": "You are the guards of{nl}this post, I take it. I{nl}have a question for you.{page}{nl}A fairy fled this way,{nl}did it not?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さあな・・・・",
-  "en": "",
+  "en": "Who knows...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "その妖精は、お前たちに{nl}指輪を　渡したはずだ。",
-  "en": "",
+  "en": "That fairy must have{nl}given you a ring.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "知らないな。たとえ{nl}知っていたとしても{nl}あんたに{nl}渡したりはしない。",
-  "en": "",
+  "en": "News to me. And even if{nl}I did, I wouldn't give{nl}it to you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ほう・・・。よほど{nl}命が惜しくないらしいな。{page}{nl}私が、剣を抜かなければ{nl}指輪を渡さぬと{nl}いうのなら{nl}それもよかろう・・・。{page}{nl}ドースンの仇だ。{nl}望み通り、{nl}あの世へ送ってやる。{nl}",
-  "en": "",
+  "en": "Oh...? You must not{nl}value your life.{page}{nl}If you will not hand{nl}over the ring until I{nl}draw my sword, so be{nl}it...{page}{nl}This is for Dawson. I{nl}will send you to the{nl}next world, as you wish.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・この女、強いぞ。{nl}気をつけろ・・・。",
-  "en": "",
+  "en": "...She's strong. Watch{nl}yourself...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1546,9 +1546,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル様っ！",
-  "en": "",
+  "en": "Lady Rimul!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,9 +1578,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カーラインの騎士を{nl}捕らえました！！{nl}指輪を持っています！{nl}",
-  "en": "",
+  "en": "We've caught a Carline{nl}knight! He has the ring!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1610,9 +1610,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふっ、{nl}命拾いしたな・・・。{nl}よし、レンドル。{nl}引き上げるぞ！",
-  "en": "",
+  "en": "Heh. Fortune smiles on{nl}you... Very well, Lendl.{nl}We are leaving!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,9 +1642,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,9 +1674,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あの女の言うとおり、{nl}命拾いしたな・・・・。",
-  "en": "",
+  "en": "She's right. We got{nl}lucky...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1706,9 +1706,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それより、指輪のことだ。{nl}惜しいことをした。{nl}あの妖精との約束{nl}守れなかった・・・。",
-  "en": "",
+  "en": "Never mind that. The{nl}ring's gone. Damn shame.{nl}I couldn't keep my{nl}promise to that fairy...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1738,9 +1738,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうでもないぜ。{nl}ほら。",
-  "en": "",
+  "en": "Wouldn't say that. Look.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1770,9 +1770,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ・・・・！？{nl}カイン、{nl}それはあの妖精の・・・{nl}",
-  "en": "",
+  "en": "Huh...!? Cain, that's{nl}the fairy's...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,9 +1802,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちょっと{nl}細工したのさ。",
-  "en": "",
+  "en": "A little sleight of{nl}hand.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1834,9 +1834,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こいつは傑作だ。{nl}じゃあ、{nl}あの女指揮官は{nl}偽物を持ってったのか。",
-  "en": "",
+  "en": "That's priceless! So the{nl}lady in charge went off{nl}with a fake?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1866,9 +1866,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そういうことになるな。",
-  "en": "",
+  "en": "Looks that way.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1898,9 +1898,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、城に戻って{nl}すぐに上官に渡そう。",
-  "en": "",
+  "en": "All right, back to the{nl}castle. We'll hand this{nl}to our superiors right{nl}away.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1946,9 +1946,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カイン、本隊が来る前に{nl}ここを離れよう！",
-  "en": "",
+  "en": "Cain, let's get out of{nl}here before the main{nl}force shows up!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1978,9 +1978,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しまった、{nl}見つかったか・・・・！？",
-  "en": "",
+  "en": "Damn, they've spotted{nl}us...!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2010,9 +2010,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "万事休すか・・・",
-  "en": "",
+  "en": "End of the line...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2042,9 +2042,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ドースンを打ち負かすとは{nl}カーラインの守備兵も{nl}まんざらでも{nl}ないようだな・・・・。{page}{nl}ひとつ{nl}訊ねたいことがある。{nl}妖精が　ここへ{nl}逃げ込んで来たろう。{page}{nl}そいつが持っていた{nl}指輪を捜している。{nl}それさえ、いただけば{nl}危害は加えない。{page}{nl}お前たち守備兵が{nl}手にしたところで{nl}何の役にも立たんものだ。{nl}{page}それと、もうひとつ。{nl}つまらん気は{nl}起こさんことだ。{nl}{page}おたちの態度次第では{nl}ドースンの仇をとる{nl}ことになる・・・・{nl}",
-  "en": "",
+  "en": "You defeated Dawson? It{nl}seems Carline's guards{nl}are not entirely{nl}useless...{page}{nl}I have a question for{nl}you. A fairy fled this{nl}way, did it not?{page}{nl}I seek the ring it{nl}carried. Give me that,{nl}and no harm will come to{nl}you.{page}{nl}It is of no use to mere{nl}guards like you.{page}{nl}And one more thing. Do{nl}not get any foolish{nl}ideas.{page}{nl}Depending on how you{nl}behave, I may have to{nl}avenge Dawson...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2074,9 +2074,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2106,9 +2106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル様っ！",
-  "en": "",
+  "en": "Lady Rimul!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2138,9 +2138,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カーライン兵を{nl}捕らえました！！{nl}指輪を持っています！{nl}",
-  "en": "",
+  "en": "We've caught a Carline{nl}soldier! He has the{nl}ring!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2170,9 +2170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フンッ、{nl}命拾いしたな・・・",
-  "en": "",
+  "en": "Hmph. Fortune smiles on{nl}you...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2202,9 +2202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,9 +2250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ・・・{nl}油断したか・・・{nl}",
-  "en": "",
+  "en": "Ngh... I let my guard{nl}down...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

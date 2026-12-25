@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、{player:0000}。{nl}あれは帝国軍だぜ。",
-  "en": "",
+  "en": "Hey, {player:0000}. Those{nl}are Imperials.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まさか。{nl}",
-  "en": "",
+  "en": "No way.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、間違いない。{nl}あの旗印、{nl}紅の騎士団だ。{nl}",
-  "en": "",
+  "en": "No, I'm sure of it. That{nl}banner's the Crimson{nl}Knights'.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "紅の騎士団・・・{nl}リムルか？{nl}なぜ、こんな所に。{nl}",
-  "en": "",
+  "en": "The Crimson Knights...{nl}Rimul? What's she doing{nl}out here?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いずれにしろ{nl}すぐに助けに行こう。{nl}リムルが撃破されたら、{nl}隠れ里がやばいからな。",
-  "en": "",
+  "en": "Either way, we'd better{nl}go help, now. If Rimul{nl}goes down, the hidden{nl}village is in trouble.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は・・・！{page}{nl}そうか。王子を連れて{nl}国を出たと聞いていたが、{nl}まさか{nl}こんな所で会うとはな。",
-  "en": "",
+  "en": "It is you...!{page}{nl}I see. I heard you had{nl}left the country with{nl}the princes, but I never{nl}expected to meet you{page}{nl}here.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル、このままでは、{nl}魔族にやられるだけだ。{nl}魔族を倒すまでの間、{nl}手を組まないか？",
-  "en": "",
+  "en": "Rimul, the demons will{nl}wipe you out at this{nl}rate. How about we team{nl}up until they're beaten?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・わかった。{nl}だが、今回だけだ。{page}{nl}魔族との戦いが終れば、{nl}我々はまた敵同士だ。{nl}よいな？{nl}",
-  "en": "",
+  "en": "...Very well. But only{nl}this once.{page}{nl}When the battle with the{nl}demons is over, we are{nl}enemies again. Is that{nl}clear?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ、それでいい。{nl}",
-  "en": "",
+  "en": "Yeah, fine by me.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・新手が来たか。",
-  "en": "",
+  "en": "...More of them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら、{nl}トレーズを倒した{nl}坊やたちじゃない。{page}{nl}ユイティ、{nl}私にやらせてよ。",
-  "en": "",
+  "en": "Ooh, it's the little{nl}boys who beat Treize.{page}{nl}Yuiti, let me have them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ、好きにしろ。{nl}俺は、引き続き{nl}こっちをやる。{nl}",
-  "en": "",
+  "en": "Sure, do what you like.{nl}I'll keep at these ones.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ、無念だ・・・。{nl}",
-  "en": "",
+  "en": "Ngh, how bitter... to{nl}fall here...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふん、意外に{nl}あっけなかったな。",
-  "en": "",
+  "en": "Hm. That was quicker{nl}than I thought.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "人間にしちゃ、{nl}がんばった方じゃないの？{nl}ひと汗かいたし、{nl}根城にもどりましょ。",
-  "en": "",
+  "en": "Not bad, for humans,{nl}don't you think? Well,{nl}I've had my workout.{page}{nl}Let's head back to the{nl}lair.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ、そうするか。{nl}",
-  "en": "",
+  "en": "Yeah, let's.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふん、意外に{nl}あっけなかったな。",
-  "en": "",
+  "en": "Hm. That was quicker{nl}than I thought.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あとは、坊やたちが{nl}のこってるけど、{nl}どうする？{page}{nl}こいつらも、ついでに{nl}かたずけちゃう？",
-  "en": "",
+  "en": "That still leaves the{nl}little boys. What do we{nl}do?{page}{nl}Shall we clean them up{nl}too, while we're at it?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "もう、こいつらの{nl}隠れ家はわかった。{page}{nl}あせってかたずけても、{nl}楽しみが減るだけだ。{nl}１度、根城に帰ろう。{nl}",
-  "en": "",
+  "en": "We know where they hide{nl}now.{page}{nl}Rush it and we only{nl}spoil the fun. Back to{nl}the lair.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうね。{nl}どうせ、こいつらは{nl}袋のネズミ。{nl}あせることないわね。{page}{nl}じゃあね、坊や。{nl}次に会う時は、{nl}もう少し楽しませて{nl}くれなきゃ、ダメよ。",
-  "en": "",
+  "en": "True. They're rats in a{nl}trap anyway. No need to{nl}hurry.{page}{nl}Bye-bye, little boy.{nl}Next time, you'll have{nl}to show me a better{nl}time, OK?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ、人間だと思って{nl}ナメてたら、{nl}やってくれるじゃないの。{nl}",
-  "en": "",
+  "en": "Ngh! I underestimated{nl}you because you're{nl}human... You've got some{nl}fight in you!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫か、セティ？{nl}",
-  "en": "",
+  "en": "You all right, Seti?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫よ。{nl}どうってことないわ。{nl}",
-  "en": "",
+  "en": "I'm fine. It's nothing.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・だが、{nl}確実にダメージは{nl}受けている。{page}{nl}１度戻った方が{nl}よさそうだな。{nl}　{nl}",
-  "en": "",
+  "en": "...You did take damage,{nl}though.{page}{nl}We'd better go back for{nl}now.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫！？{nl}ユイティ！！{nl}",
-  "en": "",
+  "en": "Yuiti! Are you all{nl}right!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ、大丈夫だ。{nl}だが、かなりの{nl}ダメージを受けた。{nl}１度、根城へ戻るぞ。",
-  "en": "",
+  "en": "Yeah, I'm fine. But I{nl}took a bad hit. Back to{nl}the lair for now.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

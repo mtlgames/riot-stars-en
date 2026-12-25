@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "とりあえず{nl}倒したのはいいけど、{nl}この後、どうすりゃ{nl}いいんだろう。",
-  "en": "",
+  "en": "OK, we beat it. But what{nl}are we supposed to do{nl}now?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ、{player:0000}！{nl}『かげの石版』から、{nl}光が・・・",
-  "en": "",
+  "en": "Oh, {player:0000}! The{nl}'Shadow Tablet' is{nl}glowing...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "＄｜＆＃ＵＩＬ’）＃Ｕ）{nl}’ＤＦケＨＫＭ／Ｆ｜ＬＬ{nl}ＫＤ＊＋ＮＪ－＊＃’（Ｋ{nl}Ａ／ＧＦＥあ（",
-  "en": "",
+  "en": "$|&#UIL')#U){nl}'DFKHKM/F|LL{nl}KD*+NJ-*#'(K{nl}A/GFEA(",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何て言ってるんだろう。{nl}",
-  "en": "",
+  "en": "What's it saying?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "『お前たちを{nl}　主人と認める。{nl}　仲間にしてほしい。』{nl}・・・だって。",
-  "en": "",
+  "en": "'I accept you as my{nl}masters. Please let me{nl}join you.' ...That's{nl}what it said.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ティミー、{nl}わかるのか？{nl}",
-  "en": "",
+  "en": "Timmie, you understand{nl}it?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ごめんなさい。{nl}今のは、ウソだけど。{page}{nl}でも、きっと{nl}そういう風なことを{nl}言ってるんだよ。{nl}{page}だって、さっきより{nl}目の光が{nl}やさしくなったもん。{nl}",
-  "en": "",
+  "en": "Sorry. I made that up.{page}{nl}But I bet it's saying{nl}something like that!{page}{nl}I mean, its eyes look{nl}sooo much kinder than{nl}before.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そういうもんかな・・・。{nl}",
-  "en": "",
+  "en": "You think so...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

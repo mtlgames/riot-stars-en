@@ -96,6 +96,8 @@ def main():
             jp = "{nl}".join(flat[i:i + 16] for i in range(0, len(flat), 16))
         jp = drawn(jp).strip("\u3000") if e.get("table") in insert.CENTRED else drawn(jp)
         text = drawn(text, en=True)
+        if box == "battle_options":  # one string cut into rows of 14 on purpose
+            text = "\n".join(text[i:i + 14].rstrip() for i in range(0, len(text), 14))
         rows.append([e["id"], box, jp.replace("\n", "\\n"), text.replace("\n", "\\n")])
         if box in PIXELS and text and font.small_width(text) > PIXELS[box]:
             bad.append(f"{box}: {e['id']} {text!r} is {font.small_width(text)} px, room for {PIXELS[box]}")

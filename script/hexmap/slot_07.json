@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "隊長！{nl}カーライン軍です！！{nl}この村を{nl}目指しているようです！",
-  "en": "",
+  "en": "Captain! It's the{nl}Carline army! They seem{nl}to be heading for this{nl}village!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何ッ！？{nl}なぜ　こんな所へ{nl}カーライン軍が・・・{nl}{page}",
-  "en": "",
+  "en": "What!? What's the{nl}Carline army doing out{nl}here...?{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええい、{nl}全軍　迎えうてッ！！{nl}",
-  "en": "",
+  "en": "Blast it! All troops,{nl}meet them head-on!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あそこが、目的の村か。{nl}",
-  "en": "",
+  "en": "So that's the village{nl}we're after.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "予想通り、{nl}帝国軍が{nl}駐屯してやがる。{nl}",
-  "en": "",
+  "en": "Just as I figured. The{nl}damn Imperials are{nl}camped there.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様、{nl}ちょっと荒っぽい道行きに{nl}なりそうです。{page}{nl}しっかり{nl}ついてきて下さい。",
-  "en": "",
+  "en": "Your Highness, the{nl}road's about to get a{nl}little rough.{page}{nl}Stay close to us.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うひょーっ！！{nl}敵さん、大勢で{nl}大歓迎してくれてるよ！{nl}",
-  "en": "",
+  "en": "Woo-hoo! Look at that{nl}crowd! They're giving us{nl}a big welcome!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "望むところよ。",
-  "en": "",
+  "en": "Bring it on.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "体中の血が{nl}騒ぎだして来たぞ。",
-  "en": "",
+  "en": "I can feel my blood{nl}stirring.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いつでもいいぜ。",
-  "en": "",
+  "en": "Ready when you are.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、行くぞ！！{nl}",
-  "en": "",
+  "en": "All right, let's go!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前らは・・・{nl}黒の騎士団か。{page}{nl}傭兵あがりの若造どもが、{nl}こんなところへ{nl}何の用だ。{nl}",
-  "en": "",
+  "en": "You are... the Black{nl}Knights?{page}{nl}What do you jumped-up{nl}mercenary whelps want{nl}here?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何の用かと{nl}聞いておるのだ！{nl}答えんかッ！！{nl}",
-  "en": "",
+  "en": "I asked you what you{nl}want! Answer me!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・{nl}よくしゃべるゴミだ。{nl}",
-  "en": "",
+  "en": "...What talkative trash.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "な、何を・・・！！{nl}",
-  "en": "",
+  "en": "Wh-What did you say!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ぐふっ・・・",
-  "en": "",
+  "en": "Guh...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "貴様、何をする！？",
-  "en": "",
+  "en": "You! What are you{nl}doing!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おっと。{nl}お前らは、{nl}たった今から{nl}黒の騎士団の指揮下だ。{page}{nl}さっきのゴミのように{nl}なりたくなければ、{nl}おとなしく従うんだな。{nl}クックックッ。",
-  "en": "",
+  "en": "Now, now. As of this{nl}moment, you serve under{nl}the Black Knights.{page}{nl}Unless you want to end{nl}up like that trash,{nl}you'll do as you're{nl}told. Heh heh heh...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ・・・",
-  "en": "",
+  "en": "Ngh...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれが、{nl}黒の騎士団・・・",
-  "en": "",
+  "en": "So those are the Black{nl}Knights...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何？！{nl}あのバケモノ{nl}みたいなのは？{nl}",
-  "en": "",
+  "en": "What!? What's that{nl}monster-looking thing?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれが、機械兵・・・{nl}帝国の切り札か。{nl}やっかいなもんが{nl}出てきやがった。",
-  "en": "",
+  "en": "So that's an{nl}automaton... The{nl}Empire's trump card.{page}{nl}Damn, that's a nasty{nl}thing to bring out.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}もう帰りましょ！{nl}これ以上、戦ったら{nl}死んでしまうわ！！",
-  "en": "",
+  "en": "{player:0000}, let's just go{nl}home! If you keep{nl}fighting, you'll die!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なーに、{nl}心配入らないさ。",
-  "en": "",
+  "en": "Relax, there's nothing{nl}to worry about.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ホントにもういいの！{nl}これ以上は危険だから{nl}やめて、お願い！！{nl}",
-  "en": "",
+  "en": "I mean it, that's{nl}enough! It's too{nl}dangerous now! Please,{nl}stop!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ククククク。{nl}この地形で挟撃を受けては{nl}ひとたまりもあるまい。{nl}王女の命、いただいたぞ。",
-  "en": "",
+  "en": "Heh heh heh. Caught in a{nl}pincer on ground like{nl}this, you won't last a{nl}moment.{page}{nl}The princess's life is{nl}ours.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おっと、{nl}そうはいかねえな。",
-  "en": "",
+  "en": "Whoa there. Not so fast,{nl}pal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だ、お前は？",
-  "en": "",
+  "en": "And who are you?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様が、{nl}世話んなったじいさんと{nl}感動のご対面を{nl}しようってんだ。{page}{nl}それを邪魔するような{nl}下衆な野郎は、許さねえ。",
-  "en": "",
+  "en": "The princess is about to{nl}have a touching reunion{nl}with the old guy who{nl}looked after her.{page}{nl}Any lowlife who'd spoil{nl}that answers to me.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フハハハハハ、{nl}許さんだと？{nl}そんな人数で{nl}何をしようというのだ。",
-  "en": "",
+  "en": "Bwa ha ha! Answers to{nl}you? And what will you{nl}do with those numbers?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヒーローってのは、{nl}群れて行動しねえ{nl}もんなんだよ。",
-  "en": "",
+  "en": "Heroes don't run in{nl}packs, man.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だと？",
-  "en": "",
+  "en": "What!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "へっ、{nl}このリッジ様を{nl}止めれるものなら、{nl}止めてみな。",
-  "en": "",
+  "en": "Heh. Stop the great{nl}Ridge? Go on, try it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クックックッ。{nl}わざわざ　殺されに{nl}やってくるとは、{nl}なんと　愚かな・・・。",
-  "en": "",
+  "en": "Heh heh heh. Coming all{nl}this way just to be{nl}killed... How very{nl}foolish.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ようこそ、プリンセス。{nl}極上の死のエチュードを{nl}お聞かせするよ。{nl}クックックッ・・・",
-  "en": "",
+  "en": "Welcome, Princess. Let{nl}me play you an exquisite{nl}etude of death. Heh heh{nl}heh...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,9 +1370,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "バ、バカな・・・",
-  "en": "",
+  "en": "Im... Impossible...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1434,9 +1434,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ナコール！",
-  "en": "",
+  "en": "Nacor!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,9 +1466,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お、王女様！？{nl}ゴホッ、ゴホッ・・・{nl}ど、どうしてここに？",
-  "en": "",
+  "en": "Y-Your Highness!?{nl}*cough* *cough*...{nl}Wh-What are you doing{nl}here?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1498,9 +1498,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなたが病気だと聞いて、{nl}飛び出して来ちゃった。{nl}一人で{nl}寂しかったでしょう。{page}{nl}でも、{nl}もう心配いらないわ！{nl}これからは{nl}私が看病してあげます。",
-  "en": "",
+  "en": "I heard you were sick,{nl}so I ran away from home.{nl}You must have been{nl}lonely all by yourself.{page}{nl}But don't worry! I'll{nl}nurse you from now on.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1530,9 +1530,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様・・・・・・",
-  "en": "",
+  "en": "Your Highness...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,9 +1562,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ほら、ナコール。{nl}このお花、妖精の村で{nl}積んできたのよ。{nl}きれいでしょ。",
-  "en": "",
+  "en": "Look, Nacor. I picked{nl}these flowers in the{nl}fairy village. Aren't{nl}they pretty?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,9 +1594,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "キャビア様、{nl}お城の方は{nl}大丈夫なんですか？",
-  "en": "",
+  "en": "Lady Caviar, is{nl}everything all right at{nl}the castle?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1626,9 +1626,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "え、ええ・・・・。",
-  "en": "",
+  "en": "Y-Yes...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1658,9 +1658,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様、私はこのとおり{nl}王女様の顔を見ただけで{nl}病気は治りました。{nl}だから・・・・・",
-  "en": "",
+  "en": "Your Highness, as you{nl}see, one look at your{nl}face and I'm cured. And{nl}so...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1690,9 +1690,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや！{nl}私は、ここで{nl}ナコールの看病をするの！{nl}",
-  "en": "",
+  "en": "No! I'm staying here to{nl}nurse you, Nacor!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1722,9 +1722,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "キャビア様！{nl}わがままを言うものでは{nl}ありません！！{nl}あなたは王女なんですよ。",
-  "en": "",
+  "en": "Lady Caviar! You mustn't{nl}be so selfish! You are a{nl}princess!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1754,9 +1754,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ナコール・・・・・",
-  "en": "",
+  "en": "Nacor...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,9 +1786,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さ、お父様たちも{nl}心配しておいででしょう。{nl}早く戻っておあげなさい。{nl}",
-  "en": "",
+  "en": "Come, your father and{nl}the others must be{nl}worried. Hurry back to{nl}them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1818,9 +1818,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・・。",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1850,9 +1850,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "キャビア様、{nl}あなたは本当に{nl}おやさしい方です。{page}{nl}どうか、{nl}そのやさしい心を{nl}いつまでも{nl}忘れないで下さい。{page}{nl}そうすれば、{nl}あなたは　きっと{nl}素晴らしい{nl}王女様になれます。",
-  "en": "",
+  "en": "Lady Caviar, you are a{nl}truly kind person.{page}{nl}Please, never lose that{nl}kind heart of yours.{page}{nl}Keep it, and I know{nl}you'll make a wonderful{nl}princess.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1882,9 +1882,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ナコール・・・{nl}ありがとう。{page}{nl}ナコールをはげましに{nl}来たつもりなのに、{nl}何だか、私の方が{nl}元気付けられちゃったね。",
-  "en": "",
+  "en": "Nacor... Thank you.{page}{nl}I came here to cheer you{nl}up, but somehow you're{nl}the one who cheered me{nl}up.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1914,9 +1914,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様、もういいのかい？",
-  "en": "",
+  "en": "All done, Your Highness?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1946,9 +1946,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええ。",
-  "en": "",
+  "en": "Yes.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1978,9 +1978,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ナコール様には会えた？",
-  "en": "",
+  "en": "Did you get to see{nl}Father Nacor?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2010,9 +2010,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "思ったよりも元気でした。",
-  "en": "",
+  "en": "He was doing better than{nl}I expected.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2042,9 +2042,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうか。{nl}そりゃ、よかった！{nl}よし、それじゃ戻ろうか。{nl}",
-  "en": "",
+  "en": "Yeah? That's great! All{nl}right, let's head back.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2074,9 +2074,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら・・・・？",
-  "en": "",
+  "en": "Huh...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2106,9 +2106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうした、ティミー？",
-  "en": "",
+  "en": "What's up, Timmie?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2138,9 +2138,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "雪・・・・・・",
-  "en": "",
+  "en": "Snow...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2170,9 +2170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "雪？{nl}ティミー、今{nl}何月だと思ってる。{nl}雪なんて・・・・",
-  "en": "",
+  "en": "Snow? Timmie, what month{nl}do you think this is?{nl}There's no way it's...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2202,9 +2202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ほら、雪だよ！{nl}雪が降ってきた！！",
-  "en": "",
+  "en": "Look, it IS snow! It's{nl}snowing!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,9 +2250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ、雪？{nl}{player:0000}、{nl}雪よ、{nl}みぞれが降ってきたよ！",
-  "en": "",
+  "en": "Ooh, snow? {player:0000},{nl}it's snow! It's{nl}sleeting!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2282,9 +2282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "みぞれ？{nl}ティミー、今{nl}何月だと思ってる。{nl}みぞれなんて・・・。",
-  "en": "",
+  "en": "Sleet? Timmie, what{nl}month do you think this{nl}is? There's no way{nl}it's...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2346,9 +2346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "星だよ！{nl}星が降ってるよ！！{nl}",
-  "en": "",
+  "en": "Stars! It's raining{nl}stars!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2378,9 +2378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・。",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2410,9 +2410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "きれいだな、キャビア！{nl}嘘ツキ先生の{nl}星の花束だ！！{nl}",
-  "en": "",
+  "en": "Pretty, huh, Caviar? A{nl}bouquet of stars from{nl}your fibbing teacher!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2442,9 +2442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}ありがとう！{nl}私、今日のことは{nl}一生忘れません！！",
-  "en": "",
+  "en": "{player:0000}, thank you!{nl}I'll never forget this{nl}day as long as I live!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2506,9 +2506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫。{nl}あなたたちは負けないわ。{nl}私が保証する。{nl}それじゃあね。{nl}また会いましょう。{nl}",
-  "en": "",
+  "en": "Don't worry. You won't{nl}lose. I guarantee it.{nl}Bye for now. We'll meet{nl}again.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2554,9 +2554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら、雪・・・？{nl}この地方ではね、{nl}こんな季節はずれの雪が降る日は、{nl}ものすごく冷え込むのよ。{nl}はいた息がすぐに凍り付いちゃうくらいにね。{nl}よかったら、これをもっておいきなさい。{nl}",
-  "en": "",
+  "en": "Oh, snow...? Around{nl}here, when it snows out{nl}of season like this, it{nl}gets terribly cold.{page}{nl}Your breath freezes the{nl}moment you exhale. Here,{nl}take this with you if{nl}you like.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2602,9 +2602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2650,9 +2650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

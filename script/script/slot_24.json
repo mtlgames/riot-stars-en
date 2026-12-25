@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "悪いが　兵隊さんを{nl}乗せる船は　ねえな。{nl}まだ　死にたく{nl}ねえからな！{nl}",
-  "en": "",
+  "en": "Sorry, no ship here{nl}takes soldiers. We don't{nl}wanna die just yet!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よう！{nl}{player_s:0000}さん！{nl}{page}",
-  "en": "",
+  "en": "Hey there!{nl}{player_s:0000}-san!{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カッフィへ{nl}戻るのかい？{nl}",
-  "en": "",
+  "en": "Headin' back{nl}to Caffi?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　はい{nl}　いいえ",
-  "en": "",
+  "en": "  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "じゃあ、{nl}早いとこ　乗りな！{nl}",
-  "en": "",
+  "en": "Then hop aboard, quick!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうかい。{nl}じゃ、またな！{nl}",
-  "en": "",
+  "en": "No? See you around,{nl}then!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さあ、着いたぜ。{nl}戻るときは、また声を{nl}かけてくんな。{nl}",
-  "en": "",
+  "en": "Here we are. Give me a{nl}shout when you're{nl}headin' back.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

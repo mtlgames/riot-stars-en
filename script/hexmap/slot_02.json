@@ -42,9 +42,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私が、宮廷第２軍隊長、{nl}フェルナンドだ。{page}{nl}我々２軍はこれより{nl}南側の街道の守備につく。{nl}９軍は、{nl}この街道を死守しろ。{page}{nl}よいか、{nl}どのようなことが{nl}あっても、{nl}敵を通してはならん。{page}{nl}たとえ、９軍が全滅しても{nl}ここは　守り抜くのだ。{nl}わかっておるな！{nl}",
-  "en": "",
+  "en": "I am Fernando, commander{nl}of the Royal 2nd Army!{page}{nl}My 2nd will now take up{nl}the defense of the south{nl}road. The 9th will hold{nl}this one to the death.{page}{nl}Listen well. Whatever{nl}happens, no enemy gets{nl}through!{page}{nl}Even if the 9th is wiped{nl}out, this road must{nl}hold! Is that{nl}understood!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だか、いばってるね。{nl}あの人。",
-  "en": "",
+  "en": "He's kinda full of{nl}himself, that guy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "仕方ないさ。{nl}宮廷２軍といえば、{nl}カーラインで２番めに{nl}強い軍隊だからな。",
-  "en": "",
+  "en": "Can't blame him. The{nl}Royal 2nd is the second{nl}strongest army in{nl}Carline.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えーっ、じゃあ、{nl}９軍は９番めってこと？{nl}",
-  "en": "",
+  "en": "Whaaat? So the 9th is{nl}ninth?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まあ、そういうことだ。{nl}",
-  "en": "",
+  "en": "Yeah, that's about the{nl}size of it.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ううっ・・・{nl}いつか見返してやろうね、{nl}{player:0000}。{nl}",
-  "en": "",
+  "en": "Urgh... Let's show 'em{nl}all someday, {player:0000}.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ティミー、サイクス。{nl}来たぞ、帝国軍だ。{nl}",
-  "en": "",
+  "en": "Timmie, Sykes. Here they{nl}come. Imperial troops.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}おそらく、{nl}敵さんは　騎兵を{nl}最初に突っ込ませてくる。{page}{nl}騎兵が突出して孤立したら{nl}包囲攻撃をしかけるんだ。{nl}そうすれば、楽に戦いを{nl}進めることができる。",
-  "en": "",
+  "en": "{player:0000}, odds are{nl}they'll send their{nl}cavalry charging in{nl}first.{page}{nl}Once the horsemen are{nl}out in front on their{nl}own, surround 'em and{nl}attack.{page}{nl}That makes the fight a{nl}whole lot easier.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}僕たち重剣士は、{nl}弓の攻撃を{nl}はね返すことができる。{page}{nl}北側の弓兵は{nl}僕たちに任せてくれ。{nl}　{nl}",
-  "en": "",
+  "en": "{player:0000}, we Heavy{nl}Blades can deflect{nl}arrows.{page}{nl}Leave the archers to the{nl}north to us.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふう、{nl}終ったみたいだな。{nl}",
-  "en": "",
+  "en": "Phew. Looks like that's{nl}that.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。２軍より{nl}ひとあし早く、{nl}城へ戻らせてもらうと{nl}しようぜ。",
-  "en": "",
+  "en": "Yeah. Let's head back to{nl}the castle ahead of the{nl}2nd.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちょっと待って、{nl}{player:0000}。{nl}あれは？{nl}",
-  "en": "",
+  "en": "Hold on, {player:0000}.{nl}What's that?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ホビットだ。{nl}こんな所にも{nl}住んでたんだな。{nl}",
-  "en": "",
+  "en": "A hobbit. So they live{nl}out here too.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ホビットだ。{page}{nl}そういえば、{nl}ホビットの村の村長が、{nl}息子がメルザリオに住んで{nl}るって言ってたっけ。",
-  "en": "",
+  "en": "A hobbit.{page}{nl}Come to think of it, the{nl}hobbit elder said his{nl}son lives in Merzario.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "助けてほしいノロ！{nl}帝国軍が{nl}メルザリオの森に{nl}現われたノロ！",
-  "en": "",
+  "en": "Help! The Empire's in{nl}the Merzario woods! It's{nl}bad, yup!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お願いします。{nl}救援に来て{nl}いただけませんか？{nl}",
-  "en": "",
+  "en": "Please. Won't you come{nl}and help us?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする、{nl}{player:0000}？{nl}",
-  "en": "",
+  "en": "What do we do,{nl}{player:0000}?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "見捨ててはおけない。{nl}とにかく、{nl}様子を見に行こう。{nl}",
-  "en": "",
+  "en": "We can't just leave{nl}them. Let's go and take{nl}a look, at least.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "すみません。{nl}ありがとうございます。{nl}",
-  "en": "",
+  "en": "I'm sorry to trouble{nl}you. Thank you so much.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それにしても、{nl}隊長、ひどい目に{nl}あいましたね。{nl}",
-  "en": "",
+  "en": "That was an awful time{nl}we had, Captain.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったくだっ！{nl}アンゼルモのバカ者が、{nl}ガセネタを{nl}つかませおって。{page}{nl}南の街道の方が{nl}楽だとぉ？{nl}湿地帯で　体中{nl}ドロだらけではないか！",
-  "en": "",
+  "en": "I'll say it was! That{nl}idiot Anselmo sold me a{nl}load of rubbish!{page}{nl}The south road would be{nl}easier, would it!? It{nl}was a swamp! I'm covered{nl}in mud!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おや？{nl}フェルナンド隊長、{nl}どうやら、９軍の方も{nl}カタがついたようです。",
-  "en": "",
+  "en": "Oh? Captain Fernando, it{nl}seems the 9th is done as{nl}well.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "当たり前だ！{nl}我々がこれだけ{nl}貧乏クジを{nl}ひいてやったんだ。{page}{nl}９軍の奴らは{nl}さぞかし{nl}楽だったことだろう。{nl}",
-  "en": "",
+  "en": "Of course they are!{nl}After we drew the short{nl}straw for them!{page}{nl}The 9th must have had it{nl}ever so easy.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,9 +874,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・ん？{page}{nl}ぬぬッ、奴ら、{nl}おなごと和やかに話など{nl}しておるではないか。",
-  "en": "",
+  "en": "...Hm?{page}{nl}Grrr! They're having a{nl}cozy little chat with a{nl}girl!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうやら、{nl}北の集落に住む{nl}村人のようです。{page}{nl}助けを求めている{nl}様子ですが、{nl}我々も{nl}救援に向かいますか？",
-  "en": "",
+  "en": "They look like villagers{nl}from the settlement to{nl}the north.{page}{nl}They seem to be asking{nl}for help. Shall we go to{nl}their aid too?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "当然だ！奴らだけに{nl}おいしい思いを{nl}させてなるものか。",
-  "en": "",
+  "en": "Naturally! Why should{nl}that lot have all the{nl}fun?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・ん？{nl}いや、待てよ・・・・。{page}{nl}この場は　奴らだけに{nl}行かせた方が　かえって{nl}おもしろいことに{nl}なるかもしれん・・・。{page}{nl}よし、アルベール、{nl}城に戻るぞ！！{nl}　{nl}",
-  "en": "",
+  "en": "...Hm? No, wait...{page}{nl}It might be far more{nl}amusing to let them go{nl}alone...{page}{nl}Right, Albert, back to{nl}the castle!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}",
-  "en": "",
+  "en": "Yes, sir!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1114,9 +1114,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンド隊長、{nl}９軍の方も、{nl}カタが{nl}ついたようですね。",
-  "en": "",
+  "en": "Captain Fernando, it{nl}seems the 9th is done as{nl}well.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふん、主力部隊は、我々が{nl}片づけてやったのだ。{nl}９軍の奴らはさぞかし{nl}楽だったことだろう。{page}",
-  "en": "",
+  "en": "Hmph, we dealt with the{nl}main force for them. The{nl}9th must have had it{nl}ever so easy.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・ん？{page}{nl}ぬぬッ、奴ら、{nl}おなごと和やかに話など{nl}しておるではないか。",
-  "en": "",
+  "en": "...Hm?{page}{nl}Grrr! They're having a{nl}cozy little chat with a{nl}girl!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうやら、{nl}北の集落に住む{nl}村人のようですね。{page}{nl}助けを求めている{nl}様子ですが、{nl}我々も救援に{nl}向かいますか？",
-  "en": "",
+  "en": "They look like villagers{nl}from the settlement to{nl}the north.{page}{nl}They seem to be asking{nl}for help. Shall we go to{nl}their aid too?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1242,9 +1242,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "当然だっ。{nl}奴らにばかり{nl}おいしい思いを{nl}させてはならん。{page}{nl}・・・いや、待てよ。{nl}この場は奴らに{nl}行かせておいた方が{nl}おもしろいことになるか。{page}{nl}よし、アルベール。{nl}我々は城に戻るぞ。",
-  "en": "",
+  "en": "Naturally! I won't have{nl}that lot getting all the{nl}fun!{page}{nl}...No, wait. Letting{nl}them go might prove more{nl}amusing.{page}{nl}Right, Albert. We're{nl}going back to the{nl}castle.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}",
-  "en": "",
+  "en": "Yes, sir!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

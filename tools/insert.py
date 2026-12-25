@@ -15,6 +15,8 @@ import subprocess
 from pathlib import Path
 
 import font
+import gfx
+import movies
 from exeptrs import LOAD, refs
 from extract import HEXMAP_SLOT, HEXMAP_TEXT_MAX, HEXMAP_TEXT_OFF, SCRIPT_DESC_SLOT, SCRIPT_HEADER_OFF, SCRIPT_SLOT
 from tbl import TOKEN, Table
@@ -45,14 +47,26 @@ SMALL = {
     "kousei": dict(KOUSEI=1, LO1=0xA1, LO2=0x67, MAP1=0x801DB2F8, MAP1N=1160, MAP2=0x801650FC, MAP2N=1400, CAVE2=0x800C38F0,
                    CAVE3=0x800C3640, LOADIMAGE=0x800BE2E0, DRAWSYNC=0x800BE0B8, CONV=0x800316F4, DRAW1=0x80030218,
                    DRAW2=0x8004BBF0, GETCHAR=0, OUTROW=0)}
+PAD = 0x8140
+# code that compares or writes text itself: address -> (old, new) low half of the instruction, or whole word (None: nop)
+TEXT_CODE = {
+    "kousei": {  # 80028404 reads letters 11-16 of the terrain text: 回避＄ = evade bonus, 待伏せ = ambush
+        0x80028478: (0x89F1, 0x4576), 0x80028488: (0x94F0, 0x6164), 0x8002849C: None,  # "Evad"; the 3rd cell varies
+        0x800284B0: (0x91D2, 0x416D), 0x800284C0: (0x959A, 0x6275), 0x800284D4: (0x82B9, 0x7368)},  # "Ambush"
+    "slps_008_29": {  # cheat name わにさん (100,000 jewels) -> Wanisan; default name しゅじんこう -> Hero, twice
+        0x8002C0E8: (0x82ED, 0x2057), 0x8002C0F0: (0x82C9, 0x616E), 0x8002C100: (0x82B3, 0x6973), 0x8002C110: (0x82F1, 0x616E),
+        **{a + d: v for a in (0x8002B538, 0x8002B5A8) for d, v in {
+            0: (0x82B5, 0x4865), 8: (0x82E3, 0x726F), 16: (0x82B6, PAD), 24: (0x82F1, PAD), 32: (0x82B1, PAD),
+            40: (0x82A4, PAD)}.items()}},
+}
 # unused code in KOUSEI (tools/deadcode.py) for messages that outgrow their table
 KOUSEI_SPILL = [(0x800741A4, 0x80075064), (0x80076120, 0x80076880)]
 MOVABLE = {"terrain_info", "victory_conds", "battle_prompts", "item_get", "kousei_memcard", "skill_descs", "ss_skill_prompts"}
 UNUSED = {"kousei_kousei_memcard_003"}  # no reference in the EXE: left as is
+CHOICE = re.compile("はい\u3000+いいえ")
 STREAMS = {"kousei_retreat_quote", "kousei_boss_quote_4"}
 CENTRED = {"stages", "battle_menu"}
 ROW_CELLS = {"memcard": 16}
-PAD = 0x8140
 
 TABLES = {">": Table.load(ROOT / "tbl/jp_be.tbl"), "<": Table.load(ROOT / "tbl/jp_le.tbl")}
 
@@ -159,7 +173,32 @@ def patch_streams(tree, files, en):
         (tree / path).write_bytes(data)
 
 
-def move_strings(data, es, en, small):
+def message(e, text, letters):
+    """A KOUSEI window message as the game needs it. A row that fills the window already moves to the next line, so its
+    {nl} goes; the closing {sep}, which translations leave out, comes back (else the game reads on into the next one)."""
+    if CHOICE.search(e["jp"]):  # the cursor stays on the row where the Japanese has the choice
+        above = sum(len(row) * 2 // letters + 1 for row in e["jp"].split("{nl}")[:-1]) - text.count("{nl}")
+        assert above >= 0, f"{e['id']}: {-above} rows too many above the choice"
+        text = "{nl}".join([*text.split("{nl}")[:-1], *[""] * above, text.split("{nl}")[-1]])
+    out, *rows = text.split("{nl}")
+    last = out
+    for row in rows:
+        odd = " " * (len(last) % 2)
+        out += odd + row if len(last + odd) == letters else "{nl}" + row
+        last = row
+    end = "{sep}" if e["jp"].endswith("{sep}") else ""
+    return out if out.endswith(end) else out + end
+
+
+def window_letters(files):
+    """entry id -> letters a line of its box"""
+    import boxcheck  # it imports this module
+    rows = [line.split("\t") for line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines() if line[:1] != "#"]
+    wide = {r[0]: r[2] for r in rows}
+    return {e["id"]: int(wide[box]) for e, box in boxcheck.boxes(files) if e.get("table") in MOVABLE}
+
+
+def move_strings(data, es, en, small, letters):
     """KOUSEI's variable-length messages: first fit in their own tables, then in unused code; repoint every reference."""
     ptr, pair = refs(data)
     todo = [e for e in es if e.get("table") in MOVABLE and e["status"] != "data" and e["id"] not in UNUSED]
@@ -178,7 +217,7 @@ def move_strings(data, es, en, small):
             assert re.fullmatch(r"[A-Z ]+", e["en"]), f"{e['id']}: the byte font has capitals only"
             blob = bytes(ord(c) + 0x40 * (e["shift"] and c != " ") for c in e["en"]) + b"\0"
         else:
-            blob = encode(en.get(e["id"], e["jp"]), "<")
+            blob = encode(message(e, en[e["id"]], letters[e["id"]]) if e["id"] in en else e["jp"], "<")
             assert e["table"] != "item_get" or len(blob) <= 24, f"{e['id']}: the game copies 24 bytes, codes included"
         old = LOAD + int(e["offset"], 16)
         assert ptr[old] or pair[old], f"{e['id']}: nothing points at it"
@@ -226,7 +265,11 @@ def patch_exes(tree, files, en):
             assert len(e["en"]) <= n, f"{e['id']}: over {n} tiles"
             struct.pack_into(f"<{n}H", data, off, *(ord(c) - 0x20 for c in e["en"].ljust(n)))
         if key == "kousei":
-            move_strings(data, es, en, files["small/kousei.json"])
+            move_strings(data, es, en, files["small/kousei.json"], window_letters(files))
+        for addr, change in TEXT_CODE.get(key, {}).items():
+            if change:
+                assert struct.unpack_from("<H", data, addr - LOAD)[0] == change[0], f"{exe} {addr:x}: not the text code"
+            struct.pack_into(*(("<H", data, addr - LOAD, change[1]) if change else ("<I", data, addr - LOAD, 0)))
         path.write_bytes(data)
         cmd = [str(ARMIPS), "glyph.asm", "-erroronwarning", "-strequ", "EXE", str(path), "-strequ", "FONTBIN",
                str(work / "font.bin"), "-strequ", "SFONTBIN", str(work / "small.bin"), "-equ", "CAVESIZE", str(CAVE_SIZE)]
@@ -244,4 +287,7 @@ def patch_tree(tree, override=None):
     en = english(files, override)
     patch_streams(tree, files, en)
     patch_exes(tree, files, en)
+    gfx.patch(tree)
+    if override is None:  # test builds do without the movies
+        movies.patch(tree)
     return len(en)

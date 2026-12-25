@@ -42,9 +42,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}君、{nl}それでは、{nl}我々７軍と５軍は{nl}先に出させてもらうよ。",
-  "en": "",
+  "en": "Well, {player:0000}, we of{nl}the 7th and the 5th will{nl}go on ahead.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッド、{nl}大丈夫なのか？{nl}９軍に{nl}しんがりを任せて。",
-  "en": "",
+  "en": "Alfred, are you sure{nl}about this? Leaving the{nl}9th to guard the rear?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クレス少尉、{nl}今回の作戦では、{nl}後方の任務は　偵察と{nl}退路・補給路の確保だ。{page}{nl}戦力構成と機動性を{nl}考えれば、{nl}９軍が適任だよ。{nl}{page}{player:0000}君。{nl}ということで、{nl}しんがりは任せたよ。{nl}",
-  "en": "",
+  "en": "Lieutenant Cress, the{nl}rear's task this time is{nl}to scout and secure our{nl}lines of retreat and{page}{nl}supply.{page}{nl}Given their makeup and{nl}mobility, the 9th suits{nl}it best.{page}{nl}So, {player:0000}, I leave{nl}the rear to you.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}貴官らの隊は兵力が{nl}少ない。{nl}あまり無理はするなよ。",
-  "en": "",
+  "en": "{player:0000}, your unit is{nl}short of men. Do not{nl}push yourselves too{nl}hard.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うーん、なんか、{nl}私たち、あんまり{nl}アテにされてないって{nl}感じね～。",
-  "en": "",
+  "en": "Hmm, I get the feeling{nl}they're not really{nl}counting on us...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "仕方ねえだろ。{nl}活躍したとはいっても、{nl}この前の王女の一件を{nl}知ってるのはごく一部だ。{page}{nl}それに、９軍が{nl}戦力的に劣ってるってのは{nl}確かだしな。{nl}",
-  "en": "",
+  "en": "What do you expect?{page}{nl}We did well, but hardly{nl}anyone knows about that{nl}business with the{nl}princess.{page}{nl}And we ARE weaker than{nl}the rest. No way around{nl}that.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら？{nl}{player:0000}、来たわ！{nl}南から、帝国軍よ！{nl}",
-  "en": "",
+  "en": "Huh? {player:0000}, they're{nl}here! The Imperial Army,{nl}from the south!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いきなりだな。{nl}こりゃ、アルフレッドが{nl}言うほど楽な仕事じゃ{nl}なさそうだ。",
-  "en": "",
+  "en": "That was quick. Looks{nl}like this job won't be{nl}as easy as Alfred made{nl}it sound.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "来たぞ、帝国軍だ！",
-  "en": "",
+  "en": "Here they come! The{nl}Imperial Army!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やれやれ、いきなりだな。{nl}こりゃ、アルフレッドが{nl}言うほど楽な仕事じゃ{nl}なさそうだぜ。",
-  "en": "",
+  "en": "Damn, that was quick.{nl}Looks like this job{nl}won't be as easy as{nl}Alfred made it sound.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こんなところで{nl}やられるとはな・・・。{nl}ついてねえぜ。{nl}",
-  "en": "",
+  "en": "Beaten in a place like{nl}this... Just my luck.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺たちは、{nl}カーラインの宮廷軍だ。{nl}",
-  "en": "",
+  "en": "We're the Royal Army of{nl}Carline.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カーライン・・・{nl}よかった。助かった・・。{nl}",
-  "en": "",
+  "en": "Carline... Thank{nl}goodness. I'm saved...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "君は？",
-  "en": "",
+  "en": "Who are you?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "僕は、セネカ。{nl}シェルビーから{nl}逃げ出して来たんだけど、{nl}途中で捕まっちゃって。",
-  "en": "",
+  "en": "I'm Seneca. I escaped{nl}from Shelby, but they{nl}caught me on the way.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "シェルビー？{nl}シェルビーに帝国軍が{nl}いるのか？",
-  "en": "",
+  "en": "Shelby? The Imperial{nl}Army's in Shelby?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うん、帝国があそこに{nl}兵器工場を作ったんだ。{nl}そのおかげで、{nl}帝国軍が駐留している。",
-  "en": "",
+  "en": "Yes. The Empire built a{nl}weapons factory there,{nl}so its troops are{nl}stationed there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まずいな。{nl}シェルビーは、{nl}５軍と７軍の{nl}進攻ルートの真南に当る。{page}{nl}その話が本当なら、{nl}アルフレッドたちが{nl}挟撃を受ける{nl}危険性があるぞ。",
-  "en": "",
+  "en": "Damn. Shelby's due south{nl}of the route the 5th and{nl}7th are taking.{page}{nl}If that's true, Alfred{nl}and Cress could get{nl}caught in a pincer.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "本来のルートからは{nl}少し外れるけど、{nl}偵察しておいた方が{nl}よさそうだな。",
-  "en": "",
+  "en": "It's a bit off our{nl}route, but we'd better{nl}scout it out.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{page}{nl}しかし、{nl}この様子じゃ{nl}ウエストバリー攻略なんて{nl}夢のまた夢だぜ。",
-  "en": "",
+  "en": "Yeah.{page}{nl}But the way things look,{nl}taking Westbury's a damn{nl}pipe dream.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あの・・・{nl}君たちは、{nl}ウエストバリーへ{nl}行くのかい？",
-  "en": "",
+  "en": "Um... Are you going to{nl}Westbury?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうだけど？",
-  "en": "",
+  "en": "We are. Why?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それなら、{nl}僕も連れていって{nl}くれないか？",
-  "en": "",
+  "en": "Then could you take me{nl}with you?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ？",
-  "en": "",
+  "en": "Huh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,9 +874,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ウエストバリーには、{nl}僕の家族がいるんだ。{nl}でも、僕１人じゃ、{nl}とてもたどり着けない。{page}{nl}お願いだ、決して{nl}じゃまにはならない。{nl}僕を連れていってくれ。{nl}",
-  "en": "",
+  "en": "My family is in{nl}Westbury. But I could{nl}never get there on my{nl}own.{page}{nl}Please, I promise I{nl}won't be in the way.{nl}Take me with you.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする？{nl}{player:0000}。",
-  "en": "",
+  "en": "What do we do,{nl}{player:0000}?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺たちについてきた所で、{nl}危険なのは同じだ。{nl}それでもいいかい？",
-  "en": "",
+  "en": "You'll be in just as{nl}much danger with us. Is{nl}that all right?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}覚悟はしてるさ。",
-  "en": "",
+  "en": "Yes. I'm prepared for{nl}that.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、わかった。{nl}一緒に行こう、セネカ。",
-  "en": "",
+  "en": "All right, then. Come{nl}with us, Seneca.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、いいのか？{nl}セネカがスパイだって{nl}可能性もあるんだぜ？",
-  "en": "",
+  "en": "Hey, you sure? For all{nl}we know, Seneca's a spy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だいじょうぶよ。{nl}セネカって悪い人の顔{nl}してないもん。{page}{nl}それに、{nl}仲間は１人でも多い方が{nl}楽しいじゃない。{nl}",
-  "en": "",
+  "en": "It's fine! Seneca{nl}doesn't look like a bad{nl}guy.{page}{nl}Besides, the more{nl}friends, the more fun!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・ま、いいか。{nl}９軍にスパイがついてきた{nl}ところで、大した被害は{nl}ねえだろうしな。",
-  "en": "",
+  "en": "...Ah, what the hell.{nl}Even if he is, a spy in{nl}the 9th can't do much{nl}damage.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうした。{nl}",
-  "en": "",
+  "en": "What's wrong?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そ、それが、{nl}カーゴの動力が{nl}止まりました。{nl}",
-  "en": "",
+  "en": "S-Sir, the cargo's{nl}engine has stopped.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何？{nl}直るまで、{nl}どれくらいかかる？{nl}",
-  "en": "",
+  "en": "What? How long to fix{nl}it?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1242,9 +1242,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかりません。{nl}カーゴの機構を知っている{nl}のは、ほんの一部の技術者{nl}だけですので・・・",
-  "en": "",
+  "en": "I don't know, sir. Only{nl}a few engineers{nl}understand how the cargo{nl}works...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "隊長、森の北側に{nl}カーライン軍が！{nl}",
-  "en": "",
+  "en": "Captain, Carline troops{nl}north of the woods!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1306,9 +1306,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くーっ、俺も{nl}ほんとについてねえなあ。{page}{nl}よりによって、{nl}セネカの護送中に{nl}こんなことになるとはよ。{nl}",
-  "en": "",
+  "en": "Argh, I just can't catch{nl}a break!{page}{nl}Of all the times, it had{nl}to be while I'm{nl}escorting Seneca.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1338,9 +1338,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "仕方ない、迎え撃つぞ。{nl}{page}先発隊は森を迂回して{nl}敵の正面へ出ろ。{nl}本隊は森を抜けて、{nl}奴らの側面をたたく。{page}{nl}いざとなったら、{nl}プロキオンを{nl}出してもいい。{nl}{page}いいか。{nl}何がなんでも、{nl}セネカは守り抜けよ！{nl}",
-  "en": "",
+  "en": "No choice, we fight.{page}{nl}Vanguard, circle the{nl}woods and get in front{nl}of them.{page}{nl}Main force, go through{nl}the woods and hit their{nl}flank.{page}{nl}If it comes to that, you{nl}can send out the{nl}Procyon.{page}{nl}And listen, whatever{nl}happens, protect Seneca{nl}at all costs!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,9 +1370,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}",
-  "en": "",
+  "en": "Yes, sir!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,9 +1466,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "げッ！？・・・しまった。{nl}セネカが{nl}逃げちまったじゃねえか。{nl}{page}く～っ、こりゃ、{nl}大減棒ものだな。{nl}ついてねえぜ。{nl}",
-  "en": "",
+  "en": "Gah!? ...Oh no. Now{nl}Seneca's got away!{page}{nl}Argh, there goes my pay.{nl}Just my luck.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふう、敵は{nl}あらかた片付いたな。{nl}",
-  "en": "",
+  "en": "Phew. That's most of{nl}them dealt with.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1546,9 +1546,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なんか、荷車のバケモノ{nl}みたいのが　いたけど、{nl}あれも　てーこくの{nl}新兵器なのかな？",
-  "en": "",
+  "en": "There was this monster{nl}cart thingy. Is that one{nl}of the Empire's new{nl}weapons, too?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,9 +1578,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}戦闘力はないが、{nl}他の部隊を運搬する力を{nl}持っているようだ。{page}{nl}機動力がやたらと{nl}高いだけに、{nl}うまく使われると{nl}やっかいかもしれん。",
-  "en": "",
+  "en": "Yeah. It can't fight,{nl}but looks like it hauls{nl}other units around.{page}{nl}It's damn fast, so it{nl}could be trouble in the{nl}right hands.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1610,9 +1610,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そういえば、{nl}あれを壊した時に{nl}中から誰か{nl}逃げ出したじゃない。{page}{nl}きっと、あの子、{nl}捕まってたんだよ。{page}{nl}まだその辺りに{nl}いるかもしれないから、{nl}探してみようよ。{nl}",
-  "en": "",
+  "en": "Hey, when we broke it,{nl}didn't somebody run out{nl}from inside?{page}{nl}I bet that boy was a{nl}prisoner!{page}{nl}He might still be around{nl}here. Let's look for{nl}him!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,9 +1642,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、どうやら{nl}戻ってきたみたいだぞ。{nl}",
-  "en": "",
+  "en": "No need. Looks like he's{nl}come back.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,9 +1674,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あの・・・{nl}君たちは・・・？{nl}",
-  "en": "",
+  "en": "Um... Who are you...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1722,9 +1722,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待って！{nl}私たちは、敵じゃないわ！{nl}",
-  "en": "",
+  "en": "Wait! We're not your{nl}enemies!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1754,9 +1754,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "君たちは・・・？{nl}",
-  "en": "",
+  "en": "Who are you...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

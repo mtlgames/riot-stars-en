@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おかしいな。{nl}確か、ここだと{nl}思ったんだが。",
-  "en": "",
+  "en": "That's odd. I coulda{nl}sworn this was the{nl}place.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "でも、この村には、{nl}もうずいぶん{nl}人が住んでない{nl}みたいだけど・・・",
-  "en": "",
+  "en": "But it looks like{nl}nobody's lived in this{nl}village for ages...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "船長さん、場所を{nl}間違えたんじゃないの？{nl}",
-  "en": "",
+  "en": "Captain, are you sure{nl}you got the right place?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うーん、{nl}おっかしいな。{nl}そんなはずは・・・。{nl}",
-  "en": "",
+  "en": "Hmm, darned odd. It just{nl}can't be...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}何か・・・{nl}来るぞ。",
-  "en": "",
+  "en": "{player:0000}, something's...{nl}coming.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "敵！？",
-  "en": "",
+  "en": "Enemies!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・・{nl}",
-  "en": "",
+  "en": "...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああっ、船がぁ・・・",
-  "en": "",
+  "en": "Aaah, the ship...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうやら、敵のようだな。",
-  "en": "",
+  "en": "Enemies, by the look of{nl}it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わたしたちって、{nl}ほんと、ツイてないよね。",
-  "en": "",
+  "en": "We have, like, the worst{nl}luck ever.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "見ろよ。俺たちは{nl}大歓迎されてるようだぜ！",
-  "en": "",
+  "en": "Look at that. They're{nl}givin' us a right royal{nl}welcome!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "魔族とやらの歓迎、{nl}受けてやろうじゃねぇか！",
-  "en": "",
+  "en": "A welcome from these{nl}so-called demons? Then{nl}let's not keep them{nl}waiting!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "人間許サナイ！{nl}オマエタチ、住家アラス。{nl}ダカラ、俺タチノ敵！{nl}",
-  "en": "",
+  "en": "Humans not allowed! You{nl}wreck home. So you our{nl}enemy!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "我々は、誇り高き{nl}ダークエルフの{nl}血を引く者。{page}{nl}下等な人間ども、{nl}この地から{nl}消え去るがいい。{nl}",
-  "en": "",
+  "en": "We carry the proud blood{nl}of the Dark Elves.{page}{nl}Lowly humans, begone{nl}from this land.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "馬鹿な・・・・{nl}この私が、人間などに・・",
-  "en": "",
+  "en": "Impossible... I, beaten{nl}by mere humans...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "兵隊さん、{nl}助かりました！{nl}",
-  "en": "",
+  "en": "Soldiers, you saved me!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなたは？{nl}この島の人ですか？{nl}",
-  "en": "",
+  "en": "And you are? Do you live{nl}on this island?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・！！{page}{nl}王子！？{nl}ホアグ王子では{nl}ありませんか？{nl}",
-  "en": "",
+  "en": "...!{page}{nl}Your Highness!? Aren't{nl}you Prince Foag?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ？君は・・・",
-  "en": "",
+  "en": "Hm? You're...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私です！{nl}ドルガンの娘の{nl}アネットです！！",
-  "en": "",
+  "en": "It's me! Annette,{nl}Dorgan's daughter!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アネット！　君か。{nl}まさか、{nl}こんな形で会えるとは・・{page}{nl}それにしてもアネット、{nl}この有様はいったい・・？",
-  "en": "",
+  "en": "Annette! It's you. I{nl}never thought we'd meet{nl}again like this...{page}{nl}But Annette, what{nl}happened here...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はい。{nl}魔族のしわざです。{page}{nl}１年前、{nl}彼らが　突然島に現れ、{nl}村は　瞬く間に{nl}滅ぼされました。{page}{nl}本当に、あっと言う間の{nl}できごとでした。{page}{nl}村を守ろうと{nl}立ち向かった人たちも、{nl}まるで豆粒でもつぶすかの{nl}ように、次々と・・・",
-  "en": "",
+  "en": "The demons did this.{page}{nl}A year ago they suddenly{nl}appeared on the island{nl}and wiped out our{nl}village in no time.{page}{nl}It really was over in a{nl}flash.{page}{nl}Those who stood up to{nl}protect the village were{nl}crushed like insects,{nl}one after another...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アネットさん、{nl}もう　大丈夫だよ。{page}{nl}さっきの奴らなら、{nl}私たちが{nl}やっつけてあげたから。{nl}",
-  "en": "",
+  "en": "It's OK now,{nl}Annette-san.{page}{nl}We just beat up those{nl}guys for you!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、{nl}あれは魔族の中でも{nl}下級の者たち。{page}{nl}本当に恐ろしいのは、{nl}セティとユイティという{nl}２人の魔族です。{nl}{page}彼らは、{nl}恐ろしく　強大で、{nl}驚くほど　頭が回り、{nl}そして、極めて残忍です。{page}{nl}他の島への伝令も{nl}何回か　送ったのですが、{nl}１人も戻っては{nl}きませんでした。{page}{nl}おそらくは、{nl}みな　途中で彼らに・・・{page}{nl}もう、この島の生き残りは{nl}私の家族と、{nl}ほんのわずかな人達のみに{nl}なってしまいました。",
-  "en": "",
+  "en": "No, those were only the{nl}lowest of the demons.{page}{nl}The ones to truly fear{nl}are two demons called{nl}Seti and Yuiti.{page}{nl}They're terribly strong,{nl}astonishingly clever,{nl}and cruel beyond words.{page}{nl}We sent messengers to{nl}the other islands{nl}several times, but not{nl}one came back.{page}{nl}They must have gotten{nl}them all on the way...{page}{nl}Now my family and a mere{nl}handful of others are{nl}the only survivors on{nl}this island.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "じゃあ、{nl}ドルガンは{nl}生きてるんだな？",
-  "en": "",
+  "en": "Then Dorgan's alive, is{nl}he?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はい。{nl}生き残った人たちとともに{nl}山あいの小さな集落に{nl}隠れ住んでいます。",
-  "en": "",
+  "en": "Yes. He's hiding with{nl}the other survivors in a{nl}tiny settlement in the{nl}mountains.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -986,9 +986,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、とにかく、{nl}そこへ行こう。{nl}アネットさん、{nl}案内してもらえませんか？",
-  "en": "",
+  "en": "All right, let's head{nl}there. Annette-san,{nl}could you show us the{nl}way?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかりました。{nl}私についてきて下さい。",
-  "en": "",
+  "en": "Of course. Please follow{nl}me.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "トレーズ、{nl}あんた、こんなところで{nl}傷だらけになって、{nl}何してんの？",
-  "en": "",
+  "en": "Treize, look at you, all{nl}beat up. What are you{nl}doing out here?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セ、セティ・・・{nl}助けてくれ。",
-  "en": "",
+  "en": "S-Seti... Help me.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いったい{nl}何があったんだ。",
-  "en": "",
+  "en": "What happened?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "新しく来た人間どもだ・・{nl}ユイティ、気をつけろ。{nl}やつら、{nl}ただものじゃない。",
-  "en": "",
+  "en": "The humans who just{nl}arrived... Watch out,{nl}Yuiti. They're no{nl}ordinary bunch.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "もしかして、あんた、{nl}人間なんかに{nl}やられたわけ？",
-  "en": "",
+  "en": "Don't tell me you got{nl}beaten by humans?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "無様だな。",
-  "en": "",
+  "en": "Pathetic.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "油断して、不覚をとった。{nl}しかし、お前たちさえ{nl}来てくれれば、{nl}あんな人間どもなど・・・{page}",
-  "en": "",
+  "en": "I let my guard down,{nl}that is all. But with{nl}you two here, those{nl}humans are nothing...{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うっ・・・{nl}な、何をするっ！？{nl}",
-  "en": "",
+  "en": "Ugh... Wh-What are you{nl}doing!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "安心しな、{nl}あんたの仇は{nl}ちゃんととってやるよ。{page}",
-  "en": "",
+  "en": "Don't you worry. We'll{nl}avenge you, good and{nl}proper.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "キャハハハハ！！",
-  "en": "",
+  "en": "Ahahaha!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ぐわっ・・！！",
-  "en": "",
+  "en": "Gwah...!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さて、行くか。",
-  "en": "",
+  "en": "Right. Let's go.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "オッケー。{nl}楽しい狩りの始まりね。",
-  "en": "",
+  "en": "Okay! Time for a fun{nl}little hunt.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}歯ごたえのある{nl}獲物だといいがな。",
-  "en": "",
+  "en": "Yeah. I hope they put up{nl}a fight.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

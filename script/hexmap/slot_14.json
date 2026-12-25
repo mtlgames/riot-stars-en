@@ -42,9 +42,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これが、{nl}バジリスクの砂漠か。",
-  "en": "",
+  "en": "So this is the desert of{nl}the Basilisk.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "確かに敵は少ねえが、{nl}こいつは{nl}やっかいな所だぜ。{nl}",
-  "en": "",
+  "en": "There aren't many{nl}enemies, sure, but this{nl}is one nasty place.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やめるか、オヤジ？",
-  "en": "",
+  "en": "Want to quit, old man?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "冗談も　休み休み言え。{nl}いいか、敵は　{nl}バジリスクだけじゃない。{nl}目の前の　砂全部が敵だ。{page}{nl}のん気なことを{nl}言ってないで{nl}砂に足を取られんように{nl}気を付けるんだぞ。",
-  "en": "",
+  "en": "Give me a damn break.{nl}Listen, the Basilisk's{nl}not our only enemy.{page}{nl}All that sand in front{nl}of you is, too.{page}{nl}So quit joking around{nl}and watch you don't get{nl}bogged down in the sand.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "分かった、注意しよう。{nl}じゃ　行こうぜ！",
-  "en": "",
+  "en": "Got it, we'll be{nl}careful. All right,{nl}let's go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら？{nl}あれは・・・？",
-  "en": "",
+  "en": "Huh? Who's that...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "第９軍の{player:0000}{nl}隊長ですね？",
-  "en": "",
+  "en": "You are Captain {player:0000}{nl}of the 9th Army, yes?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "君は？",
-  "en": "",
+  "en": "Who are you?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カーライン第７軍{nl}第３分隊隊長、{nl}ベアトリスです。{page}{nl}アルフレッド少尉より、{nl}第９軍へ合流せよとの{nl}指示を受けました。{nl}",
-  "en": "",
+  "en": "I'm Beatrice, Captain of{nl}the 3rd Squad, 7th Army{nl}of Carline.{page}{nl}Lieutenant Alfred has{nl}ordered me to join the{nl}9th Army.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッドが・・・。",
-  "en": "",
+  "en": "Alfred did...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ベアトリス分隊、{nl}ただ今より、{nl}第９軍の指揮下に{nl}入ります。{page}{nl}よろしくお願いしますね、{nl}{player:0000}隊長！",
-  "en": "",
+  "en": "Beatrice's squad is now{nl}under the command of the{nl}9th Army.{page}{nl}I look forward to{nl}working with you,{nl}Captain {player:0000}!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これ以上{nl}砂は増やしたくないな。",
-  "en": "",
+  "en": "Rather not add to the{nl}sand.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "行くぞ！",
-  "en": "",
+  "en": "Let's go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "馬鹿な・・・{nl}あの砂漠を{nl}越えてきただと？{nl}",
-  "en": "",
+  "en": "Impossible... They came{nl}across that desert!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "グッ、しまった・・・{nl}ここを通すわけには・・・{nl}リ、リムル様・・・{nl}",
-  "en": "",
+  "en": "Gah, damn it... I can't{nl}let you through here...{nl}L-Lady Rimul...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふう、{nl}何とかなったか。",
-  "en": "",
+  "en": "Phew, we managed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}敵が要塞へ伝令を出した{nl}様子はねえ。{page}{nl}どうやら、多少は{nl}出て来たみたいだぜ、{nl}成功の目が。{nl}",
-  "en": "",
+  "en": "{player:0000}, no sign{nl}they've sent a messenger{nl}to the fortress.{page}{nl}Damn, looks like we{nl}might actually have a{nl}shot at this.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、ここまで来たら、{nl}一気に行こう。{nl}要塞はすぐそこだ。",
-  "en": "",
+  "en": "All right, we've come{nl}this far, so let's go{nl}all the way. The{nl}fortress is just ahead.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

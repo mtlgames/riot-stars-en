@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王は　ただいま{nl}出かけて　おられる。{nl}用が　あるなら{nl}出直して　来られよ。",
-  "en": "",
+  "en": "The king is out at{nl}present. If you have{nl}business with him,{nl}please return later.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "予は　レバーク王。{nl}カーラインからの遠征、{nl}誠に{nl}感謝して　おりますぞ。{page}{nl}今日は　何のご用か？{nl}",
-  "en": "",
+  "en": "I am the King of{nl}Rebaque. We are most{nl}grateful for your{nl}expedition from Carline.{page}{nl}What brings you here?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　兵士を　補充したい{nl}　情報を　聞きたい{nl}　何でもない",
-  "en": "",
+  "en": "  Request soldiers{nl}  Ask for news{nl}  Nothing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どれが　よろしいかな？{nl}",
-  "en": "",
+  "en": "Which would you like?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0004}で、{nl}よろしいかな？{nl}{page}{player_s:0001}ジュエルに{nl}なるが、よろしいかな？{nl}",
-  "en": "",
+  "en": "You would like{nl}{player_s:0004},{nl}then?{page}{nl}{player_s:0001} Jewels.{nl}Is that all right?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　はい{nl}　いいえ",
-  "en": "",
+  "en": "  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "軍隊にとって{nl}兵士は　立派な財産。{nl}大切にされよ。{page}",
-  "en": "",
+  "en": "Soldiers are an army's{nl}treasure. Take good care{nl}of them.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうか。{nl}おやめに　なるか。{nl}{page}",
-  "en": "",
+  "en": "I see. You'd rather not.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかし、ジュエルが{nl}足りぬようですな。{nl}日を　あらためて、{nl}また　来られるがよい。",
-  "en": "",
+  "en": "But you seem to be short{nl}of Jewels. Do come again{nl}another day.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかしながら、{nl}貴官の隊には{nl}もう　十分に{nl}兵がおられるようだ。{page}{nl}今回の　補充は{nl}見送られるが{nl}よろしかろう。{nl}",
-  "en": "",
+  "en": "However, your unit seems{nl}to have plenty of{nl}soldiers already.{page}{nl}Best to forgo new troops{nl}this time.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "他にご用は　おありか？{nl}",
-  "en": "",
+  "en": "Is there anything else?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうか。{nl}弱小ながら　我らも{nl}出来る限り　協力いたす。{nl}また、来られるがよい。",
-  "en": "",
+  "en": "I see. Small as we are,{nl}we'll help however we{nl}can. Do come again.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "帝国は　北の大要塞を{nl}中心に　この付近の国々を{nl}支配下においております。{nl}{page}大要塞に　辿り着くまで{nl}幾度となく　戦わなくては{nl}ならんでしょう。{nl}",
-  "en": "",
+  "en": "From its Great Fortress{nl}in the north, the Empire{nl}rules all the lands{nl}around here.{page}{nl}You will have to fight{nl}many battles before you{nl}reach it.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "キエーザの沼には{nl}魔物が　住むと{nl}言われておる。{nl}{page}一方、キエーザの南には{nl}亡霊が出る　との噂。{nl}どちらも　危険な場所。{nl}気を　つけなさい。",
-  "en": "",
+  "en": "They say monsters live{nl}in the swamp of Chiesa.{page}{nl}And south of Chiesa,{nl}ghosts are said to{nl}appear. Both are{nl}dangerous places.{page}{nl}Do be careful.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この付近には{nl}帝国の　圧力に、{nl}屈しない　立派な国が{nl}たくさん　あります。{page}{nl}みな、{nl}帝国からの　解放を　{nl}心から　願っておる{nl}国々ばかりです！",
-  "en": "",
+  "en": "Many fine countries{nl}around here refuse to{nl}bow to the Empire.{page}{nl}Every one of them longs{nl}to be free of it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "これから向かわれる所は{nl}要塞を　目指した者が{nl}みな　敗れ去るという{nl}危険な場所です。{page}{nl}西にはモンスターの砂漠。{nl}一方、北は　{nl}炎の雨を　降らせる砲台に{nl}守られておると聞く。{page}{nl}どちらかを{nl}突破しない限り、{nl}あの要塞に{nl}入ることは　できん。",
-  "en": "",
+  "en": "Where you're headed next{nl}is perilous. All who{nl}sought the fortress have{nl}met defeat there.{page}{nl}To the west, a desert of{nl}monsters. To the north,{nl}I hear, a cannon that{nl}rains fire stands guard.{page}{nl}Unless you break through{nl}one of them, you cannot{nl}enter that fortress.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "気を　つけなさい！{nl}ウェストバリーには、{nl}帝国きっての　精鋭部隊が{nl}守りを　固めているとか。",
-  "en": "",
+  "en": "Take care! They say the{nl}finest troops in the{nl}Empire are guarding{nl}Westbury.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "大要塞までは、あと一息。{nl}もう　何も{nl}言うことはあるまい。{nl}期待しておりますぞ！",
-  "en": "",
+  "en": "The Great Fortress is{nl}only a step away. I have{nl}nothing left to tell{nl}you.{page}{nl}We expect great things,{nl}my friend!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クレス少尉、{nl}この責任はどうとるつもりだ！{nl}・・・・。{nl}こんな無茶な遠征を{nl}計画しといて、{nl}よく言うぜ。{nl}最初っから無理な{nl}遠征だったってのに。{nl}何だと？{nl}このままでは、ヘルファー様に何と報告すれば・・・{nl}そういえば、{nl}９軍はまだ{nl}おおかた、{nl}７軍の後ろをくっついてウロチョロしてただけの９軍はまだ戦力が残ってるようだな。{nl}この穀潰しどもが。{nl}せめて、最後ぐらいは{nl}活躍を見せたらどうだ？{nl}アンゼルモ中尉、{nl}ウエストバリーを{nl}落としたのは、{nl}９軍の功績です。{nl}彼らは決して{nl}穀潰しなどでは{nl}ありません。{nl}だまれ、アルフレッド。{nl}９軍に助けられただと？{nl}恥さらしが。{nl}お前らは　したらしいな。{nl}この際、{nl}何だと！？{nl}{player_s:0000}、{nl}乗るんじゃねえぞ。{nl}お前はそれでも、{nl}カーラインの軍人か？{nl}祖国のために{nl}戦おうとは思わんのかっ？！{nl}ほお、それでは、{nl}これを聞いてもまだ{nl}{player_s:0000}！{nl}何だ、作戦会議中だぞ！{nl}わかったんだよ、{nl}薬の持ち主が。{nl}薬の在処が。{nl}黒幕が。{nl}ゼファー・クリッペン。{nl}帝国の司令官だ。{nl}・・・・。{nl}どうやら、行かなきゃ{nl}ならねえみたいだな、{nl}大要塞へ。{nl}ああ。{nl}アンゼルモ、{nl}さっきのは取り消しだ。{nl}大要塞への侵攻、{nl}引き受ける。{nl}なんだと？{nl}いいだろ、{nl}これでてめえも{nl}体面が保てるんだ。{nl}いくぞ、本当の{nl}作戦会議の開始だ。{nl}",
-  "en": "",
+  "en": "Lieutenant Cress, how do{nl}you mean to answer for{nl}this!?{nl}...{page}{nl}That's rich, coming from{nl}the man who planned this{nl}crazy expedition.{page}{nl}It was hopeless from the{nl}start.{nl}What was that!?{page}{nl}What am I to report to{nl}Lord Helfer now...?{page}{nl}Come to think of it, the{nl}9th still has strength{nl}left.{page}{nl}No doubt you only{nl}trotted around behind{nl}the 7th.{nl}You freeloaders!{page}{nl}Why not make yourselves{nl}useful at the very end,{nl}at least?{page}{nl}First Lieutenant{nl}Anselmo, it was the 9th{nl}Army that took Westbury.{nl}They are no freeloaders.{page}{nl}Silence, Alfred. Saved{nl}by the 9th, were you?{nl}You disgrace.{nl}You lot did, I hear.{page}{nl}In that case...{nl}What!?{nl}{player_s:0000}, don't take the{nl}bait.{page}{nl}And you call yourself a{nl}soldier of Carline?{nl}Won't you fight for your{nl}homeland!?{page}{nl}Oh? Then even after you{nl}hear this...{nl}{player_s:0000}!{nl}What is it?{page}{nl}We're in a war council!{nl}We found out who has the{nl}medicine.{nl}Where the medicine is.{page}{nl}Who's behind it all.{nl}Zephyr Crippen. The{nl}Imperial Commander.{nl}...{page}{nl}Looks like we've got to{nl}go, then. To the Great{nl}Fortress.{nl}Yeah.{page}{nl}Anselmo, scratch what I{nl}said. We'll take on the{nl}attack on the Great{nl}Fortress.{page}{nl}What?{nl}Fine by you, right? Now{nl}you get to save face,{nl}too.{page}{nl}Come on. Time for the{nl}real war council.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１２３４５６７８９０１２{nl}いいか？{nl}敵の戦力は、{nl}こっちの十倍はある。{page}{nl}向こうには{nl}地の利もあれば、{nl}機械兵って切り札もある。{nl}{page}まともにいきゃ、{nl}どうやったって{nl}勝ち目はねえ。{nl}{page}だが、小戦力だからこそ{nl}できることもある。{nl}行軍の速さと隠匿性をいかした、{nl}奇襲攻撃だ。{nl}でも、ゲリラが{nl}要塞を落としたなんて話、{nl}聞いたこと無いぜ。{nl}だが、小戦力ゆえの{nl}メリットもある。{nl}俺たちは、部隊の規模が{nl}小さい分だけ、{nl}行軍の速さと{nl}戦力の薄いところを{nl}ピンポイントで{nl}突破する。{nl}幸い、俺たちには{nl}帝国側の事情に詳しい{nl}ブレーンがいる。{nl}セネカ、説明してくれ。{nl}はい。{nl}近々、帝国は{nl}クロスリーの丘で{nl}２号機の起動実験を{nl}行います。{nl}暴走した時にそなえて、{nl}多くの兵士達が{nl}動員されるはずです。{nl}つまり、起動実験の間、{nl}一時的に、{nl}要塞の守備が手薄になります。{nl}つまり、その間一時的に{nl}要塞の守備が{nl}手薄になるってことだ。{nl}奴らに悟られずに{nl}要塞までたどり着く{nl}ことができれば、{nl}勝ち目はある。{nl}なるほど、敵に悟られずに{nl}要塞へたどり着くことが{nl}できれば、{nl}勝ち目はある。{nl}何とかなるってことか。{nl}じゃあ、問題は{nl}要塞へたどりつくまで{nl}ってことか。{nl}要塞まではどうするんだ？{nl}はい。そこで、要塞までの{nl}進攻ルートですが、{nl}手薄と思われるものは{nl}２つあります。{nl}１２３４５６７８９０１２{nl}１つは、バージェス峡谷。{nl}もう１つは、{nl}大陸東南に広がる{nl}魔物の砂漠です。{nl}１２３４５６７８９０１２{nl}まず、バージェス峡谷{nl}ですが、ここには{nl}『イフリート』という{nl}巨大砲台があります。{nl}噂に聞く炎の雨ってやつか。{nl}レバークとの戦いでは、{nl}数百人のレバーク兵を{nl}あっという間に{nl}焼き払ったって話だな。{nl}はい。{nl}とてつもない攻撃力を{nl}持っています。{nl}ただ、今では{nl}近づこうとする兵士はいません。{nl}そのため、{nl}イフリートさえ{nl}何とかできれば、{nl}要塞へ連絡される前に{nl}落とす事も可能です。{nl}簡単に言ってくれるぜ。{nl}近隣のもバージェスには{nl}ほとんど攻め込もうと{nl}しません。{nl}極めて強力な兵器です。{nl}しかし、その分、{nl}配備されている戦力は{nl}手薄になっています。{nl}守備隊は少数しか{nl}配備していないはずです。{nl}誰もが恐れて近づこうとしません。{nl}次に、魔物の砂漠ですが{nl}ここは、その名の通り{nl}モンスターたちの{nl}巣窟になっています。{nl}中でも厄介なのが・・・{nl}バジリスクね。{nl}はい。{nl}この砂漠を{nl}不毛の土地にした{nl}元凶のモンスターです。{nl}触れたものを{nl}石に変えてしまう{nl}能力を持っています。{nl}砂漠を越えたところに{nl}砦が１つありますが、{nl}帝国もここにはほとんど{nl}兵を置いていません。{nl}帝国がいねえのはいいけど、{nl}もうちょっとマシな{nl}ルートはないのかよ。{nl}今回の作戦では、{nl}帝国に動きを察知{nl}されないことが重要だ。{nl}意外性のあるルートを{nl}通った方が効果がある。{nl}多少のリスクは覚悟の上だ。{nl}巨大砲台に{nl}バジリスクの砂漠。{nl}いずれにしても、{nl}簡単に抜けさせては{nl}くれなさそうだな。{nl}ああ。{nl}{player_s:0000}、{nl}どちらを通るかはお前が決めてくれ。{nl}ルートが決まったら、{nl}進軍開始だ。{nl}出発しよう。{nl}了解。{nl}",
-  "en": "",
+  "en": "123456789012{nl}Listen up. The enemy's{nl}got ten times our{nl}strength.{page}{nl}They've got the terrain,{nl}and they've got the{nl}automatons up their{nl}sleeve.{page}{nl}Fight 'em head-on and we{nl}don't have a damn{nl}chance.{page}{nl}But a small force can do{nl}things a big one can't.{nl}March fast, stay hidden,{nl}and hit 'em by surprise.{page}{nl}I've never heard of{nl}guerrillas taking a{nl}fortress, though.{page}{nl}Being small has its{nl}merits.{page}{nl}We march faster, and we{nl}punch through right{nl}where they're thin.{page}{nl}Luckily, we've got a{nl}brain who knows the{nl}Empire inside out.{page}{nl}Seneca, explain it to{nl}them.{nl}Right.{page}{nl}The Empire will soon{nl}hold an activation test{nl}of Unit 2 on the hill of{nl}Crossley.{page}{nl}Many soldiers will be{nl}called there in case it{nl}runs wild.{page}{nl}So during the test, the{nl}fortress will be lightly{nl}guarded for a while.{page}{nl}In other words, for a{nl}while the fortress'll be{nl}lightly guarded.{page}{nl}If we can reach the{nl}fortress unnoticed,{nl}we've got a chance.{nl}I see.{page}{nl}If we can reach the{nl}fortress unnoticed,{nl}we've got a chance.{nl}So it can be done.{page}{nl}So the problem's getting{nl}to the fortress.{nl}How do we get there?{nl}Right.{page}{nl}As for the route, there{nl}are two that look{nl}lightly guarded.{page}{nl}123456789012 One is{nl}Burgess Gorge.{page}{nl}The other is the desert{nl}of monsters that covers{nl}the southeast of the{nl}continent.{page}{nl}123456789012{nl}First, Burgess Gorge. It{nl}has a giant gun called{nl}'Ifrit'.{page}{nl}The rain of fire we've{nl}heard about, huh?{page}{nl}They say it burned up{nl}hundreds of Rebaque's{nl}soldiers in no time.{nl}Yes.{page}{nl}Its power is tremendous.{nl}But these days no{nl}soldier will go near it.{nl}So if we can just deal{page}{nl}with Ifrit, we could{nl}take the place before{nl}word reaches the{nl}fortress.{page}{nl}You make it sound easy.{nl}The neighboring{nl}countries hardly ever{nl}attack Burgess, either.{page}{nl}It's an extremely{nl}powerful weapon. But{nl}because of that, few{nl}troops are posted there.{page}{nl}The garrison should be{nl}small.{nl}Everyone is too afraid{nl}to go near.{page}{nl}Next, the desert of{nl}monsters. As the name{nl}says, it's a nest of{nl}them.{page}{nl}The worst of all is...{nl}The Basilisk.{nl}Yes.{page}{nl}That monster is what{nl}turned the desert into a{nl}wasteland.{page}{nl}It can turn whatever it{nl}touches to stone.{page}{nl}There's one fort beyond{nl}the desert, but the{nl}Empire keeps hardly any{nl}soldiers there.{page}{nl}No Empire, great, but{nl}isn't there a better{nl}route?{page}{nl}What matters this time{nl}is that the Empire{nl}doesn't catch on.{page}{nl}A route they won't{nl}expect works best.{nl}I'm ready to take a few{nl}risks.{page}{nl}A giant gun, or a desert{nl}with a Basilisk. Neither{nl}one'll let us through{nl}easy.{page}{nl}Yeah. {player_s:0000}, you{nl}decide which way we go.{nl}Once the route's set, we{nl}march.{page}{nl}Let's move out.{nl}Roger.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -986,9 +986,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "やっと戻ったな。{nl}お前たち、９軍だろ。{nl}城の中は今、大変だぞ。{nl}{page}５軍と７軍の敗退で{nl}中尉もカンカンだ。{nl}全軍撤退の噂も出てる。{nl}{page}クレス、アルフレッドの{nl}両少尉は今回の作戦ミスで{nl}軍事裁判にかけられる{nl}ことになったそうだぜ。{page}{nl}たった今、{nl}捕らえられたところさ。",
-  "en": "",
+  "en": "Back at last. You're the{nl}9th Army, right? The{nl}castle's in an uproar.{page}{nl}The 5th and 7th got{nl}beaten, and the First{nl}Lieutenant's livid.{page}{nl}There's talk of a full{nl}retreat.{page}{nl}They say Lieutenants{nl}Cress and Alfred will be{nl}court-martialed for{nl}botching the operation.{page}{nl}They were arrested just{nl}now.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何だって？",
-  "en": "",
+  "en": "What!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前たちも{nl}覚悟しといた方がいいぜ。",
-  "en": "",
+  "en": "You lot had better brace{nl}yourselves, too.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}何か、やっかいなことに{nl}なってるようだぜ。",
-  "en": "",
+  "en": "{player_s:0000}, sounds like{nl}we've got a real mess{nl}here.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1114,9 +1114,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "とりあえず、{nl}アンゼルモ中尉に会って{nl}話を聞こう。{nl}",
-  "en": "",
+  "en": "Let's go see First{nl}Lieutenant Anselmo and{nl}hear what he has to say.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "今ごろまで、どこを{nl}ウロチョロしていた。{nl}この穀潰しどもが。{nl}",
-  "en": "",
+  "en": "And where have you been{nl}loafing all this time,{nl}you freeloaders?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "中尉、クレス少尉と{nl}アルフレッド少尉が裁判に{nl}かけられるというのは{nl}本当ですか？",
-  "en": "",
+  "en": "First Lieutenant, is it{nl}true that Lieutenants{nl}Cress and Alfred will be{nl}tried?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そんなことを聞いて{nl}どうするつもりだ？{page}{nl}５軍、７軍の敗退で{nl}今回の遠征が大失敗に{nl}終わったことは明白だ。{nl}責任は彼らにある。{page}{nl}このままでは、{nl}ヘルファー様に{nl}何と報告すればいいか。{nl}私の面目も丸つぶれだ。{page}{nl}彼らには、それなりの{nl}処罰は受けてもらう。",
-  "en": "",
+  "en": "And what do you intend{nl}to do about it?{page}{nl}The 5th and 7th were{nl}beaten. This expedition{nl}is plainly a disaster,{nl}and they are to blame.{page}{nl}What am I to tell Lord{nl}Helfer? My reputation is{nl}in ruins.{page}{nl}They will be punished{nl}accordingly.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1242,9 +1242,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "こんな無茶な遠征を{nl}計画しといて、{nl}よく言うぜ。{nl}{page}最初っから無理な{nl}遠征だったってのに。",
-  "en": "",
+  "en": "That's rich, coming from{nl}the lot that planned{nl}this crazy expedition.{page}{nl}It was hopeless from the{nl}damn start.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何だと？",
-  "en": "",
+  "en": "What was that!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1306,9 +1306,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "サイクス、よせ！",
-  "en": "",
+  "en": "Sykes, don't!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1338,9 +1338,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アルフレッドたちが{nl}ミスをしたわけじゃない。{nl}予想以上の苦難に{nl}強いられただけだ。{page}{nl}そっちの都合だけで{nl}優秀な兵士が{nl}処罰さられたんじゃ{nl}たまんないぜ。{page}{nl}",
-  "en": "",
+  "en": "Alfred and Cress didn't{nl}slip up. They just had{nl}it far worse than anyone{nl}expected.{page}{nl}I'll be damned if good{nl}soldiers get punished{nl}just because it suits{nl}you.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,9 +1370,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "黙れっ！{nl}穀潰しどもが偉そうに。{nl}それとも何か？{nl}{page}お前たちで要塞を落として{nl}アルフレッドたちの処罰を{nl}帳消しにしようとでも{nl}言いたいのか？",
-  "en": "",
+  "en": "Silence! Big words for{nl}freeloaders. Or what?{page}{nl}Do you mean to take the{nl}fortress yourselves and{nl}cancel Alfred and{nl}Cress's punishment?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1402,9 +1402,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "くっ・・・・・",
-  "en": "",
+  "en": "Ngh...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1434,9 +1434,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "まあ、そのような小隊では{nl}大した期待もできんが、{nl}潔く玉砕することくらいは{nl}できるかもしれんな。{page}{nl}まかり間違って、{nl}要塞でも落ちようものなら{nl}その時は、約束しよう。{nl}{page}アルフレッドたちの{nl}処罰、取り消しするとな。{nl}さあ、どうする？{nl}",
-  "en": "",
+  "en": "Well, one can't expect{nl}much of such a puny{nl}unit, but perhaps you{nl}could at least die with{page}{nl}honor.{page}{nl}And if by some fluke the{nl}fortress should fall,{nl}then I promise you this.{page}{nl}Alfred and Cress will go{nl}unpunished. Well? What{nl}will it be?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,9 +1466,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "くそっ・・・・{nl}{player_s:0000}、{nl}どうするんだ？{nl}",
-  "en": "",
+  "en": "Damn it... {player_s:0000},{nl}what do we do?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1498,9 +1498,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いいだろ。{nl}大要塞、俺たち９軍が{nl}落として{nl}やろうじゃねぇか。",
-  "en": "",
+  "en": "Fine. The Great{nl}Fortress? Then the 9th{nl}Army'll take it for you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1530,9 +1530,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おい、アンゼルモ。{nl}これでてめえも{nl}体面が保てるな。{nl}",
-  "en": "",
+  "en": "Hey, Anselmo. Now you{nl}get to save face, too.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,9 +1562,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "本当に落とせればな。",
-  "en": "",
+  "en": "If you really can take{nl}it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,9 +1594,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いくぞ、{nl}作戦会議だ。",
-  "en": "",
+  "en": "Come on. War council.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,9 +1642,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いいか？{nl}敵の戦力は、{nl}こっちの十倍はある。{page}{nl}向こうには{nl}地の利もあれば、{nl}機械兵って切り札もある。{nl}{page}まともにいきゃ、{nl}どうやったって{nl}勝ち目はねえ。{nl}{page}だが、小戦力だからこそ{nl}できることもある。{nl}行軍の速さと隠匿性を{nl}生かした奇襲攻撃だ。",
-  "en": "",
+  "en": "Listen up. The enemy's{nl}got ten times our{nl}strength.{page}{nl}They've got the terrain,{nl}and they've got the{nl}automatons up their{nl}sleeve.{page}{nl}Fight 'em head-on and we{nl}don't have a damn{nl}chance.{page}{nl}But a small force can do{nl}things a big one can't.{nl}March fast, stay hidden,{nl}and hit 'em by surprise.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,9 +1674,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "でも、ゲリラが{nl}要塞を落としたなんて話、{nl}聞いたこと無いぜ。{nl}",
-  "en": "",
+  "en": "I've never heard of{nl}guerrillas taking a{nl}fortress, though.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1706,9 +1706,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "幸い、俺たちには{nl}帝国側の事情に詳しい{nl}ブレーンがいる。{nl}セネカ、説明してくれ。",
-  "en": "",
+  "en": "Luckily, we've got an{nl}expert who knows the{nl}Empire inside out.{page}{nl}Seneca, explain it to{nl}them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1738,9 +1738,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "はい。近々、帝国は{nl}クロスリーの丘で{nl}２号機の起動実験を{nl}行います。{page}{nl}暴走した時にそなえて、{nl}多くの兵士達が{nl}動員されるはずです。",
-  "en": "",
+  "en": "Yes. The Empire will{nl}soon hold an activation{nl}test of Unit 2 at{nl}Crossley Hill.{page}{nl}Many soldiers should be{nl}mobilized there in case{nl}it runs wild.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1770,9 +1770,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "つまり、その間一時的に{nl}要塞の守備が{nl}手薄になるってことだ。{nl}",
-  "en": "",
+  "en": "In other words, for a{nl}while the fortress'll be{nl}lightly guarded.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,9 +1802,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "なるほど、敵に悟られずに{nl}要塞へたどり着くことが{nl}できれば、{nl}勝ち目はある。",
-  "en": "",
+  "en": "I see. If we can reach{nl}the fortress unnoticed,{nl}we've got a chance.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1834,9 +1834,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "じゃあ、問題は{nl}どうやって{nl}要塞までたどりつくか{nl}ってことか。",
-  "en": "",
+  "en": "So the problem's how we{nl}get to the fortress.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1866,9 +1866,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "はい。そこで、要塞までの{nl}進攻ルートですが、{nl}手薄と思われるものは{nl}２つあります。{page}{nl}１つは、バージェス峡谷。{nl}もう１つは、{nl}大陸東南に広がる{nl}魔物の砂漠です。{page}{nl}まず、バージェス峡谷{nl}ですが、ここには{nl}『イフリート』という{nl}巨大砲台があります。",
-  "en": "",
+  "en": "Right. As for the route,{nl}there are two that look{nl}lightly guarded.{page}{nl}One is Burgess Gorge.{page}{nl}The other is the desert{nl}of monsters that covers{nl}the southeast of the{nl}continent.{page}{nl}First, Burgess Gorge. It{nl}has a giant gun called{nl}'Ifrit'.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1898,9 +1898,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "噂に聞く{nl}炎の雨ってやつだ。{page}{nl}レバークとの戦いでは、{nl}数百人のレバーク兵を{nl}あっという間に{nl}焼き払ったって話だ。",
-  "en": "",
+  "en": "The rain of fire we've{nl}heard about.{page}{nl}They say it burned up{nl}hundreds of Rebaque's{nl}soldiers in no time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1930,9 +1930,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "極めて強力な兵器です。{nl}しかし、その分、{nl}配備されている戦力は{nl}手薄になっています。{page}{nl}次に、魔物の砂漠ですが{nl}ここは、その名の通り{nl}モンスターたちの{nl}巣窟になっています。{page}{nl}中でも厄介なのが・・・",
-  "en": "",
+  "en": "It's an extremely{nl}powerful weapon. But{nl}because of that, few{nl}troops are posted there.{page}{nl}Next, the Desert of{nl}Monsters. As the name{nl}says, it's a nest of{nl}them.{page}{nl}The worst of all is...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1962,9 +1962,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "バジリスクだな。{nl}",
-  "en": "",
+  "en": "The Basilisk.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1994,9 +1994,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "はい。{nl}この砂漠を{nl}不毛の土地にした{nl}元凶のモンスターです。{page}{nl}触れたものを{nl}石に変えてしまう{nl}能力を持っています。{nl}{page}砂漠を越えたところに{nl}砦が１つありますが、{nl}帝国もここにはほとんど{nl}兵を置いていません。",
-  "en": "",
+  "en": "Yes. That monster is{nl}what turned the desert{nl}into a wasteland.{page}{nl}It can turn whatever it{nl}touches to stone.{page}{nl}There's one fort beyond{nl}the desert, but the{nl}Empire keeps hardly any{nl}soldiers there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,9 +2026,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "帝国がいねえのはいいけど{nl}もうちょっとマシな{nl}ルートはないのかよ。{nl}",
-  "en": "",
+  "en": "No Empire, great, but{nl}isn't there a better{nl}route?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2058,9 +2058,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "今回の作戦では、{nl}帝国に動きを察知{nl}されないことが重要だ。{nl}{page}意外性のあるルートを{nl}通った方が効果がある。{nl}多少のリスクは覚悟の上だ。{nl}",
-  "en": "",
+  "en": "What matters this time{nl}is that the Empire{nl}doesn't catch on.{page}{nl}A route they won't{nl}expect works best. We'll{nl}have to accept some{nl}risk.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2090,9 +2090,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "巨大砲台に{nl}バジリスクの砂漠。{page}{nl}いずれにしても、{nl}簡単に抜けさせては{nl}くれなさそうだな。{nl}",
-  "en": "",
+  "en": "A giant cannon, or a{nl}desert with a Basilisk.{page}{nl}Neither one'll let us{nl}through easy.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2122,9 +2122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}{player_s:0000}、{nl}どちらを通るかは{nl}お前が決めてくれ。{page}{nl}ルートが決まったら、{nl}進軍開始だ。{nl}出発しよう。{nl}",
-  "en": "",
+  "en": "Yeah. {player_s:0000}, you{nl}decide which way we go.{page}{nl}Once the route's set, we{nl}march. Let's move out.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2154,9 +2154,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "了解。",
-  "en": "",
+  "en": "Roger.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2794,9 +2794,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い攻撃力を持つ素手の格闘戦士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Unarmed fighter, high attack.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2826,9 +2826,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "素早さと技に優れた軽装の男剣士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Light, fast, skillful swordsman.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2858,9 +2858,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "一撃必殺の腕を持つ剣士の昇格型。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Promoted Swordsman who can kill{nl}in one blow. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2890,9 +2890,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "素早さと技に優れた剣の戦士。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Fast, skilled sword fighter.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2922,9 +2922,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い防御力を持った鎧の剣士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Armored swordsman, high defense.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2954,9 +2954,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い攻撃力と防御力を持つ鎧剣士。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Armored swordsman. High attack{nl}and defense. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2986,9 +2986,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "パワーと素早さを両立した重剣士。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Heavy Blade with both power and{nl}speed. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3018,9 +3018,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "遠隔戦闘を得意とした弓の戦士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Bow fighter, strong at range.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3050,9 +3050,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "遠隔戦闘の経験を積んだ鎧の弓兵。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Armored archer, seasoned in{nl}ranged combat. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3082,9 +3082,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "弓による遠隔戦闘のエキスパート。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Expert in ranged bow combat.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3114,9 +3114,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "山林を自由に行動する軽装の弓兵。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Light archer, at home in hills{nl}and woods. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3146,9 +3146,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "弓による山林戦闘のエキスパート。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Bow expert of hills and woods.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3178,9 +3178,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "槍を装備し機動力に優れた軽騎兵。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Fast light cavalry with a spear.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3210,9 +3210,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い機動力と攻撃力を持つ騎士。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Knight with high mobility and{nl}attack. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3242,9 +3242,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "乗馬と戦闘の技術を極めた騎士。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Knight who has mastered riding{nl}and combat. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3274,9 +3274,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "直接攻撃と魔法を使える魔法騎士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Magic knight who uses spells and{nl}direct attacks. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3306,9 +3306,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い人徳を持つ魔法騎士の昇格型。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Promoted magic knight of great{nl}virtue. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3338,9 +3338,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "村での略奪をなりわいとする盗賊。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Thief who lives by looting{nl}villages. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3370,9 +3370,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い機動力を持つ馬に乗った盗賊。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Mounted thief, highly mobile.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3402,9 +3402,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "地形に左右されない天馬の騎士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Pegasus rider unhindered by{nl}terrain. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3434,9 +3434,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い戦闘力を持つ上級の天馬騎士。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Elite pegasus knight, strong in{nl}combat. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3466,9 +3466,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "炎の魔法を得意とする魔法戦士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Magic fighter skilled with fire.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3498,9 +3498,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "炎の全体魔法を使う上級の魔術師。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Advanced mage. Fire spells hit{nl}all enemies. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3530,9 +3530,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "炎・雷・暗黒魔法を使える魔術師。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Mage. Fire, thunder and dark{nl}magic. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3562,9 +3562,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "長射程の炎・雷の単体魔法を使える{nl}魔術師。ジェムタイプ：青",
-  "en": "",
+  "en": "Mage. Long-range, single-target{nl}fire and thunder. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3594,9 +3594,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "モンスターを操り、氷魔法を使う{nl}魔術師。ジェムタイプ：赤",
-  "en": "",
+  "en": "Mage who controls monsters and{nl}uses ice magic. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3626,9 +3626,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "仲間の能力を引き出して戦うことを{nl}得意とする剣士。ジェムタイプ：緑",
-  "en": "",
+  "en": "Swordsman who brings out allies'{nl}strengths. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3658,9 +3658,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "モンスターの力を引き出せる剣士。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Swordsman who draws out power{nl}from monsters. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3690,9 +3690,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フリーナイトの上級職。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Advanced class of Free Knight.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3722,9 +3722,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "最上級のビーストマスター。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "The ultimate Beast Master.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3754,9 +3754,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "モンスターの力を引き出せる剣士。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Swordsman who draws out power{nl}from monsters. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3786,9 +3786,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "最上級のフリーナイト。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "The ultimate Free Knight.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3818,9 +3818,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "細身の剣で素早く動く女剣士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Swordswoman, quick with a{nl}slender blade. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3850,9 +3850,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "鋭い技の切れを備えた女剣士。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Swordswoman with razor-sharp{nl}skills. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3882,9 +3882,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "神の使いといわれる女剣士。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Swordswoman called an envoy of{nl}the gods. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3914,9 +3914,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "氷の魔法を得意とする女魔術師。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Sorceress skilled in ice magic.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3946,9 +3946,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "氷の全体魔法を使う上級の魔術師。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Advanced mage. Ice spells hit{nl}all enemies. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3978,9 +3978,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "氷・暗黒・マヒ魔法を使う魔術師。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Mage. Ice, dark and paralysis{nl}magic. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4010,9 +4010,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "己の肉体を極限まで鍛えた戦士。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Fighter who trained their body{nl}to the limit. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4042,9 +4042,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "炎・雷・光魔法を使う最上級の{nl}魔術師。ジェムタイプ：サイクル",
-  "en": "",
+  "en": "The ultimate mage. Fire, thunder{nl}and light magic. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4074,9 +4074,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クラス４１",
-  "en": "",
+  "en": "Class 41",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4106,9 +4106,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クラス４２",
-  "en": "",
+  "en": "Class 42",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4138,9 +4138,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クラス４３",
-  "en": "",
+  "en": "Class 43",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4170,9 +4170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国の王女様。{nl}ちょっとわがまま。",
-  "en": "",
+  "en": "Princess of Carline.{nl}A little headstrong.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4202,9 +4202,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "",
+  "en": "Commander of the Royal Army of{nl}Carline.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4234,9 +4234,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "パーティーアタックが得意な小さな{nl}戦士。ジェムタイプ：緑",
-  "en": "",
+  "en": "Small fighter who excels at{nl}Party Attacks. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4266,9 +4266,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "少しだけパワーＵＰしたホビットの{nl}進化型。ジェムタイプ：赤",
-  "en": "",
+  "en": "Evolved Hobbit with a little{nl}more power. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4298,9 +4298,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "破壊活動を好む豚顔の悪鬼。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Pig-faced fiend that loves{nl}destruction. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4330,9 +4330,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "経験を積んで成長したオーク。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "An Orc grown with experience.{nl}Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4362,9 +4362,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ブラウニーから進化した鬼。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Ogre evolved from a Brownie.{nl}Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4394,9 +4394,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "突然変異により生まれる鬼。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Ogre born of a sudden mutation.{nl}Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4426,9 +4426,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "強大な力を持つオークの完成型。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "The perfected Orc. Vast power.{nl}Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4458,9 +4458,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "天をも支える怪力無双の巨人。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Giant whose matchless strength{nl}holds up the sky. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4490,9 +4490,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "強大な力を持つと言われる伝説の{nl}巨人。ジェムタイプ：青",
-  "en": "",
+  "en": "Legendary giant said to hold{nl}immense power. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4522,9 +4522,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "水中での行動を得意とするトカゲ{nl}戦士。ジェムタイプ：緑",
-  "en": "",
+  "en": "Lizard warrior at home in water.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4554,9 +4554,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ブレスの能力を持つトカゲ戦士。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Lizard warrior with a breath{nl}attack. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4586,9 +4586,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "太古の竜人の血を引く亜人種。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Demihuman descended from ancient{nl}dragonfolk. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4618,9 +4618,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "古の種族、ダークエルフの血を引く{nl}魔術師。ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Mage of the ancient Dark Elf{nl}bloodline. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4650,9 +4650,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダークメイジが昇格した魔術戦士。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Magic fighter promoted from Dark{nl}Mage. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4682,9 +4682,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "暗黒の使者と言われた伝説の剣士。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Legendary swordsman called the{nl}envoy of darkness. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4714,9 +4714,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダークナイトが昇格した暗黒剣士。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Dark swordsman promoted from{nl}Dark Knight. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4746,9 +4746,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "暗黒の魔法を得意とする女魔術師。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Sorceress skilled in dark magic.{nl}Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4778,9 +4778,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "サキュバスが昇格した女魔術戦士。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Female magic fighter promoted{nl}from Succubus. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4810,9 +4810,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ヒーリングを得意とする風の妖精。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Wind fairy skilled at healing.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4842,9 +4842,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ヒーリングと攻撃魔法を使う風の{nl}妖精。ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Wind fairy with healing and{nl}attack magic. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4874,9 +4874,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ヒーリング能力を持つ小さな妖精。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Tiny fairy with healing powers.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4906,9 +4906,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "攻撃魔法も使える小妖精。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Little fairy that can also use{nl}attack magic. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4938,9 +4938,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "仲間のパワーＵＰ能力を持つ歌の{nl}妖精。ジェムタイプ：青",
-  "en": "",
+  "en": "Singing fairy who powers up{nl}allies. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4970,9 +4970,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "山羊の角と下半身を持つ妖精。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Fairy with the horns and lower{nl}body of a goat. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5002,9 +5002,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クラス７０",
-  "en": "",
+  "en": "Class 70",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5034,9 +5034,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "素早さにかけては天下一品のモンス{nl}ター。ジェムタイプ：緑",
-  "en": "",
+  "en": "Monster of unmatched speed.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5066,9 +5066,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "進化した猫型モンスター。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Evolved cat monster.{nl}Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5098,9 +5098,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "鋭い爪を持ち、鋭敏な動きをする{nl}暗殺猫。ジェムタイプ：赤",
-  "en": "",
+  "en": "Sharp-clawed assassin cat that{nl}moves swiftly. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5130,9 +5130,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "額に宝石のはまった謎の生物。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Mysterious creature with a jewel{nl}in its brow. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5162,9 +5162,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "幸運を運ぶと言われる伝説の生物。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Legendary creature said to bring{nl}luck. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5194,9 +5194,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "凶悪な牙を持つ犬のモンスター。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dog monster with vicious fangs.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5226,9 +5226,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "鋭い爪と牙を持つ凶暴な狼のモンス{nl}ター。ジェムタイプ：青",
-  "en": "",
+  "en": "Savage wolf monster with sharp{nl}claws and fangs. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5258,9 +5258,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "キラーウルフが進化した狼の怪物。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Wolf beast evolved from the{nl}Killer Wolf. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5290,9 +5290,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "砂漠に生息する石化能力を持つ王様{nl}トカゲ。ジェムタイプ：緑",
-  "en": "",
+  "en": "Desert king lizard that turns{nl}foes to stone. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5322,9 +5322,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "石化能力も強化したバジリスクの{nl}進化型。ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Basilisk with stronger{nl}petrification. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5354,9 +5354,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "子供のドラゴン。成長すれば・・？{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Young dragon. Once it grows...?{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5386,9 +5386,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "炎のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon that breathes fire.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5418,9 +5418,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "氷のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon that breathes ice.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5450,9 +5450,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "暗黒の力を持つ闇のドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Shadowy dragon with dark powers.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5482,9 +5482,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "闇の加護を受けた暗黒のドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dark dragon blessed by shadow.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5514,9 +5514,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "強力な氷のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with mighty ice breath.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5546,9 +5546,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "最強の氷のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with supreme ice breath.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5578,9 +5578,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "強力な雷のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with mighty thunder{nl}breath. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5610,9 +5610,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "最強の雷のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with supreme thunder{nl}breath. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5642,9 +5642,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "強力な炎のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with mighty fire breath.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5674,9 +5674,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "最強の炎のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with supreme fire breath.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5706,9 +5706,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い防御力を持つ粘液状のモンスタ{nl}ー。ジェムタイプ：緑",
-  "en": "",
+  "en": "Slimy monster with high defense.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5738,9 +5738,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "マヒ能力を持つグレイウーズの進化{nl}型。ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Gray Ooze that can{nl}paralyze. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5770,9 +5770,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "マヒ能力を持つスライムの進化型。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Slime that can paralyze.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5802,9 +5802,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い防御力を持つゼラチン状のモン{nl}スター。ジェムタイプ：緑",
-  "en": "",
+  "en": "Gelatinous monster with high{nl}defense. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5834,9 +5834,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ゼラチナスキューブの進化型。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Gelatinous Cube.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5866,9 +5866,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "イソギンチャクに似たモンスター。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Monster like a sea anemone.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5898,9 +5898,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "強力な触手を持ったローパーの進化{nl}型。ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Roper with strong{nl}tentacles. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5930,9 +5930,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い攻撃力と防御力を持つ土くれの{nl}人形。ジェムタイプ：緑",
-  "en": "",
+  "en": "Clay figure with high attack and{nl}defense. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5962,9 +5962,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ゴーレムが進化した石の人形。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Stone figure evolved from Golem.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5994,9 +5994,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ゴーレムが進化した鉄の人形。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Iron figure evolved from Golem.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6026,9 +6026,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い攻撃力と防御力を持つ青銅でで{nl}きた像。ジェムタイプ：緑",
-  "en": "",
+  "en": "Bronze statue with high attack{nl}and defense. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6058,9 +6058,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い攻撃力と防御力を持つ鋼鉄でで{nl}きた像。ジェムタイプ：緑",
-  "en": "",
+  "en": "Steel statue with high attack{nl}and defense. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6090,9 +6090,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "骸骨の姿をしたアンデッドの戦士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Skeletal undead warrior.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6122,9 +6122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "スケルトンが昇格したアンデッドの{nl}戦士。ジェムタイプ：緑",
-  "en": "",
+  "en": "Undead warrior promoted from{nl}Skeleton. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6154,9 +6154,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "生霊の異名を持つアンデッドの魔術{nl}師。ジェムタイプ：緑",
-  "en": "",
+  "en": "Undead mage also known as a{nl}living ghost. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6186,9 +6186,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "レイスが昇格する強力なアンデッド{nl}魔術師。ジェムタイプ：緑",
-  "en": "",
+  "en": "Powerful undead mage promoted{nl}from Wraith. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6218,9 +6218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "火の玉の姿をした、精霊の幼生。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Infant spirit shaped like a{nl}fireball. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6250,9 +6250,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "炎・暗黒の魔法を使う暗黒の精霊。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dark spirit that uses fire and{nl}dark magic. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6282,9 +6282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ネルガリの進化型。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Nergal.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6314,9 +6314,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "炎・光の魔法を使う光の精霊。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Light spirit that uses fire and{nl}light magic. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6346,9 +6346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エンゼルビーストの進化型。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Angel Beast.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6378,9 +6378,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "スライムの突然変異種。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Mutant breed of Slime.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6410,9 +6410,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "伝説の最強アンデッドモンスター。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "The mightiest undead of legend.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6442,9 +6442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "格闘戦専用のオリジナル１号機。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Original Unit 1, built for close{nl}combat. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6474,9 +6474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "遠隔攻撃専用のオリジナル２号機。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Original Unit 2, built for{nl}ranged attacks. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6506,9 +6506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "遠隔攻撃専用のオリジナル３号機。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Original Unit 3, built for{nl}ranged attacks. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6538,9 +6538,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "最強の攻撃能力を持つオリジナル４{nl}号機。ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Original Unit 4. The strongest{nl}attacker. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6570,9 +6570,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "帝国の量産型機械兵試作機。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Empire's prototype mass-produced{nl}automaton. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6602,9 +6602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "量産型機械兵１号機。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Mass-produced automaton, Unit 1.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6634,9 +6634,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "セネカ作成の機械兵１号機。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Seneca's automaton, Unit 1.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6666,9 +6666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "セネカ作成の機械兵改良型。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Seneca's automaton, improved.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6698,9 +6698,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クリミアの量産型機械兵２号機。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Crimea's mass-built automaton,{nl}Unit 2. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6730,9 +6730,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クリミアの量産型機械兵２号機改良{nl}型。ジェムタイプ：緑",
-  "en": "",
+  "en": "Crimea's mass-built automaton,{nl}Unit 2 improved. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6762,9 +6762,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "＜ダミーデータ＞{nl}射撃マシン１です！",
-  "en": "",
+  "en": "<Dummy data>{nl}This is Shooting Machine 1!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6794,9 +6794,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "＜ダミーデータ＞{nl}射撃マシン２です！",
-  "en": "",
+  "en": "<Dummy data>{nl}This is Shooting Machine 2!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6826,9 +6826,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "＜ダミーデータ＞{nl}射撃マシン３です！",
-  "en": "",
+  "en": "<Dummy data>{nl}This is Shooting Machine 3!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6858,9 +6858,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "＜ダミーデータ＞{nl}射撃マシン４です！",
-  "en": "",
+  "en": "<Dummy data>{nl}This is Shooting Machine 4!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6890,9 +6890,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "遠隔攻撃能力を持つ乱射タイプ１号{nl}機。ジェムタイプ：緑",
-  "en": "",
+  "en": "Rapid-fire Unit 1, with ranged{nl}attacks. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6922,9 +6922,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１号機以上の能力を持つ乱射タイプ{nl}２号機。ジェムタイプ：緑",
-  "en": "",
+  "en": "Rapid-fire Unit 2, better than{nl}Unit 1. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6954,9 +6954,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "自走砲１です！{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "This is Mobile Gun 1!{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6986,9 +6986,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "自走砲２です！{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "This is Mobile Gun 2!{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7018,9 +7018,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さく裂弾を放つ長射程の無人砲台。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Unmanned long-range battery with{nl}bursting shells. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7050,9 +7050,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "火炎弾を放つ長射程の無人砲台。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Unmanned long-range battery with{nl}fire shells. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7082,9 +7082,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "固定砲３です！{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "This is Fixed Gun 3!{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7114,9 +7114,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クリミアの機械兵最終型。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Crimea's final automaton model.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7146,9 +7146,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カスタマイズマシンです！",
-  "en": "",
+  "en": "This is a custom machine!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7178,9 +7178,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "",
+  "en": "This is the airship! Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7210,9 +7210,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "他のユニットを乗せて運搬できる機{nl}構車両。ジェムタイプ：緑",
-  "en": "",
+  "en": "Vehicle built to carry units.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7242,9 +7242,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "軽くて長い曲刃の剣。{nl}攻撃力＋２",
-  "en": "",
+  "en": "Light, long, curved sword.{nl}Attack +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7274,9 +7274,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "多くの兵士が愛用する一般的な剣。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Common sword favored by{nl}soldiers. Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7306,9 +7306,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "青龍の鱗からつくった片刃の剣。{nl}攻撃力＋８",
-  "en": "",
+  "en": "Single-edged Seiryu scale sword.{nl}Attack +8",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7338,9 +7338,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "「妖刀」の異名を持つ東洋の名刀。{nl}攻撃力＋１５　ジェムタイプ：赤",
-  "en": "",
+  "en": "Famed Eastern \"cursed blade.\"{nl}Attack +15, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7370,9 +7370,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす剣。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Sword that guards you with fire.{nl}Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7402,9 +7402,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす剣。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Sword that guards you with fire.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7434,9 +7434,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす剣。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Sword that guards you with fire.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7466,9 +7466,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "すべてを焼き尽くす強力な火炎剣。{nl}攻撃力＋１５",
-  "en": "",
+  "en": "Mighty fire sword. Burns all.{nl}Attack +15",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7498,9 +7498,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "触れる者を凍らせる冷気の剣。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Frost sword. Freezes on contact.{nl}Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7530,9 +7530,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "触れる者を凍らせる冷気の剣。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Cold sword that freezes at touch{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7562,9 +7562,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "触れる者を凍らせる冷気の剣。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Cold sword that freezes at touch{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7594,9 +7594,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "抜き取ると冷気を出す伝説の名刀。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Fabled blade, icy when drawn.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7626,9 +7626,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷神の電磁場を作り出す電気の剣。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Electric sword wreathed in the{nl}thunder god's power. Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7658,9 +7658,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷神の電磁場を作り出す電気の剣。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Electric sword wreathed in the{nl}thunder god's power. Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7690,9 +7690,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷神の電磁場を作り出す電気の剣。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Electric sword wreathed in the{nl}thunder god's power. Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7722,9 +7722,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "斬る者を石に変える魔法の剣。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Magic sword. Its cut petrifies.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7754,9 +7754,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "天使の加護を得るという神聖剣。{nl}攻撃力＋１２　ジェムタイプ：青",
-  "en": "",
+  "en": "Holy sword blessed by angels.{nl}Attack +12, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7786,9 +7786,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "水蛇の尾から生まれた神聖の名剣。{nl}攻撃力＋１４　ジェムタイプ：青",
-  "en": "",
+  "en": "Holy blade of a water serpent's{nl}tail. Attack +14, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7818,9 +7818,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "持つ者を魔から守る伝説の神聖剣。{nl}攻撃力＋２０",
-  "en": "",
+  "en": "Fabled holy sword that wards off{nl}evil. Attack +20",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7850,9 +7850,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "闇の力を秘めた暗黒の剣。{nl}攻撃力＋１２",
-  "en": "",
+  "en": "Dark sword with dark powers.{nl}Attack +12",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7882,9 +7882,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "触れる者を恐怖に陥れる暗黒の剣。{nl}攻撃力＋１４",
-  "en": "",
+  "en": "Dark sword. Its touch terrifies.{nl}Attack +14",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7914,9 +7914,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ティールの力を秘めた暗黒剣。{nl}攻撃力＋１６",
-  "en": "",
+  "en": "Dark sword with dark god Tyr's{nl}power. Attack +16",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7946,9 +7946,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "刃先がボロボロのさびた剣。{nl}攻撃力＋１",
-  "en": "",
+  "en": "Rusty sword with a ragged edge.{nl}Attack +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7978,9 +7978,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "鋭い刀身を備えた細身の剣。{nl}攻撃力＋３　ジェムタイプ：赤",
-  "en": "",
+  "en": "Slender sword with a keen blade.{nl}Attack +3, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8010,9 +8010,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "必ず緑ジェムを出す長剣。{nl}攻撃力＋１０　ジェムタイプ：緑",
-  "en": "",
+  "en": "Longsword: always green Gems.{nl}Attack +10, Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8042,9 +8042,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "もっとも一般的な三つ又の槍。{nl}攻撃力＋３",
-  "en": "",
+  "en": "Most common three-pronged spear.{nl}Attack +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8074,9 +8074,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高い攻撃力を持つ鋼鉄の槍。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Steel spear with high attack.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8106,9 +8106,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "鋭い刃先を備えた槍。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "",
+  "en": "Spear with a keen edge.{nl}Attack +10, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8138,9 +8138,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす槍。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Spear that guards you with fire.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8170,9 +8170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす槍。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Spear that guards you with fire.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8202,9 +8202,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす槍。{nl}攻撃力＋７",
-  "en": "",
+  "en": "Spear that guards you with fire.{nl}Attack +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8234,9 +8234,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷神の雷を起こす電気の槍。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Spear with a thunder god's bolt.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8266,9 +8266,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷神の雷を起こす電気の槍。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Spear with a thunder god's bolt.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8298,9 +8298,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷神の雷を起こす電気の槍。{nl}攻撃力＋７",
-  "en": "",
+  "en": "Spear with a thunder god's bolt.{nl}Attack +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8330,9 +8330,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "神聖な天の光を宿した槍。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Spear filled with heaven's light{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8362,9 +8362,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "青龍の鱗からつくった片刃の槍。{nl}攻撃力＋１５　ジェムタイプ：青",
-  "en": "",
+  "en": "Single-edged Seiryu scale spear.{nl}Attack +15, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8394,9 +8394,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "軍神オーディンの光を宿した槍。{nl}攻撃力＋１８",
-  "en": "",
+  "en": "Holds the light of war god Odin.{nl}Attack +18",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8426,9 +8426,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "闇の力を秘めた暗黒の槍。{nl}攻撃力＋８",
-  "en": "",
+  "en": "Dark spear with dark powers.{nl}Attack +8",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8458,9 +8458,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "黒騎士たちの愛用した漆黒の槍。{nl}攻撃力＋９",
-  "en": "",
+  "en": "Jet-black spear, loved by the{nl}black knights. Attack +9",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8490,9 +8490,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "暗黒騎士の紋章のついた槍。{nl}攻撃力＋２０　ジェムタイプ：赤",
-  "en": "",
+  "en": "Spear with a dark knight's crest{nl}Attack +20, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8522,9 +8522,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "トクロフの木から造った強力な槍。{nl}攻撃力＋１１　ジェムタイプ：青",
-  "en": "",
+  "en": "Strong spear of Tokrov wood.{nl}Attack +11, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8554,9 +8554,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "神聖なる月光の光に守られた槍。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Spear guarded by holy moonlight.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8586,9 +8586,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "流星のごとく相手をなぎ倒す名槍。{nl}攻撃力＋１７",
-  "en": "",
+  "en": "Mows down foes like a meteor.{nl}Attack +17",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8618,9 +8618,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "最も一般的な戦闘用ハンマー。{nl}攻撃力＋３",
-  "en": "",
+  "en": "Most common battle hammer.{nl}Attack +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8650,9 +8650,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "鋼鉄球のついた強力なこん棒。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Strong club with a steel ball.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8682,9 +8682,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "オーガの愛用するハンマー。{nl}攻撃力＋９　ジェムタイプ：赤",
-  "en": "",
+  "en": "Hammer beloved by ogres.{nl}Attack +9, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8714,9 +8714,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "一撃必殺の破壊力を持つハンマー。{nl}攻撃力＋１６",
-  "en": "",
+  "en": "Hammer that can kill in one blow{nl}Attack +16",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8746,9 +8746,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "戦闘用に作られた斧。{nl}攻撃力＋１３",
-  "en": "",
+  "en": "Axe made for battle.{nl}Attack +13",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8778,9 +8778,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "氷で造られた冷気を帯びたこん棒。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Freezing-cold club made of ice.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8810,9 +8810,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "氷で造られた冷気を帯びたこん棒。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Freezing-cold club made of ice.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8842,9 +8842,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "氷で造られた冷気を帯びたこん棒。{nl}攻撃力＋７",
-  "en": "",
+  "en": "Freezing-cold club made of ice.{nl}Attack +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8874,9 +8874,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷を引き起こすこん棒。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Club that calls down lightning.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8906,9 +8906,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷を引き起こすこん棒。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Club that calls down thunder.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8938,9 +8938,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷を引き起こすこん棒。{nl}攻撃力＋７　ジェムタイプ：青",
-  "en": "",
+  "en": "Club that calls down thunder.{nl}Attack +7, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8970,9 +8970,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷神トール愛用の伝説のハンマー。{nl}攻撃力＋２０",
-  "en": "",
+  "en": "Fabled hammer of the thunder god{nl}Thor. Attack +20",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9002,9 +9002,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "東洋の大地が生んだ幻のハンマー。{nl}攻撃力＋１８",
-  "en": "",
+  "en": "Mythic hammer born of Eastern{nl}soil. Attack +18",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9034,9 +9034,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "飛距離のある一般的な弓。{nl}攻撃力＋２",
-  "en": "",
+  "en": "Common bow with a long range.{nl}Attack +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9066,9 +9066,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "巨人の愛用した巨大な弓。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Huge bow beloved by giants.{nl}Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9098,9 +9098,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "戦闘用に改良された強力な弓。{nl}攻撃力＋７",
-  "en": "",
+  "en": "Strong bow improved for battle.{nl}Attack +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9130,9 +9130,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "軍神アテナの加護を受けた弓。{nl}攻撃力＋１２",
-  "en": "",
+  "en": "Bow blessed by the war goddess{nl}Athena. Attack +12",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9162,9 +9162,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "射られた矢を炎と変える弓。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Bow that turns arrows to flame.{nl}Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9194,9 +9194,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "射られた矢を炎と変える弓。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Bow that turns arrows to flame.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9226,9 +9226,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "射られた矢を炎と変える弓。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Bow that turns arrows to flame.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9258,9 +9258,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "電磁場を作り出す電気の弓。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Electric bow wreathed in{nl}lightning. Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9290,9 +9290,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "電磁場を作り出す電気の弓。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Electric bow wreathed in{nl}lightning. Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9322,9 +9322,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "電磁場を作り出す電気の弓。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Electric bow wreathed in{nl}lightning. Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9354,9 +9354,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "",
+  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9386,9 +9386,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔女リリスの闇の魔力を秘めた弓。{nl}攻撃力＋１２",
-  "en": "",
+  "en": "Bow with the witch Lilith's dark{nl}magic. Attack +12",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9418,9 +9418,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アポロン神の加護を得た神聖な弓。{nl}攻撃力＋１１　ジェムタイプ：青",
-  "en": "",
+  "en": "Holy bow blessed by Apollo.{nl}Attack +11, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9450,9 +9450,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "女神アルテミスの愛用した光の弓。{nl}攻撃力＋１６　ジェムタイプ：青",
-  "en": "",
+  "en": "Goddess Artemis's bow of light.{nl}Attack +16, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9482,9 +9482,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "異国の鳥の羽で造られた幻の弓。{nl}攻撃力＋１５",
-  "en": "",
+  "en": "Mythic bow of foreign feathers.{nl}Attack +15",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9514,9 +9514,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "一般的な機械兵用の装備。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Common automaton gear.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9546,9 +9546,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "強力な破壊力を持つ機械兵用装備。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Powerful automaton gear.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9578,9 +9578,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "打撃と共に電気ショックを与える。{nl}攻撃力＋１２",
-  "en": "",
+  "en": "Hits with an electric shock.{nl}Attack +12",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9610,9 +9610,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "一撃必殺の改良型装備。{nl}攻撃力＋１５",
-  "en": "",
+  "en": "Improved gear. Kills in one hit.{nl}Attack +15",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9642,9 +9642,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ミサイル機能を持つ発射型アーム。{nl}攻撃力＋０",
-  "en": "",
+  "en": "Launcher arm that fires missiles{nl}Attack +0",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9674,9 +9674,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５連装のマイクロミサイル。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Five-barreled micro missiles.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9706,9 +9706,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "細かいミサイルを乱射するアーム。{nl}攻撃力＋０",
-  "en": "",
+  "en": "Arm that sprays tiny missiles.{nl}Attack +0",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9738,9 +9738,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "敵１体を焼き焦がすレーザー兵器。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Laser that scorches one enemy.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9770,9 +9770,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "敵全体を炎に包むレーザー兵器。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Laser that engulfs all enemies{nl}in flame. Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9802,9 +9802,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "敵全体に矢の雨を降らせる。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Rains arrows on all enemies.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9834,9 +9834,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "敵全体に炎の雨を降らせる。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Rains fire on all enemies.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9866,9 +9866,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ボウガンです　　　　　{nl}攻撃力＋０",
-  "en": "",
+  "en": "This is the Crossbow{nl}Attack +0",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9898,9 +9898,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ボウキャノンです　　　{nl}攻撃力＋０",
-  "en": "",
+  "en": "This is the Bow Cannon{nl}Attack +0",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9930,9 +9930,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9962,9 +9962,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9994,9 +9994,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10026,9 +10026,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10058,9 +10058,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10090,9 +10090,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10122,9 +10122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "普通の防具用の服。{nl}防御力＋１",
-  "en": "",
+  "en": "Ordinary protective clothes.{nl}Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10154,9 +10154,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔法攻撃専用の一般的なローブ。{nl}防御力＋１　魔法防御＋２",
-  "en": "",
+  "en": "Common robe made against magic.{nl}Defense +1, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10186,9 +10186,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "風の精が気まぐれに造ったローブ。{nl}防御力＋２　魔法防御＋２",
-  "en": "",
+  "en": "Made on a wind spirit's whim.{nl}Defense +2, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10218,9 +10218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "天使の羽を織り込んだローブ。{nl}防御力＋２　魔法防御＋８",
-  "en": "",
+  "en": "Robe woven with angel feathers.{nl}Defense +2, Magic Defense +8",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10250,9 +10250,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "モンスターの皮から造った鎧。{nl}防御力＋２",
-  "en": "",
+  "en": "Armor made of monster hide.{nl}Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10282,9 +10282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "激戦用に厚手の皮で造った鎧。{nl}防御力＋３",
-  "en": "",
+  "en": "Thick hide armor for hard fights{nl}Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10314,9 +10314,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "異国の暗殺者が身にまとう黒装束。{nl}防御力＋３　魔法防御＋４",
-  "en": "",
+  "en": "Black garb of foreign assassins.{nl}Defense +3, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10346,9 +10346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "火ネズミの皮から造った強度な服。{nl}防御力＋１　魔法防御＋５",
-  "en": "",
+  "en": "Tough garb made of fire rat hide{nl}Defense +1, Magic Defense +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10378,9 +10378,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "水の妖精が愛用したというドレス。{nl}防御力＋１　魔法防御＋６",
-  "en": "",
+  "en": "Dress a water fairy once loved.{nl}Defense +1, Magic Defense +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10410,9 +10410,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "７色の光に守られた魔法のドレス。{nl}防御力＋２　魔法防御＋１０",
-  "en": "",
+  "en": "Dress guarded by rainbow light.{nl}Defense +2, Magic Defense +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10442,9 +10442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "鎖をつなぎ合わせた鉄の鎧。{nl}防御力＋４",
-  "en": "",
+  "en": "Iron armor of linked chains.{nl}Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10474,9 +10474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "良質の鎖だけを使った強度な鎧。{nl}防御力＋８",
-  "en": "",
+  "en": "Tough armor made purely of fine{nl}chains. Defense +8",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10506,9 +10506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "信仰の光に満ちた特殊な鎧。{nl}防御力＋１０　魔法防御＋１０",
-  "en": "",
+  "en": "Special armor of faith's light.{nl}Defense +10, Magic Defense +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10538,9 +10538,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "動きやすい鉄製の鎧。{nl}防御力＋５",
-  "en": "",
+  "en": "Iron armor that's easy to move{nl}in. Defense +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10570,9 +10570,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "正面に鋼鉄を埋め込んだ鉄の鎧。{nl}防御力＋７",
-  "en": "",
+  "en": "Iron armor with a steel front.{nl}Defense +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10602,9 +10602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "全てを鋼鉄で固めた強力な鎧。{nl}防御力＋１０",
-  "en": "",
+  "en": "Mighty armor of solid steel.{nl}Defense +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10634,9 +10634,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "青龍の鱗から造った特殊な鎧。{nl}防御力＋１４　魔法防御＋５",
-  "en": "",
+  "en": "Special armor of Seiryu scales.{nl}Defense +14, Magic Defense +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10666,9 +10666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "炎の紋章が刻まれた鎧。{nl}防御力＋３　魔法防御＋１",
-  "en": "",
+  "en": "Armor etched with a fire crest.{nl}Defense +3, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10698,9 +10698,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "炎の紋章が刻まれた鎧。{nl}防御力＋４　魔法防御＋２",
-  "en": "",
+  "en": "Armor etched with a fire crest.{nl}Defense +4, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10730,9 +10730,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "炎の紋章が刻まれた鎧。{nl}防御力＋５　魔法防御＋３",
-  "en": "",
+  "en": "Armor etched with a fire crest.{nl}Defense +5, Magic Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10762,9 +10762,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "氷の紋章が刻まれた鎧。{nl}防御力＋３　魔法防御＋１",
-  "en": "",
+  "en": "Armor etched with an ice crest.{nl}Defense +3, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10794,9 +10794,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "氷の紋章が刻まれた鎧。{nl}防御力＋４　魔法防御＋２",
-  "en": "",
+  "en": "Armor etched with an ice crest.{nl}Defense +4, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10826,9 +10826,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "氷の紋章が刻まれた鎧。{nl}防御力＋５　魔法防御＋３",
-  "en": "",
+  "en": "Armor etched with an ice crest.{nl}Defense +5, Magic Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10858,9 +10858,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷の紋章が刻まれた鎧。{nl}防御力＋３　魔法防御＋１",
-  "en": "",
+  "en": "Armor with a lightning crest.{nl}Defense +3, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10890,9 +10890,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷の紋章が刻まれた鎧。{nl}防御力＋４　魔法防御＋２",
-  "en": "",
+  "en": "Mail etched with a thunder crest{nl}Defense +4, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10922,9 +10922,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷の紋章が刻まれた鎧。{nl}防御力＋５　魔法防御＋３",
-  "en": "",
+  "en": "Mail etched with a thunder crest{nl}Defense +5, Magic Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10954,9 +10954,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "司祭の祈りを封じ込めた鎧。{nl}防御力＋４　魔法防御＋２",
-  "en": "",
+  "en": "Armor holding a priest's prayer.{nl}Defense +4, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10986,9 +10986,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "天使が愛用したというガラスの鎧。{nl}防御力＋６　魔法防御＋６",
-  "en": "",
+  "en": "Glass armor an angel once wore.{nl}Defense +6, Magic Defense +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11018,9 +11018,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "聖なる生地で造られた光の衣装。{nl}防御力＋８　魔法防御＋６",
-  "en": "",
+  "en": "Radiant garb of holy cloth.{nl}Defense +8, Magic Defense +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11050,9 +11050,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "暗黒の力を得る血染めの鎧。{nl}防御力＋６　魔法防御＋１",
-  "en": "",
+  "en": "Bloodstained. Gives dark power.{nl}Defense +6, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11082,9 +11082,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "暗黒の力を得る血染めの鎧。{nl}防御力＋８　魔法防御＋２",
-  "en": "",
+  "en": "Bloodstained. Gives dark power.{nl}Defense +8, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11114,9 +11114,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "暗黒の力を得る血染めの鎧。{nl}防御力＋１２　魔法防御＋３",
-  "en": "",
+  "en": "Bloodstained. Gives dark power.{nl}Defense +12, Magic Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11146,9 +11146,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "妖精フィリスの加護を得た鎧。{nl}防御力＋１０　魔法防御＋２",
-  "en": "",
+  "en": "Armor blessed by fairy Phyllis.{nl}Defense +10, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11178,9 +11178,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "謎の紋章「大和」が刻まれた鎧。{nl}防御力＋１２　魔法防御＋４",
-  "en": "",
+  "en": "Armor with the crest 'Yamato'.{nl}Defense +12, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11210,9 +11210,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "透き通った湖面のような美しい鎧。{nl}防御力＋８　魔法防御＋７",
-  "en": "",
+  "en": "Lovely armor, clear as a lake.{nl}Defense +8, Magic Defense +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11242,9 +11242,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーよろい１です　　",
-  "en": "",
+  "en": "This is dummy armor 1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11274,9 +11274,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーよろい２です　　",
-  "en": "",
+  "en": "This is dummy armor 2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11306,9 +11306,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "大天使の加護を得た光の盾。{nl}防御力＋０　魔法防御＋１０",
-  "en": "",
+  "en": "Archangel-blessed light shield.{nl}Defense +0, Magic Defense +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11338,9 +11338,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "灼熱の炎を封じ込めた赤のリング。{nl}防御力＋０　魔法防御＋１",
-  "en": "",
+  "en": "Red ring sealing searing flames.{nl}Defense +0, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11370,9 +11370,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "聖水を凍らせて造った青のリング。{nl}防御力＋０　魔法防御＋１",
-  "en": "",
+  "en": "Blue ring of frozen holy water.{nl}Defense +0, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11402,9 +11402,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷神の加護を得た黄のリング。{nl}防御力＋０　魔法防御＋１",
-  "en": "",
+  "en": "Yellow ring of the thunder god.{nl}Defense +0, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11434,9 +11434,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "天使の輪によく似た白のリング。{nl}防御力＋０　魔法防御＋１",
-  "en": "",
+  "en": "White ring like an angel's halo.{nl}Defense +0, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11466,9 +11466,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "闇の力で染められた黒のリング。{nl}防御力＋０　魔法防御＋１",
-  "en": "",
+  "en": "Black ring tinted by dark power.{nl}Defense +0, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11498,9 +11498,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "風神の加護を得た透明のリング。{nl}すばやさをＵＰ",
-  "en": "",
+  "en": "Clear ring of the wind god.{nl}Raises Speed",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11530,9 +11530,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "技の能力を引き出す紫のリング。{nl}技をＵＰ",
-  "en": "",
+  "en": "Purple ring unlocking skill.{nl}Raises Skill",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11562,9 +11562,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔力を引き出す銀色のリング。{nl}防御力＋０　魔法防御＋２",
-  "en": "",
+  "en": "Silver ring unlocking magic.{nl}Defense +0, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11594,9 +11594,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "腕を守る鋼鉄の手袋。{nl}防御力＋１",
-  "en": "",
+  "en": "Steel gloves guarding the arms.{nl}Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11626,9 +11626,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔術師の愛用した銀色の腕輪。{nl}防御力＋０　魔法防御＋２",
-  "en": "",
+  "en": "Silver bangle favored by mages.{nl}Defense +0, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11658,9 +11658,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "全身の力を引き出す特殊な腕輪。{nl}キャラクターの成長力をＵＰ",
-  "en": "",
+  "en": "Band unlocking full potential.{nl}Raises character growth",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11690,9 +11690,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "伝説の聖者の愛用した聖なる冠。{nl}防御力＋１　魔法防御＋４",
-  "en": "",
+  "en": "Holy crown of a fabled saint.{nl}Defense +1, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11722,9 +11722,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "妖精の加護を得た緑のリング。{nl}防御力＋０　魔法防御＋４",
-  "en": "",
+  "en": "Green ring blessed by fairies.{nl}Defense +0, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11754,9 +11754,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "大天使の加護を得た七色のリング。{nl}防御力＋０　魔法防御＋４",
-  "en": "",
+  "en": "Rainbow ring, archangel-blessed.{nl}Defense +0, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11786,9 +11786,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "妖精フィリスの愛用したリボン。{nl}防御力＋０　魔法防御＋２",
-  "en": "",
+  "en": "The fairy Phyllis's own ribbon.{nl}Defense +0, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11818,9 +11818,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "司祭の身につけた銀の冠。{nl}防御力＋０　魔法防御＋４",
-  "en": "",
+  "en": "Silver crown worn by priests.{nl}Defense +0, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11850,9 +11850,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "星の光が散りばめられた伝説の冠。{nl}防御力＋０　魔法防御＋６",
-  "en": "",
+  "en": "Fabled crown set with starlight.{nl}Defense +0, Magic Defense +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11882,9 +11882,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "軍神ヘルメスの愛用したブーツ。{nl}防御力＋１　魔法防御＋１",
-  "en": "",
+  "en": "Boots favored by war god Hermes.{nl}Defense +1, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11914,9 +11914,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "護身用に造られた魔法の首飾り。{nl}防御力＋０　魔法防御＋２",
-  "en": "",
+  "en": "Magic necklace for protection.{nl}Defense +0, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11946,9 +11946,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "風の精が愛用したマント。{nl}防御力＋１　魔法防御＋１",
-  "en": "",
+  "en": "Cloak favored by a wind spirit.{nl}Defense +1, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11978,9 +11978,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "星の紋章が刻まれた金のリング。{nl}防御力＋０　魔法防御＋５",
-  "en": "",
+  "en": "Gold ring with a star crest.{nl}Defense +0, Magic Defense +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12010,9 +12010,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "板金製の機械兵用装甲。{nl}防御力＋５",
-  "en": "",
+  "en": "Sheet-metal automaton armor.{nl}Defense +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12042,9 +12042,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "高度な耐魔性を持つミスリル装甲。{nl}防御力＋８　魔法防御＋２",
-  "en": "",
+  "en": "Magic-resistant mithril armor.{nl}Defense +8, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12074,9 +12074,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カルボナイトで強化された装甲。{nl}防御力＋１０",
-  "en": "",
+  "en": "Armor hardened with Carbonite.{nl}Defense +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12106,9 +12106,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "対魔法用に改良された装甲。{nl}防御力＋１０　魔法防御＋４",
-  "en": "",
+  "en": "Armor modified to resist magic.{nl}Defense +10, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12138,9 +12138,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "特殊な素材で造られた軽量型装甲。{nl}防御力＋８　魔法防御＋８",
-  "en": "",
+  "en": "Light armor of special material.{nl}Defense +8, Magic Defense +8",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12170,9 +12170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どんな攻撃にも耐える最高の装甲。{nl}防御力＋２０　魔法防御＋２０",
-  "en": "",
+  "en": "The best armor. Withstands all.{nl}Defense +20, Magic Defense +20",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12202,9 +12202,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "金属片をつなぎあわせて作った鎧。{nl}防御力＋３",
-  "en": "",
+  "en": "Armor of linked metal pieces.{nl}Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12234,9 +12234,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーぼうぐです　　　",
-  "en": "",
+  "en": "This is dummy armor",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12266,9 +12266,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーぼうぐです　　　",
-  "en": "",
+  "en": "This is dummy armor",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12298,9 +12298,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーぼうぐです　　　",
-  "en": "",
+  "en": "This is dummy armor",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12330,9 +12330,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ダミーぼうぐです　　　",
-  "en": "",
+  "en": "This is dummy armor",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12362,9 +12362,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "進化の木から採れた甘い実。{nl}モンスターの進化をうながす。",
-  "en": "",
+  "en": "Sweet fruit of the evolution{nl}tree. Makes monsters evolve.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12394,9 +12394,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "古代魔術の知識が詰まった魔道書。{nl}魔術師をクラスチェンジさせる。",
-  "en": "",
+  "en": "Grimoire of ancient magic. Lets{nl}mages change class.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12426,9 +12426,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "闇の紋章が刻まれた銅貨。冥界の王{nl}を呼び起こす力を持つといわれる。",
-  "en": "",
+  "en": "Copper Dark Crest coin. Said to{nl}wake the King of the Underworld.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12458,9 +12458,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "北風が運んでくれる甘いシロップ。",
-  "en": "",
+  "en": "Sweet syrup, carried here by the{nl}north wind.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12490,9 +12490,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "妖精が作る、甘くておいしい{nl}手づくりケーキ。",
-  "en": "",
+  "en": "Sweet, tasty homemade cake baked{nl}by fairies.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12522,9 +12522,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "その筋では評判の幻のワイン。{nl}乾いた喉をいやすには最適。",
-  "en": "",
+  "en": "Elusive wine, famed among those{nl}who know. Fine for a dry throat.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12554,9 +12554,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "潜在するスーパースター能力を{nl}引き出す特殊なジュエル。",
-  "en": "",
+  "en": "Special Jewel that draws out{nl}hidden superstar abilities.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12586,9 +12586,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "スーパースター能力を破壊して{nl}しまう不吉なジュエル。",
-  "en": "",
+  "en": "Ominous Jewel that destroys{nl}superstar abilities.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12618,9 +12618,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "軍神ヘルメスが光の文字を{nl}刻んだとされる漆黒の石版。",
-  "en": "",
+  "en": "Jet-black tablet. War god Hermes{nl}wrote on it in light, they say.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12650,9 +12650,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いたずらなニンフが女神の涙を{nl}入れて飲んだとされる伝説の杯。",
-  "en": "",
+  "en": "Fabled cup a mischievous nymph{nl}drank a goddess's tears from.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12682,9 +12682,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ファリーナに伝わる伝説の水晶。{nl}炎のような美しい光を放つ。",
-  "en": "",
+  "en": "Legendary crystal of Farina. Its{nl}lovely light burns like fire.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12714,9 +12714,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "二頭の獅子をデザインした、古ぼけ{nl}た勲章。",
-  "en": "",
+  "en": "Worn old medal bearing a design{nl}of two lions.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12746,9 +12746,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "鉄をさらに硬くする黒色の鉱石。{nl}武器の材料になる。",
-  "en": "",
+  "en": "Black ore that makes iron even{nl}harder. Used to make weapons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12778,9 +12778,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "水晶に似た硬質の石。{nl}武器の材料になる。",
-  "en": "",
+  "en": "Hard stone resembling crystal.{nl}Used to make weapons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12810,9 +12810,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "天地の神々が生んだという幻の石。{nl}軽くて硬く、強い魔力を秘める。",
-  "en": "",
+  "en": "Mythic stone of the gods. Light,{nl}hard and full of strong magic.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12842,9 +12842,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "太古の文明で使用されたという{nl}伝説の石。",
-  "en": "",
+  "en": "Legendary stone, they say used{nl}by an ancient civilization.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12874,9 +12874,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "伝説の魔獣、青龍の鱗。非常に硬質{nl}なため、武器の材料に重宝される。",
-  "en": "",
+  "en": "Scale of the magic beast Seiryu.{nl}Very hard. Prized for weapons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12906,9 +12906,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "機械兵の心臓部。その機構は完全に{nl}ブラックボックスになっている。",
-  "en": "",
+  "en": "Heart of an automaton. How it{nl}works is a complete black box.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12938,9 +12938,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ひみつの店の会員証。",
-  "en": "",
+  "en": "Membership card of a secret shop",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12970,9 +12970,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "妖精のつくったかぜ薬。",
-  "en": "",
+  "en": "Cold medicine made by fairies.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13002,9 +13002,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "なめらかな肌触りをした硬質な石。{nl}宝石として珍重する地方もある。",
-  "en": "",
+  "en": "Hard stone, smooth to the touch.{nl}Some regions prize it as a gem.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13034,9 +13034,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何かの木の木の実。",
-  "en": "",
+  "en": "Fruit of some tree or other.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

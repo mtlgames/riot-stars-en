@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ごめんなさい。{nl}カジノは　まだ{nl}準備中なの。{page}",
-  "en": "",
+  "en": "Sorry! The casino isn't{nl}open yet.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いらっしゃいませ！！{nl}カジノへ　ようこそ！{nl}店の準備があるから、{nl}ちょっと待っててね。",
-  "en": "",
+  "en": "Welcome to the casino!{nl}We're still getting{nl}ready, so wait just a{nl}moment, okay?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

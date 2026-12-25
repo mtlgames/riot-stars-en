@@ -1,0 +1,129 @@
+# face	name	sex	note
+0	hero (player)	m	about 18, headband; {player:0000} in battle, {player_s:0000} in towns
+1	Cain	m	cool swordsman of the 9th
+2	Sykes	m	gruff veteran, second-in-command; narrates 41_0103-0105
+3	Fay	f	ice-dragon tamer; also 118, 119
+4	Ridge	m	archer; also 11a; hexmap_07_0055, 0059, 0152 are the princess's lines
+5	Gaira	m	Alfred's aide in stage 16
+6	Timmie	f	fairy; normal and cheerful face, also 3b, e9, eb; narrates 41_0585-0587; hexmap_43_0083 and 0143 are Sykes
+7	Helfer	m	Minister of War; also 11c, 17f; disguised as 39
+8	Anselmo	m	First Lieutenant, bobbed hair, sour superior of the 9th
+9	Lyon	m	commander of the 1st Army; in script_21 left on a tactics adviser in the square (casual, and one female line, 0066)
+a	Fernando	m	commander of the 2nd Army
+c	Neil	m	6th Army; the same portrait is the captured knight of Leclere in stage 13
+d	Jake	m	Cress's aide
+e	Marana	m	cowardly officer of stage 0, returns in stage 38
+f	Crippen	m	fortress commander; hexmap_16_0050-0065 are Rimul's lines
+10	Rimul	f	general of the Crimson Knights; also 11d
+11	Lendl	m	Rimul's lieutenant; hexmap_17_0088 is probably Mamu's line
+12	Dr. Crimea	m	Seneca's father, elderly scientist
+13	Seneca	m	young engineer; hexmap_43_0022 is one of the party
+14	Prince Foag	m	first prince, about 25; narrates 41_0892-0894
+15	Prince Truffe	m	second prince, long hair, about 18
+16	Princess Caviar	f	about 16, natural face; also 11f, 15b; hexmap_07_0024-0027 are the hero's party
+17	Felix	m	old governor of Farina
+18	Gilford	m	Imperial general, secretly a Dark Elf; narrates 41_0337-0339
+1c	Annette	f	Dorgan's daughter
+1d	Arnold	m	Dorgan's son, teenager
+1e	Dorgan	m	village head on Ferrisland
+1f	Yuiti	m	demon, long pale hair, says ore
+20	Seti	f	demon, playful and cruel; hexmap_26_0013-0033 are lesser demons
+21	Shiron	m	martial artist, older brother
+22	Solon	m	martial artist, younger brother, Imperial soldier when met
+23	Father Batou	m	young priest of Bernard Church; script_31_0152 is a debug menu
+24	Maya	f	girl who keeps the undead, turban
+25	Aries (as himself)	m	the dancer after his reveal; in script_20 the dancer who lost a ring; hexmap_43_0081 is a girl's cry
+27	Kazarov	m	captain of the Black Knights; the same portrait is Mamu in stage 17
+28	Cress	f	commander of the 5th Army; in stage 41 the portrait of Mamu's sister
+2a	Shasta	m	mage of the 9th
+2b	Beatrice	f	7th Army squad leader
+2c	Konev	m	explorer in Marvelas
+2d	Marsh	m	ship's captain
+2e	Ivan	m	general of the 8th Army
+30	Tasim	m	twin giant
+31	Kasim	m	twin giant
+32	keeper of the Forest Hall	f	brisk mistress of magic, never named
+33	Phantom	m	boy of the mansion on the islet, prankster
+34	Irvine	m	Imperial officer in a helmet: Irvine in stage 13, Mazarow in stage 37
+35	Imperial officer	m	generic pompous officer: fort commanders, Hugo in stage 19, bandit "general" in stage 20
+36	Kaizard	m	polite necromancer
+37	Father Nacor	m	sick old priest in Capella
+38	Alfred	m	commander of the 7th Army; hexmap_16_0009-0013 is an Imperial officer; hexmap_37_0024 a rebel
+39	hooded man (Helfer)	m	Helfer in a hood, not to be named before stage 25
+3a	helmeted soldier	m	Helfer's killer in script_41, Anselmo's soldier in stage 41
+3b	Timmie (surprised)	f	same as 6; hexmap_43_0116 and 0121 are Seneca
+40	martial arts pupil	m	Shiron's pupil, says -ssu
+44	bandit	m	henchman in stage 20
+45	bandit (second)	m	henchman in stage 20
+50	Carline heavy soldier	m	knight of the 9th in stage 2, 7th Army man in script_34
+56	convoy captain	m	Imperial captain who loses Seneca, always unlucky
+90	Manuela	f	Femina's older sister
+93	Femina	f	witch of Beldisa
+94	girl seeking revenge	f	teenager, joins in stage 15, wants to avenge her sister
+96	hobbit villager	m	guards the elder's house
+97	hobbit villager (second)	m	Merzario woods
+98	Fiver	m	the elder's son
+9a	hobbit townsman	m	in the houses, explains hobbit skills
+9b	orc	m	all orcs
+aa	giant	m	only says "Mooon"
+af	lizardman	m	swamp guards
+b0	lizardman shopkeeper	m	weapon shop of Chiesa
+b4	Treize	m	lesser demon
+c1	Tita	f	fairy girl
+c2	pixie	f	explains pixie skills
+c4	fairy (long hair)	f	one line in the houses, soft and polite
+e7	hero (cheerful)	m	same as 0
+e8	hero (grim)	m	same as 0
+e9	Timmie (angry)	f	same as 6
+eb	Timmie (worried)	f	same as 6
+118	Fay (worried)	f	same as 3; hexmap_05_0028 and 0030 mix Timmie's and Fay's lines
+119	Fay (sad)	f	same as 3
+11a	Ridge (serious)	m	same as 4
+11b	Aries (dancer)	m	disguised as a woman; everybody says "she" until stage 24
+11c	Helfer (angry)	m	same as 7; hexmap_43_0099-0113 are Timmie's lines
+11d	Rimul (beaten)	f	same as 10
+11f	Princess Caviar (stern)	f	same as 16, for her royal commands
+149	Eurus	?	Unit 3, automaton, speaks machine code
+14f	Notus	?	Unit 4, automaton, speaks machine code
+153	weapon shop owner	m	father of 161, recovers from his cold
+154	bearded odd-job man	m	"Happy?" fellow with oira; also shopkeepers, a wine dealer, a factory worker
+155	weapon shop woman	f	tough and jolly; JP is rather male
+156	members' shop woman	f	elegant, familiar
+15a	beast shop girl	f	polite, loves her monsters
+15b	Princess Caviar (sad)	f	same as 16
+15d	hobbit smith	m	also hobbit shopkeeper
+15e	dock worker	m	rough; also a townsman grumbling about the elite guard
+15f	casino hostess	f	bubbly
+160	Marvel	f	girl with braids; also townsgirls and a villager in stage 6
+161	young woman	f	shopkeeper's daughter, townswomen
+162	young townsman	m	also the man with the Excalibur bet
+163	townsman	m	young to middle-aged, casual
+164	townsman (short hair)	m	snob of Upmeads and the would-be merchant
+165	older townsman	m	also mayors' servants and a pedlar
+166	townswoman	f	middle-aged
+167	old man	m	hexmap_16_0069 is an Imperial officer
+168	boy	m	glasses, about 8
+169	stern fairy	f	distrusts humans
+16a	fairy cook	f	bakes the cakes
+16b	hermit	m	forest shrine, revives the dead
+16c	Hodges	m	retired officer, tactics lessons
+16d	Norman	m	envoy of Farina
+16e	Ryan	m	Lieutenant, Fernando's man
+16f	nun	f	Bernard Church
+170	young guard	m	Carline and allied guards; Wolf of Farina in stage 19
+171	guard (helmet)	m	also the messenger to Caffi and castle troop seller
+172	Albert	m	Fernando's aide
+173	Imperial soldier	m	all Imperial units, the Black Knights too
+174	Imperial soldier (helmet)	m	all Imperial units
+175	Imperial soldier (long hair)	m	hexmap_07_0015 is Ridge, 0062-0074 is one of the Black Knights
+176	mayor of Marvelas	m	snobbish
+177	mayor of Limrose	m	loves pleasure; also mayor of Caucasus
+178	mayor of Caffi	m	friend of Prince Foag's since childhood
+179	Phyllis	f	head of the fairies
+17a	hobbit elder	m	head of the village on Cecotto Hill, Fiver's father
+17b	king of Rebaque	m	Carline's ally
+17c	lord of the lost town	m	elder of the Lys
+17d	king of Leclere	m	saved in stage 13
+17e	lizardman king	m	silhouette portrait
+17f	Helfer (triumphant)	m	same as 7
+180	hero (tense)	m	same as 0; hexmap_00_0078 and 0123 are the hero

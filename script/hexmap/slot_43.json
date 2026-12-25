@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クッ、{nl}いまいましい雑草どもが。{nl}目にもの見せてくれるわ。{nl}",
-  "en": "",
+  "en": "Ngh, you infuriating{nl}weeds. I'll teach you a{nl}lesson.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファー！{nl}追いつめたぞ！",
-  "en": "",
+  "en": "Helfer! We've got you{nl}cornered!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "追いつめた？{nl}この私を、お前らが{nl}追いつめたというのか？{nl}フハハハハハハ！",
-  "en": "",
+  "en": "Cornered? Me, cornered{nl}by the likes of you? Bwa{nl}ha ha!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何がおかしい？",
-  "en": "",
+  "en": "What's so damn funny?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フハハ、{nl}教えてやろう。{nl}周りをようく見るがいい。{nl}{page}この島には、地上の反乱を{nl}鎮圧するための{nl}レーザー兵器が{nl}備え付けてある。{page}{nl}そして　ここは、{nl}そのコントロール室だ。{page}{nl}お前たちの行動しだいでは{nl}フェリスランドが{nl}吹き飛ぶことになるが、{nl}それでもよいのか？",
-  "en": "",
+  "en": "Bwa ha ha, allow me to{nl}explain. Take a good{nl}look around you.{page}{nl}This island is fitted{nl}with a laser weapon,{nl}built to crush revolts{nl}on the ground.{page}{nl}And this is its control{nl}room.{page}{nl}Depending on what you do{nl}next, Ferrisland will be{nl}blown to bits. Would you{nl}like that?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ひきょうもの！",
-  "en": "",
+  "en": "Coward.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おっと、動くなよ。{page}{nl}照準はセット済みだ。{nl}お前が私に斬りつけるのと{nl}私がこのボタンを押すのと{nl}どちらが早いかな？",
-  "en": "",
+  "en": "Now, now, don't move.{page}{nl}It is already locked on{nl}target. You cut me down,{nl}or I press this button.{page}{nl}Which will be faster, I{nl}wonder?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ・・・！",
-  "en": "",
+  "en": "Ngh...!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どこまでも{nl}卑劣な野郎だ・・・。",
-  "en": "",
+  "en": "Is there nothing too low{nl}for this damn snake...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フハハハ、どうだ{nl}手も足も出まい。{nl}結局、最後は頭の良い者が{nl}勝つということだ。",
-  "en": "",
+  "en": "Bwa ha ha, helpless,{nl}aren't you? In the end,{nl}you see, brains always{nl}win.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "衛兵、{nl}奴らを縛り上げろ！",
-  "en": "",
+  "en": "Guard, tie them up!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ハッ！",
-  "en": "",
+  "en": "Yes, sir!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうした。{nl}早くせんか！",
-  "en": "",
+  "en": "What is it? Get on with{nl}it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "指令官、恐れながら、{nl}その必要はございません。",
-  "en": "",
+  "en": "With all due respect,{nl}Commander, there is no{nl}need for that.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だと？",
-  "en": "",
+  "en": "What!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォード将軍の{nl}命令です。",
-  "en": "",
+  "en": "Those are General{nl}Gilford's orders.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォードだと？{nl}何を寝ぼけたことを{nl}言っておる。{nl}{page}あのへっぽこ魔導師なら、{nl}この私が　始末して{nl}やったではないか。{nl}",
-  "en": "",
+  "en": "Gilford's? Are you{nl}talking in your sleep?{page}{nl}I disposed of that{nl}bumbling sorcerer{nl}myself, did I not?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それでは、{nl}紅の騎士団の虐殺も{nl}指令官が指揮を・・・？{nl}",
-  "en": "",
+  "en": "Then you directed the{nl}massacre of the Crimson{nl}Knights as well, sir...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "今さら、{nl}何を言っておるのだ。{nl}だからこそ、今こうして{nl}我々がこの島に・・・。{page}{nl}ちょっと待て。{nl}お前は、{nl}いったい・・・！？{nl}",
-  "en": "",
+  "en": "Why ask me that now?{nl}That is the very reason{nl}we are here on this{nl}island...{page}{nl}Wait a moment. Who...{nl}are you...!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やはりな。{nl}そういうことか。",
-  "en": "",
+  "en": "I knew it. So that is{nl}how it was.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お、お前は・・・！",
-  "en": "",
+  "en": "Y-You're...!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "我が友、{nl}ギルフォードの無念・・・{nl}そして、{nl}我が部下たちの恨み・・・{page}{nl}今こそ{nl}思い知るがいい！！",
-  "en": "",
+  "en": "For my friend Gilford,{nl}who died in{nl}bitterness...{page}{nl}And for my soldiers, who{nl}died cursing you...{page}{nl}Now you will pay!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ま、待て！",
-  "en": "",
+  "en": "W-Wait!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -986,9 +986,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "グワアアアァァ・・・！！",
-  "en": "",
+  "en": "Gwaaaaah...!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "バ、バカな・・・{nl}ここまで来て、{nl}我が野望は{nl}潰えるというのか・・・。",
-  "en": "",
+  "en": "I-Impossible... To come{nl}this far, only for my{nl}ambition to crumble...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル・・・・・。",
-  "en": "",
+  "en": "Rimul...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムルさん・・・。",
-  "en": "",
+  "en": "Rimul-san...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうしてここへ！？",
-  "en": "",
+  "en": "What are you doing{nl}here!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "けじめをつけに来たのだ。{nl}私なりのな・・・・。",
-  "en": "",
+  "en": "I came to settle things.{nl}In my own way...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あっ・・・！？{nl}あぶないっ・・・！！",
-  "en": "",
+  "en": "Hey...!? Look out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ・・・・{nl}最後の最後まで。{nl}雑草どもが・・・・。{nl}",
-  "en": "",
+  "en": "Ngh... To the bitter{nl}end... you weeds...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1306,9 +1306,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "きゃっ！",
-  "en": "",
+  "en": "Eek!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1338,9 +1338,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何の騒ぎだ、これは？",
-  "en": "",
+  "en": "What the hell's all that{nl}racket?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "マズい、自爆装置だ！！{nl}ヘルファーが倒れたら{nl}起動するように{nl}セットしてあったんだ！",
-  "en": "",
+  "en": "This is bad. A{nl}self-destruct device!!{nl}It was set to go off if{nl}Helfer fell!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "自爆って、{nl}・・・・それじゃあ！？",
-  "en": "",
+  "en": "Self-destruct...? You{nl}mean...!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "このままでは、{nl}島は空中分解・・・。{nl}我々は海の藻屑だ。{nl}",
-  "en": "",
+  "en": "The island will break{nl}apart in midair... and{nl}we will all end up at{nl}the bottom of the sea.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何か手はないのか？",
-  "en": "",
+  "en": "Isn't there anything we{nl}can do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "塔のどこかに{nl}解除装置があるはずだ。{nl}それを探し出せば、{nl}あるいは・・・・・。",
-  "en": "",
+  "en": "There must be a device{nl}to disarm it somewhere{nl}in the tower. If we can{nl}find it, perhaps...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1546,9 +1546,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、行くぞ！",
-  "en": "",
+  "en": "All right, let's go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,9 +1594,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "解除装置なんて{nl}どこにもないよ！",
-  "en": "",
+  "en": "There's no disarming{nl}thingy anywhere!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1626,9 +1626,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,9 +1674,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こっちはダメだ。{nl}そっちは？",
-  "en": "",
+  "en": "Nothing over here. How{nl}about you?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1706,9 +1706,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・だめだ。",
-  "en": "",
+  "en": "...Nothing.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1738,9 +1738,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そんな・・・・。{nl}わたしたち、{nl}死んじゃうの・・・？{nl}",
-  "en": "",
+  "en": "No way... Are we going{nl}to die...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,9 +1786,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ティミー、{nl}お前だけでも脱出しろ。{nl}空を飛べる者を集めて、{nl}早く逃げるんだ！",
-  "en": "",
+  "en": "Timmie, get yourself out{nl}at least. Gather{nl}everyone who can fly and{nl}escape, quick!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1818,9 +1818,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "イヤだよ！{nl}みんなを残して{nl}逃げるなんて{nl}あたし、できないよ！",
-  "en": "",
+  "en": "No! I can't just run{nl}away and leave you all{nl}behind!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1914,9 +1914,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ！{nl}どうしてここに・・・！？",
-  "en": "",
+  "en": "Seneca! What are you{nl}doing here...!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1946,9 +1946,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "理由は後で。{nl}とにかく、一刻も早く{nl}ここから脱出するんだ！{nl}僕について来て！！",
-  "en": "",
+  "en": "I'll explain later. We{nl}have to get out of here,{nl}right away! Follow me!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1994,9 +1994,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル、早くっ！",
-  "en": "",
+  "en": "Rimul, hurry!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2042,9 +2042,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私は・・・・{nl}ここに残る・・・。",
-  "en": "",
+  "en": "I... will stay here...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2074,9 +2074,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・？",
-  "en": "",
+  "en": "...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2106,9 +2106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォードの仇は{nl}討った・・・・。{page}{nl}これ以上、生き恥を{nl}さらすつもりはない。{nl}・・・・さらばだ。{nl}",
-  "en": "",
+  "en": "I have avenged{nl}Gilford...{page}{nl}I have no wish to live{nl}on in shame.{nl}...Farewell.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2154,9 +2154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "な、何をするっ！？",
-  "en": "",
+  "en": "Wh-What are you doing!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2186,9 +2186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それだけの腕があるんだ。{nl}生きてても、恥をさらす{nl}ことなんて、ないさ。{nl}",
-  "en": "",
+  "en": "With skills like yours,{nl}there's no shame in{nl}living.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2218,9 +2218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうそう。{nl}リムルさんで恥なら、{nl}９軍なんて大恥だよね。{nl}",
-  "en": "",
+  "en": "That's right. If you're{nl}a disgrace, Rimul-san,{nl}then the 9th is a huge{nl}disgrace.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,9 +2250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・。",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2298,9 +2298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それに、お前には{nl}もう少し{nl}働いてもらわねえと{nl}困るんだ。{page}{nl}帝国とカーラインの{nl}停戦のためにはな。",
-  "en": "",
+  "en": "Besides, we still need{nl}you to pull a bit more{nl}weight.{page}{nl}For a ceasefire between{nl}the Empire and Carline.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2330,9 +2330,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・勝手にしろ。",
-  "en": "",
+  "en": "...Do as you please.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2378,9 +2378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おのれ・・・奴らめ。{nl}まさか、あの４号機が{nl}やられるとは・・{nl}",
-  "en": "",
+  "en": "Curse them... I never{nl}thought they could{nl}defeat Unit 4...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2426,9 +2426,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファー、そこまでだ。{nl}おとなしく観念しろ！{nl}",
-  "en": "",
+  "en": "Helfer, it's over. Give{nl}yourself up quietly!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2458,9 +2458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "観念だと？{nl}たわけが。{nl}これを見るがいい。",
-  "en": "",
+  "en": "Give myself up? You{nl}fools. Feast your eyes{nl}on this.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2506,9 +2506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうだ、驚いたか？{page}{nl}特別に教えてやろう。{nl}この島は古代ハイランドの{nl}生み出した、{nl}最強の空中要塞だ。{page}{nl}ハイランドの{nl}指導者たちは、{nl}この空の要塞に乗り、{nl}世界を支配したのだ。",
-  "en": "",
+  "en": "Well? Surprised?{page}{nl}Allow me to enlighten{nl}you.{page}{nl}This island is the{nl}mightiest sky fortress{nl}ancient Highland ever{nl}made.{page}{nl}From up here, Highland's{nl}leaders ruled the world.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2554,9 +2554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そして、空に移り住んだ{nl}指導者たちは、{nl}地上のことが{nl}見えなくなった。{page}{nl}特権意識におぼれ、{nl}堕落し、{nl}ハイランドは{nl}滅亡していった。",
-  "en": "",
+  "en": "And once they'd moved up{nl}to the sky, those{nl}leaders lost sight of{nl}the ground.{page}{nl}They got drunk on{nl}privilege. They rotted.{nl}And Highland died.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2602,9 +2602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そして、空に移り住んだ{nl}指導者たちは、{nl}地上のことが{nl}見えなくなった。{page}{nl}特権意識におぼれ、{nl}堕落し、{nl}ハイランドは{nl}滅亡していった。",
-  "en": "",
+  "en": "And once they'd moved up{nl}to the sky, those{nl}leaders lost sight of{nl}the ground.{page}{nl}They got drunk on{nl}privilege. They rotted.{nl}And Highland died.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2650,9 +2650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だと？",
-  "en": "",
+  "en": "What!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2682,9 +2682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こんなものに頼らねえと{nl}何もできねえような奴に{nl}指導者の資格は{nl}ねえってこった。",
-  "en": "",
+  "en": "What it means is, a guy{nl}who can't do a damn{nl}thing without a toy like{nl}this has no right to{page}{nl}lead.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2714,9 +2714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "死んでいった{nl}仲間たちのためにも、{nl}俺たちの未来のためにも、{page}{nl}ヘルファー、{nl}お前は、{nl}ここで倒させてもらう！{nl}",
-  "en": "",
+  "en": "For our friends who{nl}died, and for our own{nl}future...{page}{nl}Helfer, we're taking you{nl}down right here!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2746,9 +2746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ、笑止な！{nl}できるものなら、{nl}やってみるがいい！！{nl}",
-  "en": "",
+  "en": "Ngh, laughable! Try it,{nl}if you think you can!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2874,9 +2874,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ、助かったよ。{nl}ありがとう。",
-  "en": "",
+  "en": "Seneca, you saved us.{nl}Thanks.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2906,9 +2906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "でも、どうして私たちが{nl}ピンチだってわかったの？",
-  "en": "",
+  "en": "But how did you know we{nl}were in trouble?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2938,9 +2938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さんの{nl}研究ノートの中に、{nl}浮遊島のことが{nl}書いてあったんだ。{page}{nl}それで、もしかしたら{nl}この船が必要になる{nl}かもしれないと思って。{nl}大急ぎで、なんとかね。",
-  "en": "",
+  "en": "Father's research notes{nl}mentioned the floating{nl}island.{page}{nl}So I thought this ship{nl}might be needed. I{nl}rushed to get it ready,{nl}and only just made it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2970,9 +2970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど。でも、{nl}よく完成してくれたな。{nl}でなきゃ、俺たちも{nl}今頃は・・・・。",
-  "en": "",
+  "en": "I see. Damn good thing{nl}you got her finished.{nl}Otherwise, right about{nl}now, we'd be...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3002,9 +3002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、実は　まだ完成した{nl}わけじゃないんだけどね。{nl}とりあえず動いたから、{nl}駆けつけて来たんだ。",
-  "en": "",
+  "en": "Well, actually, it isn't{nl}finished yet. It ran{nl}well enough for now, so{nl}I hurried straight here.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3034,9 +3034,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ・・・？",
-  "en": "",
+  "en": "Huh...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3066,9 +3066,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それに、{nl}燃料も積んでないから、{nl}帰りはカーラインまで{nl}持つかどうか・・・。",
-  "en": "",
+  "en": "And I haven't loaded any{nl}fuel, so I'm not certain{nl}it will last all the way{nl}to Carline...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3098,9 +3098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、ちょっと待て。{nl}じゃあ、この船{nl}・・・・落ちんのか？{nl}",
-  "en": "",
+  "en": "Whoa, hold on, man. You{nl}mean this ship's...{nl}going down?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3130,9 +3130,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うん。{page}{nl}でも、大丈夫だよ。{nl}落ちるって言っても、{nl}墜落するわけじゃない。{nl}大した衝撃はないはずだ。",
-  "en": "",
+  "en": "Yes.{page}{nl}But don't worry. It will{nl}come down, but it won't{nl}crash. The impact{nl}shouldn't be too bad.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3162,9 +3162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "冗談じゃねえっ！{nl}俺は降りるぞ！",
-  "en": "",
+  "en": "You've gotta be kidding{nl}me! I'm getting off!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3194,9 +3194,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だから、{nl}降りられないんだってば。",
-  "en": "",
+  "en": "I keep telling you,{nl}there's no getting off.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3226,9 +3226,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ、エンジンが止まった。",
-  "en": "",
+  "en": "Oh. The engine stopped.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3258,9 +3258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うひゃあぁぁ・・・！",
-  "en": "",
+  "en": "Uwaaaaah...!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3290,9 +3290,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ、てめー！{nl}カーラインに戻ったら{nl}覚えてろよ！{nl}",
-  "en": "",
+  "en": "Seneca, you little...!{nl}Just you wait till we're{nl}back in Carline!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3322,9 +3322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "命の恩人に対して、{nl}そういうことをゆーかな。",
-  "en": "",
+  "en": "Is that any way to talk{nl}to the person who saved{nl}your life?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3370,9 +3370,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ、助かったよ。{nl}ありがとう。",
-  "en": "",
+  "en": "Seneca, you saved us.{nl}Thanks.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3402,9 +3402,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "でも、どうして私たちが{nl}ピンチだってわかったの？",
-  "en": "",
+  "en": "But how did you know we{nl}were in trouble?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3434,9 +3434,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さんの{nl}研究ノートの中に、{nl}浮遊島のことが{nl}書いてあったんだ。{page}{nl}それで、もしかしたら{nl}この船が必要になる{nl}かもしれないと思って。{nl}大急ぎで、なんとかね。",
-  "en": "",
+  "en": "Father's research notes{nl}mentioned the floating{nl}island.{page}{nl}So I thought this ship{nl}might be needed. I{nl}rushed to get it ready,{nl}and only just made it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3466,9 +3466,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど。でも、{nl}よく完成してくれたな。{nl}でなきゃ、俺たちも{nl}今頃は・・・・。",
-  "en": "",
+  "en": "I see. Damn good thing{nl}you got her finished.{nl}Otherwise, right about{nl}now, we'd be...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3498,9 +3498,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、実は　まだ完成した{nl}わけじゃないんだけどね。{nl}とりあえず動いたから、{nl}駆けつけて来たんだ。",
-  "en": "",
+  "en": "Well, actually, it isn't{nl}finished yet. It ran{nl}well enough for now, so{nl}I hurried straight here.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3530,9 +3530,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ・・・？",
-  "en": "",
+  "en": "Huh...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3562,9 +3562,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それに、{nl}燃料も積んでないから、{nl}帰りはカーラインまで{nl}持つかどうか・・・。",
-  "en": "",
+  "en": "And I haven't loaded any{nl}fuel, so I'm not certain{nl}it will last all the way{nl}to Carline...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3594,9 +3594,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええっ・・・{nl}じゃあ、もしかして、{nl}この船、落ちるの？{nl}",
-  "en": "",
+  "en": "Whaaat...? You mean this{nl}ship might be going{nl}down?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3626,9 +3626,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うん。{page}{nl}でも、大丈夫だよ。{nl}落ちるって言っても、{nl}墜落するわけじゃない。{nl}大した衝撃はないはずだ。",
-  "en": "",
+  "en": "Yes.{page}{nl}But don't worry. It will{nl}come down, but it won't{nl}crash. The impact{nl}shouldn't be too bad.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3658,9 +3658,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ、エンジンが止まった。",
-  "en": "",
+  "en": "Oh. The engine stopped.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3690,9 +3690,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "きゃあっ！",
-  "en": "",
+  "en": "Eeek!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3738,9 +3738,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・。",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

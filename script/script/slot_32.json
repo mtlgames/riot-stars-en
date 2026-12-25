@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そこは　てーこく軍に{nl}占領されてるから、{nl}近づくと　あぶないよ。",
-  "en": "",
+  "en": "The Empire took over{nl}that place, so don't get{nl}too close! It's{nl}dangerous!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そこは　てーこく軍に{nl}占領されてるから、{nl}近づくと　あぶないよ。",
-  "en": "",
+  "en": "The Empire took over{nl}that place, so don't get{nl}too close! It's{nl}dangerous!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}さん。{nl}おかげさまで、{nl}ファリーナも復興のメドが{nl}立ってきました。{page}{nl}それもこれも、あの時、{nl}{player_s:0000}さん達に{nl}助けていただいた{nl}からこそです。{page}{nl}本当に感謝しております。{nl}このフェリクス、{nl}国民に代わって{nl}お礼を申し上げます。",
-  "en": "",
+  "en": "Ah, {player_s:0000}-san. Thanks{nl}to you, Farina is on its{nl}way to recovery.{page}{nl}It is all because you{nl}and your companions{nl}saved us that day,{nl}{player_s:0000}-san.{page}{nl}We are truly grateful.{nl}On behalf of our people,{nl}I, Felix, thank you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "・・・どうしたんだろう、{nl}誰もいないよ。{nl}",
-  "en": "",
+  "en": "...What's going on?{nl}There's nobody here.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何か、イヤな予感が{nl}するな。{page}{nl}{player_s:0000}、{nl}手分けしよう。{nl}フェリクスさん達を{nl}探すんだ。",
-  "en": "",
+  "en": "I've got a bad feeling{nl}about this.{page}{nl}{player_s:0000}, let's split{nl}up. Find Felix-san and{nl}his people.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}さん！{nl}",
-  "en": "",
+  "en": "{player_s:0000}-san!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ノーマンさん！{nl}いったい、{nl}何があったんですか、{nl}この有り様は？",
-  "en": "",
+  "en": "Norman-san! What on{nl}earth happened here?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "兵士たちが{nl}突然やってきて、{nl}有無も言わさず、{nl}城の者たちを・・・",
-  "en": "",
+  "en": "Soldiers burst in{nl}without warning, and{nl}without a word, they...{nl}everyone in the{page}{nl}castle...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フェリクスさんは？{nl}",
-  "en": "",
+  "en": "What about Felix-san?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "・・・殺されました。{nl}",
-  "en": "",
+  "en": "...They killed him.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ええっ！？{nl}",
-  "en": "",
+  "en": "Whaaat!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "来たのは、帝国軍か？{nl}",
-  "en": "",
+  "en": "Was it the Imperial{nl}Army?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "みんな兜をかぶっていて{nl}分かりませんでした・・・{nl}奴ら何かの勲章を捜しに{nl}来てたようでした。",
-  "en": "",
+  "en": "They all wore helmets,{nl}so I couldn't tell...{nl}They seemed to be{nl}looking for some medal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "勲章・・・・？{nl}",
-  "en": "",
+  "en": "A medal...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、見て。{nl}誰か、{nl}こっちへ来るよ。{nl}",
-  "en": "",
+  "en": "{player_s:0000}, look.{nl}Somebody's coming this{nl}way.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "９軍隊長の{nl}{player_s:0000}さん{nl}ですね？{nl}",
-  "en": "",
+  "en": "Are you {player_s:0000}-san,{nl}Captain of the 9th Army?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうだけど・・・{nl}あなたは？",
-  "en": "",
+  "en": "I am... And you are?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "私はある方の使いで{nl}参りました。{page}{nl}すぐに、カッフィの{nl}町長の館まで{nl}来ていただけますか？{nl}",
-  "en": "",
+  "en": "I have been sent by a{nl}certain person.{page}{nl}Could you come to the{nl}mayor's house in Caffi{nl}at once?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ある方って？",
-  "en": "",
+  "en": "A \"certain person\"? Who?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それはここでは{nl}言えません。{nl}しかし、ご安心下さい。{nl}敵ではありません。",
-  "en": "",
+  "en": "I can't say here. But{nl}rest assured, they're no{nl}enemy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どうするんだ、{nl}{player_s:0000}？{nl}宮廷軍のワナかも{nl}しれねぇぜ。",
-  "en": "",
+  "en": "What do we do,{nl}{player_s:0000}? For all we{nl}know, it's a Royal Army{nl}trap.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "その時はその時よ。{nl}今は、少しでも{nl}情報が必要なとき。{nl}とにかく行ってみない？",
-  "en": "",
+  "en": "If it is, it is! Right{nl}now we need every bit of{nl}info we can get. Let's{nl}just go and see!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "確かに納得いかないまま{nl}逃げ回るのも、{nl}しゃくにさわるからな。{nl}行ってみよう。",
-  "en": "",
+  "en": "True, running around{nl}without knowing why{nl}really ticks me off.{nl}Let's go.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "今は亡きクレウス司教、{nl}そして、フェリクス様。{page}{nl}あの方たちの死を{nl}無駄にしないためにも、{nl}私はファリーナの再建に{nl}力を尽くしてゆきます。",
-  "en": "",
+  "en": "The late Bishop Creus,{nl}and now Lord Felix.{page}{nl}So that they did not die{nl}in vain, I will give my{nl}all to rebuild Farina.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

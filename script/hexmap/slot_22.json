@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クレス隊長、来ました！{nl}",
-  "en": "",
+  "en": "Captain Cress, they're{nl}here!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いくらなんでも、{nl}正面から乗り込んでくる{nl}とは・・・。{page}{nl}まったく、{nl}救いようの無いバカだな、{nl}あいつらは。{nl}",
-  "en": "",
+  "en": "I never thought they{nl}would come straight in{nl}through the front...{page}{nl}Honestly, those fools{nl}are beyond saving.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ライアン隊長、{nl}５軍は手を{nl}出さないようですが・・・{nl}",
-  "en": "",
+  "en": "Captain Ryan, it seems{nl}the 5th Army won't lift{nl}a finger...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、{nl}クレスは９軍と{nl}仲がよいらしいからな。{nl}{page}まあよいわ。{nl}これで、{nl}手柄を１人占め{nl}できるというものだ。{page}{nl}全軍、攻撃開始！{nl}奴らを血祭りに{nl}あげるのだ！！{nl}",
-  "en": "",
+  "en": "Hmph! I hear Cress is on{nl}good terms with the 9th.{page}{nl}Well, never mind. That{nl}means the glory is all{nl}mine.{page}{nl}All troops, attack! Make{nl}a bloody example of{nl}them!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}お前が帝国とつるんでいる{nl}という話は、本当なのか？",
-  "en": "",
+  "en": "{player:0000}, is it true{nl}what they say? That you{nl}are in league with the{nl}Empire?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それは誤解だ。{nl}それよりも、頼む。{nl}ここを通してくれ。{page}{nl}フェルナンドを{nl}早く取り押さえないと{nl}まずいことになる。{nl}",
-  "en": "",
+  "en": "It's a misunderstanding.{nl}Never mind that. Please,{nl}let us through.{page}{nl}If we don't arrest{nl}Fernando soon, there'll{nl}be real trouble.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンドを？{nl}どういうことだ。{nl}",
-  "en": "",
+  "en": "Fernando? What do you{nl}mean?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンドは、{nl}偽の勲章を使って{nl}宮廷軍の実権を{nl}握っていたんだ。{page}{nl}でも、本物の勲章は、{nl}ひょんなことから、{nl}俺たちが手に入れた。{nl}{page}そのことを知った{nl}フェルナンドは、俺たちを{nl}反乱軍に仕立て上げ、{nl}始末しようとしたんだ。",
-  "en": "",
+  "en": "Fernando used a fake{nl}medal to take control of{nl}the Royal Army.{page}{nl}But by pure chance, we{nl}got our hands on the{nl}real one.{page}{nl}When Fernando found out,{nl}he made us out to be{nl}rebels and tried to get{nl}rid of us.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・{nl}",
-  "en": "",
+  "en": "...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンドは、今、{nl}かなりあせってるはずだ。{nl}むりやり、武力行使に{nl}出る可能性がある。",
-  "en": "",
+  "en": "Fernando must be pretty{nl}desperate by now. He{nl}might resort to force.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・本当なのか？{nl}その話は。",
-  "en": "",
+  "en": "...Is that the truth?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "本当だ。",
-  "en": "",
+  "en": "It is.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ジェイク、{nl}砦を開けてやれ。",
-  "en": "",
+  "en": "Jake, open the fort for{nl}them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "隊長！{nl}よいのですか？",
-  "en": "",
+  "en": "Captain! Are you sure?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}の話、{nl}思い当たる節がある。{page}{nl}それに、こいつらは{nl}こんな念の入った{nl}嘘をつくような{nl}奴らではない。",
-  "en": "",
+  "en": "What {player:0000} says fits{nl}with a few things I have{nl}noticed.{page}{nl}Besides, this lot could{nl}never come up with such{nl}an elaborate lie.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかし・・・",
-  "en": "",
+  "en": "But...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫だ。{nl}責任は、私がとる。",
-  "en": "",
+  "en": "It's all right. I'll{nl}take responsibility.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "た、大変です！{nl}カーライン城が、{nl}フェルナンド将軍率いる{nl}２軍に占拠されました！",
-  "en": "",
+  "en": "T-Terrible news! General{nl}Fernando and the 2nd{nl}Army have seized Carline{nl}Castle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・。{nl}これで、疑いの余地は{nl}なくなったな。",
-  "en": "",
+  "en": "... That settles it.{nl}There is no more room{nl}for doubt.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ジェイク！{nl}",
-  "en": "",
+  "en": "Jake!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！",
-  "en": "",
+  "en": "Yes, Captain!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンドのことだ。{nl}取り巻きの連中に招集を{nl}かけているだろう。{nl}{page}{player:0000}、{nl}そいつらは{nl}私が食い止める。{nl}{page}９軍は、城に残っている{nl}リオン将軍と{nl}アルフレッドを{nl}援護してくれ。",
-  "en": "",
+  "en": "Knowing Fernando, he{nl}will have called in all{nl}his hangers-on.{page}{nl}{player:0000}, I will hold{nl}them off.{page}{nl}The 9th is to support{nl}General Lyon and Alfred.{nl}They are still at the{nl}castle.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかった。{nl}クレス、{nl}ありがとう。",
-  "en": "",
+  "en": "Got it. Thank you,{nl}Cress.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}あまりムチャはするなよ。{nl}",
-  "en": "",
+  "en": "{player:0000}, don't do{nl}anything too reckless.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クレス、誤解だ。{nl}俺たちは反乱なんて{nl}起こすつもりはない。{nl}",
-  "en": "",
+  "en": "Cress, it's a{nl}misunderstanding. We{nl}have no intention of{nl}starting a rebellion.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これだけの犠牲者を{nl}出しておきながら、{nl}そんな言葉が{nl}信じられると思うのか。{page}{nl}{player:0000}、{nl}私はお前を{nl}見損なっていたようだ。{nl}{page}宮廷軍の一員として、{nl}お前たちは{nl}ここで鎮圧させてもらう。{nl}",
-  "en": "",
+  "en": "After all these{nl}casualties, you expect{nl}me to believe that?{page}{nl}{player:0000}, it seems I{nl}misjudged you.{page}{nl}As an officer of the{nl}Royal Army, I will put{nl}you down here and now.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -986,9 +986,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ、やはり、{nl}闘わなければ{nl}ならないのか・・・",
-  "en": "",
+  "en": "Ngh, so we have to fight{nl}after all...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

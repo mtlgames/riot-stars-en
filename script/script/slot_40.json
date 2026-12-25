@@ -10,9 +10,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "よろしいですか？{nl}　　　　　　　　はい　　いいえ",
-  "en": "",
+  "en": "Is this all right?{nl}                Yes     No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,9 +42,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "移動：{nl}　移動を行うコマンド",
-  "en": "",
+  "en": "Move:{nl}Move your units.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "編成：{nl}　装備等の変更をします",
-  "en": "",
+  "en": "Army:{nl}Change equipment and more.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "システム：{nl}　セーブ・ロードなどをします",
-  "en": "",
+  "en": "System:{nl}Save, load, and change settings.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}ＳＡＶＥ　　　　ミュージック{nl}ＬＯＡＤ　　　　効果音{nl}戦闘時のアニメ　メッセージ速度{nl}ユニットの色",
-  "en": "",
+  "en": "  {nl}  {nl}Save            Music{nl}Load            Sound Effects{nl}Battle Scenes   Text Speed{nl}Unit Colors",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "プレイデータの記録を行います",
-  "en": "",
+  "en": "Save your game data.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "プレイデータの読み込みを行います",
-  "en": "",
+  "en": "Load your game data.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "戦闘シーンのアニメーションの{nl}ＯＮ・ＯＦＦを切り替えます",
-  "en": "",
+  "en": "Turn battle scene animations on{nl}or off.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ユニットの表示色を切り替えます{nl}（ＯＮ＝通常　ＯＦＦ＝単色）",
-  "en": "",
+  "en": "Switch the unit colors.{nl}(On = normal, Off = one color)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "音楽のＯＮ・ＯＦＦを切り替えます",
-  "en": "",
+  "en": "Turn the music on or off.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "効果音のＯＮ・ＯＦＦを{nl}切り替えます",
-  "en": "",
+  "en": "Turn the sound effects on or{nl}off.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "メッセージの表示速度を{nl}　　　　　　５段階で調整します",
-  "en": "",
+  "en": "Set the text speed.{nl}There are 5 levels.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}ステータスを見る",
-  "en": "",
+  "en": "  {nl}  {nl}View Status",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}キャラクター育成",
-  "en": "",
+  "en": "  {nl}  {nl}Train Characters",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}キャラクターを入れる",
-  "en": "",
+  "en": "  {nl}  {nl}Add Character",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}キャラクターをはずす",
-  "en": "",
+  "en": "  {nl}  {nl}Remove Character",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}フォーメーション変更",
-  "en": "",
+  "en": "  {nl}  {nl}Change Formation",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}リーダー変更",
-  "en": "",
+  "en": "  {nl}  {nl}Change Leader",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}キャラクター解雇",
-  "en": "",
+  "en": "  {nl}  {nl}Dismiss Character",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}回復",
-  "en": "",
+  "en": "  {nl}  {nl}Recover",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}アイテム",
-  "en": "",
+  "en": "  {nl}  {nl}Items",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターのステータスを{nl}確認することができます。",
-  "en": "",
+  "en": "View a character's status.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターのレベルアップを{nl}行います。",
-  "en": "",
+  "en": "Level up a character.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "編成されたユニットへ{nl}キャラクターを追加できます。",
-  "en": "",
+  "en": "Add a character{nl}to a formed unit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "編成されたユニットの中から{nl}キャラクターをはずします。",
-  "en": "",
+  "en": "Remove a character{nl}from a formed unit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ユニット内のキャラクターの{nl}配置を変える事ができます。",
-  "en": "",
+  "en": "Rearrange the characters within{nl}a unit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ユニットリーダーを変更します。",
-  "en": "",
+  "en": "Change the unit leader.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,9 +874,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターを削除します。",
-  "en": "",
+  "en": "Dismiss a character.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターのＨＰを{nl}回復させます。",
-  "en": "",
+  "en": "Heal a character's HP.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "アイテムの使用・装備を{nl}行います。",
-  "en": "",
+  "en": "Use or equip items.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}ユニットを選択してください",
-  "en": "",
+  "en": "  {nl}  {nl}Choose a unit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターの上限は６０人です。{nl}人数を減らしてください。",
-  "en": "",
+  "en": "The limit is 60 characters.{nl}Please dismiss someone.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "削除してよろしいですか？{nl}　　　　　　　　はい　　いいえ",
-  "en": "",
+  "en": "Dismiss this character?{nl}                Yes     No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "主人公を{nl}削除することはできません。",
-  "en": "",
+  "en": "The hero cannot be dismissed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ユニットリーダーを{nl}削除することはできません。",
-  "en": "",
+  "en": "A unit leader cannot be{nl}dismissed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "主人公をキャラクターストックへ{nl}入れる事はできません。",
-  "en": "",
+  "en": "The hero cannot be placed in the{nl}character reserve.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ユニットリーダーを選ぶと{nl}ユニットを解散する事になります。",
-  "en": "",
+  "en": "Choosing the unit leader will{nl}disband the unit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ユニットに加えるキャラクターを{nl}選択してください。",
-  "en": "",
+  "en": "Choose a character{nl}to add to the unit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ユニットに加えることができるのは{nl}クラス３種類以内、５人までです。",
-  "en": "",
+  "en": "A unit can hold up to 5 members{nl}of no more than 3 classes.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターストックに{nl}キャラクターがいません。",
-  "en": "",
+  "en": "There are no characters in the{nl}character reserve.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "３種類を超えるクラスを同じユニッ{nl}トに配置することはできません。",
-  "en": "",
+  "en": "A unit cannot contain more than{nl}3 different classes.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "そのアイテムを捨てることは{nl}できません。",
-  "en": "",
+  "en": "That item cannot be thrown away.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "これ以上のユニットは作れません。{nl}最大は３０です。",
-  "en": "",
+  "en": "You cannot form any more units.{nl}The maximum is 30.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ユニットリーダーになれる{nl}キャラクターがいません。",
-  "en": "",
+  "en": "There is no character who can be{nl}a unit leader.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "リーダーにするキャラクターを{nl}選択してください。",
-  "en": "",
+  "en": "Choose a character to be leader.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このキャラクターは{nl}ユニットリーダーになれません。",
-  "en": "",
+  "en": "This character cannot be a unit{nl}leader.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "９軍の副リーダーです。{nl}解雇することは出来ません。",
-  "en": "",
+  "en": "He is the 9th Army's deputy{nl}leader. You cannot dismiss him.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "主人公を{nl}変更することはできません。",
-  "en": "",
+  "en": "The hero cannot be changed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1546,9 +1546,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}全キャラクターを回復",
-  "en": "",
+  "en": "  {nl}  {nl}Heal All Characters",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,9 +1578,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}ユニットを回復",
-  "en": "",
+  "en": "  {nl}  {nl}Heal Unit",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1610,9 +1610,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}キャラクターを回復",
-  "en": "",
+  "en": "  {nl}  {nl}Heal Character",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,9 +1642,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "所有するすべてのキャラクターを{nl}回復させます。",
-  "en": "",
+  "en": "Heal all of your characters.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,9 +1674,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "指定されたユニットを{nl}回復させます。",
-  "en": "",
+  "en": "Heal the selected unit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1706,9 +1706,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "指定されたキャラクターを{nl}回復させます。",
-  "en": "",
+  "en": "Heal the selected character.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1738,9 +1738,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}回復中．．．",
-  "en": "",
+  "en": "  {nl}  {nl}Healing...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1770,9 +1770,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "回復に必要な費用は{nl}　　　　　　ジュエルになります。",
-  "en": "",
+  "en": "The cost of healing is{nl}            Jewels.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,9 +1802,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "回復が必要なキャラクターが{nl}いません。",
-  "en": "",
+  "en": "No characters need healing.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1834,9 +1834,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "回復に必要な費用が足りません。{nl}　　　　　　ジュエルが必要です。",
-  "en": "",
+  "en": "You cannot afford the healing.{nl}            Jewels needed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1866,9 +1866,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このキャラクターは{nl}回復する必要がありません。",
-  "en": "",
+  "en": "This character does not need{nl}healing.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1898,9 +1898,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "レベルアップに必要な費用は{nl}　　　　　　ジュエルになります。",
-  "en": "",
+  "en": "The cost to level up is{nl}            Jewels.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1930,9 +1930,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "必要な費用が足りません。{nl}　　　　　　ジュエルが必要です。",
-  "en": "",
+  "en": "You cannot afford this.{nl}            Jewels needed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1962,9 +1962,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "機械兵をレベルアップすることは{nl}できません。",
-  "en": "",
+  "en": "You cannot level up an{nl}automaton.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1994,9 +1994,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "この能力は　これ以上{nl}レベルアップできません。",
-  "en": "",
+  "en": "You cannot level up this ability{nl}any further.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,9 +2026,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}ユニットのレベルアップ",
-  "en": "",
+  "en": "  {nl}  {nl}Level Up Unit",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2058,9 +2058,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}キャラクターのレベルアップ",
-  "en": "",
+  "en": "  {nl}  {nl}Level Up Character",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2090,9 +2090,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}パラメータのレベルアップ",
-  "en": "",
+  "en": "  {nl}  {nl}Level Up Parameters",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2122,9 +2122,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}クラスチェンジ",
-  "en": "",
+  "en": "  {nl}  {nl}Class Change",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2154,9 +2154,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ユニットにいるキャラクター全員を{nl}レベルアップします。",
-  "en": "",
+  "en": "Level up every character{nl}in the unit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2186,9 +2186,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "指定されたキャラクターを{nl}レベルアップします。",
-  "en": "",
+  "en": "Level up the selected character.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2218,9 +2218,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクター個別のパラメータを{nl}レベルアップします。",
-  "en": "",
+  "en": "Level up a character's{nl}individual parameters.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,9 +2250,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターのクラスチェンジを{nl}行います。",
-  "en": "",
+  "en": "Perform a class change for a{nl}character.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2282,9 +2282,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このユニットにはレベルアップが{nl}可能なキャラクターがいません。",
-  "en": "",
+  "en": "No character in this unit can{nl}level up.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2314,9 +2314,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　　　　　　　　　　　　　　　　{nl}　　　　　　　　を修得しました。",
-  "en": "",
+  "en": "                                {nl}                learned.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2346,9 +2346,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "レベルアップする能力を{nl}選択してください。",
-  "en": "",
+  "en": "Choose an ability to level up.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2378,9 +2378,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "腕力。攻撃力に関係する。",
-  "en": "",
+  "en": "Strength. Affects attack power.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2410,9 +2410,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "耐久力。物理防御力に関係する。",
-  "en": "",
+  "en": "Vitality. Affects physical{nl}defense.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2442,9 +2442,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "素早さ。行動の素早さに関係する。",
-  "en": "",
+  "en": "Agility. Affects how quickly the{nl}character acts.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2474,9 +2474,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "器用さ。攻撃の命中率に関係する。",
-  "en": "",
+  "en": "Skill. Affects accuracy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2506,9 +2506,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔力。魔法攻撃の威力に関係する。",
-  "en": "",
+  "en": "Magic. Affects the power of{nl}magic attacks.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2538,9 +2538,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魅力。他のキャラとの協調性に{nl}関係する。",
-  "en": "",
+  "en": "Charm. Affects teamwork with{nl}other characters.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2570,9 +2570,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "運の良さ。魔法攻撃への耐久力など{nl}に関係する。",
-  "en": "",
+  "en": "Luck. Affects resistance to{nl}magic attacks and more.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2602,9 +2602,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "種族が３種類を越えているので、{nl}ユニットからはずしてください。",
-  "en": "",
+  "en": "The unit has over 3 types.{nl}Please remove a character.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2634,9 +2634,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}アイテムを使う",
-  "en": "",
+  "en": "  {nl}  {nl}Use Item",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2666,9 +2666,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}アイテムを装備",
-  "en": "",
+  "en": "  {nl}  {nl}Equip Item",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2698,9 +2698,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}アイテムを外す",
-  "en": "",
+  "en": "  {nl}  {nl}Remove Item",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2730,9 +2730,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}アイテムを捨てる",
-  "en": "",
+  "en": "  {nl}  {nl}Throw Away Item",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2762,9 +2762,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "アイテムを使います。",
-  "en": "",
+  "en": "Use an item.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2794,9 +2794,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターにアイテムを{nl}装備させます。",
-  "en": "",
+  "en": "Equip a character with an item.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2826,9 +2826,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターのアイテムを{nl}外します。",
-  "en": "",
+  "en": "Unequip a character's item.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2858,9 +2858,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "アイテムを捨てます。",
-  "en": "",
+  "en": "Throw away an item.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2890,9 +2890,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "アイテムストックがいっぱいです。{nl}アイテムを捨ててください。",
-  "en": "",
+  "en": "Your item stock is full.{nl}Please throw away an item.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2922,9 +2922,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "機械兵の装備を外すことは{nl}出来ません。",
-  "en": "",
+  "en": "An automaton's equipment cannot{nl}be removed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2954,9 +2954,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このキャラクターは外せる{nl}アイテムがありません。",
-  "en": "",
+  "en": "This character has no items that{nl}can be removed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2986,9 +2986,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "使用可能なアイテムがありません。",
-  "en": "",
+  "en": "There are no usable items.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3018,9 +3018,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "機械兵の装備を変更する事は{nl}出来ません。",
-  "en": "",
+  "en": "An automaton's equipment cannot{nl}be changed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3050,9 +3050,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "使用するキャラクターを{nl}選択してください。",
-  "en": "",
+  "en": "Choose a character to use it on.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3082,9 +3082,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "装備できるアイテムが{nl}ありません。",
-  "en": "",
+  "en": "There are no items to equip.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3114,9 +3114,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このキャラクターには、{nl}使用できません。",
-  "en": "",
+  "en": "It cannot be used on this{nl}character.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3146,9 +3146,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "削除するＳＳ技能を{nl}選択してください。",
-  "en": "",
+  "en": "Choose an SS skill to delete.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3178,9 +3178,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "これ以上、ＳＳ技能は{nl}修得できません。",
-  "en": "",
+  "en": "No more SS skills can be{nl}learned.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3210,9 +3210,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "これ以上のレベルの{nl}上昇はありません。",
-  "en": "",
+  "en": "The level cannot go any higher.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3242,9 +3242,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "街を出ます。よろしいですか？{nl}　　　　　　　　はい　　いいえ",
-  "en": "",
+  "en": "Leave town?{nl}                Yes     No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3274,9 +3274,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここに、アイテムを装備する{nl}ことができます。",
-  "en": "",
+  "en": "You can equip an item here.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3306,9 +3306,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "アイテムストックに{nl}アイテムがありません。",
-  "en": "",
+  "en": "There are no items in your item{nl}stock.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3338,9 +3338,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターを選択してください",
-  "en": "",
+  "en": "Choose a character.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3370,9 +3370,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このキャラクターは{nl}クラスチェンジできません。",
-  "en": "",
+  "en": "This character cannot change{nl}class.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3402,9 +3402,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "全てのキャラクターが戦闘不能に{nl}なっているユニットがあります。",
-  "en": "",
+  "en": "There is a unit whose characters{nl}are all out of action.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3434,9 +3434,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "カーゴは、他のキャラクターとの{nl}混在はできません。",
-  "en": "",
+  "en": "Cargo automatons cannot be mixed{nl}with other characters.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3466,9 +3466,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ファイルが見つかりません。",
-  "en": "",
+  "en": "File not found.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3498,9 +3498,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "アイテムストックがいっぱいで、{nl}装備をはずすことができません。",
-  "en": "",
+  "en": "Your item stock is full, so you{nl}cannot remove equipment.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3530,9 +3530,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "補償金として、　　　　　　　　{nl}　　　　　　ジュエルが戻ります。",
-  "en": "",
+  "en": "As compensation, you get back{nl}            Jewels.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3562,9 +3562,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い攻撃力を持つ素手の格闘戦士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Unarmed fighter, high attack.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3594,9 +3594,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "素早さと技に優れた軽装の男剣士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Light, fast, skillful swordsman.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3626,9 +3626,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "一撃必殺の腕を持つ剣士の昇格型。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Promoted Swordsman who can kill{nl}in one blow. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3658,9 +3658,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "素早さと技に優れた剣の戦士。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Fast, skilled sword fighter.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3690,9 +3690,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い防御力を持った鎧の剣士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Armored swordsman, high defense.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3722,9 +3722,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い攻撃力と防御力を持つ鎧剣士。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Armored swordsman. High attack{nl}and defense. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3754,9 +3754,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "パワーと素早さを両立した重剣士。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Heavy Blade with both power and{nl}speed. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3786,9 +3786,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "遠隔戦闘を得意とした弓の戦士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Bow fighter, strong at range.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3818,9 +3818,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "遠隔戦闘の経験を積んだ鎧の弓兵。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Armored archer, seasoned in{nl}ranged combat. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3850,9 +3850,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "弓による遠隔戦闘のエキスパート。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Expert in ranged bow combat.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3882,9 +3882,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "山林を自由に行動する軽装の弓兵。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Light archer, at home in hills{nl}and woods. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3914,9 +3914,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "弓による山林戦闘のエキスパート。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Bow expert of hills and woods.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3946,9 +3946,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "槍を装備し機動力に優れた軽騎兵。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Fast light cavalry with a spear.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3978,9 +3978,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い機動力と攻撃力を持つ騎士。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Knight with high mobility and{nl}attack. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4010,9 +4010,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "乗馬と戦闘の技術を極めた騎士。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Knight who has mastered riding{nl}and combat. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4042,9 +4042,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "直接攻撃と魔法を使える魔法騎士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Magic knight who uses spells and{nl}direct attacks. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4074,9 +4074,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い人徳を持つ魔法騎士の昇格型。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Promoted magic knight of great{nl}virtue. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4106,9 +4106,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "村での略奪をなりわいとする盗賊。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Thief who lives by looting{nl}villages. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4138,9 +4138,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い機動力を持つ馬に乗った盗賊。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Mounted thief, highly mobile.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4170,9 +4170,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "地形に左右されない天馬の騎士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Pegasus rider unhindered by{nl}terrain. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4202,9 +4202,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い戦闘力を持つ上級の天馬騎士。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Elite pegasus knight, strong in{nl}combat. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4234,9 +4234,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "炎の魔法を得意とする魔法戦士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Magic fighter skilled with fire.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4266,9 +4266,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "炎の全体魔法を使う上級の魔術師。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Advanced mage. Fire spells hit{nl}all enemies. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4298,9 +4298,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "炎・雷・暗黒魔法を使える魔術師。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Mage. Fire, thunder and dark{nl}magic. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4330,9 +4330,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "長射程の炎・雷の単体魔法を使える{nl}魔術師。ジェムタイプ：青",
-  "en": "",
+  "en": "Mage. Long-range, single-target{nl}fire and thunder. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4362,9 +4362,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "モンスターを操り、氷魔法を使う{nl}魔術師。ジェムタイプ：赤",
-  "en": "",
+  "en": "Mage who controls monsters and{nl}uses ice magic. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4394,9 +4394,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "仲間の能力を引き出して戦うことを{nl}得意とする剣士。ジェムタイプ：緑",
-  "en": "",
+  "en": "Swordsman who brings out allies'{nl}strengths. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4426,9 +4426,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "モンスターの力を引き出せる剣士。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Swordsman who draws out power{nl}from monsters. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4458,9 +4458,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "フリーナイトの上級職。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Advanced class of Free Knight.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4490,9 +4490,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "最上級のビーストマスター。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "The ultimate Beast Master.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4522,9 +4522,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "モンスターの力を引き出せる剣士。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Swordsman who draws out power{nl}from monsters. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4554,9 +4554,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "最上級のフリーナイト。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "The ultimate Free Knight.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4586,9 +4586,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "細身の剣で素早く動く女剣士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Swordswoman, quick with a{nl}slender blade. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4618,9 +4618,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "鋭い技の切れを備えた女剣士。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Swordswoman with razor-sharp{nl}skills. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4650,9 +4650,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "神の使いといわれる女剣士。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Swordswoman called an envoy of{nl}the gods. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4682,9 +4682,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "氷の魔法を得意とする女魔術師。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Sorceress skilled in ice magic.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4714,9 +4714,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "氷の全体魔法を使う上級の魔術師。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Advanced mage. Ice spells hit{nl}all enemies. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4746,9 +4746,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "氷・暗黒・マヒ魔法を使う魔術師。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Mage. Ice, dark and paralysis{nl}magic. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4778,9 +4778,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "己の肉体を極限まで鍛えた戦士。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Fighter who trained their body{nl}to the limit. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4810,9 +4810,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "炎・雷・光魔法を使う最上級の{nl}魔術師。ジェムタイプ：サイクル",
-  "en": "",
+  "en": "The ultimate mage. Fire, thunder{nl}and light magic. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4842,9 +4842,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "クラス４１",
-  "en": "",
+  "en": "Class 41",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4874,9 +4874,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "クラス４２",
-  "en": "",
+  "en": "Class 42",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4906,9 +4906,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "クラス４３",
-  "en": "",
+  "en": "Class 43",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4938,9 +4938,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "カーライン王国の王女様。{nl}ちょっとわがまま。",
-  "en": "",
+  "en": "Princess of Carline.{nl}A little headstrong.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4970,9 +4970,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "",
+  "en": "Commander of the Royal Army of{nl}Carline.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5002,9 +5002,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "パーティーアタックが得意な小さな{nl}戦士。ジェムタイプ：緑",
-  "en": "",
+  "en": "Small fighter who excels at{nl}Party Attacks. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5034,9 +5034,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "少しだけパワーＵＰしたホビットの{nl}進化型。ジェムタイプ：赤",
-  "en": "",
+  "en": "Evolved Hobbit with a little{nl}more power. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5066,9 +5066,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "破壊活動を好む豚顔の悪鬼。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Pig-faced fiend that loves{nl}destruction. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5098,9 +5098,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "経験を積んで成長したオーク。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "An Orc grown with experience.{nl}Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5130,9 +5130,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ブラウニーから進化した鬼。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Ogre evolved from a Brownie.{nl}Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5162,9 +5162,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "突然変異により生まれる鬼。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Ogre born of a sudden mutation.{nl}Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5194,9 +5194,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "強大な力を持つオークの完成型。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "The perfected Orc. Vast power.{nl}Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5226,9 +5226,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "天をも支える怪力無双の巨人。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Giant whose matchless strength{nl}holds up the sky. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5258,9 +5258,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "強大な力を持つと言われる伝説の{nl}巨人。ジェムタイプ：青",
-  "en": "",
+  "en": "Legendary giant said to hold{nl}immense power. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5290,9 +5290,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "水中での行動を得意とするトカゲ{nl}戦士。ジェムタイプ：緑",
-  "en": "",
+  "en": "Lizard warrior at home in water.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5322,9 +5322,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ブレスの能力を持つトカゲ戦士。{nl}ジェムタイプ：青",
-  "en": "",
+  "en": "Lizard warrior with a breath{nl}attack. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5354,9 +5354,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "太古の竜人の血を引く亜人種。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Demihuman descended from ancient{nl}dragonfolk. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5386,9 +5386,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "古の種族、ダークエルフの血を引く{nl}魔術師。ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Mage of the ancient Dark Elf{nl}bloodline. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5418,9 +5418,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダークメイジが昇格した魔術戦士。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Magic fighter promoted from Dark{nl}Mage. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5450,9 +5450,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "暗黒の使者と言われた伝説の剣士。{nl}ジェムタイプ：赤",
-  "en": "",
+  "en": "Legendary swordsman called the{nl}envoy of darkness. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5482,9 +5482,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダークナイトが昇格した暗黒剣士。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Dark swordsman promoted from{nl}Dark Knight. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5514,9 +5514,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "暗黒の魔法を得意とする女魔術師。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Sorceress skilled in dark magic.{nl}Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5546,9 +5546,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "サキュバスが昇格した女魔術戦士。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Female magic fighter promoted{nl}from Succubus. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5578,9 +5578,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ヒーリングを得意とする風の妖精。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Wind fairy skilled at healing.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5610,9 +5610,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ヒーリングと攻撃魔法を使う風の{nl}妖精。ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Wind fairy with healing and{nl}attack magic. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5642,9 +5642,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ヒーリング能力を持つ小さな妖精。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Tiny fairy with healing powers.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5674,9 +5674,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "攻撃魔法も使える小妖精。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Little fairy that can also use{nl}attack magic. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5706,9 +5706,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "仲間のパワーＵＰ能力を持つ歌の{nl}妖精。ジェムタイプ：青",
-  "en": "",
+  "en": "Singing fairy who powers up{nl}allies. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5738,9 +5738,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "山羊の角と下半身を持つ妖精。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Fairy with the horns and lower{nl}body of a goat. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5770,9 +5770,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "クラス７０",
-  "en": "",
+  "en": "Class 70",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5802,9 +5802,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "素早さにかけては天下一品のモンス{nl}ター。ジェムタイプ：緑",
-  "en": "",
+  "en": "Monster of unmatched speed.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5834,9 +5834,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "進化した猫型モンスター。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Evolved cat monster.{nl}Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5866,9 +5866,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "鋭い爪を持ち、鋭敏な動きをする{nl}暗殺猫。ジェムタイプ：赤",
-  "en": "",
+  "en": "Sharp-clawed assassin cat that{nl}moves swiftly. Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5898,9 +5898,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "額に宝石のはまった謎の生物。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Mysterious creature with a jewel{nl}in its brow. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5930,9 +5930,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "幸運を運ぶと言われる伝説の生物。{nl}ジェムタイプ：ランダム",
-  "en": "",
+  "en": "Legendary creature said to bring{nl}luck. Gem Type: Random",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5962,9 +5962,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "凶悪な牙を持つ犬のモンスター。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dog monster with vicious fangs.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5994,9 +5994,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "鋭い爪と牙を持つ凶暴な狼のモンス{nl}ター。ジェムタイプ：青",
-  "en": "",
+  "en": "Savage wolf monster with sharp{nl}claws and fangs. Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6026,9 +6026,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キラーウルフが進化した狼の怪物。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Wolf beast evolved from the{nl}Killer Wolf. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6058,9 +6058,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "砂漠に生息する石化能力を持つ王様{nl}トカゲ。ジェムタイプ：緑",
-  "en": "",
+  "en": "Desert king lizard that turns{nl}foes to stone. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6090,9 +6090,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "石化能力も強化したバジリスクの{nl}進化型。ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Basilisk with stronger{nl}petrification. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6122,9 +6122,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "子供のドラゴン。成長すれば・・？{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Young dragon. Once it grows...?{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6154,9 +6154,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "炎のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon that breathes fire.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6186,9 +6186,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "氷のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon that breathes ice.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6218,9 +6218,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "暗黒の力を持つ闇のドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Shadowy dragon with dark powers.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6250,9 +6250,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "闇の加護を受けた暗黒のドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dark dragon blessed by shadow.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6282,9 +6282,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "強力な氷のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with mighty ice breath.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6314,9 +6314,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "最強の氷のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with supreme ice breath.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6346,9 +6346,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "強力な雷のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with mighty thunder{nl}breath. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6378,9 +6378,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "最強の雷のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with supreme thunder{nl}breath. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6410,9 +6410,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "強力な炎のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with mighty fire breath.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6442,9 +6442,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "最強の炎のブレスを吐くドラゴン。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dragon with supreme fire breath.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6474,9 +6474,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い防御力を持つ粘液状のモンスタ{nl}ー。ジェムタイプ：緑",
-  "en": "",
+  "en": "Slimy monster with high defense.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6506,9 +6506,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "マヒ能力を持つグレイウーズの進化{nl}型。ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Gray Ooze that can{nl}paralyze. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6538,9 +6538,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "マヒ能力を持つスライムの進化型。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Slime that can paralyze.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6570,9 +6570,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い防御力を持つゼラチン状のモン{nl}スター。ジェムタイプ：緑",
-  "en": "",
+  "en": "Gelatinous monster with high{nl}defense. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6602,9 +6602,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ゼラチナスキューブの進化型。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Gelatinous Cube.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6634,9 +6634,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "イソギンチャクに似たモンスター。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Monster like a sea anemone.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6666,9 +6666,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "強力な触手を持ったローパーの進化{nl}型。ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Roper with strong{nl}tentacles. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6698,9 +6698,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い攻撃力と防御力を持つ土くれの{nl}人形。ジェムタイプ：緑",
-  "en": "",
+  "en": "Clay figure with high attack and{nl}defense. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6730,9 +6730,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ゴーレムが進化した石の人形。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Stone figure evolved from Golem.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6762,9 +6762,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ゴーレムが進化した鉄の人形。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Iron figure evolved from Golem.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6794,9 +6794,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い攻撃力と防御力を持つ青銅でで{nl}きた像。ジェムタイプ：緑",
-  "en": "",
+  "en": "Bronze statue with high attack{nl}and defense. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6826,9 +6826,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い攻撃力と防御力を持つ鋼鉄でで{nl}きた像。ジェムタイプ：緑",
-  "en": "",
+  "en": "Steel statue with high attack{nl}and defense. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6858,9 +6858,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "骸骨の姿をしたアンデッドの戦士。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Skeletal undead warrior.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6890,9 +6890,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "スケルトンが昇格したアンデッドの{nl}戦士。ジェムタイプ：緑",
-  "en": "",
+  "en": "Undead warrior promoted from{nl}Skeleton. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6922,9 +6922,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "生霊の異名を持つアンデッドの魔術{nl}師。ジェムタイプ：緑",
-  "en": "",
+  "en": "Undead mage also known as a{nl}living ghost. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6954,9 +6954,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "レイスが昇格する強力なアンデッド{nl}魔術師。ジェムタイプ：緑",
-  "en": "",
+  "en": "Powerful undead mage promoted{nl}from Wraith. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6986,9 +6986,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "火の玉の姿をした、精霊の幼生。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Infant spirit shaped like a{nl}fireball. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7018,9 +7018,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "炎・暗黒の魔法を使う暗黒の精霊。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Dark spirit that uses fire and{nl}dark magic. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7050,9 +7050,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ネルガリの進化型。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Nergal.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7082,9 +7082,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "炎・光の魔法を使う光の精霊。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Light spirit that uses fire and{nl}light magic. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7114,9 +7114,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "エンゼルビーストの進化型。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Evolved Angel Beast.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7146,9 +7146,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "スライムの突然変異種。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Mutant breed of Slime.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7178,9 +7178,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "伝説の最強アンデッドモンスター。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "The mightiest undead of legend.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7210,9 +7210,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "格闘戦専用のオリジナル１号機。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Original Unit 1, built for close{nl}combat. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7242,9 +7242,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "遠隔攻撃専用のオリジナル２号機。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Original Unit 2, built for{nl}ranged attacks. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7274,9 +7274,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "遠隔攻撃専用のオリジナル３号機。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Original Unit 3, built for{nl}ranged attacks. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7306,9 +7306,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "最強の攻撃能力を持つオリジナル４{nl}号機。ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Original Unit 4. The strongest{nl}attacker. Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7338,9 +7338,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "帝国の量産型機械兵試作機。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Empire's prototype mass-produced{nl}automaton. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7370,9 +7370,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "量産型機械兵１号機。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Mass-produced automaton, Unit 1.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7402,9 +7402,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "セネカ作成の機械兵１号機。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Seneca's automaton, Unit 1.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7434,9 +7434,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "セネカ作成の機械兵改良型。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Seneca's automaton, improved.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7466,9 +7466,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "クリミアの量産型機械兵２号機。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Crimea's mass-built automaton,{nl}Unit 2. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7498,9 +7498,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "クリミアの量産型機械兵２号機改良{nl}型。ジェムタイプ：緑",
-  "en": "",
+  "en": "Crimea's mass-built automaton,{nl}Unit 2 improved. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7530,9 +7530,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "＜ダミーデータ＞{nl}射撃マシン１です！",
-  "en": "",
+  "en": "<Dummy data>{nl}This is Shooting Machine 1!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7562,9 +7562,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "＜ダミーデータ＞{nl}射撃マシン２です！",
-  "en": "",
+  "en": "<Dummy data>{nl}This is Shooting Machine 2!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7594,9 +7594,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "＜ダミーデータ＞{nl}射撃マシン３です！",
-  "en": "",
+  "en": "<Dummy data>{nl}This is Shooting Machine 3!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7626,9 +7626,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "＜ダミーデータ＞{nl}射撃マシン４です！",
-  "en": "",
+  "en": "<Dummy data>{nl}This is Shooting Machine 4!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7658,9 +7658,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "遠隔攻撃能力を持つ乱射タイプ１号{nl}機。ジェムタイプ：緑",
-  "en": "",
+  "en": "Rapid-fire Unit 1, with ranged{nl}attacks. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7690,9 +7690,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "１号機以上の能力を持つ乱射タイプ{nl}２号機。ジェムタイプ：緑",
-  "en": "",
+  "en": "Rapid-fire Unit 2, better than{nl}Unit 1. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7722,9 +7722,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "自走砲１です！{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "This is Mobile Gun 1!{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7754,9 +7754,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "自走砲２です！{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "This is Mobile Gun 2!{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7786,9 +7786,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "さく裂弾を放つ長射程の無人砲台。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Unmanned long-range battery with{nl}bursting shells. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7818,9 +7818,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "火炎弾を放つ長射程の無人砲台。{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "Unmanned long-range battery with{nl}fire shells. Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7850,9 +7850,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "固定砲３です！{nl}ジェムタイプ：緑",
-  "en": "",
+  "en": "This is Fixed Gun 3!{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7882,9 +7882,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "クリミアの機械兵最終型。{nl}ジェムタイプ：サイクル",
-  "en": "",
+  "en": "Crimea's final automaton model.{nl}Gem Type: Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7914,9 +7914,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "カスタマイズマシンです！",
-  "en": "",
+  "en": "This is a custom machine!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7946,9 +7946,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "",
+  "en": "This is the airship! Cycle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7978,9 +7978,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "他のユニットを乗せて運搬できる機{nl}構車両。ジェムタイプ：緑",
-  "en": "",
+  "en": "Vehicle built to carry units.{nl}Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8010,9 +8010,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "軽くて長い曲刃の剣。{nl}攻撃力＋２",
-  "en": "",
+  "en": "Light, long, curved sword.{nl}Attack +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8042,9 +8042,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "多くの兵士が愛用する一般的な剣。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Common sword favored by{nl}soldiers. Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8074,9 +8074,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "青龍の鱗からつくった片刃の剣。{nl}攻撃力＋８",
-  "en": "",
+  "en": "Single-edged Seiryu scale sword.{nl}Attack +8",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8106,9 +8106,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "「妖刀」の異名を持つ東洋の名刀。{nl}攻撃力＋１５　ジェムタイプ：赤",
-  "en": "",
+  "en": "Famed Eastern \"cursed blade.\"{nl}Attack +15, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8138,9 +8138,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす剣。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Sword that guards you with fire.{nl}Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8170,9 +8170,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす剣。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Sword that guards you with fire.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8202,9 +8202,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす剣。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Sword that guards you with fire.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8234,9 +8234,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "すべてを焼き尽くす強力な火炎剣。{nl}攻撃力＋１５",
-  "en": "",
+  "en": "Mighty fire sword. Burns all.{nl}Attack +15",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8266,9 +8266,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "触れる者を凍らせる冷気の剣。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Frost sword. Freezes on contact.{nl}Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8298,9 +8298,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "触れる者を凍らせる冷気の剣。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Cold sword that freezes at touch{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8330,9 +8330,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "触れる者を凍らせる冷気の剣。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Cold sword that freezes at touch{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8362,9 +8362,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "抜き取ると冷気を出す伝説の名刀。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Fabled blade, icy when drawn.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8394,9 +8394,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷神の電磁場を作り出す電気の剣。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Electric sword wreathed in the{nl}thunder god's power. Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8426,9 +8426,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷神の電磁場を作り出す電気の剣。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Electric sword wreathed in the{nl}thunder god's power. Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8458,9 +8458,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷神の電磁場を作り出す電気の剣。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Electric sword wreathed in the{nl}thunder god's power. Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8490,9 +8490,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "斬る者を石に変える魔法の剣。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Magic sword. Its cut petrifies.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8522,9 +8522,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "天使の加護を得るという神聖剣。{nl}攻撃力＋１２　ジェムタイプ：青",
-  "en": "",
+  "en": "Holy sword blessed by angels.{nl}Attack +12, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8554,9 +8554,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "水蛇の尾から生まれた神聖の名剣。{nl}攻撃力＋１４　ジェムタイプ：青",
-  "en": "",
+  "en": "Holy blade of a water serpent's{nl}tail. Attack +14, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8586,9 +8586,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "持つ者を魔から守る伝説の神聖剣。{nl}攻撃力＋２０",
-  "en": "",
+  "en": "Fabled holy sword that wards off{nl}evil. Attack +20",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8618,9 +8618,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "闇の力を秘めた暗黒の剣。{nl}攻撃力＋１２",
-  "en": "",
+  "en": "Dark sword with dark powers.{nl}Attack +12",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8650,9 +8650,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "触れる者を恐怖に陥れる暗黒の剣。{nl}攻撃力＋１４",
-  "en": "",
+  "en": "Dark sword. Its touch terrifies.{nl}Attack +14",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8682,9 +8682,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔神ティールの力を秘めた暗黒剣。{nl}攻撃力＋１６",
-  "en": "",
+  "en": "Dark sword with dark god Tyr's{nl}power. Attack +16",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8714,9 +8714,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "刃先がボロボロのさびた剣。{nl}攻撃力＋１",
-  "en": "",
+  "en": "Rusty sword with a ragged edge.{nl}Attack +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8746,9 +8746,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "鋭い刀身を備えた細身の剣。{nl}攻撃力＋３　ジェムタイプ：赤",
-  "en": "",
+  "en": "Slender sword with a keen blade.{nl}Attack +3, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8778,9 +8778,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "必ず緑ジェムを出す長剣。{nl}攻撃力＋１０　ジェムタイプ：緑",
-  "en": "",
+  "en": "Longsword: always green Gems.{nl}Attack +10, Gem Type: Green",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8810,9 +8810,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "もっとも一般的な三つ又の槍。{nl}攻撃力＋３",
-  "en": "",
+  "en": "Most common three-pronged spear.{nl}Attack +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8842,9 +8842,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高い攻撃力を持つ鋼鉄の槍。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Steel spear with high attack.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8874,9 +8874,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "鋭い刃先を備えた槍。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "",
+  "en": "Spear with a keen edge.{nl}Attack +10, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8906,9 +8906,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす槍。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Spear that guards you with fire.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8938,9 +8938,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす槍。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Spear that guards you with fire.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8970,9 +8970,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "持つ者に炎の守護をもたらす槍。{nl}攻撃力＋７",
-  "en": "",
+  "en": "Spear that guards you with fire.{nl}Attack +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9002,9 +9002,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷神の雷を起こす電気の槍。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Spear with a thunder god's bolt.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9034,9 +9034,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷神の雷を起こす電気の槍。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Spear with a thunder god's bolt.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9066,9 +9066,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷神の雷を起こす電気の槍。{nl}攻撃力＋７",
-  "en": "",
+  "en": "Spear with a thunder god's bolt.{nl}Attack +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9098,9 +9098,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "神聖な天の光を宿した槍。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Spear filled with heaven's light{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9130,9 +9130,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "青龍の鱗からつくった片刃の槍。{nl}攻撃力＋１５　ジェムタイプ：青",
-  "en": "",
+  "en": "Single-edged Seiryu scale spear.{nl}Attack +15, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9162,9 +9162,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "軍神オーディンの光を宿した槍。{nl}攻撃力＋１８",
-  "en": "",
+  "en": "Holds the light of war god Odin.{nl}Attack +18",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9194,9 +9194,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "闇の力を秘めた暗黒の槍。{nl}攻撃力＋８",
-  "en": "",
+  "en": "Dark spear with dark powers.{nl}Attack +8",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9226,9 +9226,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "黒騎士たちの愛用した漆黒の槍。{nl}攻撃力＋９",
-  "en": "",
+  "en": "Jet-black spear, loved by the{nl}black knights. Attack +9",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9258,9 +9258,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "暗黒騎士の紋章のついた槍。{nl}攻撃力＋２０　ジェムタイプ：赤",
-  "en": "",
+  "en": "Spear with a dark knight's crest{nl}Attack +20, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9290,9 +9290,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "トクロフの木から造った強力な槍。{nl}攻撃力＋１１　ジェムタイプ：青",
-  "en": "",
+  "en": "Strong spear of Tokrov wood.{nl}Attack +11, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9322,9 +9322,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "神聖なる月光の光に守られた槍。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Spear guarded by holy moonlight.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9354,9 +9354,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "流星のごとく相手をなぎ倒す名槍。{nl}攻撃力＋１７",
-  "en": "",
+  "en": "Mows down foes like a meteor.{nl}Attack +17",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9386,9 +9386,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "最も一般的な戦闘用ハンマー。{nl}攻撃力＋３",
-  "en": "",
+  "en": "Most common battle hammer.{nl}Attack +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9418,9 +9418,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "鋼鉄球のついた強力なこん棒。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Strong club with a steel ball.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9450,9 +9450,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "オーガの愛用するハンマー。{nl}攻撃力＋９　ジェムタイプ：赤",
-  "en": "",
+  "en": "Hammer beloved by ogres.{nl}Attack +9, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9482,9 +9482,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "一撃必殺の破壊力を持つハンマー。{nl}攻撃力＋１６",
-  "en": "",
+  "en": "Hammer that can kill in one blow{nl}Attack +16",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9514,9 +9514,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "戦闘用に作られた斧。{nl}攻撃力＋１３",
-  "en": "",
+  "en": "Axe made for battle.{nl}Attack +13",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9546,9 +9546,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "氷で造られた冷気を帯びたこん棒。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Freezing-cold club made of ice.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9578,9 +9578,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "氷で造られた冷気を帯びたこん棒。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Freezing-cold club made of ice.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9610,9 +9610,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "氷で造られた冷気を帯びたこん棒。{nl}攻撃力＋７",
-  "en": "",
+  "en": "Freezing-cold club made of ice.{nl}Attack +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9642,9 +9642,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷を引き起こすこん棒。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Club that calls down lightning.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9674,9 +9674,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷を引き起こすこん棒。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Club that calls down thunder.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9706,9 +9706,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷を引き起こすこん棒。{nl}攻撃力＋７　ジェムタイプ：青",
-  "en": "",
+  "en": "Club that calls down thunder.{nl}Attack +7, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9738,9 +9738,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷神トール愛用の伝説のハンマー。{nl}攻撃力＋２０",
-  "en": "",
+  "en": "Fabled hammer of the thunder god{nl}Thor. Attack +20",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9770,9 +9770,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "東洋の大地が生んだ幻のハンマー。{nl}攻撃力＋１８",
-  "en": "",
+  "en": "Mythic hammer born of Eastern{nl}soil. Attack +18",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9802,9 +9802,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "飛距離のある一般的な弓。{nl}攻撃力＋２",
-  "en": "",
+  "en": "Common bow with a long range.{nl}Attack +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9834,9 +9834,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "巨人の愛用した巨大な弓。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Huge bow beloved by giants.{nl}Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9866,9 +9866,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "戦闘用に改良された強力な弓。{nl}攻撃力＋７",
-  "en": "",
+  "en": "Strong bow improved for battle.{nl}Attack +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9898,9 +9898,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "軍神アテナの加護を受けた弓。{nl}攻撃力＋１２",
-  "en": "",
+  "en": "Bow blessed by the war goddess{nl}Athena. Attack +12",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9930,9 +9930,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "射られた矢を炎と変える弓。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Bow that turns arrows to flame.{nl}Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9962,9 +9962,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "射られた矢を炎と変える弓。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Bow that turns arrows to flame.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9994,9 +9994,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "射られた矢を炎と変える弓。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Bow that turns arrows to flame.{nl}Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10026,9 +10026,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "電磁場を作り出す電気の弓。{nl}攻撃力＋４",
-  "en": "",
+  "en": "Electric bow wreathed in{nl}lightning. Attack +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10058,9 +10058,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "電磁場を作り出す電気の弓。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Electric bow wreathed in{nl}lightning. Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10090,9 +10090,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "電磁場を作り出す電気の弓。{nl}攻撃力＋６",
-  "en": "",
+  "en": "Electric bow wreathed in{nl}lightning. Attack +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10122,9 +10122,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "",
+  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10154,9 +10154,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔女リリスの闇の魔力を秘めた弓。{nl}攻撃力＋１２",
-  "en": "",
+  "en": "Bow with the witch Lilith's dark{nl}magic. Attack +12",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10186,9 +10186,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "アポロン神の加護を得た神聖な弓。{nl}攻撃力＋１１　ジェムタイプ：青",
-  "en": "",
+  "en": "Holy bow blessed by Apollo.{nl}Attack +11, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10218,9 +10218,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "女神アルテミスの愛用した光の弓。{nl}攻撃力＋１６　ジェムタイプ：青",
-  "en": "",
+  "en": "Goddess Artemis's bow of light.{nl}Attack +16, Gem Type: Blue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10250,9 +10250,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "異国の鳥の羽で造られた幻の弓。{nl}攻撃力＋１５",
-  "en": "",
+  "en": "Mythic bow of foreign feathers.{nl}Attack +15",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10282,9 +10282,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "一般的な機械兵用の装備。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Common automaton gear.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10314,9 +10314,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "強力な破壊力を持つ機械兵用装備。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Powerful automaton gear.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10346,9 +10346,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "打撃と共に電気ショックを与える。{nl}攻撃力＋１２",
-  "en": "",
+  "en": "Hits with an electric shock.{nl}Attack +12",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10378,9 +10378,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "一撃必殺の改良型装備。{nl}攻撃力＋１５",
-  "en": "",
+  "en": "Improved gear. Kills in one hit.{nl}Attack +15",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10410,9 +10410,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ミサイル機能を持つ発射型アーム。{nl}攻撃力＋０",
-  "en": "",
+  "en": "Launcher arm that fires missiles{nl}Attack +0",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10442,9 +10442,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "５連装のマイクロミサイル。{nl}攻撃力＋５",
-  "en": "",
+  "en": "Five-barreled micro missiles.{nl}Attack +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10474,9 +10474,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "細かいミサイルを乱射するアーム。{nl}攻撃力＋０",
-  "en": "",
+  "en": "Arm that sprays tiny missiles.{nl}Attack +0",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10506,9 +10506,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "敵１体を焼き焦がすレーザー兵器。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Laser that scorches one enemy.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10538,9 +10538,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "敵全体を炎に包むレーザー兵器。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Laser that engulfs all enemies{nl}in flame. Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10570,9 +10570,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "敵全体に矢の雨を降らせる。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Rains arrows on all enemies.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10602,9 +10602,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "敵全体に炎の雨を降らせる。{nl}攻撃力＋１０",
-  "en": "",
+  "en": "Rains fire on all enemies.{nl}Attack +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10634,9 +10634,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ボウガンです　　　　　{nl}攻撃力＋０",
-  "en": "",
+  "en": "This is the Crossbow{nl}Attack +0",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10666,9 +10666,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ボウキャノンです　　　{nl}攻撃力＋０",
-  "en": "",
+  "en": "This is the Bow Cannon{nl}Attack +0",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10698,9 +10698,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10730,9 +10730,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10762,9 +10762,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10794,9 +10794,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10826,9 +10826,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10858,9 +10858,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーぶきです　　　　",
-  "en": "",
+  "en": "This is a dummy weapon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10890,9 +10890,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "普通の防具用の服。{nl}防御力＋１",
-  "en": "",
+  "en": "Ordinary protective clothes.{nl}Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10922,9 +10922,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔法攻撃専用の一般的なローブ。{nl}防御力＋１　魔法防御＋２",
-  "en": "",
+  "en": "Common robe made against magic.{nl}Defense +1, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10954,9 +10954,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "風の精が気まぐれに造ったローブ。{nl}防御力＋２　魔法防御＋２",
-  "en": "",
+  "en": "Made on a wind spirit's whim.{nl}Defense +2, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10986,9 +10986,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "天使の羽を織り込んだローブ。{nl}防御力＋２　魔法防御＋８",
-  "en": "",
+  "en": "Robe woven with angel feathers.{nl}Defense +2, Magic Defense +8",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11018,9 +11018,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "モンスターの皮から造った鎧。{nl}防御力＋２",
-  "en": "",
+  "en": "Armor made of monster hide.{nl}Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11050,9 +11050,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "激戦用に厚手の皮で造った鎧。{nl}防御力＋３",
-  "en": "",
+  "en": "Thick hide armor for hard fights{nl}Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11082,9 +11082,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "異国の暗殺者が身にまとう黒装束。{nl}防御力＋３　魔法防御＋４",
-  "en": "",
+  "en": "Black garb of foreign assassins.{nl}Defense +3, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11114,9 +11114,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "火ネズミの皮から造った強度な服。{nl}防御力＋１　魔法防御＋５",
-  "en": "",
+  "en": "Tough garb made of fire rat hide{nl}Defense +1, Magic Defense +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11146,9 +11146,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "水の妖精が愛用したというドレス。{nl}防御力＋１　魔法防御＋６",
-  "en": "",
+  "en": "Dress a water fairy once loved.{nl}Defense +1, Magic Defense +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11178,9 +11178,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "７色の光に守られた魔法のドレス。{nl}防御力＋２　魔法防御＋１０",
-  "en": "",
+  "en": "Dress guarded by rainbow light.{nl}Defense +2, Magic Defense +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11210,9 +11210,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "鎖をつなぎ合わせた鉄の鎧。{nl}防御力＋４",
-  "en": "",
+  "en": "Iron armor of linked chains.{nl}Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11242,9 +11242,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "良質の鎖だけを使った強度な鎧。{nl}防御力＋８",
-  "en": "",
+  "en": "Tough armor made purely of fine{nl}chains. Defense +8",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11274,9 +11274,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "信仰の光に満ちた特殊な鎧。{nl}防御力＋１０　魔法防御＋１０",
-  "en": "",
+  "en": "Special armor of faith's light.{nl}Defense +10, Magic Defense +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11306,9 +11306,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "動きやすい鉄製の鎧。{nl}防御力＋５",
-  "en": "",
+  "en": "Iron armor that's easy to move{nl}in. Defense +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11338,9 +11338,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "正面に鋼鉄を埋め込んだ鉄の鎧。{nl}防御力＋７",
-  "en": "",
+  "en": "Iron armor with a steel front.{nl}Defense +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11370,9 +11370,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "全てを鋼鉄で固めた強力な鎧。{nl}防御力＋１０",
-  "en": "",
+  "en": "Mighty armor of solid steel.{nl}Defense +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11402,9 +11402,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "青龍の鱗から造った特殊な鎧。{nl}防御力＋１４　魔法防御＋５",
-  "en": "",
+  "en": "Special armor of Seiryu scales.{nl}Defense +14, Magic Defense +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11434,9 +11434,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "炎の紋章が刻まれた鎧。{nl}防御力＋３　魔法防御＋１",
-  "en": "",
+  "en": "Armor etched with a fire crest.{nl}Defense +3, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11466,9 +11466,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "炎の紋章が刻まれた鎧。{nl}防御力＋４　魔法防御＋２",
-  "en": "",
+  "en": "Armor etched with a fire crest.{nl}Defense +4, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11498,9 +11498,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "炎の紋章が刻まれた鎧。{nl}防御力＋５　魔法防御＋３",
-  "en": "",
+  "en": "Armor etched with a fire crest.{nl}Defense +5, Magic Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11530,9 +11530,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "氷の紋章が刻まれた鎧。{nl}防御力＋３　魔法防御＋１",
-  "en": "",
+  "en": "Armor etched with an ice crest.{nl}Defense +3, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11562,9 +11562,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "氷の紋章が刻まれた鎧。{nl}防御力＋４　魔法防御＋２",
-  "en": "",
+  "en": "Armor etched with an ice crest.{nl}Defense +4, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11594,9 +11594,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "氷の紋章が刻まれた鎧。{nl}防御力＋５　魔法防御＋３",
-  "en": "",
+  "en": "Armor etched with an ice crest.{nl}Defense +5, Magic Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11626,9 +11626,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷の紋章が刻まれた鎧。{nl}防御力＋３　魔法防御＋１",
-  "en": "",
+  "en": "Armor with a lightning crest.{nl}Defense +3, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11658,9 +11658,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷の紋章が刻まれた鎧。{nl}防御力＋４　魔法防御＋２",
-  "en": "",
+  "en": "Mail etched with a thunder crest{nl}Defense +4, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11690,9 +11690,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷の紋章が刻まれた鎧。{nl}防御力＋５　魔法防御＋３",
-  "en": "",
+  "en": "Mail etched with a thunder crest{nl}Defense +5, Magic Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11722,9 +11722,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "司祭の祈りを封じ込めた鎧。{nl}防御力＋４　魔法防御＋２",
-  "en": "",
+  "en": "Armor holding a priest's prayer.{nl}Defense +4, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11754,9 +11754,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "天使が愛用したというガラスの鎧。{nl}防御力＋６　魔法防御＋６",
-  "en": "",
+  "en": "Glass armor an angel once wore.{nl}Defense +6, Magic Defense +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11786,9 +11786,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "聖なる生地で造られた光の衣装。{nl}防御力＋８　魔法防御＋６",
-  "en": "",
+  "en": "Radiant garb of holy cloth.{nl}Defense +8, Magic Defense +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11818,9 +11818,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "暗黒の力を得る血染めの鎧。{nl}防御力＋６　魔法防御＋１",
-  "en": "",
+  "en": "Bloodstained. Gives dark power.{nl}Defense +6, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11850,9 +11850,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "暗黒の力を得る血染めの鎧。{nl}防御力＋８　魔法防御＋２",
-  "en": "",
+  "en": "Bloodstained. Gives dark power.{nl}Defense +8, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11882,9 +11882,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "暗黒の力を得る血染めの鎧。{nl}防御力＋１２　魔法防御＋３",
-  "en": "",
+  "en": "Bloodstained. Gives dark power.{nl}Defense +12, Magic Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11914,9 +11914,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "妖精フィリスの加護を得た鎧。{nl}防御力＋１０　魔法防御＋２",
-  "en": "",
+  "en": "Armor blessed by fairy Phyllis.{nl}Defense +10, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11946,9 +11946,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "謎の紋章「大和」が刻まれた鎧。{nl}防御力＋１２　魔法防御＋４",
-  "en": "",
+  "en": "Armor with the crest 'Yamato'.{nl}Defense +12, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11978,9 +11978,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "透き通った湖面のような美しい鎧。{nl}防御力＋８　魔法防御＋７",
-  "en": "",
+  "en": "Lovely armor, clear as a lake.{nl}Defense +8, Magic Defense +7",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12010,9 +12010,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーよろい１です　　",
-  "en": "",
+  "en": "This is dummy armor 1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12042,9 +12042,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーよろい２です　　",
-  "en": "",
+  "en": "This is dummy armor 2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12074,9 +12074,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "大天使の加護を得た光の盾。{nl}防御力＋０　魔法防御＋１０",
-  "en": "",
+  "en": "Archangel-blessed light shield.{nl}Defense +0, Magic Defense +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12106,9 +12106,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "灼熱の炎を封じ込めた赤のリング。{nl}防御力＋０　魔法防御＋１",
-  "en": "",
+  "en": "Red ring sealing searing flames.{nl}Defense +0, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12138,9 +12138,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "聖水を凍らせて造った青のリング。{nl}防御力＋０　魔法防御＋１",
-  "en": "",
+  "en": "Blue ring of frozen holy water.{nl}Defense +0, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12170,9 +12170,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷神の加護を得た黄のリング。{nl}防御力＋０　魔法防御＋１",
-  "en": "",
+  "en": "Yellow ring of the thunder god.{nl}Defense +0, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12202,9 +12202,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "天使の輪によく似た白のリング。{nl}防御力＋０　魔法防御＋１",
-  "en": "",
+  "en": "White ring like an angel's halo.{nl}Defense +0, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12234,9 +12234,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "闇の力で染められた黒のリング。{nl}防御力＋０　魔法防御＋１",
-  "en": "",
+  "en": "Black ring tinted by dark power.{nl}Defense +0, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12266,9 +12266,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "風神の加護を得た透明のリング。{nl}すばやさをＵＰ",
-  "en": "",
+  "en": "Clear ring of the wind god.{nl}Raises Speed",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12298,9 +12298,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "技の能力を引き出す紫のリング。{nl}技をＵＰ",
-  "en": "",
+  "en": "Purple ring unlocking skill.{nl}Raises Skill",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12330,9 +12330,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔力を引き出す銀色のリング。{nl}防御力＋０　魔法防御＋２",
-  "en": "",
+  "en": "Silver ring unlocking magic.{nl}Defense +0, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12362,9 +12362,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "腕を守る鋼鉄の手袋。{nl}防御力＋１",
-  "en": "",
+  "en": "Steel gloves guarding the arms.{nl}Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12394,9 +12394,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔術師の愛用した銀色の腕輪。{nl}防御力＋０　魔法防御＋２",
-  "en": "",
+  "en": "Silver bangle favored by mages.{nl}Defense +0, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12426,9 +12426,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "全身の力を引き出す特殊な腕輪。{nl}キャラクターの成長力をＵＰ",
-  "en": "",
+  "en": "Band unlocking full potential.{nl}Raises character growth",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12458,9 +12458,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "伝説の聖者の愛用した聖なる冠。{nl}防御力＋１　魔法防御＋４",
-  "en": "",
+  "en": "Holy crown of a fabled saint.{nl}Defense +1, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12490,9 +12490,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "妖精の加護を得た緑のリング。{nl}防御力＋０　魔法防御＋４",
-  "en": "",
+  "en": "Green ring blessed by fairies.{nl}Defense +0, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12522,9 +12522,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "大天使の加護を得た七色のリング。{nl}防御力＋０　魔法防御＋４",
-  "en": "",
+  "en": "Rainbow ring, archangel-blessed.{nl}Defense +0, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12554,9 +12554,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "妖精フィリスの愛用したリボン。{nl}防御力＋０　魔法防御＋２",
-  "en": "",
+  "en": "The fairy Phyllis's own ribbon.{nl}Defense +0, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12586,9 +12586,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "司祭の身につけた銀の冠。{nl}防御力＋０　魔法防御＋４",
-  "en": "",
+  "en": "Silver crown worn by priests.{nl}Defense +0, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12618,9 +12618,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "星の光が散りばめられた伝説の冠。{nl}防御力＋０　魔法防御＋６",
-  "en": "",
+  "en": "Fabled crown set with starlight.{nl}Defense +0, Magic Defense +6",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12650,9 +12650,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "軍神ヘルメスの愛用したブーツ。{nl}防御力＋１　魔法防御＋１",
-  "en": "",
+  "en": "Boots favored by war god Hermes.{nl}Defense +1, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12682,9 +12682,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "護身用に造られた魔法の首飾り。{nl}防御力＋０　魔法防御＋２",
-  "en": "",
+  "en": "Magic necklace for protection.{nl}Defense +0, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12714,9 +12714,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "風の精が愛用したマント。{nl}防御力＋１　魔法防御＋１",
-  "en": "",
+  "en": "Cloak favored by a wind spirit.{nl}Defense +1, Magic Defense +1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12746,9 +12746,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "星の紋章が刻まれた金のリング。{nl}防御力＋０　魔法防御＋５",
-  "en": "",
+  "en": "Gold ring with a star crest.{nl}Defense +0, Magic Defense +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12778,9 +12778,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "板金製の機械兵用装甲。{nl}防御力＋５",
-  "en": "",
+  "en": "Sheet-metal automaton armor.{nl}Defense +5",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12810,9 +12810,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "高度な耐魔性を持つミスリル装甲。{nl}防御力＋８　魔法防御＋２",
-  "en": "",
+  "en": "Magic-resistant mithril armor.{nl}Defense +8, Magic Defense +2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12842,9 +12842,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "カルボナイトで強化された装甲。{nl}防御力＋１０",
-  "en": "",
+  "en": "Armor hardened with Carbonite.{nl}Defense +10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12874,9 +12874,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "対魔法用に改良された装甲。{nl}防御力＋１０　魔法防御＋４",
-  "en": "",
+  "en": "Armor modified to resist magic.{nl}Defense +10, Magic Defense +4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12906,9 +12906,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "特殊な素材で造られた軽量型装甲。{nl}防御力＋８　魔法防御＋８",
-  "en": "",
+  "en": "Light armor of special material.{nl}Defense +8, Magic Defense +8",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12938,9 +12938,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "どんな攻撃にも耐える最高の装甲。{nl}防御力＋２０　魔法防御＋２０",
-  "en": "",
+  "en": "The best armor. Withstands all.{nl}Defense +20, Magic Defense +20",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12970,9 +12970,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "金属片をつなぎあわせて作った鎧。{nl}防御力＋３",
-  "en": "",
+  "en": "Armor of linked metal pieces.{nl}Defense +3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13002,9 +13002,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーぼうぐです　　　",
-  "en": "",
+  "en": "This is dummy armor",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13034,9 +13034,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーぼうぐです　　　",
-  "en": "",
+  "en": "This is dummy armor",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13066,9 +13066,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーぼうぐです　　　",
-  "en": "",
+  "en": "This is dummy armor",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13098,9 +13098,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ダミーぼうぐです　　　",
-  "en": "",
+  "en": "This is dummy armor",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13130,9 +13130,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "進化の木から採れた甘い実。{nl}モンスターの進化をうながす。",
-  "en": "",
+  "en": "Sweet fruit of the evolution{nl}tree. Makes monsters evolve.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13162,9 +13162,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "古代魔術の知識が詰まった魔道書。{nl}魔術師をクラスチェンジさせる。",
-  "en": "",
+  "en": "Grimoire of ancient magic. Lets{nl}mages change class.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13194,9 +13194,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "闇の紋章が刻まれた銅貨。冥界の王{nl}を呼び起こす力を持つといわれる。",
-  "en": "",
+  "en": "Copper Dark Crest coin. Said to{nl}wake the King of the Underworld.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13226,9 +13226,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "北風が運んでくれる甘いシロップ。",
-  "en": "",
+  "en": "Sweet syrup, carried here by the{nl}north wind.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13258,9 +13258,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "妖精が作る、甘くておいしい{nl}手づくりケーキ。",
-  "en": "",
+  "en": "Sweet, tasty homemade cake baked{nl}by fairies.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13290,9 +13290,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "その筋では評判の幻のワイン。{nl}乾いた喉をいやすには最適。",
-  "en": "",
+  "en": "Elusive wine, famed among those{nl}who know. Fine for a dry throat.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13322,9 +13322,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "潜在するスーパースター能力を{nl}引き出す特殊なジュエル。",
-  "en": "",
+  "en": "Special Jewel that draws out{nl}hidden superstar abilities.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13354,9 +13354,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "スーパースター能力を破壊して{nl}しまう不吉なジュエル。",
-  "en": "",
+  "en": "Ominous Jewel that destroys{nl}superstar abilities.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13386,9 +13386,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "軍神ヘルメスが光の文字を{nl}刻んだとされる漆黒の石版。",
-  "en": "",
+  "en": "Jet-black tablet. War god Hermes{nl}wrote on it in light, they say.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13418,9 +13418,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "いたずらなニンフが女神の涙を{nl}入れて飲んだとされる伝説の杯。",
-  "en": "",
+  "en": "Fabled cup a mischievous nymph{nl}drank a goddess's tears from.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13450,9 +13450,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ファリーナに伝わる伝説の水晶。{nl}炎のような美しい光を放つ。",
-  "en": "",
+  "en": "Legendary crystal of Farina. Its{nl}lovely light burns like fire.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13482,9 +13482,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "二頭の獅子をデザインした、古ぼけ{nl}た勲章。",
-  "en": "",
+  "en": "Worn old medal bearing a design{nl}of two lions.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13514,9 +13514,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "鉄をさらに硬くする黒色の鉱石。{nl}武器の材料になる。",
-  "en": "",
+  "en": "Black ore that makes iron even{nl}harder. Used to make weapons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13546,9 +13546,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "水晶に似た硬質の石。{nl}武器の材料になる。",
-  "en": "",
+  "en": "Hard stone resembling crystal.{nl}Used to make weapons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13578,9 +13578,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "天地の神々が生んだという幻の石。{nl}軽くて硬く、強い魔力を秘める。",
-  "en": "",
+  "en": "Mythic stone of the gods. Light,{nl}hard and full of strong magic.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13610,9 +13610,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "太古の文明で使用されたという{nl}伝説の石。",
-  "en": "",
+  "en": "Legendary stone, they say used{nl}by an ancient civilization.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13642,9 +13642,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "伝説の魔獣、青龍の鱗。非常に硬質{nl}なため、武器の材料に重宝される。",
-  "en": "",
+  "en": "Scale of the magic beast Seiryu.{nl}Very hard. Prized for weapons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13674,9 +13674,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "機械兵の心臓部。その機構は完全に{nl}ブラックボックスになっている。",
-  "en": "",
+  "en": "Heart of an automaton. How it{nl}works is a complete black box.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13706,9 +13706,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ひみつの店の会員証。",
-  "en": "",
+  "en": "Membership card of a secret shop",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13738,9 +13738,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "妖精のつくったかぜ薬。",
-  "en": "",
+  "en": "Cold medicine made by fairies.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13770,9 +13770,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "なめらかな肌触りをした硬質な石。{nl}宝石として珍重する地方もある。",
-  "en": "",
+  "en": "Hard stone, smooth to the touch.{nl}Some regions prize it as a gem.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13802,9 +13802,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "何かの木の木の実。",
-  "en": "",
+  "en": "Fruit of some tree or other.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13850,9 +13850,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "街や土地の　情報が{nl}知りたいときは、{nl}△ボタンを押してね。{nl}私が教えてあげる。",
-  "en": "",
+  "en": "When you want to know{nl}about a town or a place,{nl}press the Triangle{nl}button.{page}{nl}I'll tell you all about{nl}it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13898,9 +13898,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここには、{nl}ホビット族の村があるの。{nl}静かでのんびりした所ね。{page}{nl}てーこく軍も{nl}こんなところには{nl}来ないんじゃないかな。{nl}",
-  "en": "",
+  "en": "There's a hobbit village{nl}here. It's nice and{nl}quiet and sooo{nl}laid-back.{page}{nl}I bet even the Empire{nl}won't bother with a{nl}place like this.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13946,9 +13946,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "いよいよ{nl}てーこく軍との戦いだね。{nl}うーん、{nl}どきどきするなあ。",
-  "en": "",
+  "en": "It's finally time to{nl}fight the Empire. Ooh,{nl}my heart's pounding!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13994,9 +13994,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このあたりは、{nl}戦争が始まってから{nl}ずいぶん{nl}あれはてちゃったの。{page}{nl}昔は{nl}静かで　いいところ{nl}だったんだけどね。{nl}",
-  "en": "",
+  "en": "Everything around here{nl}got all run-down once{nl}the war started.{page}{nl}It used to be such a{nl}nice, quiet place, too.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14042,9 +14042,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの砦あとで、{nl}昔、おーきなせんそーが{nl}あったんだって。{nl}でも今は、はいきょね！",
-  "en": "",
+  "en": "They say there was a{nl}biiig war at this old{nl}fort, long ago. But it's{nl}just ruins now!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14090,9 +14090,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あ、イートンの森だ！{nl}あのねあのね、{nl}ここって{nl}私のふるさとなんだよ！",
-  "en": "",
+  "en": "Ooh, the Eaton woods!{nl}Guess what, guess what?{nl}This is where I'm from!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14138,9 +14138,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの神父のバトウさんて{nl}若いけど　すごくしっかり{nl}してるんだよ。{nl}わたし、ファンなんだ。",
-  "en": "",
+  "en": "The priest here,{nl}Batou-san, is young, but{nl}he's really got it{nl}together. I'm a fan!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14186,9 +14186,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ファリーナの南にある{nl}小さな村よ。{nl}てーこく軍がこないうちに{nl}早く入っちゃお！",
-  "en": "",
+  "en": "It's a little village{nl}south of Farina. Let's{nl}hurry in before the{nl}Empire gets here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14234,9 +14234,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "リムローズって言えば{nl}カジノよ、カジノ。{nl}明るくて　にぎやかで{nl}わたし、だあーいすき！",
-  "en": "",
+  "en": "Limrose means casino!{nl}Casino! It's bright and{nl}it's lively and I looove{nl}it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14282,9 +14282,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "活気のある港街よ。{nl}でも、品揃えが{nl}マーベラスに　負けるから{nl}いまいち影が薄いのよね。",
-  "en": "",
+  "en": "It's a busy port town.{nl}But Marvelas has way{nl}better shops, so nobody{nl}really notices it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14330,9 +14330,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "きれいな　お城でしょ？{nl}城下町も　にぎやかだし、{nl}てーこくには{nl}渡したくないよね。",
-  "en": "",
+  "en": "Isn't the castle pretty?{nl}The town's lively too.{nl}We can't let the Empire{nl}have it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14378,9 +14378,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "川と山に　囲まれた、{nl}なんこーふらくの砦よ。{nl}ここが　落ちるようだと{nl}カーラインも危ないよね。",
-  "en": "",
+  "en": "A fort with rivers and{nl}mountains all around.{nl}It's im-preg-na-ble!{page}{nl}If this one falls,{nl}Carline's in trouble{nl}too.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14426,9 +14426,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの神父のバトウさんて{nl}若いけど　すごくしっかり{nl}してるんだよ。{nl}わたし、ファンなんだ。",
-  "en": "",
+  "en": "The priest here,{nl}Batou-san, is young, but{nl}he's really got it{nl}together. I'm a fan!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14474,9 +14474,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ファリーナは　本当は{nl}カーラインの領地なんだ。{nl}今は　てーこくに{nl}占領されちゃってるけど。",
-  "en": "",
+  "en": "Farina really belongs to{nl}Carline, you know. But{nl}the Empire's taken it{nl}over for now.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14522,9 +14522,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "おおきな港があってねー、{nl}毎日　たくさんの商品が{nl}運ばれて来るんだ。{nl}買い物するなら、ここね。",
-  "en": "",
+  "en": "There's a great big{nl}port, and tons of goods{nl}come in every day.{page}{nl}If you wanna shop, shop{nl}here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14570,9 +14570,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ホビットくんたちの村ね。{nl}あの子たち　器用だから、{nl}時々　すごい武器を{nl}作ってたりするよ。",
-  "en": "",
+  "en": "It's the hobbits'{nl}village.{page}{nl}They're good with their{nl}hands, so sometimes they{nl}make amazing weapons!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14618,9 +14618,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "わたしのふるさとの村よ。{nl}みんな、{nl}元気に　してるかなあ。",
-  "en": "",
+  "en": "It's my home village. I{nl}wonder if everybody's{nl}doing okay.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14666,9 +14666,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "変な　おじいさんが{nl}住み着いてる　ほこらよ。{nl}「生き返りの秘法」なんて{nl}本当に　あるのかなあ。",
-  "en": "",
+  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}'Art of Revival'.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14714,9 +14714,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "いよいよ　最前線！{nl}第９軍の{nl}大進撃の始まりだね！！",
-  "en": "",
+  "en": "Here we are at the{nl}front! The 9th Army's{nl}big advance starts now!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14762,9 +14762,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "たしか、シェルビーって{nl}何のへんてつもない{nl}田舎の街だったと{nl}思うんだけど・・・。",
-  "en": "",
+  "en": "I thought Shelby was{nl}just some plain old{nl}country town, but...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14810,9 +14810,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ホントに　行っちゃうの？{nl}やっぱり　{nl}トカゲは　いやだな。",
-  "en": "",
+  "en": "Are you really gonna go?{nl}I still can't stand{nl}lizards...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14858,9 +14858,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "南の森って　最近オバケが{nl}出るんだって！{nl}やだやだ、ぜぇーったい{nl}行きたくない！",
-  "en": "",
+  "en": "They say there've been{nl}ghosts in the south{nl}woods lately! No, no,{nl}I'm sooo not going!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14906,9 +14906,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "コーカサスにある時計台は{nl}きれいな音色で　{nl}時を知らせるんだって。{nl}私も　聞いてみたいなあ",
-  "en": "",
+  "en": "They say the clock tower{nl}in Caucasus has a lovely{nl}chime. I'd love to hear{nl}it too!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14954,9 +14954,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "かっこいい　騎士の人も{nl}いっぱい　いるんだろうな{nl}ねえ、ここで　ちょっと{nl}のんびりして行こうよ！",
-  "en": "",
+  "en": "I bet there are lots of{nl}handsome knights here.{nl}Hey, let's stay and{nl}relax a little!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15002,9 +15002,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "バジリスクが{nl}すみついてるっていう、{nl}魔物の砂漠ね。",
-  "en": "",
+  "en": "It's the monster desert.{nl}They say a Basilisk{nl}lives there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15050,9 +15050,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの渓谷は{nl}炎の雨が降るって噂だよ。{nl}わたし、暑いのって{nl}きらいだなー。",
-  "en": "",
+  "en": "They say it rains fire{nl}in this gorge. I really{nl}hate the heat...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15098,9 +15098,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "てーこくの主力部隊のいる{nl}ウエストバリーの砦。{nl}気を　ひきしめて{nl}いこーね！！",
-  "en": "",
+  "en": "It's Fort Westbury,{nl}where the Empire's main{nl}force is. Let's go in{nl}there nice and sharp!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15146,9 +15146,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ついに{nl}ここまで　来たね！{nl}大要塞も　目の前だから{nl}みんな　がんばれ！！",
-  "en": "",
+  "en": "We've finally made it{nl}this far!{page}{nl}The Great Fortress is{nl}right there, so give it{nl}your all, everybody!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15194,9 +15194,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "よーし、あと一息！{nl}要塞へ　乗り込んで、{nl}てーこく軍を{nl}たたきのめしちゃえ！！",
-  "en": "",
+  "en": "Okay, just a little{nl}more! Let's get in that{nl}fortress and beat the{nl}Empire to a pulp!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15242,9 +15242,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの城下町って、{nl}必要なお店が　とりあえず{nl}一通り　そろってるから、{nl}便利だよ。",
-  "en": "",
+  "en": "The castle town here is{nl}handy. It's got pretty{nl}much every shop you{nl}need.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15290,9 +15290,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "リザードマンの国よ。{nl}私、トカゲはきらいだけど{nl}湖のお城は{nl}見てみたいなあ。",
-  "en": "",
+  "en": "It's the Lizardmen's{nl}country. I hate lizards,{nl}but I'd love to see that{nl}castle on the lake.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15338,9 +15338,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "てーこくの拠点の、{nl}ウエストバリーの砦ね。{page}{nl}とりあえずは、{nl}ここを攻略するのが、{nl}重要なんだって。{nl}",
-  "en": "",
+  "en": "It's Fort Westbury, the{nl}Empire's base.{page}{nl}They say it's really{nl}important that we take{nl}it first.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15386,9 +15386,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "静かで　落ち着いた街ね。{nl}でもね、若者たちはみんな{nl}武道を　たしなんでる{nl}勇ましい街でもあるのよ。",
-  "en": "",
+  "en": "It's such a quiet, calm{nl}town. But it's a plucky{nl}one, too! All the young{nl}folks do martial arts.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15434,9 +15434,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "「馬と騎士の国」と{nl}呼ばれた　ほまれ高き国、{nl}ルクレールよ！{nl}みんなも見習わなきゃね！",
-  "en": "",
+  "en": "The proud \"Land of{nl}Horses and Knights\",{nl}Leclere! We could all{nl}learn from them!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15482,9 +15482,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あれが、目標の大要塞。{nl}がんばって　たどりついて{nl}みんなを{nl}見返してやろうね！",
-  "en": "",
+  "en": "That's our goal, the{nl}Great Fortress. Let's do{nl}our best, get there and{nl}show 'em all!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15530,9 +15530,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここに　ほーせきが{nl}あるんだって。",
-  "en": "",
+  "en": "They say there are{nl}jewels in here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15578,9 +15578,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "たからさがしって、{nl}わくわくするよね！",
-  "en": "",
+  "en": "Treasure hunts are sooo{nl}exciting!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15626,9 +15626,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "それにしても、{nl}わたしたちって、{nl}よく　味方に{nl}追いかけられるよね。",
-  "en": "",
+  "en": "You know, we sure do get{nl}chased by our own side a{nl}lot.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15674,9 +15674,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "なんこーふらくの、{nl}バウアーの砦。{nl}まさか、自分たちで{nl}攻めることになるなんて。",
-  "en": "",
+  "en": "Fort Bauer. It's never{nl}been taken! Who'd have{nl}thought we'd be the ones{nl}attacking it?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15722,9 +15722,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "リオンしょーぐんと{nl}アルフレッドが、{nl}２軍と戦ってるわ。{nl}早く助けにいかなきゃ！",
-  "en": "",
+  "en": "General Lyon and Alfred{nl}are fighting the 2nd{nl}Army. We've gotta go{nl}help them, quick!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15770,9 +15770,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "よかった！{nl}飛行船は　ここに{nl}落ちたみたいよ。{nl}急げば　捕まえられるわ。",
-  "en": "",
+  "en": "Yay! Looks like the{nl}airship came down here.{nl}If we hurry, we can{nl}catch it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15818,9 +15818,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "王子様を連れて、{nl}国外逃亡かあ。{nl}ちょっと{nl}どきどき　しちゃうなー。",
-  "en": "",
+  "en": "Fleeing the country with{nl}a prince, huh? Ooh, my{nl}heart's kinda pounding!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15866,9 +15866,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "リムローズって言えば{nl}カジノよ、カジノ。{nl}明るくて　にぎやかで{nl}わたし、だあーいすき！",
-  "en": "",
+  "en": "Limrose means casino!{nl}Casino! It's bright and{nl}it's lively and I looove{nl}it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15914,9 +15914,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "活気のある港街よ。{nl}でも　品揃えが{nl}マーベラスに　負けるから{nl}いまいち影が薄いのよね。",
-  "en": "",
+  "en": "It's a lively port town.{nl}But Marvelas has more{nl}stuff to buy, so nobody{nl}really notices it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15962,9 +15962,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "きれいな　お城でしょ？{nl}城下町も　にぎやかだし、{nl}てーこくには{nl}渡したくないよね。",
-  "en": "",
+  "en": "Isn't the castle pretty?{nl}The town's lively too.{nl}We can't let the Empire{nl}have it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16010,9 +16010,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "川と山に　囲まれた、{nl}なんこーふらくの砦よ。{nl}ここが　落ちるようだと{nl}カーラインも危ないよね。",
-  "en": "",
+  "en": "A fort with rivers and{nl}mountains all around.{nl}It's im-preg-na-ble!{page}{nl}If this one falls,{nl}Carline's in trouble{nl}too.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16058,9 +16058,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの神父のバトウさんて{nl}若いけど　すごくしっかり{nl}してるんだよ。{nl}わたし、ファンなんだ。",
-  "en": "",
+  "en": "The priest here,{nl}Batou-san, is young, but{nl}he's really got it{nl}together. I'm a fan!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16106,9 +16106,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "カーラインの同盟国、{nl}ファリーナだよ。",
-  "en": "",
+  "en": "This is Farina,{nl}Carline's ally.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16154,9 +16154,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "おおきな港があってねー、{nl}毎日　たくさんの商品が{nl}運ばれて来るんだ。{nl}買い物するなら、ここね。",
-  "en": "",
+  "en": "There's a great big{nl}port, and tons of goods{nl}come in every day.{page}{nl}If you wanna shop, shop{nl}here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16202,9 +16202,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ホビットくんたちの村ね。{nl}あの子たち　器用だから、{nl}時々　すごい武器を{nl}作ってたりするよ。",
-  "en": "",
+  "en": "It's the hobbits'{nl}village.{page}{nl}They're good with their{nl}hands, so sometimes they{nl}make amazing weapons!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16250,9 +16250,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "わたしのふるさとの村よ。{nl}みんな、{nl}元気に　してるかなあ。",
-  "en": "",
+  "en": "It's my home village. I{nl}wonder if everybody's{nl}doing okay.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16298,9 +16298,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "変な　おじいさんが{nl}住み着いてる　ほこらよ。{nl}「生き返りの秘法」なんて{nl}本当に　あるのかなあ。",
-  "en": "",
+  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}'Art of Revival'.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16346,9 +16346,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "やっと　着いたね。{nl}でも、なんでだろ。{nl}なんか{nl}いやな予感がする・・・。",
-  "en": "",
+  "en": "We're here at last. But{nl}why do I have such a bad{nl}feeling about this...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16394,9 +16394,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "新しく来た兵隊さんって{nl}どんな人だろう。{nl}やさしい人だと{nl}いいんだけどなあ。",
-  "en": "",
+  "en": "I wonder what the new{nl}soldiers are like. Hope{nl}they're nice!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16442,9 +16442,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "島のまん中に走る大渓谷。{nl}島の東側へ行くには、{nl}ここを通るしか{nl}ないらしいの。",
-  "en": "",
+  "en": "A great gorge down the{nl}middle of the island.{nl}They say it's the only{nl}way to the east side.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16490,9 +16490,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔族たちに{nl}気づかれないうちに{nl}はやく、はやく！",
-  "en": "",
+  "en": "Quick, quick! Before the{nl}demons spot us!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16538,9 +16538,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "うーん、てーこく軍が{nl}こんな所に　何の用だろ？",
-  "en": "",
+  "en": "Hmm, what does the{nl}Imperial Army want in a{nl}place like this?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16586,9 +16586,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここに　てーこくの船が{nl}来てるって話だけど・・・。",
-  "en": "",
+  "en": "I heard there's an{nl}Empire ship here, but...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16634,9 +16634,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔族たちの根城ね。{nl}それにしても、{nl}あいつら　強すぎるよぉ。{nl}勝てっこないよ！",
-  "en": "",
+  "en": "It's the demons' lair.{nl}But they're way too{nl}strong! We'll never beat{nl}them!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16682,9 +16682,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの聖堂には、{nl}魔術師だけが入れる{nl}修行の間があるんだって。",
-  "en": "",
+  "en": "They say the hall here{nl}has a training room that{nl}only mages can go into.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16730,9 +16730,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "なるほど、塔が　２つ{nl}ならんで　建ってるわ。{nl}右が『力の塔』で、{nl}左が『知恵の塔』ね。",
-  "en": "",
+  "en": "I get it, two towers{nl}side by side.{page}{nl}The one on the right's{nl}the Tower of Strength,{nl}and the left one's the{nl}Tower of Wisdom.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16778,9 +16778,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "うーん、外から見ると、{nl}なんのへんてつもない、{nl}おやしきって{nl}感じだけど・・・",
-  "en": "",
+  "en": "Hmm, from the outside it{nl}just looks like a plain{nl}old mansion, but...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16826,9 +16826,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "こんなところに{nl}神殿があったなんて{nl}驚きね！",
-  "en": "",
+  "en": "Wow, who knew there was{nl}a temple out here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16874,9 +16874,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの聖堂には{nl}魔術師だけが入れる{nl}修行の間があるんだって。",
-  "en": "",
+  "en": "They say the hall here{nl}has a training room that{nl}only mages can go into.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16922,9 +16922,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "それ以上は分からないわ！",
-  "en": "",
+  "en": "And that's all I know!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16970,9 +16970,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "うーん、外から見ると、{nl}なんのへんてつもない、{nl}おやしきって{nl}感じだけど・・・",
-  "en": "",
+  "en": "Hmm, from the outside it{nl}just looks like a plain{nl}old mansion, but...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17018,9 +17018,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "こんなところに{nl}神殿があったなんて{nl}驚きね！",
-  "en": "",
+  "en": "Wow, who knew there was{nl}a temple out here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17066,9 +17066,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ホアグ王子がつくった街、{nl}アップミーズよ！{nl}王子様も、王女様も{nl}元気かなあ。",
-  "en": "",
+  "en": "Upmeads, the town Prince{nl}Foag built! I wonder how{nl}the prince and princess{nl}are doing.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17114,9 +17114,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "何だか、みょうに{nl}静かな街だよ。",
-  "en": "",
+  "en": "This town's weirdly{nl}quiet.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17162,9 +17162,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ドルガンさんたちが{nl}住んでる　村ね。",
-  "en": "",
+  "en": "This is the village{nl}where Dorgan-san and the{nl}others live.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17210,9 +17210,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あー、なつかしいな。{nl}わたしたちの国よ！{nl}ヘルファーなんかに{nl}ぜったいに渡さないから！",
-  "en": "",
+  "en": "Aah, this takes me back.{nl}It's our country! No way{nl}are we giving it to{nl}Helfer!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17258,9 +17258,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "久しぶりの、{nl}リムローズの街ね。{nl}みんな、無事だと{nl}いいけど・・・。",
-  "en": "",
+  "en": "Limrose! It's been so{nl}long. I hope everyone's{nl}safe...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17306,9 +17306,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ヘルファーは、あちこちに{nl}てーこくの拠点を{nl}つくってるみたいね。{nl}油断できないわよ。",
-  "en": "",
+  "en": "Looks like Helfer's{nl}building Empire bases{nl}all over. We can't let{nl}our guard down!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17354,9 +17354,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ヘルファーは、あちこちに{nl}てーこくの拠点を{nl}つくってるみたいね。{nl}油断できないわよ。",
-  "en": "",
+  "en": "Looks like Helfer's{nl}building Empire bases{nl}all over. We can't let{nl}our guard down!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17402,9 +17402,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あー、カーラインの{nl}きれいな湖に　要塞が！！{nl}ヘルファーのやつ、{nl}ぜーったい許さないから。",
-  "en": "",
+  "en": "Ah! There's a fortress{nl}in Carline's pretty{nl}lake! I'll never, EVER{nl}forgive that Helfer!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17450,9 +17450,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここが最後の要塞よ。{nl}ヘルファーなんて{nl}やっつけちゃえ！！",
-  "en": "",
+  "en": "This is the last{nl}fortress. Let's take{nl}that Helfer down!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17498,9 +17498,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ついに　ヘルファーを{nl}追いつめたわ！！",
-  "en": "",
+  "en": "We've finally got Helfer{nl}cornered!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17546,9 +17546,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "リムローズって言えば{nl}カジノよ、カジノ。{nl}明るくて　にぎやかで{nl}わたし、だあーいすき！",
-  "en": "",
+  "en": "Limrose means casino!{nl}Casino! It's bright and{nl}it's lively and I looove{nl}it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17594,9 +17594,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの港には、{nl}マーシュが　いるはずよ。{page}{nl}彼に　たのめば、{nl}フェリスランドに{nl}もどれるわ。{nl}",
-  "en": "",
+  "en": "Marsh should be at the{nl}harbor here.{page}{nl}If we ask him, we can go{nl}back to Ferrisland.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17642,9 +17642,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "きれいな　お城でしょ？{nl}城下町も　にぎやかだし、{nl}もう　てーこくには{nl}渡したくないよね。",
-  "en": "",
+  "en": "Isn't the castle pretty?{nl}And the town's so{nl}lively. We can't let the{nl}Empire have it again!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17690,9 +17690,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あら？{nl}守備隊がいないみたいよ。{nl}ここの砦を　ほーきする{nl}なんて、どうしたんだろ。",
-  "en": "",
+  "en": "Huh? Looks like there's{nl}no garrison. Why would{nl}they just abandon the{nl}fort here?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17738,9 +17738,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの教会も、{nl}何回も　襲われて{nl}大変だよね。",
-  "en": "",
+  "en": "This poor church. It{nl}keeps getting attacked{nl}over and over.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17786,9 +17786,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "アリエスの故郷、{nl}ファリーナね。{nl}今は、ノーマンさんたちが{nl}ふっこーにはげんでるよ。",
-  "en": "",
+  "en": "Farina, where Aries is{nl}from. Norman-san and the{nl}others are working hard{nl}to rebuild it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17834,9 +17834,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの港に着いた品物は、{nl}ぜーんぶ{nl}ヘルファーの　親衛隊が{nl}持ってっちゃうんだって。",
-  "en": "",
+  "en": "They say Helfer's guard{nl}grabs every last thing{nl}that comes into this{nl}harbor.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17866,9 +17866,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "{nl}ゆるせないよね！",
-  "en": "",
+  "en": "That's just{nl}unforgivable!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17914,9 +17914,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ホビットくんたちの村ね。{nl}あの子たち　器用だから、{nl}時々　すごい武器を{nl}作ってたりするよ。",
-  "en": "",
+  "en": "It's the hobbits'{nl}village.{page}{nl}They're good with their{nl}hands, so sometimes they{nl}make amazing weapons!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17962,9 +17962,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "わたしの　ふるさとの村よ{nl}みんな、{nl}元気に　してるかなあ。",
-  "en": "",
+  "en": "It's my home village! I{nl}wonder how everyone's{nl}doing.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18010,9 +18010,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "変な　おじいさんが{nl}住み着いてる　ほこらよ。{nl}「生き返りの秘法」なんて{nl}本当に　あるのかなあ。",
-  "en": "",
+  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}'Art of Revival'.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18058,9 +18058,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "そこは　てーこく軍に{nl}占領されてるから、{nl}近づくと　あぶないよ。",
-  "en": "",
+  "en": "The Empire took over{nl}that place, so don't get{nl}too close! It's{nl}dangerous!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18106,9 +18106,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、西の森を{nl}抜けなきゃね。",
-  "en": "",
+  "en": "First we've gotta get{nl}through the woods to the{nl}west.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18154,9 +18154,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ココハ、{nl}ワレラノ　神聖ナ王国。{nl}ヨソモノハ、デテユケ。",
-  "en": "",
+  "en": "This our sacred kingdom.{nl}Outsiders, get out.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18202,9 +18202,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには{nl}まだまだ　関門が{nl}多いわね。",
-  "en": "",
+  "en": "There's still loads to{nl}get past before we can{nl}go there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18250,9 +18250,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには{nl}まだまだ　関門が{nl}多いわね。",
-  "en": "",
+  "en": "There's still loads to{nl}get past before we can{nl}go there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18298,9 +18298,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "何だ、おまえらは？{nl}ヨソモノは、{nl}入れるワケに{nl}いかないな。",
-  "en": "",
+  "en": "Who are you lot? We{nl}can't let outsiders in.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18346,9 +18346,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには{nl}まだまだ　関門が{nl}多いわね。{nl}",
-  "en": "",
+  "en": "There's still loads to{nl}get past before we can{nl}go there.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18394,9 +18394,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "何だ、おまえらは？{nl}ヨソモノは、{nl}入れるワケに{nl}いかないな。",
-  "en": "",
+  "en": "Who are you lot? We{nl}can't let outsiders in.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18442,9 +18442,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あれが　目標の大要塞ね。{nl}んー　なんだか{nl}どきどきするなあ。{nl}",
-  "en": "",
+  "en": "So that's our goal, the{nl}Great Fortress. Hmm, my{nl}heart's kinda pounding.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18490,9 +18490,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "今、お城に戻るのは、{nl}危険だよ。",
-  "en": "",
+  "en": "It's dangerous to go{nl}back to the castle right{nl}now.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18538,9 +18538,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには、{nl}まだまだ　関門が{nl}多いわね。",
-  "en": "",
+  "en": "There's still loads to{nl}get past before we can{nl}go there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18586,9 +18586,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "どーしたんだろう？{nl}へーたいさんが{nl}いっぱい　いて、{nl}近づけないよー。",
-  "en": "",
+  "en": "What's going on? There{nl}are soldiers everywhere.{nl}We can't get near it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18634,9 +18634,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ファリーナは　本当は{nl}カーラインの領地なんだよ{nl}今は　てーこくに{nl}占領されちゃってるけど。",
-  "en": "",
+  "en": "Farina's really part of{nl}Carline, you know. The{nl}Empire's taken it over{nl}right now, though.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18682,9 +18682,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "",
+  "en": "We've gotta get ashore{nl}first!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18730,9 +18730,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには{nl}まだまだ　関門が{nl}多いわね。",
-  "en": "",
+  "en": "There's still loads to{nl}get past before we can{nl}go there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18778,9 +18778,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "",
+  "en": "We've gotta get ashore{nl}first!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18826,9 +18826,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "",
+  "en": "We've gotta get ashore{nl}first!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18874,9 +18874,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには{nl}まだまだ　関門が{nl}多いわね。",
-  "en": "",
+  "en": "There's still loads to{nl}get past before we can{nl}go there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18922,9 +18922,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "",
+  "en": "We've gotta get ashore{nl}first!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18970,9 +18970,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "",
+  "en": "We've gotta get ashore{nl}first!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19018,9 +19018,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "",
+  "en": "We've gotta get ashore{nl}first!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19066,9 +19066,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "",
+  "en": "We've gotta get ashore{nl}first!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19114,9 +19114,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "",
+  "en": "We've gotta get ashore{nl}first!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19162,9 +19162,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "",
+  "en": "We've gotta get ashore{nl}first!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19210,9 +19210,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "",
+  "en": "We've gotta get ashore{nl}first!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19258,9 +19258,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あーら、お久しぶりね。{nl}マヤ、ここで商売{nl}始めることにしたの。{nl}どうぞ、ごひいきに。",
-  "en": "",
+  "en": "Well, hello again!{nl}Maya's set up shop here.{nl}Do come often, boys.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19306,9 +19306,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あーら、お久しぶりね。{nl}マヤ、ここで商売{nl}始めることにしたの。{nl}どうぞ、ごひいきに。",
-  "en": "",
+  "en": "Well, hello again!{nl}Maya's set up shop here.{nl}Do come often, boys.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19354,9 +19354,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あーら、お元気？{nl}レバークのお城はダメよ、{nl}いい男が来ないから。{nl}ここに場所がえしたの！{page}{nl}マヤのお店、{nl}今後とも{nl}ごひいきに。{nl}",
-  "en": "",
+  "en": "Well, hi there! Rebaque{nl}Castle was no good. No{nl}cute guys ever come! So{nl}Maya moved here!{page}{nl}Keep coming to Maya's{nl}shop, boys.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19402,9 +19402,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "{player_s:0000}！{nl}９軍のみんな！{page}{nl}この前は　ありがとう。{nl}おかげで　立派な工房が{nl}できたよ。{nl}{page}みんなにも{nl}見てもらいたいから、{nl}後で{nl}寄っていっておくれ。",
-  "en": "",
+  "en": "{player_s:0000}! Everyone from{nl}the 9th!{page}{nl}Thank you for the other{nl}day. Thanks to you, I've{nl}got a great workshop{nl}now.{page}{nl}I'd like you all to see{nl}it, so please stop by{nl}later.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19434,9 +19434,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "街から出ることができます。",
-  "en": "",
+  "en": "Leave town.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19466,9 +19466,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集を行います。",
-  "en": "",
+  "en": "Gather information.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19498,9 +19498,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集を行います。",
-  "en": "",
+  "en": "Gather information.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19530,9 +19530,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "",
+  "en": "Gather information and recruit{nl}soldiers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19562,9 +19562,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "",
+  "en": "Gather information and recruit{nl}soldiers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19594,9 +19594,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "",
+  "en": "Gather information and recruit{nl}soldiers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19626,9 +19626,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "",
+  "en": "Gather information and recruit{nl}soldiers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19658,9 +19658,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "",
+  "en": "Gather information and recruit{nl}soldiers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19690,9 +19690,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "",
+  "en": "Gather information and recruit{nl}soldiers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19722,9 +19722,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "",
+  "en": "Gather information and recruit{nl}soldiers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19754,9 +19754,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "",
+  "en": "Gather information and recruit{nl}soldiers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19786,9 +19786,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集を行います。",
-  "en": "",
+  "en": "Gather information.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19818,9 +19818,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "",
+  "en": "Gather information and recruit{nl}soldiers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19850,9 +19850,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "武器・防具の購入と{nl}アイテムの売却を行います。",
-  "en": "",
+  "en": "Buy weapons and armor, and sell{nl}items.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19882,9 +19882,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "武器・防具の購入と{nl}アイテムの売却を行います。",
-  "en": "",
+  "en": "Buy weapons and armor, and sell{nl}items.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19914,9 +19914,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "武器・防具の購入と{nl}アイテムの売却を行います。",
-  "en": "",
+  "en": "Buy weapons and armor, and sell{nl}items.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19946,9 +19946,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "アイテムの購入と売却を行います。{nl}入るには、メンバーカードが必要。",
-  "en": "",
+  "en": "Buy and sell items.{nl}You need a Member Card to enter.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19978,9 +19978,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "モンスターの購入を行います。",
-  "en": "",
+  "en": "Buy monsters.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20010,9 +20010,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "モンスターの購入を行います。",
-  "en": "",
+  "en": "Buy monsters.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20042,9 +20042,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "街外れにある、あやしげな館。{nl}そのうち、何かが起こるかも・・？",
-  "en": "",
+  "en": "A shady mansion outside town.{nl}Something may happen one day...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20074,9 +20074,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "機械兵の購入を行います。",
-  "en": "",
+  "en": "Buy automatons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20106,9 +20106,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集を行います。",
-  "en": "",
+  "en": "Gather information.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20138,9 +20138,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集を行います。",
-  "en": "",
+  "en": "Gather information.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20170,9 +20170,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "慰霊金の受け取りを行います。",
-  "en": "",
+  "en": "Collect condolence money.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20202,9 +20202,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集などを行います。",
-  "en": "",
+  "en": "Gather information and more.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20234,9 +20234,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "カーラインへ　戻ることが{nl}できます。",
-  "en": "",
+  "en": "Go back to Carline.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20266,9 +20266,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "鉱石から武器や防具を{nl}作ってもらうことができます。",
-  "en": "",
+  "en": "Have weapons and armor{nl}made from ore.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20298,9 +20298,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ミニゲームをプレイすることが{nl}できます。",
-  "en": "",
+  "en": "Play a minigame.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20330,9 +20330,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ミニゲームをプレイすることが{nl}できます。",
-  "en": "",
+  "en": "Play a minigame.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20362,9 +20362,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集を行います。",
-  "en": "",
+  "en": "Gather information.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20394,9 +20394,9 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集を行います。",
-  "en": "",
+  "en": "Gather information.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

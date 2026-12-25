@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ムーン。",
-  "en": "",
+  "en": "Mmmmm.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ここで、エウロスを{nl}見つけたんだよね。",
-  "en": "",
+  "en": "This is where we found{nl}Eurus, remember?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

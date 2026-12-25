@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ダメ、もう、{nl}私、走れないよ・・・{nl}",
-  "en": "",
+  "en": "No, I can't... I can't{nl}run anymore...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様、{nl}もう少しです。{nl}がんばって！",
-  "en": "",
+  "en": "Just a little farther,{nl}Your Highness. Hang on!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェイ！{nl}橋の前にもオークが・・！{nl}",
-  "en": "",
+  "en": "Fay! There are orcs by{nl}the bridge too...!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しまった。{nl}囲まれた・・・？{page}{nl}まずいわ。{nl}このままじゃ、{nl}王女様だけじゃなく、{nl}村まで襲われちゃう・・。{page}{nl}ティータ、合流して。{nl}戦うわよ。{nl}　{nl}",
-  "en": "",
+  "en": "Oh no. Are we{nl}surrounded...?{page}{nl}This is bad. At this{nl}rate they'll attack the{nl}village too, not just{nl}the princess...{page}{nl}Tita, join up with me.{nl}We're going to fight.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いたわ、王女様よ！！{nl}",
-  "en": "",
+  "en": "There! It's the{nl}princess!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いた、王女様だ！{nl}",
-  "en": "",
+  "en": "Hey, there's the{nl}princess!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何てこった。{nl}オークに囲まれてるぜ。{nl}",
-  "en": "",
+  "en": "Well, damn. She's{nl}surrounded by orcs.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、王女を{nl}助けるぞ！！{nl}",
-  "en": "",
+  "en": "All right, let's save{nl}the princess!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする？{nl}",
-  "en": "",
+  "en": "What do we do?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェイ！{nl}助けに来たよ！{nl}ティミー！？{nl}どうして、あなたが・・・？{nl}細かい話は、後で。{nl}それより、{nl}早く村に戻って！{page}{nl}王女様は、{nl}わたしたちが{nl}何とかするから！{nl}",
-  "en": "",
+  "en": "Fay! We came to help!{page}{nl}Timmie!? What are you{nl}doing here...?{page}{nl}I'll explain later! Just{nl}hurry back to the{nl}village!{page}{nl}We'll take care of the{nl}princess!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかった。{nl}ティミー、ありがとう！{nl}ティミー、あの子は？{nl}氷龍使いのフェイ。{nl}妖精の森の守り神よ。{nl}",
-  "en": "",
+  "en": "All right. Thank you,{nl}Timmie!{page}{nl}Timmie, who's that?{page}{nl}Fay, the ice-dragon{nl}tamer. She's the{nl}guardian of the fairy{nl}forest!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だめ・・・{nl}私が死んだら、{nl}村のみんなが・・・{nl}",
-  "en": "",
+  "en": "No... If I die, everyone{nl}in the village will...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そんな・・・{nl}私、死んじゃうの？{nl}お父様・・・・",
-  "en": "",
+  "en": "No... Am I going to die?{nl}Father...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ・・・{nl}間に合わなかったか・・・",
-  "en": "",
+  "en": "Ngh... We were too{nl}late...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "最近　この森には{nl}オークたちが出没して{nl}気の休まる時が{nl}ありません・・・・。{page}{nl}今日も　大事な　{nl}お客様を　迎えに{nl}行ってくれた子が{nl}まだ帰ってこないんです。{page}{nl}森で　オークたちに{nl}出くわしてなければ{nl}いいんだけど・・・・。{nl}{page}あ、それはそうと{nl}これをさしあげましょう。{nl}きっとお役にたつと{nl}思いますから。",
-  "en": "",
+  "en": "Orcs have been prowling{nl}this forest of late. We{nl}never have a moment's{nl}peace...{page}{nl}Today a girl went to{nl}meet an important guest,{nl}and she still isn't{nl}back.{page}{nl}I do hope she hasn't run{nl}into the orcs in the{nl}woods...{page}{nl}Oh, that reminds me.{nl}Please take this. I'm{nl}sure it will be of use{nl}to you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェイ、王女様は{nl}ご無事でしたか？{nl}オークたちが　また{nl}暴れだしたようだけど。{page}{nl}そうですか。{nl}宮廷軍の方が。{nl}それは　頼もしいですね！{nl}あなたも気を付けなさい。{page}{nl}さあ、フェイ。{nl}これを持っていきなさい。{nl}そして　くれぐれも{nl}無理をしないようにね。",
-  "en": "",
+  "en": "Fay, is the princess{nl}safe? The orcs seem to{nl}be on the rampage again.{page}{nl}I see. The Royal Army is{nl}here. How reassuring!{nl}You be careful too.{page}{nl}Here, Fay, take this{nl}with you. And please,{nl}don't push yourself too{nl}hard.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様、ご無事でしたか。{nl}え、兵隊さんが・・・？{nl}それはよかった。{nl}{page}長旅でお疲れでしょう。{nl}村で　ゆっくりと{nl}休んでいってください。{nl}{page}あ、それはそうと{nl}王女様は　珍しいものが{nl}お好きだそうですね。{nl}これをさしあげましょう。",
-  "en": "",
+  "en": "Your Highness, you're{nl}safe! Oh, some{nl}soldiers...? What a{nl}relief.{page}{nl}You must be tired from{nl}your long journey.{nl}Please have a good rest{nl}in the village.{page}{nl}Oh, that reminds me. I{nl}hear you're fond of rare{nl}things. Please take{nl}this.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}紹介するよ。{page}{nl}あっちにいるのが、{nl}フェイ。{nl}妖精の森の番人さんなの。{nl}",
-  "en": "",
+  "en": "{player:0000}, let me{nl}introduce you!{page}{nl}That's Fay over there.{nl}She watches over the{nl}fairy forest.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はじめまして。",
-  "en": "",
+  "en": "Pleased to meet you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それから、こっちが{nl}妖精の村の長、{nl}フィリス様。{nl}",
-  "en": "",
+  "en": "And this is Lady{nl}Phyllis, head of the{nl}fairy village.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなたが、{nl}{player:0000}さんね？{nl}いつも、ティミーが{nl}お世話になっています。",
-  "en": "",
+  "en": "You must be{nl}{player:0000}-san. Thank you{nl}for always looking after{nl}Timmie.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "でも、すみません。{nl}俺たちが遅れたばっかりに{nl}村が荒らされて{nl}しまって・・・",
-  "en": "",
+  "en": "I'm really sorry. We{nl}were late, and your{nl}village got wrecked...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、これくらいは{nl}大丈夫です。{page}{nl}何より、王女様とフェイを{nl}助けていただいたの{nl}ですから、{nl}お礼の言葉もありません。{page}{nl}",
-  "en": "",
+  "en": "Oh, a little thing like{nl}this is no trouble.{page}{nl}You saved the princess{nl}and Fay, after all. I{nl}can't thank you enough.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{nl}しかも、今回は、{nl}村を救っていただいて、{nl}その上、王女様とフェイを{nl}助けていただいて・・・。{page}{nl}本当に、{nl}お礼の言葉も{nl}ありません。{nl}{page}",
-  "en": "",
+  "en": "And this time you saved{nl}the village, and the{nl}princess and Fay as{nl}well...{page}{nl}Truly, I can't thank you{nl}enough.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}紹介するよ。{nl}妖精の村の長の、{nl}フィリス様。",
-  "en": "",
+  "en": "{player:0000}, let me{nl}introduce you! This is{nl}Lady Phyllis, head of{nl}the fairy village.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなたが、{nl}{player:0000}さんね？{nl}いつも、ティミーが{nl}お世話になっています。",
-  "en": "",
+  "en": "You must be{nl}{player:0000}-san. Thank you{nl}for always looking after{nl}Timmie.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "でも、すみません。{nl}俺たちが遅れたばっかりに{nl}村が荒らされて{nl}しまって・・・",
-  "en": "",
+  "en": "I'm really sorry. We{nl}were late, and your{nl}village got wrecked...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1242,9 +1242,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、これくらいは{nl}大丈夫です。{page}{nl}とにかく、王女様が{nl}ご無事だっただけでも、{nl}よしとしなくては。{nl}",
-  "en": "",
+  "en": "Oh, a little thing like{nl}this is no trouble.{page}{nl}The princess is safe. We{nl}must be glad of that{nl}much.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "でも、俺たちが{nl}遅れたばっかりに、{nl}獣使いの女の子が・・・{nl}",
-  "en": "",
+  "en": "But because we were{nl}late, that beast-tamer{nl}girl...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "確かに、フェイのことは{nl}残念でした。{page}{nl}でも、それはあなたたちの{nl}責任ではありません。{nl}どうか、{nl}気を落とさないで。{page}{nl}",
-  "en": "",
+  "en": "Yes, what happened to{nl}Fay is very sad.{page}{nl}But you are not to{nl}blame. Please, don't{nl}lose heart.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん、{nl}これからも、何かあったら{nl}いつでも立ち寄って{nl}いってくださいね。",
-  "en": "",
+  "en": "{player:0000}-san, if{nl}anything comes up,{nl}please drop by whenever{nl}you like.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ！？{nl}フィリス様、いいの？{page}{nl}人間の兵隊なんかが{nl}出入りしたら、{nl}この森が・・・{nl}",
-  "en": "",
+  "en": "What!? Is that OK, Lady{nl}Phyllis?{page}{nl}If human soldiers start{nl}coming and going, our{nl}forest will...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "確かに、人間たちは、{nl}森を荒らし、{nl}私たち妖精の暮らしを{nl}おびやかします。{page}{nl}でも、この方たちは、{nl}ティミーの恩人です。{nl}それに、とても{nl}きれいな目をしている。{page}{nl}村に入れても、{nl}きっと大丈夫。{nl}何かあった時は、{nl}私が責任を持ちます。",
-  "en": "",
+  "en": "It's true that humans{nl}ravage the forest and{nl}threaten our fairy way{nl}of life.{page}{nl}But these people saved{nl}Timmie. And they have{nl}such clear eyes.{page}{nl}I'm sure we can let them{nl}into the village. If{nl}anything happens, I'll{nl}take responsibility.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フィリス様、ありがとう！{nl}",
-  "en": "",
+  "en": "Thank you, Lady Phyllis!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ねえ、あなたたち、{nl}宮廷軍なの？{page}{nl}ちょうどいいわ、{nl}私を教会まで{nl}送って行きなさい。{nl}",
-  "en": "",
+  "en": "Say, are you people the{nl}Royal Army?{page}{nl}Perfect. You will take{nl}me to the church.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様。{nl}すぐに{nl}お戻りいただかなくては、{nl}危険です。",
-  "en": "",
+  "en": "Your Highness, you've{nl}got to go back right{nl}away. It's dangerous.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1546,9 +1546,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ダメよ。{nl}だって、そのために{nl}わざわざここに　お花を{nl}つみに来たんだもの。",
-  "en": "",
+  "en": "No. I came all the way{nl}here to pick flowers{nl}just for that.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,9 +1578,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかし、今、城の中が{nl}どんな騒ぎになってるか、{nl}ご存知でしょう。{nl}",
-  "en": "",
+  "en": "But you must know what{nl}an uproar the castle's{nl}in right now.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1610,9 +1610,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "黙りなさい。{nl}宮廷軍は王家のもの。{nl}王家の人間のために{nl}尽くすのが宮廷軍の務め。{page}{nl}逆らうことは{nl}許しません。{nl}　{nl}",
-  "en": "",
+  "en": "Silence. The Royal Army{nl}belongs to the royal{nl}family. Your duty is to{nl}serve us.{page}{nl}I will not allow you to{nl}disobey.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,9 +1642,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・{nl}相変わらずだな、{nl}このワガママぶりは。{nl}",
-  "en": "",
+  "en": "...Spoiled as ever, that{nl}princess.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,9 +1674,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ぶつぶつ言ってないで、{nl}行きますわよ！{nl}",
-  "en": "",
+  "en": "Stop muttering and come{nl}along!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1706,9 +1706,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あっ、キャビア王女！{nl}仕方ない、{nl}追いかけるぞ！{nl}",
-  "en": "",
+  "en": "Ah, Princess Caviar!{nl}Fine, after her!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1738,9 +1738,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうだ、{nl}フェイさんも、一緒に{nl}きてくれませんか？{nl}",
-  "en": "",
+  "en": "Oh, right. Fay-san,{nl}won't you come with us?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1770,9 +1770,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ、私？{nl}",
-  "en": "",
+  "en": "Huh? Me?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,9 +1802,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうだわ！{nl}フェイが来てくれれば、{nl}すごい戦力アップに{nl}なるよ！",
-  "en": "",
+  "en": "Ooh, yes! With Fay{nl}along, we'd be sooo much{nl}stronger!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1834,9 +1834,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ごめんなさい。そう言って{nl}くれるのはうれしいけど、{nl}私はこの森を離れる{nl}わけにはいかないの。{page}{nl}ティミーも、{nl}そのことは{nl}わかってるでしょ？{nl}",
-  "en": "",
+  "en": "I'm sorry. I'm happy to{nl}hear you say that, but I{nl}can't leave this forest.{page}{nl}You know that too, don't{nl}you, Timmie?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1866,9 +1866,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェイ、{nl}行ってあげなさい。{nl}",
-  "en": "",
+  "en": "Go with them, Fay.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1898,9 +1898,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ？でも、{nl}私がいなくなったら、{nl}この森が・・・{nl}",
-  "en": "",
+  "en": "What? But if I'm gone,{nl}the forest will...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1930,9 +1930,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫。{nl}オークたちなら、きっと{nl}当分、襲っては来ないわ。{page}{nl}あんなに{nl}こてんぱんに{nl}撃退されたのは、{nl}初めてだもの。{page}{nl}それに、今の私たちは、{nl}あまりにもあなたに{nl}頼り過ぎています。{nl}{page}そろそろ、{nl}自分たちのことは{nl}自分たちで守るように{nl}しなくちゃ。そうでしょ？",
-  "en": "",
+  "en": "We'll be fine. I doubt{nl}the orcs will attack{nl}again for quite some{nl}time.{page}{nl}They've never been{nl}beaten so soundly{nl}before.{page}{nl}Besides, we have come to{nl}lean on you far too{nl}much.{page}{nl}It's high time we{nl}learned to protect{nl}ourselves. Don't you{nl}think?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1962,9 +1962,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だけど・・・{nl}",
-  "en": "",
+  "en": "But...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1994,9 +1994,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェイ、あなたが{nl}いなくなるのは寂しいわ。{nl}私の娘も同然ですもの。{page}{nl}でも、あなたを大切に{nl}思ってるからこそ、{nl}しばりつけたくないの。{nl}{page}フェイ、{nl}ティミーと一緒に{nl}外の世界を{nl}見ていらっしゃい。",
-  "en": "",
+  "en": "Fay, I'll be lonely{nl}without you. You're like{nl}a daughter to me.{page}{nl}But it's because I care{nl}for you that I don't{nl}want to tie you down.{page}{nl}Go and see the world{nl}outside with Timmie,{nl}Fay.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,9 +2026,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・フィリス様。{nl}ありがとう。{nl}",
-  "en": "",
+  "en": "...Lady Phyllis. Thank{nl}you.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2058,9 +2058,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん、{nl}それでは、{nl}よろしくお願いします。{nl}",
-  "en": "",
+  "en": "{player:0000}-san, I look{nl}forward to working with{nl}you.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2090,9 +2090,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こちらこそ。",
-  "en": "",
+  "en": "Glad to have you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2122,9 +2122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}王女を追いかけよう。{nl}ベルナールの教会へ{nl}出発だ！",
-  "en": "",
+  "en": "All right, after the{nl}princess. We're off to{nl}Bernard Church!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2186,9 +2186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ま、いいんじゃないの？{nl}もう、報奨金どかーんは{nl}確実だもの。{page}{nl}王女様の{nl}わがままぐらい、{nl}聞いてあげましょ。{nl}",
-  "en": "",
+  "en": "Aw, why not? That big{nl}fat reward's as good as{nl}ours now!{page}{nl}We can put up with a{nl}spoiled princess for a{nl}bit.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,9 +2250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする？",
-  "en": "",
+  "en": "What do we do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2282,9 +2282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ベルナールの教会なら、{nl}それほど　遠回りには{nl}ならない。{nl}送って行こう。",
-  "en": "",
+  "en": "Bernard Church isn't{nl}that far out of our way.{nl}Let's take her there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2314,9 +2314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうそう。{nl}もう、報奨金どかーんは{nl}確実だもの。{page}{nl}王女様のわがままぐらい、{nl}聞いてあげましょ。",
-  "en": "",
+  "en": "Yeah, yeah! That big fat{nl}reward's as good as ours{nl}now!{page}{nl}We can put up with a{nl}spoiled princess for a{nl}bit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

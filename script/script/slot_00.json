@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ご主人様は　ただいま{nl}外出しておられます。{nl}残念ですが、また{nl}お越しくださいませ。",
-  "en": "",
+  "en": "I'm afraid the master is{nl}out at present. Please{nl}do call again.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よくいらっしゃった！{nl}宮廷軍の方たちですな。　{nl}歓迎しますぞ！{nl}{page}何ですと、第９軍！？{nl}そうですか・・・。{nl}いや、何。{nl}ゆっくりして　行かれよ。",
-  "en": "",
+  "en": "Welcome, welcome! You're{nl}from the Royal Army, I{nl}see. Delighted!{page}{nl}What? The 9th Army!?{page}{nl}Is that so... Oh, no,{nl}nothing. Do enjoy your{nl}stay.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あなたたちは、{nl}噂の　第９軍ですね。{nl}この街で、ゴタゴタは{nl}コリゴリですよ。",
-  "en": "",
+  "en": "So you're the infamous{nl}9th Army. We've had{nl}quite enough trouble in{nl}this town, thank you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あなたたちは　第９軍！！{nl}いやあ、{nl}お待ちしておりましたぞ！{page}{nl}この街で{nl}ゆっくり　休養して、{nl}悪党を{nl}退治してください！！",
-  "en": "",
+  "en": "You're the 9th Army! My,{nl}we've been waiting for{nl}you!{page}{nl}Have a good long rest in{nl}our town, and then do{nl}rid us of those{nl}villains!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "人生、娯楽で極楽。{page}{nl}・・・というのが{nl}私のモットーなのですが、{nl}このままでは、{nl}私の人生、地獄で暗黒。{page}{nl}ああ、誰か、{nl}王女様を見つけ出して{nl}くれんでしょうか。{nl}",
-  "en": "",
+  "en": "Life's a treat on easy{nl}street.{page}{nl}...That's my motto,{nl}anyway. But at this{nl}rate, my life is doom in{nl}a dark, dark room.{page}{nl}Oh, won't somebody find{nl}the princess for me?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ところで、{nl}珍しいアイテムが一杯の{nl}メンバーショップには{nl}もう　行かれましたかな？{page}{nl}このカードを{nl}差し上げましょう。{nl}",
-  "en": "",
+  "en": "By the way, have you{nl}been to the Members'{nl}Shop yet? It's full of{nl}rare items.{page}{nl}Let me give you this{nl}card.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "これで　あなたも{nl}立派なメンバー。",
-  "en": "",
+  "en": "Now you're a proper{nl}member, too.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "これは　９軍のみなさん。{nl}よくぞ、セネカ君の{nl}工房を紹介して下さった。{page}{nl}あれは{nl}この街に　ふさわしい{nl}産業になること{nl}間違いなしですな。{page}",
-  "en": "",
+  "en": "If it isn't the 9th! How{nl}good of you to send us{nl}Seneca-kun and his{nl}workshop.{page}{nl}It's just the industry{nl}for a town like ours. No{nl}doubt about it!{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、９軍のみなさん、{nl}ご覧になりましたか。{nl}おかげで、立派な競馬場が{nl}できあがりましたぞ。{page}{nl}ぜひ{nl}楽しんでいって下さい。",
-  "en": "",
+  "en": "Ah, my dear 9th, have{nl}you seen it? Thanks to{nl}you, we have a splendid{nl}race track!{page}{nl}Do go and enjoy{nl}yourselves.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いやはや、{nl}助かりましたよ。{nl}機械兵になど{nl}手を出すんじゃなかった。",
-  "en": "",
+  "en": "Goodness me, you saved{nl}us there. I should never{nl}have meddled with{nl}automatons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{nl}それはそうと、{nl}今度　新しい娯楽施設を{nl}作ろうと思うのですが、{nl}資金に苦労してましてな。{page}{nl}１０００ジュエルほど{nl}投資いただけませんかな？{nl}",
-  "en": "",
+  "en": "Now then, I'm hoping to{nl}build a new house of{nl}fun, but funds are{nl}rather tight.{page}{nl}Might you invest, say,{nl}1000 Jewels?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　はい{nl}　いいえ",
-  "en": "",
+  "en": "  Yes{nl}  No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、さすがは{nl}{player_s:0000}さん！{nl}誠に感謝いたします。",
-  "en": "",
+  "en": "Oh, that's our{nl}{player_s:0000}-san! I'm truly{nl}grateful.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "とびきりの{nl}自信作なのですが・・・。{nl}誠に　残念。",
-  "en": "",
+  "en": "And it's my proudest{nl}idea yet... A real{nl}shame.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、なんと　ジュエルが{nl}足りんではないですか。{page}{nl}苦しい時に{nl}無理を申しました。{nl}誠に失礼。{nl}",
-  "en": "",
+  "en": "Oh dear, you don't have{nl}enough Jewels!{page}{nl}Forgive me for asking{nl}when times are hard.{nl}Terribly rude of me.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『極上のワイン』ですと？{nl}いや、それが、この前{nl}ホビットの村の村長が{nl}遊びに来たときに、{page}{nl}ポーカーで{nl}大負けして{nl}しまいましてな。{nl}{page}大金をはたいて買った{nl}ワインを{nl}とられてしまったのです。{nl}誠に　残念。",
-  "en": "",
+  "en": "The 'Finest Wine'? Ah,{nl}well, the other day the{nl}elder of Hobbit Village{nl}came for some fun... and{page}{nl}I lost to him very badly{nl}at poker.{page}{nl}He took the wine I'd{nl}paid a fortune for! A{nl}real shame.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『極上のワイン』ですと？{nl}いや、それが、この前{nl}ホビットの村の村長が{nl}遊びに来たときに、{page}{nl}ポーカーで{nl}大負けして{nl}しまいましてな。{nl}{page}大金をはたいて買った{nl}ワインを{nl}とられてしまったのです。{nl}実に　残念です。",
-  "en": "",
+  "en": "The 'Finest Wine'? Ah,{nl}well, the other day the{nl}elder of Hobbit Village{nl}came for some fun... and{page}{nl}I lost to him very badly{nl}at poker.{page}{nl}He took the wine I'd{nl}paid a fortune for! A{nl}crying shame.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『極上のワイン』ですと？{nl}いや、それが、この前{nl}ホビットの村の村長が{nl}遊びに来たときに、{page}{nl}ポーカーで{nl}大負けして{nl}しまいましてな。{nl}{page}大金をはたいて買った{nl}ワインを{nl}とられてしまったのです。{nl}実に　残念です。",
-  "en": "",
+  "en": "The 'Finest Wine'? Ah,{nl}well, the other day the{nl}elder of Hobbit Village{nl}came for some fun... and{page}{nl}I lost to him very badly{nl}at poker.{page}{nl}He took the wine I'd{nl}paid a fortune for! A{nl}crying shame.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『極上のワイン』ですと？{nl}いや、それが、この前{nl}ホビットの村の村長が{nl}遊びに来たときに、{page}{nl}ポーカーで{nl}大負けして{nl}しまいましてな。{nl}{page}大金をはたいて買った{nl}ワインを{nl}とられてしまったのです。{nl}実に　残念です。",
-  "en": "",
+  "en": "The 'Finest Wine'? Ah,{nl}well, the other day the{nl}elder of Hobbit Village{nl}came for some fun... and{page}{nl}I lost to him very badly{nl}at poker.{page}{nl}He took the wine I'd{nl}paid a fortune for! A{nl}crying shame.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、９軍のみなさん、{nl}この前は{nl}ありがとうございました。{page}{nl}新しい娯楽施設は{nl}現在建設中です。{nl}もう少し{nl}待っていてくだされ。",
-  "en": "",
+  "en": "Ah, my dear 9th, thank{nl}you for the other day.{page}{nl}The new house of fun is{nl}being built now. Do wait{nl}just a little longer.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、あなたたち！！{nl}大歓迎しますぞ！！{nl}私はコーカサスの市長。{page}{nl}この街は　武闘家の街。{nl}武闘を　愛するものに{nl}悪い人間は　いません。{nl}ゆっくりして行かれよ。",
-  "en": "",
+  "en": "Oh, it's you! You're{nl}most welcome here! I'm{nl}the mayor of Caucasus.{page}{nl}This is a town of{nl}martial artists. Nobody{nl}who loves the art is a{nl}bad person.{page}{nl}Stay as long as you{nl}like.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よくいらっしゃった！{nl}宮廷防衛軍の方{nl}たちですな。　{nl}歓迎しますぞ！{page}{nl}何ですと！？{nl}第９軍・・・。そうですか。{nl}いや、何。{nl}ゆっくりして　行かれよ。{page}{nl}あ、そうそう。{nl}最近　街の広場で{nl}有名なスリが{nl}見つかりましてな。{page}{nl}あなた方も　何か{nl}取られてませんかな。{nl}スリの奴、ドジな人間を{nl}狙ってたそうですから。{page}{nl}奴の　盗んだ品が{nl}ここにありますから{nl}確かめられるといい。{page}",
-  "en": "",
+  "en": "Welcome, welcome! You're{nl}from the Royal Army, I{nl}see. Delighted!{page}{nl}What!? The 9th Army...{nl}Is that so. Oh, no,{nl}nothing. Do enjoy your{nl}stay. Ah, that's right.{page}{nl}A notorious pickpocket{nl}was caught in the town{nl}square lately. Has he{nl}taken anything of yours?{page}{nl}They say he only goes{nl}for dimwits. The things{nl}he stole are all here.{page}{nl}Do check if any are{nl}yours.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　金の塊{nl}　銀の塊{nl}　鉄クズ{nl}　別にない",
-  "en": "",
+  "en": "  A lump of gold{nl}  A lump of silver{nl}  Some scrap iron{nl}  Nothing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうですか。{nl}では、まあ{nl}ごゆっくり、どうぞ。{nl}",
-  "en": "",
+  "en": "I see. Well then, do{nl}enjoy your stay.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ははは！{nl}嘘を言われちゃ{nl}困りますな。{page}{nl}第９軍の　あなたたちが{nl}まさか金の塊を{nl}持ってるはずがない。{nl}",
-  "en": "",
+  "en": "Ha ha ha! Now, now, no{nl}telling lies.{page}{nl}The likes of you 9th{nl}Army folk can't possibly{nl}own a lump of gold.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "第９軍の　あなたたちが{nl}銀の塊を　持ってるとは{nl}思えませんな。{page}{nl}第一、銀の塊など{nl}あなたたち兵士には{nl}無用ですからな。{page}{nl}それよりも{nl}もっと実用的なモノを{nl}差し上げましょう。{nl}",
-  "en": "",
+  "en": "I can't quite picture{nl}you 9th Army folk with a{nl}lump of silver.{page}{nl}And what use is silver{nl}to soldiers like you,{nl}anyway?{page}{nl}Let me give you{nl}something more practical{nl}instead.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ほう。噂に聞こえた{nl}第９軍も　意外に{nl}正直なんですな。{page}{nl}しかし、こんな{nl}鉄クズなど{nl}あなたたち兵士には{nl}無用でしょう。{page}{nl}どうせ　同じ鉄クズなら{nl}スリの持っていた{nl}この鍵の方が　使い道が{nl}ありそうに　思いますが。{page}{nl}なあに、遠慮なさらずに{nl}持っていかれるが　いい。{nl}どうせ、ガラクタには{nl}かわり　ないんですから。",
-  "en": "",
+  "en": "Oh? So the infamous 9th{nl}Army can be honest. What{nl}a surprise.{page}{nl}But surely soldiers like{nl}you have no use for{nl}scrap iron like this.{page}{nl}If it's scrap you want,{nl}this key the pickpocket{nl}had might come in{nl}handier.{page}{nl}Now, don't be shy. Take{nl}it. It's junk either{nl}way, after all.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、あなたがたは{nl}宮廷軍の方たちですね。{page}{nl}いやはや、{nl}とんでもないことに{nl}なってしまいました。{nl}{page}まさか、{nl}この街をご訪問中に{nl}王女様がいなくなって{nl}しまわれるとは・・・{page}{nl}お願いです。{nl}王女様を{nl}捜し出して下され。{nl}{page}このままでは、{nl}私、地下牢送りに{nl}なってしまいます。{nl}{page}長年の夢がかなって、{nl}この街を作り上げたばかり{nl}だというのに・・・{nl}",
-  "en": "",
+  "en": "Oh, you're from the{nl}Royal Army, aren't you?{page}{nl}My, my, what a terrible{nl}thing has happened.{page}{nl}To think the princess{nl}would vanish while{nl}visiting our town...{page}{nl}I beg you. Please find{nl}the princess.{page}{nl}If you don't, I'll be{nl}sent to the dungeon!{page}{nl}And after all those{nl}years, I'd only just{nl}built this town of my{nl}dreams...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1306,9 +1306,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ねえ、{nl}手がかりとかはないの？{nl}",
-  "en": "",
+  "en": "Hey, don't you have any{nl}clues?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1338,9 +1338,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いえ、それが{nl}突然のことでしたので・・・{nl}",
-  "en": "",
+  "en": "Well, no. It was all so{nl}sudden...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,9 +1370,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "え～っ？{nl}それじゃ、王女様を{nl}さがせないよぉ。{nl}",
-  "en": "",
+  "en": "Whaaat? Then how are we{nl}supposed to find the{nl}princess?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1402,9 +1402,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "誠に面目ない。{page}{nl}しかし、街の中には{nl}王女様を見た方が{nl}いるかもしれません。{nl}",
-  "en": "",
+  "en": "I'm so very ashamed.{page}{nl}But somebody in town may{nl}have seen the princess.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1434,9 +1434,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "もしよければ、{nl}街の広場などで{nl}話を聞いてみて下され。{nl}",
-  "en": "",
+  "en": "If you would, do ask{nl}around in the town{nl}square and such.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

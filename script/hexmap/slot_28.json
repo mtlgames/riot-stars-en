@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この渓谷を抜ければ、{nl}東の海岸です。",
-  "en": "",
+  "en": "Once we're through this{nl}gorge, we'll be at the{nl}east coast.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "オークどもが{nl}うろついてるが・・・{nl}たいした数じゃ{nl}なさそうだな。",
-  "en": "",
+  "en": "There's orcs prowling{nl}about... but not all{nl}that many, looks like.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、早いとこ、{nl}突っ切ろう。",
-  "en": "",
+  "en": "All right, let's punch{nl}through, quick.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うふふふ。{nl}見つけた・・・・。{page}{nl}あれが、トレーズを{nl}倒した人間どもね。{nl}どれほどの力を持ってるか{nl}見せてもらおうじゃない。",
-  "en": "",
+  "en": "Hee hee hee. Found{nl}them...{page}{nl}So those are the humans{nl}who beat Treize. Let's{nl}see just how strong they{nl}are.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "きゃっ！{nl}何？！{nl}",
-  "en": "",
+  "en": "Eek! What was that!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "地面が・・・{nl}崩れていく・・・。",
-  "en": "",
+  "en": "The ground... It's{nl}crumbling...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "空間融合の魔法よ。{nl}この渓谷は、{nl}もうすぐ亜空間に{nl}飲み込まれるの。",
-  "en": "",
+  "en": "It's space fusion magic.{nl}Pretty soon subspace{nl}will swallow this whole{nl}gorge.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "誰だ、お前は！？",
-  "en": "",
+  "en": "Who are you!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私は、{nl}ダークエルフのセティ。{page}{nl}もっとも、{nl}あんたたち人間は、{nl}私たちのこと{nl}魔族って呼んでるけどね。",
-  "en": "",
+  "en": "I'm Seti, a Dark Elf.{page}{nl}Though you humans like{nl}to call us demons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "タイムリミットは２時間。{nl}それまでにここを{nl}抜け出さないと、{page}{nl}あなたたちも{nl}亜空間に吸収されて、{nl}一巻の終わりよ。{nl}{page}せいぜい、{nl}がんばりなさい。{nl}あなたたちの奮闘ぶり、{nl}拝見させてもらうわ。",
-  "en": "",
+  "en": "Your time limit is two{nl}hours. If you're not out{nl}of here by then...{nl}you'll be sucked into{page}{nl}subspace too, and that's{nl}the end of you.{page}{nl}So do your best, won't{nl}you? I'll be watching{nl}you struggle.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アイテムを{nl}奪われました。",
-  "en": "",
+  "en": "The item was stolen.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "見てるだけってのも、{nl}つまらないわね。{page}{nl}ラスト１時間、{nl}私も参加させて{nl}もらいましょうか。{nl}",
-  "en": "",
+  "en": "Just watching is no fun{nl}at all.{page}{nl}One hour left! I think{nl}I'll join in too.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ティミー、時間は？{nl}",
-  "en": "",
+  "en": "Timmie, how long have we{nl}got?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あと、２０分って{nl}ところね。{nl}",
-  "en": "",
+  "en": "About twenty minutes{nl}left!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まずいな。急ごう！{nl}",
-  "en": "",
+  "en": "Not good. Let's hurry!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ざぁーんねん、{nl}タイムアウトよ。{page}{nl}でも、あんたたち、{nl}最高だったわ。{nl}必死な顔しちゃって、{nl}おかしいったらなかった。{page}{nl}じゃあね。{nl}お眠りなさい、{nl}永遠の闇の中でね。{nl}",
-  "en": "",
+  "en": "Aww, too bad! Time's up!{page}{nl}But you were just{nl}wonderful. Those{nl}desperate little faces!{page}{nl}I couldn't stop{nl}laughing.{page}{nl}Bye-bye, now. Sleep{nl}tight, in the dark,{nl}forever.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なんだ、{nl}意外にやるじゃない。{page}{nl}しかたない。{nl}いったん、退散させて{nl}もらいましょうか。{nl}",
-  "en": "",
+  "en": "Well, well, you're{nl}better than I thought.{page}{nl}Oh, fine. I'll clear off{nl}for now.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あちゃ、ほんとに{nl}逃げちゃったじゃない。{nl}ちょっと{nl}条件が甘すぎたかな？{page}{nl}まあいいわ。{nl}どうせ、あいつらは{nl}この島から{nl}逃げられないんだもの。{page}{nl}楽しみは、あとに{nl}とっておかなくっちゃね。{nl}　{nl}",
-  "en": "",
+  "en": "Whoops, they really did{nl}get away. Was I too easy{nl}on them?{page}{nl}Oh well. It's not like{nl}they can get off this{nl}island.{page}{nl}A girl should save the{nl}best for last.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あのとおり{nl}勝ち目はありません。",
-  "en": "",
+  "en": "You see? We don't stand{nl}a chance.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そいつは分からないぜ。{nl}まだ　負けたわけじゃ{nl}ないからな。{nl}",
-  "en": "",
+  "en": "Don't be so sure. We{nl}haven't lost yet.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "とりあえず、{nl}いったん村へ帰って{nl}作戦を考えよう！{nl}",
-  "en": "",
+  "en": "Let's go back to the{nl}village for now and come{nl}up with a plan!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あのとおり{nl}勝ち目はないわ。",
-  "en": "",
+  "en": "You see? We don't stand{nl}a chance.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そいつは分からないぜ。{nl}まだ　負けたわけじゃ{nl}ないからな。{nl}",
-  "en": "",
+  "en": "Don't be so sure. We{nl}haven't lost yet.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "とりあえず、{nl}いったん村へ帰って{nl}作戦を考えよう！{nl}",
-  "en": "",
+  "en": "Let's go back to the{nl}village for now and come{nl}up with a plan!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そいつは分からないぜ。{nl}まだ　負けたわけじゃ{nl}ないからな。{nl}",
-  "en": "",
+  "en": "Don't be so sure. We{nl}haven't lost yet.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "とりあえず、{nl}いったん村へ帰って{nl}作戦を考えよう！{nl}",
-  "en": "",
+  "en": "Let's go back to the{nl}village for now and come{nl}up with a plan!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

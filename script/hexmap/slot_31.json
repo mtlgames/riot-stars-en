@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・なかなか来ないな。{nl}",
-  "en": "",
+  "en": "...They sure are taking{nl}their time.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ、何しろ{nl}３号機の{nl}引揚げだからな。{page}{nl}さすがの{nl}紅の騎士団でも{nl}手間取ってるんだろう。{nl}",
-  "en": "",
+  "en": "Well, they are salvaging{nl}Unit 3, after all.{page}{nl}Even the Crimson Knights{nl}must have their hands{nl}full with that.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待ってる俺らの身にも{nl}なってほしいぜ。",
-  "en": "",
+  "en": "They could spare a{nl}thought for us, stuck{nl}here waiting.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お、おい、あれ{nl}ジュエルビースト{nl}じゃないか？{nl}",
-  "en": "",
+  "en": "H-Hey, isn't that a{nl}Jewel Beast?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だって？{nl}あいつの額の宝石は、{nl}むちゃくちゃ{nl}高く売れるんだ。{page}{nl}やっつければ、{nl}ジュエルが{nl}たんまり手に入るぜ。{nl}",
-  "en": "",
+  "en": "What? The stone on its{nl}forehead sells for a{nl}crazy price!{page}{nl}Take it down and we'll{nl}be rolling in Jewels.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし。とりあえず、{nl}カイザード様に報告だ。{nl}",
-  "en": "",
+  "en": "Right. Let's report to{nl}Lord Kaizard first.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カイザード様！{nl}ジュエルビーストです！{nl}",
-  "en": "",
+  "en": "Lord Kaizard! A Jewel{nl}Beast, sir!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ほう、そうですか。{nl}あのモンスターは、{nl}いい実験材料になります。{nl}狩っておきなさい。",
-  "en": "",
+  "en": "Oh, is that so? That{nl}monster will make a fine{nl}test subject. Do hunt it{nl}down for me.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}",
-  "en": "",
+  "en": "Yes, sir!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "確かに、帝国軍だ。{nl}あいつら、こんな所に{nl}何しに来やがったんだ。{nl}",
-  "en": "",
+  "en": "Imperials, sure enough.{nl}What the hell are they{nl}doing out here?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あーっ、あいつら、{nl}カーバンクルを{nl}襲ってるよ！{nl}",
-  "en": "",
+  "en": "Aah! They're attacking a{nl}Carbuncle!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、カーバンクルとは{nl}少し違うようだが・・・。{nl}",
-  "en": "",
+  "en": "No, doesn't look quite{nl}like a Carbuncle to{nl}me...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どっちにしても、{nl}許せないよ。{nl}早く助けに行かなきゃ！{nl}",
-  "en": "",
+  "en": "Who cares! It's still{nl}mean! We've gotta go{nl}help it, quick!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カイザード様。{nl}南の方から、軍勢が。{nl}",
-  "en": "",
+  "en": "Lord Kaizard, troops{nl}coming from the south.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おや。{nl}ようやく、リムル将軍が{nl}来られましたか。{nl}",
-  "en": "",
+  "en": "Dear me. Has General{nl}Rimul finally arrived?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、敵です。{nl}どうやら、{nl}カーライン軍のようです。{nl}",
-  "en": "",
+  "en": "No, sir, it's the enemy.{nl}Carline's army, by the{nl}look of it.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・変ですね。{nl}カーライン軍が{nl}なぜ　こんな所に。{nl}{page}しかし、これは{nl}『闇の紋章』の力を試す{nl}絶好の機会です。{nl}{page}奴らには、{nl}我らが冥界の王の{nl}最初のいけにえに{nl}なってもらいましょう。",
-  "en": "",
+  "en": "...How odd. Why would{nl}Carline's army be in a{nl}place like this?{page}{nl}Still, it is a perfect{nl}chance to test the power{nl}of the 'Dark Crest'.{page}{nl}Let us make them the{nl}first sacrifice to our{nl}King of the Underworld.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかし、カイザード様、{nl}あれは・・・{nl}",
-  "en": "",
+  "en": "But Lord Kaizard, that{nl}is...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル将軍に{nl}止められている、{nl}というのですか？{page}{nl}なに、かまいません。{nl}百戦錬磨の将とはいえ、{nl}しょせんは小娘。{nl}{page}何とでも{nl}言いくるめることは{nl}できますよ。{nl}",
-  "en": "",
+  "en": "Forbidden by General{nl}Rimul, you mean?{page}{nl}Oh, never mind that.{page}{nl}She may have a hundred{nl}battles behind her, but{nl}she is only a little{nl}girl.{page}{nl}I can always talk my way{nl}around her.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さあ、私のしもべたち、{nl}もうすぐ、{nl}お前たちの王が{nl}やってきます。{page}{nl}召喚の儀式を{nl}終えるまでの間、{nl}時間を稼いでおきなさい。{nl}",
-  "en": "",
+  "en": "Now then, my servants.{nl}Your king will soon be{nl}here.{page}{nl}Kindly buy me some time{nl}until the summoning{nl}ritual is complete.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ＨＥＫａＳ・ＨＥＫａＳ{nl}ＥＳＴｉＶｅｂＲＯｉ・・{nl}我は御身に祈る、魂の{nl}空虚なる所に住む者よ。{page}{nl}汝、死を覗く者、{nl}生まれなき者よ、{nl}我が訴えを聞け・・・{nl}",
-  "en": "",
+  "en": "HEKaS HEKaS{nl}ESTiVebROi... I pray to{nl}you who dwell in the{nl}emptiness of souls.{page}{nl}You who gaze upon death,{nl}you who were never born,{nl}hear my plea...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふふふ、もうすぐですよ。{nl}もうすぐ、{nl}我らが冥界の王が、{nl}この世に姿を現すのです。",
-  "en": "",
+  "en": "Heh heh... Not long now.{nl}Soon our King of the{nl}Underworld will appear{nl}in this world.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふふふふ、{nl}あなたたちは幸せですよ。{page}{nl}この最強の{nl}アンデッドモンスターの{nl}姿を見ることが{nl}できるのですから。",
-  "en": "",
+  "en": "Heh heh... How fortunate{nl}you people are. You get{nl}to behold the mightiest{nl}of all the undead.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "冥界の王、リッチよ！{nl}我が声に応え、{nl}その姿を示せ！！{nl}ＥＬＡＧＬＡ・ＬｉＣＨ！",
-  "en": "",
+  "en": "Lich, King of the{nl}Underworld! Answer my{nl}voice and show{nl}yourself!! ELAGLA LiCH!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・{nl}儀式の邪魔をするとは、{nl}無粋な奴らですね。{page}{nl}仕方がありません。{nl}この私の手で、{nl}あなたたちを葬って{nl}差し上げましょう。",
-  "en": "",
+  "en": "...Interrupting a{nl}ritual? How very uncouth{nl}of you.{page}{nl}Very well, then. Allow{nl}me to bury you people{nl}with my own hands.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "生者というものは、{nl}欲にまみれ、醜いもの。{nl}この私が葬り去って{nl}差し上げましょう。",
-  "en": "",
+  "en": "The living are such ugly{nl}things, steeped in{nl}greed. Do allow me to{nl}lay you to rest.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この世での命など、{nl}しょせんは、かりそめ。{page}{nl}死んでゆくことに{nl}恐怖などありませんよ。{nl}ふふふふふ・・・・{nl}",
-  "en": "",
+  "en": "Life in this world is{nl}only ever borrowed.{page}{nl}There is nothing{nl}frightening about dying.{nl}Heh heh...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さあ、{player:0000}。{nl}村へ帰りましょう！{nl}",
-  "en": "",
+  "en": "Come on, {player:0000}.{nl}Let's go back to the{nl}village!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1114,9 +1114,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}・・・だけど、{nl}ちょっと気になるな。{page}{nl}今の兵士達、{nl}何かを待っている{nl}様子だったけど・・・。{nl}",
-  "en": "",
+  "en": "Yeah. ...Something bugs{nl}me, though.{page}{nl}Those soldiers looked{nl}like they were waiting{nl}for something...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん！{nl}大変です！{nl}南の森に、{nl}帝国の兵士たちが・・・！",
-  "en": "",
+  "en": "{player:0000}-san! It's{nl}terrible! There are{nl}Imperial soldiers in the{nl}southern forest...!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・そっちが本隊か。{nl}",
-  "en": "",
+  "en": "...So that's their main{nl}force.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、行ってみよう！{nl}",
-  "en": "",
+  "en": "All right, let's go have{nl}a look!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

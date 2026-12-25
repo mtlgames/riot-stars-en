@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええい、どういうことだ！{nl}あの船は、{nl}見せかけだけの{nl}オンボロかッ！！{page}{nl}こんなところで{nl}落ちるなどとは{nl}聞いておらんぞ！！{nl}",
-  "en": "",
+  "en": "Blast it, what is this!?{nl}Is that ship just an{nl}all-show hunk of junk!?{page}{nl}Nobody told me we'd{nl}crash in a place like{nl}this!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そ、それが、{nl}何者かが{nl}細工をしたようで・・・{nl}",
-  "en": "",
+  "en": "W-Well, sir, it seems{nl}someone tampered with{nl}it...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しまった・・・{nl}しとめそこなったか。",
-  "en": "",
+  "en": "Damn... I didn't finish{nl}him off.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれは、{nl}{player:0000}さんたち？{nl}もう、来たのか・・・。{nl}{page}ここは、ひとまず{nl}隠れておいた方が{nl}いいか・・・。{nl}",
-  "en": "",
+  "en": "Is that {player:0000}-san and{nl}the others? Here{nl}already...{page}{nl}Maybe I'd better hide{nl}for now...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、まさか{nl}穀潰しのお前たちに{nl}追われることに{nl}なろうとはな・・・。",
-  "en": "",
+  "en": "Hmph! To think I'd be{nl}hunted by you{nl}freeloaders, of all{nl}people...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ま、まだだ！{nl}私は、こんなところでは{nl}まだ　死なんぞ・・・。{nl}",
-  "en": "",
+  "en": "N-Not yet! I refuse to{nl}die in a place like{nl}this...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こ、ここまでか・・・{nl}話が違いますぞ、{nl}・・ル・・・様・・・",
-  "en": "",
+  "en": "S-So this is the end...{nl}This isn't what you{nl}promised... Lord{nl}...lf...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "とにかく、カーラインを{nl}出てしまえば、{nl}こっちのものだ。{page}{nl}何がなんでも、{nl}逃げ延びてやるぞ！{nl}　{nl}",
-  "en": "",
+  "en": "Once I'm out of Carline,{nl}I'm home free.{page}{nl}I'll get away, whatever{nl}it takes!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうはいかないわ。{nl}",
-  "en": "",
+  "en": "Oh no, you won't.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どけっ、邪魔だてすると{nl}女とて容赦せんぞ！",
-  "en": "",
+  "en": "Out of my way! Woman or{nl}not, I'll show you no{nl}mercy!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "容赦しない・・・？{nl}それは、{nl}こっちのセリフだ。{page}{nl}お前に殺された{nl}一族の恨み、{nl}味わうがいいっ！{nl}",
-  "en": "",
+  "en": "No mercy...? That's my{nl}line.{page}{nl}Taste the wrath of the{nl}family you slaughtered!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "な、何っ・・・・！？{nl}馬鹿な・・・{nl}その魔法はクレウスの・・",
-  "en": "",
+  "en": "Wh-What...!?{nl}Impossible... That spell{nl}is Creus's...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これで、残るは１人・・・{nl}",
-  "en": "",
+  "en": "That leaves one...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ・・・！？{nl}今のは、{nl}アリエス・・・？{nl}どうして、彼女が・・・",
-  "en": "",
+  "en": "Huh...!? Was that...{nl}Aries? Why would she...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・{nl}おじいさん、{nl}フェルナンドは{nl}死んだよ・・・。{page}{nl}自分の手でとどめが{nl}刺せなかったのは{nl}残念だけど、これで、{nl}残るのはあと１人だ。",
-  "en": "",
+  "en": "...Grandfather, Fernando{nl}is dead...{page}{nl}A pity it wasn't by my{nl}own hand. But that{nl}leaves only one.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファー司令官、{nl}それに・・・{nl}ホアグ王子！！",
-  "en": "",
+  "en": "Commander Helfer! And...{nl}Prince Foag!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}君、{nl}すまない。{page}{nl}急な話だが、{nl}私と妹を連れて{nl}すぐにカッフィの港に{nl}向かってくれないか。",
-  "en": "",
+  "en": "{player:0000}, forgive me.{page}{nl}This is sudden, but{nl}could you take my sister{nl}and me to the port of{nl}Caffi at once?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いったい、{nl}どうしたんですか？",
-  "en": "",
+  "en": "What on earth happened?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うむ。{nl}内密の話だが、{nl}国王が、ついに{nl}息をひきとられた。{page}{nl}ところが{nl}王位継承を巡って{nl}トリフ王子が名乗りを{nl}挙げられたのだ。",
-  "en": "",
+  "en": "Hm. This must stay{nl}between us, but the king{nl}has breathed his last.{page}{nl}And now Prince Truffe{nl}has come forward to{nl}claim the throne.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ、{nl}国王が・・・！{nl}",
-  "en": "",
+  "en": "What? The king...!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかし、それならば{nl}逃げるよりも、{nl}王子同士の間で{nl}話し合いを持たれた方が。",
-  "en": "",
+  "en": "But then, instead of{nl}running, shouldn't the{nl}princes sit down and{nl}talk it over?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "トリフ王子は{nl}ホアグ王子を討つと{nl}兵を挙げられた。{nl}{page}このままでは、{nl}ホアグ王子派と{nl}トリフ王子派との間で、{nl}争いが起こるのだ。{page}{nl}帝国との戦争の只中、{nl}それだけは{nl}避けねばならん。{nl}{page}私がトリフ王子の{nl}居所を突き止め、{nl}説得してくる。{nl}{page}それまでの間、{nl}王子の身柄を{nl}よろしく頼む。{nl}",
-  "en": "",
+  "en": "Prince Truffe has raised{nl}troops to strike down{nl}Prince Foag.{page}{nl}At this rate the two{nl}princes' factions will{nl}come to blows.{page}{nl}In the midst of a war{nl}with the Empire, that{nl}must not happen.{page}{nl}I will track down Prince{nl}Truffe and reason with{nl}him.{page}{nl}Until then, I leave{nl}Prince Foag in your{nl}care.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "船は、カッフィの港に{nl}用意してある。{page}{nl}{player:0000}君、{nl}事は一刻を争う。{nl}装備を整えたら、すぐに{nl}カッフィへ来てくれ！",
-  "en": "",
+  "en": "A ship is ready in the{nl}port of Caffi.{page}{nl}{player:0000}, there's not a{nl}moment to lose. Gear up,{nl}then come to Caffi at{nl}once!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そこをどいて！{nl}邪魔をすると、{nl}たとえあなたでも、{nl}容赦しないわよ！",
-  "en": "",
+  "en": "Move! If you get in my{nl}way, I'll show no mercy,{nl}not even to you!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アリエス、{nl}君はいったい、{nl}何者なんだ？",
-  "en": "",
+  "en": "Aries, who are you,{nl}really?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "１０年前に一族を{nl}皆殺しにされた、{nl}ファリーナの司教、{nl}クレウスの孫だ。",
-  "en": "",
+  "en": "Ten years ago my whole{nl}family was slaughtered.{nl}I'm the grandchild of{nl}Creus, Bishop of Farina.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ、でも、{nl}クレウス司教の孫って{nl}男だったんじゃ・・・",
-  "en": "",
+  "en": "Huh? But wasn't Bishop{nl}Creus's grandchild a{nl}boy...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・{nl}そうだ、僕は男だ。",
-  "en": "",
+  "en": "...That's right. I'm a{nl}man.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ・・・？",
-  "en": "",
+  "en": "Huh...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "じいさんは、１０年前、{nl}一族を皆殺しにされる{nl}ことを予知して、{nl}僕を弟子の１人に預けた。{page}{nl}そして、{nl}僕は素性を隠すため、{nl}女として育てられた。{nl}",
-  "en": "",
+  "en": "Ten years ago, my{nl}grandfather foresaw that{nl}our family would be{nl}wiped out.{page}{nl}He left me with one of{nl}his pupils.{page}{nl}And to hide who I was, I{nl}was raised as a girl.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "でも、どうして{nl}君がフェルナンドを{nl}狙うんだ？",
-  "en": "",
+  "en": "But why are you after{nl}Fernando?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンドは、{nl}僕のじいさんの殺害を{nl}計画した{nl}３人のうちの１人だ。",
-  "en": "",
+  "en": "Fernando is one of the{nl}three who plotted my{nl}grandfather's murder.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・あとの２人は？",
-  "en": "",
+  "en": "...And the other two?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "１人はファリーナの{nl}ゴードン将軍。{nl}もう１人は、{nl}まだわかっていない。",
-  "en": "",
+  "en": "One was General Gordon{nl}of Farina. The other, I{nl}still don't know.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}止めても無駄だよ。{nl}僕は、復讐のためだけに{nl}生きて来たんだ。",
-  "en": "",
+  "en": "{player:0000}, don't try to{nl}stop me. Revenge is all{nl}I've lived for.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "止めるつもりはない。{nl}でも、１人で突っ込んでも{nl}返り討ちにあうだけだ。{page}{nl}それは、{nl}君のじいさんも{nl}望んじゃいないだろ？{nl}",
-  "en": "",
+  "en": "I'm not going to stop{nl}you. But charge in alone{nl}and you'll just get{nl}killed.{page}{nl}Your grandfather{nl}wouldn't want that,{nl}would he?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・わかった。{nl}{player:0000}、{nl}君の指示に従おう。{nl}",
-  "en": "",
+  "en": "...Fine. {player:0000}, I'll{nl}follow your orders.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

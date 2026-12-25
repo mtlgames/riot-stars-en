@@ -42,9 +42,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あーあ、{nl}どうしてこんなに{nl}がんばってるのに{nl}解隊されちゃうんだろ。",
-  "en": "",
+  "en": "Aww, we're trying so{nl}hard. Why do they have{nl}to disband us?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったく{nl}気が早いな、ティミーは。{nl}まだ解隊された{nl}わけじゃないんだぞ。",
-  "en": "",
+  "en": "Don't get ahead of{nl}yourself, Timmie. They{nl}haven't disbanded us{nl}yet.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうそう。{nl}気にしない、気にしない。{nl}解隊されたら、されたで{nl}いいじゃないの。{page}{nl}俺たちの敵は　帝国軍に{nl}変わりないんだからさ。{nl}あんまり　構えないで{nl}気楽に行こうぜ。",
-  "en": "",
+  "en": "Yeah, yeah. Don't worry{nl}about it. So what if{nl}they disband us? Relax.{page}{nl}It's still the Empire{nl}we're fighting, right?{nl}No need to get all{nl}worked up.{page}{nl}Just take it easy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あんたと{nl}一緒にしないで、リッジ。{nl}あーあ、なんか{nl}いい方法ないかなあ・・。",
-  "en": "",
+  "en": "Don't lump us in with{nl}you, Ridge. Aww, isn't{nl}there anything we can{nl}do...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "みんな、{nl}おしゃべりは後だ。{nl}敵さん、動き出したぞ！{nl}",
-  "en": "",
+  "en": "Save the chatter for{nl}later, everyone. The{nl}enemy's on the move!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "誰か、助けて！！{nl}",
-  "en": "",
+  "en": "Somebody, help me!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だ！？{nl}",
-  "en": "",
+  "en": "What was that!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "女の子の声だ！！{nl}ん・・・？",
-  "en": "",
+  "en": "A girl's voice. Hm...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ドラゴンの・・・{nl}群れ！！",
-  "en": "",
+  "en": "Dragons... A whole damn{nl}pack of 'em!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "マズいな。あのままじゃ{nl}殺られちまうぞ・・・。{nl}どうする？{nl}",
-  "en": "",
+  "en": "Not good. They'll kill{nl}her at this rate... What{nl}do we do?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする？って{nl}決まってるでしょ！！{nl}見殺しにするつもり！？{nl}早く、早く！！",
-  "en": "",
+  "en": "What do you mean, what{nl}do we do!? You want to{nl}just let her die!?{nl}Hurry, hurry!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとう、助かったわ。{nl}あなた方、宮廷軍ね。{nl}第何軍？",
-  "en": "",
+  "en": "Thank you, you saved me.{nl}You're Royal Army,{nl}aren't you? Which{nl}division?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺たち？　{nl}９軍だけど・・・・。",
-  "en": "",
+  "en": "Us? The 9th...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "９軍・・・・？{page}{nl}私ね、妖精の森を{nl}探していたところなの。{nl}この近くだと{nl}聞いたんだけど・・・。",
-  "en": "",
+  "en": "The 9th...?{page}{nl}Um, I was looking for{nl}the fairy forest. I{nl}heard it's near here...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "森に？{nl}森はすぐ南よ。",
-  "en": "",
+  "en": "The forest? It's just{nl}south of here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "森までは近いから{nl}大丈夫だとは思うが、{nl}送ってやろうか？{nl}",
-  "en": "",
+  "en": "It's not far, so you{nl}should be all right, but{nl}want us to take you{nl}there?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、{nl}ひとりで大丈夫。{nl}いろいろと{nl}お世話になりました！",
-  "en": "",
+  "en": "No, I'll be fine by{nl}myself. Thank you for{nl}everything!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうか、気をつけてな。",
-  "en": "",
+  "en": "All right. Take care.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとう。{nl}９軍のみなさん、{nl}また会いましょ。{nl}じゃあ！",
-  "en": "",
+  "en": "Thanks. See you again,{nl}everyone in the 9th.{nl}Bye!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ひとりで大丈夫かな・・。{nl}でも、{nl}森に何の用だろ？{nl}",
-  "en": "",
+  "en": "Will she be OK all{nl}alone...? But what does{nl}she want in the forest?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私、キライなの。{nl}辺境の警備にきてる{nl}兵隊さんて。{nl}弱いくせに粋がるから。{page}{nl}姉さんも姉さんだわ。{nl}こんな指輪のために{nl}よりによって　この私を{nl}探しによこすなんて。{page}{nl}まあ、いいわ。{nl}辺境の警備兵なんて{nl}私の相手じゃないけど{nl}お望みなら殺してあげる。",
-  "en": "",
+  "en": "I can't stand soldiers{nl}sent to guard the{nl}border. So weak, and{nl}such swagger.{page}{nl}And my sister's no{nl}better. Sending me, of{nl}all people, to look for{nl}some silly ring.{page}{nl}Oh, fine. Border guards{nl}are no match for me, but{nl}if you insist, I'll kill{nl}you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,9 +874,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こんな辺境で{nl}死ぬなんて・・・{nl}姉さん、助けて・・・・",
-  "en": "",
+  "en": "To die out here in the{nl}sticks... Sister, help{nl}me...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "宮廷軍きっての{nl}ガラクタ部隊だって話だが{nl}なかなかどうして{nl}やるじゃないの。{page}{nl}ま、でも、早いとこ{nl}ボロを出してもらわねぇと{nl}こっちが　食いっぱぐれ{nl}ちまうからな。{page}{nl}とりあえず、{nl}もう少し{nl}追っかけてみるか。{nl}",
-  "en": "",
+  "en": "They call them the worst{nl}junk squad in the Royal{nl}Army, but hey, they're{nl}not half bad.{page}{nl}Still, if they don't{nl}slip up soon, I'm the{nl}one who goes hungry.{nl}What a pain.{page}{nl}Guess I'll tag along a{nl}little longer.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

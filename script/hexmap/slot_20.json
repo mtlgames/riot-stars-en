@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふふっ、ヒューゴーの奴、{nl}今ごろ　ファリーナを{nl}探索しておるんだろうが、{nl}見当違いもいいところだ。{page}{nl}今回の手柄は、{nl}わしのいただきだな。{nl}　{nl}",
-  "en": "",
+  "en": "Heh heh! Hugo must be{nl}searching Farina about{nl}now. Well, he's barking{nl}up the wrong tree!{page}{nl}This time the credit's{nl}all mine.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああっ！",
-  "en": "",
+  "en": "Aaah!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうした、{nl}見つかったかっ！？",
-  "en": "",
+  "en": "What is it? Did you find{nl}it!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、バーストウーズに{nl}仲間がやられました！",
-  "en": "",
+  "en": "No, a Burst Ooze got one{nl}of our boys!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "バカもん、そんなことで{nl}いちいち叫び声を{nl}あげるなっ！{nl}",
-  "en": "",
+  "en": "You idiot, don't scream{nl}over every little thing!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "すみません、おかしら！",
-  "en": "",
+  "en": "Sorry, boss!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "バカもん、{nl}わしは帝国の将校だぞ！{nl}将軍とよばんか、{nl}将軍と！！",
-  "en": "",
+  "en": "You idiot, I'm an{nl}officer of the Empire!{nl}It's General! Call me{nl}General!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}先客がいるようだぜ。",
-  "en": "",
+  "en": "{player:0000}, looks like{nl}somebody beat us to it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ん？{nl}何だ、カーライン軍か？{nl}かまわん、邪魔だて{nl}するようなら、蹴散らせ！",
-  "en": "",
+  "en": "Hm? What's this,{nl}Carline's army? No{nl}matter. If they get in{nl}the way, trample them!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}見つけたわ、ここよ！{nl}",
-  "en": "",
+  "en": "{player:0000}, I found it!{nl}It's right here!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}敵に奪われないうちに、{nl}逃げよう！{nl}",
-  "en": "",
+  "en": "All right, let's run{nl}before the enemy gets{nl}it!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おかしら、{nl}宝が見つかりましたぜ！{nl}・・・あれ？{nl}おかしらぁ！",
-  "en": "",
+  "en": "Boss, we found the{nl}treasure! ...Huh?{nl}Boooss!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、おかしら、{nl}宮廷軍の奴らに{nl}やられちまった{nl}みたいだぜ。",
-  "en": "",
+  "en": "Hey, looks like the{nl}Royal Army did the boss{nl}in.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうしよう？",
-  "en": "",
+  "en": "What do we do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "決まってら、{nl}お宝は　俺たちの{nl}もんってことさ。{nl}",
-  "en": "",
+  "en": "Easy. It means the{nl}treasure's ours.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、とっとと{nl}ずらかろうぜ！",
-  "en": "",
+  "en": "Right, let's scram!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おかしら、{nl}見つかりましたぜ！",
-  "en": "",
+  "en": "Boss, we found it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ようし、よくやった！{nl}ずらかるぞ！",
-  "en": "",
+  "en": "Good work, men! Let's{nl}scram!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ぬおっ・・・・・！{nl}手柄を独り占めできる{nl}ところだったのに・・・{nl}",
-  "en": "",
+  "en": "Gwah...! And I was about{nl}to get all the credit{nl}for myself...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ぬおっ、しまった！{nl}奴らにあれを奪われるとは{nl}ギルフォード様に{nl}何と報告すれば・・・",
-  "en": "",
+  "en": "Gah, blast it! They got{nl}away with it! What am I{nl}to tell Lord Gilford...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これが、火の水晶か・・・",
-  "en": "",
+  "en": "So this is the Fire{nl}Crystal...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "確かに、燃えるような{nl}赤色をしてるな。",
-  "en": "",
+  "en": "Red as a burning flame,{nl}all right.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら？アリエスさん、{nl}何してるの？{page}{nl}ねえ、{nl}アリエスさんも、{nl}こっちへ来て、{nl}宝石を見なよ。",
-  "en": "",
+  "en": "Huh? What are you doing,{nl}Aries-san?{page}{nl}Hey, come over here and{nl}look at the jewel!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん、{nl}宝石が埋まっていた所に{nl}こんなものが。{nl}",
-  "en": "",
+  "en": "{player:0000}-san, I found{nl}this where the jewel was{nl}buried.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "勲章のようだな。",
-  "en": "",
+  "en": "Looks like a medal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これも、盗賊カバラの{nl}お宝のひとつか。",
-  "en": "",
+  "en": "Another of that thief{nl}Cabala's treasures, eh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "宝石に比べたら、{nl}ちょっと見劣りするけど、{nl}これも持って返ろうよ。{nl}",
-  "en": "",
+  "en": "It's nothing next to the{nl}jewel, but let's take it{nl}with us too!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1546,9 +1546,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うん、そうだな。",
-  "en": "",
+  "en": "Yeah, let's.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,9 +1594,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ～あ、ほーせき、{nl}持っていかれちゃったね。",
-  "en": "",
+  "en": "Aww, they got away with{nl}the jewel.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1626,9 +1626,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ、残念だけど、{nl}仕方ないな。",
-  "en": "",
+  "en": "Yeah, too bad. Oh well.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1658,9 +1658,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら・・・？{nl}アリエスさん、{nl}どうしたの？{nl}",
-  "en": "",
+  "en": "Huh...? What is it,{nl}Aries-san?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1690,9 +1690,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん、{nl}こんなものが{nl}埋まってましたけど・・・{nl}",
-  "en": "",
+  "en": "{player:0000}-san, I found{nl}this buried here...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1722,9 +1722,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だろう・・・",
-  "en": "",
+  "en": "What could it be...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1754,9 +1754,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "勲章のようだな。",
-  "en": "",
+  "en": "Looks like a medal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,9 +1786,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "宝石に比べたら、{nl}ちょっと見劣りするけど、{nl}持って返ろうよ。{nl}記念品としてさ。",
-  "en": "",
+  "en": "It's nothing next to the{nl}jewel, but let's take it{nl}with us. As a souvenir!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1818,9 +1818,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うん、そうだな。",
-  "en": "",
+  "en": "Yeah, let's.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "随分と小さい国だな。",
-  "en": "",
+  "en": "Pretty small country,{nl}huh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アリエスさんは、{nl}ファリーナは初めて？",
-  "en": "",
+  "en": "Is this your first time{nl}in Farina, Aries-san?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いいえ。旅の巡業で{nl}何度か来たことが。{nl}ここは小さいけれど{nl}大好きな国です。",
-  "en": "",
+  "en": "No, I've been here a few{nl}times on tour. It's a{nl}small country, but I'm{nl}very fond of it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この国には、{nl}橋が１つしかないんだな。",
-  "en": "",
+  "en": "So this country has only{nl}one bridge.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ、小さい国が{nl}自国を守るための{nl}知恵だな。{nl}{page}こうしておけば、{nl}この橋を守るだけで{nl}敵の侵入を防げる。{nl}",
-  "en": "",
+  "en": "Yeah. That's how a small{nl}country protects itself.{nl}Smart.{page}{nl}This way, they only have{nl}to hold the bridge to{nl}keep the enemy out.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "森から、兵士が・・・！{nl}",
-  "en": "",
+  "en": "Soldiers, from the{nl}woods...!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何てこった、伏兵か？{nl}国籍はわからんが、{nl}どうやら、{nl}傭兵団のようだな。",
-  "en": "",
+  "en": "Damn it, an ambush?{nl}Can't tell what country{nl}they're from. Looks like{nl}a mercenary band.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待って、{nl}後ろからも来たよ！{nl}",
-  "en": "",
+  "en": "Wait, there's more{nl}behind us!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヒューゴー様、{nl}先発隊は、{nl}すでに位置についている{nl}ようです。",
-  "en": "",
+  "en": "Lord Hugo, it seems the{nl}vanguard is already in{nl}position.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、橋を落とせ！{nl}外部との連絡を{nl}遮断するんだ。",
-  "en": "",
+  "en": "Good. Bring down the{nl}bridge! Cut them off{nl}from the outside!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああっ、橋が・・・",
-  "en": "",
+  "en": "Aah, the bridge...!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "マズい・・・{nl}外へ通じる道が{nl}閉ざされた。{page}{nl}よりによって、{nl}厄介なところへ{nl}飛び込んじまった{nl}みたいだぜ。",
-  "en": "",
+  "en": "Not good... Our way{nl}out's cut off.{page}{nl}Of all places, we had to{nl}go and jump into this{nl}damn mess.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする？{nl}",
-  "en": "",
+  "en": "What do we do?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "できることなら{nl}隠れてやりすごしたいが、{nl}そうもいかんようだ。{page}{nl}後ろの部隊には、{nl}帝国兵が混じってやがる。{page}{nl}ここは、ファリーナの{nl}守備兵と協力して、{nl}奴らを撃退した方が{nl}よさそうだな。",
-  "en": "",
+  "en": "I'd love to hide and sit{nl}it out, but no such{nl}luck.{page}{nl}There's Imperial{nl}soldiers mixed in with{nl}that lot behind us.{page}{nl}I say we team up with{nl}Farina's guards and beat{nl}'em back.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、とりあえず、{nl}ファリーナの兵と{nl}連絡をとろう。{nl}",
-  "en": "",
+  "en": "All right, first let's{nl}get in touch with{nl}Farina's soldiers.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなた達は、{nl}カーラインの宮廷軍の{nl}方たちですね？{nl}{page}よかった・・・{nl}私は、ファリーナの{nl}自治官の使いの者です。{nl}{page}見ての通り、{nl}ファリーナには{nl}ほとんど守備兵が{nl}残っていません。{page}{nl}お願いです。{nl}あなた達のお力を{nl}貸していただけませんか？{nl}",
-  "en": "",
+  "en": "You are from the Royal{nl}Army of Carline, aren't{nl}you?{page}{nl}Thank goodness... I{nl}serve the Governor of{nl}Farina.{page}{nl}As you can see, Farina{nl}has hardly any guards{nl}left.{page}{nl}I beg you, would you{nl}lend us your strength?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "では、俺たちの指揮下に{nl}入ってもらえますか？{nl}",
-  "en": "",
+  "en": "Then will you put{nl}yourselves under our{nl}command?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかりました！{nl}",
-  "en": "",
+  "en": "We will!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなた達は、{nl}カーラインの宮廷軍の{nl}方たちですね？{nl}{page}私は、{nl}ファリーナの衛兵隊長、{nl}ウルフと申します。{nl}{page}見ての通り、{nl}ファリーナには{nl}ほとんど守備兵が{nl}残っていません。{page}{nl}お願いです。{nl}あなた達のお力を{nl}貸していただけませんか？{nl}",
-  "en": "",
+  "en": "You are from the Royal{nl}Army of Carline, right?{page}{nl}I'm Wolf, captain of the{nl}guard here in Farina.{page}{nl}As you can see, Farina{nl}has hardly any guards{nl}left.{page}{nl}Please, will you lend us{nl}your strength?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "では、俺たちの指揮下に{nl}入ってもらえますか？{nl}",
-  "en": "",
+  "en": "Then will you put{nl}yourselves under our{nl}command?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかりました！{nl}",
-  "en": "",
+  "en": "We will!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待ってください。{nl}あなた達は、{nl}カーラインの宮廷軍の{nl}方たちですね？{page}{nl}我々は、あなた達と{nl}戦う気はありません。{page}{nl}お願いです。{nl}傭兵団を撃退するために{nl}お力を{nl}貸していただけませんか？",
-  "en": "",
+  "en": "Please, wait. You are{nl}from the Royal Army of{nl}Carline, aren't you?{page}{nl}We have no wish to fight{nl}you.{page}{nl}I beg you, would you{nl}lend us your strength to{nl}drive off the{nl}mercenaries?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "では、俺たちの指揮下に{nl}入ってもらえますか？{nl}",
-  "en": "",
+  "en": "Then will you put{nl}yourselves under our{nl}command?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかりました！{nl}",
-  "en": "",
+  "en": "We will!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "もはや、お前たちに{nl}逃げ場はないぞ！！{nl}",
-  "en": "",
+  "en": "You've got nowhere left{nl}to run!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、これで{nl}ファリーナ城の守備兵は{nl}全滅か。{nl}",
-  "en": "",
+  "en": "Good. That's the last of{nl}Farina Castle's guards.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あのカーライン兵は{nl}どうする？{nl}",
-  "en": "",
+  "en": "What about those Carline{nl}soldiers?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1114,9 +1114,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "下手に逃げられて、{nl}報告でもされたら、{nl}やっかいだ。{nl}始末しておいた方がいい。",
-  "en": "",
+  "en": "If they slip away and{nl}report this, we're in{nl}trouble. Better get rid{nl}of them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "了解。{nl}",
-  "en": "",
+  "en": "Roger.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これなら{nl}何とかなるわ。{nl}少しの間、{nl}踏ん張ってて！！",
-  "en": "",
+  "en": "I think I can manage{nl}this. Please, hold out{nl}just a little longer!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとうございました。{nl}私は、ファリーナの自治官{nl}フェリクスと申します。{nl}{page}本当に、あなたがたの{nl}援軍がなければ、{nl}今ごろはどうなって{nl}いたことか。",
-  "en": "",
+  "en": "Thank you so much. I am{nl}Felix, Governor of{nl}Farina.{page}{nl}Truly, had you not come{nl}to our aid, I shudder to{nl}think where we would be{nl}now.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、実を言うと、{nl}俺たち{nl}援軍に来たわけでは{nl}ないんです。{page}{nl}実は、ちょっと、{nl}別の用事があって・・・{nl}　{nl}",
-  "en": "",
+  "en": "Well, to be honest, we{nl}didn't actually come as{nl}reinforcements.{page}{nl}We were kind of here on{nl}other business...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どんな用事ですかな？{nl}私たちでできることなら、{nl}協力させて{nl}いただきますが。",
-  "en": "",
+  "en": "And what might that be?{nl}If there is anything we{nl}can do, we will gladly{nl}assist you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "その・・・{nl}実は、宝捜しに・・・",
-  "en": "",
+  "en": "Um... Actually, we're on{nl}a treasure hunt...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "宝？{nl}もしや、『火の水晶』の{nl}ことですか？{nl}",
-  "en": "",
+  "en": "Treasure? Would that be{nl}the 'Fire Crystal'?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "名前は知らないのですが、{nl}燃えるように赤い宝石だと{nl}聞いています。{nl}",
-  "en": "",
+  "en": "I don't know its name,{nl}but I hear it's a jewel{nl}as red as a burning{nl}flame.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど、火の水晶を・・{page}{nl}しかし、申し訳ない。{nl}あれは、帝国の兵士が{nl}盗み出してしまって、{nl}ここにはないのです。{page}{nl}聞いた話では、{nl}その兵士も{nl}金の工面のために{nl}売り払ってしまったとか。{page}{nl}今ははたして、{nl}誰の手に{nl}渡っていることか・・・{nl}",
-  "en": "",
+  "en": "I see, the Fire{nl}Crystal...{page}{nl}But I am sorry. An{nl}Imperial soldier stole{nl}it, and it is no longer{nl}here.{page}{nl}From what I hear, that{nl}soldier was short of{nl}money and sold it off.{page}{nl}Who knows whose hands it{nl}is in now...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェリクス様、{nl}火の水晶のことなら、{nl}わたくし、噂を聞いた{nl}ことがございます。",
-  "en": "",
+  "en": "Lord Felix, I have heard{nl}a rumor about the Fire{nl}Crystal.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ほう。ノーマン、{nl}よければ、{nl}話して差し上げなさい。{nl}",
-  "en": "",
+  "en": "Oh? Norman, do tell{nl}them, if you would.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1546,9 +1546,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "火の水晶は、帝国兵が{nl}売り払った後、流れ流れて{nl}カバラという盗賊の{nl}手に渡ったと聞きます。{page}{nl}カバラという盗賊は{nl}珍しい物を盗んでは{nl}どこかに隠していた{nl}そうなのですが、{page}{nl}そのカバラも帝国に{nl}追われて、もう　{nl}この世にいないそうです。{nl}{page}マーベラスの街に{nl}このカバラの財宝を{nl}捜しているトレジャー{nl}ハンターがおります。{page}{nl}コーネフというのですが{nl}彼なら何か手がかりを{nl}知っていることと{nl}思います。",
-  "en": "",
+  "en": "They say that after it{nl}was sold, the Fire{nl}Crystal passed from hand{nl}to hand, and ended up{page}{nl}with a thief named{nl}Cabala.{page}{nl}Cabala stole rare things{nl}and hid them away{nl}somewhere.{page}{nl}But the Empire hunted{nl}him down, and it seems{nl}he is no longer alive.{page}{nl}In the town of Marvelas,{nl}there is a Relic Hunter{nl}searching for Cabala's{nl}hoard.{page}{nl}His name is Konev. I'm{nl}sure he knows something{nl}that could help you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,9 +1578,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "コーネフが・・・{nl}",
-  "en": "",
+  "en": "Konev, huh...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1610,9 +1610,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ご存知なのですか？{nl}",
-  "en": "",
+  "en": "Do you know him?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,9 +1642,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええ。何度か{nl}会ったことがあります。{nl}",
-  "en": "",
+  "en": "Yes. We've met a few{nl}times.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,9 +1674,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それならば、話は早い。{nl}ぜひ、彼の所へ行って、{nl}話を聞かれることを{nl}おすすめします。",
-  "en": "",
+  "en": "That makes it simple. I{nl}suggest you go and hear{nl}what he has to say.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1706,9 +1706,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかりました。{nl}ご親切に、{nl}ありがとうございます。{nl}",
-  "en": "",
+  "en": "We'll do that. Thank you{nl}for your kindness.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1738,9 +1738,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なに、城を救って{nl}いただいたのです。{nl}これくらいのことは、{nl}何でもありません。{page}{nl}またいつでも{nl}お立ち寄り下さい。{nl}我々にできることがあれば{nl}協力致しますぞ。",
-  "en": "",
+  "en": "Not at all. You saved{nl}our castle. This is{nl}nothing in comparison.{page}{nl}Do visit us any time. If{nl}there is anything we can{nl}do, we will help you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,9 +1786,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ソロン！？{nl}ソロンじゃねぇか！！",
-  "en": "",
+  "en": "Solon!? Hey, it's you,{nl}Solon!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1818,9 +1818,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "その声は、まさか・・・{nl}兄貴か！？",
-  "en": "",
+  "en": "That voice... Can it be?{nl}Brother!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1850,9 +1850,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ソロン、探したぜ。{nl}まさか、帝国の兵士に{nl}なっているとはな。{nl}{page}俺が来たからには、{nl}もう、帝国なんかに{nl}義理立てする必要はねえ。{nl}{page}また、{nl}昔みたいに{nl}一緒に戦おう。{nl}",
-  "en": "",
+  "en": "I've been looking all{nl}over for you, Solon.{nl}Never figured you'd be{nl}an Imperial soldier.{page}{nl}Well, I'm here now. You{nl}don't owe the Empire a{nl}thing anymore.{page}{nl}Let's fight side by side{nl}again, like the old{nl}days.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1882,9 +1882,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・わかった。{nl}実の兄貴の頼みだ。{nl}手を貸そう。{nl}",
-  "en": "",
+  "en": "...All right. If my own{nl}brother asks, I'll lend{nl}a hand.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クリミア博士、{nl}反乱軍です・・・！！",
-  "en": "",
+  "en": "Dr. Crimea, it's the{nl}rebels...!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フフッ、また{nl}このクリミアの{nl}新型機械兵の餌食に{nl}なりに来おったか！！{page}{nl}よし、戦闘態勢に入れ！{nl}一人残らず{nl}始末してくれるわ！{nl}",
-  "en": "",
+  "en": "Heh heh, back again to{nl}be prey for Crimea's new{nl}automatons!{page}{nl}Good, prepare for{nl}battle! I will dispose{nl}of every last one!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この新型機械兵は{nl}オリジナルをも越える{nl}高性能・・・・。{nl}もはや敵はいないわ！",
-  "en": "",
+  "en": "These new automatons{nl}outperform even the{nl}originals... Nothing can{nl}stand against me now!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ま、まさか・・・。{nl}この私の兵器が{nl}敗れ去るとは・・・・。{nl}",
-  "en": "",
+  "en": "I-Impossible... My own{nl}weapons, defeated...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さん・・・・！！{nl}もう帰ろう。{nl}昔みたいに{nl}飛行船の研究をしよう。",
-  "en": "",
+  "en": "Father...!! Let's go{nl}home. Let's work on{nl}airships together, like{nl}we used to.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ・・・・。{nl}それは無理だ。{nl}お前も{nl}気づいていただろう。{page}{nl}ここ何日か前から{nl}起こっている{nl}オリジナルエネルギー体の{nl}異常な活性化を・・・。{page}{nl}４体のオリジナル中、{nl}最高性能を持つ４号は{nl}発見されたのはいいが{nl}全く作動しなかった。{page}{nl}他の３体とは違う、{nl}人智では計り知れぬほどの{nl}強力なエネルギーが{nl}必要だからだ。{page}{nl}そしてヘルファーは{nl}ついに{nl}そのエネルギー源を{nl}手に入れたらしい。",
-  "en": "",
+  "en": "Seneca... That is{nl}impossible. You must{nl}have noticed it too.{page}{nl}For some days now, the{nl}originals' energy cores{nl}have been abnormally{nl}active...{page}{nl}Of the four originals,{nl}Unit 4 has the highest{nl}performance.{page}{nl}We found it, but it{nl}would not run at all.{nl}Unlike the other three,{nl}it needs a powerful{page}{nl}energy, beyond anything{nl}the human mind can{nl}fathom.{page}{nl}And now it seems Helfer{nl}has finally obtained{nl}that energy source.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まさか、{nl}父さんは・・・！？",
-  "en": "",
+  "en": "Father, you don't mean{nl}you...!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうだ、{nl}完成させたのだ・・・。{nl}エネルギーを{nl}貯蔵できる装置を。{page}{nl}あれを使えば{nl}最強の悪魔を{nl}動かすことも可能だろう。{nl}",
-  "en": "",
+  "en": "Yes. I completed it... A{nl}device that can store{nl}that energy.{page}{nl}With it, even the{nl}mightiest of devils{nl}could be set in motion.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫よ、おじさん！{nl}あたしたちにまかせて！{nl}そりゃ、ちょっぴり{nl}恐いけど・・・・。{page}{nl}だから、もう{nl}機械兵の研究なんかやめて{nl}セネカと帰ってあげて。{nl}",
-  "en": "",
+  "en": "Don't worry, mister!{nl}Leave it to us! I mean,{nl}sure, it's a teensy bit{nl}scary...{page}{nl}So quit all that{nl}automaton research and{nl}go home with Seneca, OK?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとう！！",
-  "en": "",
+  "en": "Thank you!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "すまない・・・・。{nl}城へ急ぐなら、{nl}東の洞窟を抜けるがいい。{nl}",
-  "en": "",
+  "en": "Forgive me... If you are{nl}in a hurry to reach the{nl}castle, go through the{nl}cave to the east.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとう。{nl}セネカ、幸せにな！{nl}よし、もう一息だ！{nl}行くぞ！！",
-  "en": "",
+  "en": "Thanks. Have a good{nl}life, Seneca! All right,{nl}one last push! Let's go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "反乱軍の兵隊さんか！{nl}ごらんのとおり{nl}この付近も　機械兵の{nl}工場で　いっぱいさ。{page}{nl}お、そうだ！{nl}こいつを持ってきな。{nl}きっと役に立つぜ。{nl}",
-  "en": "",
+  "en": "You're rebel soldiers!{nl}As you can see, this{nl}area's full of automaton{nl}factories too.{page}{nl}Oh, I know! Take this{nl}with you. I'm sure it'll{nl}come in handy.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "",
+  "en": "The village was{nl}attacked.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アイテムを奪われました。",
-  "en": "",
+  "en": "The item was stolen.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

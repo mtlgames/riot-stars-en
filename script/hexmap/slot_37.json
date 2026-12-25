@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待てっ、何者だ！？{nl}ムムッ！！{nl}マザロー様！{nl}反乱軍の生き残りです！！",
-  "en": "",
+  "en": "Halt! Who goes there!?{nl}Hrm! Lord Mazarow!{nl}They're rebel survivors!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何っ・・・・！？{nl}まだ生き残りが・・・。{nl}おい、援軍を呼べ！！{nl}馬を飛ばすんだっ！！",
-  "en": "",
+  "en": "What...!? Still more of{nl}them... You, call for{nl}reinforcements!! Ride{nl}like the wind!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ははっ！！",
-  "en": "",
+  "en": "Yes, sir!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しまった・・・！？{nl}見つかったか・・・。",
-  "en": "",
+  "en": "Damn...! They spotted{nl}us...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}援軍が来ると{nl}やっかいなことになるぞ！{nl}",
-  "en": "",
+  "en": "{player:0000}, we'll be in{nl}trouble if those{nl}reinforcements show up!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "早いとこ{nl}始末しちまおうぜ！",
-  "en": "",
+  "en": "Let's finish 'em off,{nl}quick!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、間に合ったぞ！{nl}反乱軍の奴らを{nl}全滅にしてやれ！！{nl}",
-  "en": "",
+  "en": "Good, we made it in{nl}time! Wipe out those{nl}rebels!!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やはり反乱軍の首謀者は{nl}お前たちだったのか！{nl}今日こそ{nl}決着をつけてやる！！",
-  "en": "",
+  "en": "So you were the rebel{nl}ringleaders all along!{nl}Today we settle this!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "容赦はしないぞ！！{nl}覚悟しろ！！",
-  "en": "",
+  "en": "I'll show you no mercy!!{nl}Prepare yourselves!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・・。",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そんな小隊で{nl}我らに逆らって{nl}本当に勝てるとでも{nl}思っているのか！",
-  "en": "",
+  "en": "Do you really think you{nl}can defy us and win with{nl}a puny little squad like{nl}that!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ど、どうして{nl}反発する・・・・。{nl}{page}お前たちと{nl}我ら帝国は、いまや{nl}同盟国なのに・・・・{nl}",
-  "en": "",
+  "en": "Wh-Why do you resist...?{page}{nl}We of the Empire are{nl}your allies now...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッド、だめだ。{nl}これ以上は持たない。{nl}戦力が違い過ぎる。{nl}ここまでに、戦力の消耗を強いられてきている。{nl}これが限界か・・・{nl}待て、アルフレッド。{nl}あの船は？{nl}来たか、雑草軍団！{nl}",
-  "en": "",
+  "en": "Alfred, it's no good. We{nl}can't hold any longer.{nl}They're just too strong.{page}{nl}We've been worn down all{nl}the way here.{nl}Is this our limit...{nl}Wait, Alfred.{page}{nl}That ship...{nl}So you came, you weeds!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こんな海岸にまで、{nl}警備兵が・・・",
-  "en": "",
+  "en": "Guards, even on this{nl}beach...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "確かに、帝国と手を結んで{nl}カーラインの軍備は{nl}かなり{nl}増強されたようだな。",
-  "en": "",
+  "en": "Yeah. Teaming up with{nl}the Empire's put a lot{nl}more muscle on Carline's{nl}army.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん！",
-  "en": "",
+  "en": "{player:0000}-san!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうした、マーシュ。{nl}",
-  "en": "",
+  "en": "What's wrong, Marsh?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "申し訳ねぇ！{nl}俺としたことが・・・。{nl}リムルに{nl}逃げられちまった。",
-  "en": "",
+  "en": "I'm awful sorry! I can't{nl}believe I let it{nl}happen... Rimul got{nl}away.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ！？{nl}いつの間に！？",
-  "en": "",
+  "en": "What!? When did that{nl}happen!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "野郎、俺がちょっと{nl}目を離した隙に・・・。{nl}すまねえ。{nl}",
-  "en": "",
+  "en": "Damn her, I took my eyes{nl}off her for just a{nl}second... Real sorry{nl}'bout that.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,9 +874,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする、追うか？",
-  "en": "",
+  "en": "What now? Do we go after{nl}her?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "奴を追ってる暇はない。{nl}それよりも・・・・",
-  "en": "",
+  "en": "We've got no time to{nl}chase her. More{nl}importantly...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファーを倒すのが{nl}先決ってわけだな。{nl}",
-  "en": "",
+  "en": "Taking down Helfer comes{nl}first, eh?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}行こう、目指すは{nl}カーライン城だ。{nl}",
-  "en": "",
+  "en": "Yeah. Let's go. Next{nl}stop, Carline Castle.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファーを倒すのが{nl}先決ってわけだな。{nl}",
-  "en": "",
+  "en": "Taking down Helfer comes{nl}first, eh?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}行こう、目指すは{nl}カーライン城だ。{nl}",
-  "en": "",
+  "en": "Yeah. Let's go. Next{nl}stop, Carline Castle.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッド！！",
-  "en": "",
+  "en": "Alfred!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やっと{nl}戻ってきたのか。",
-  "en": "",
+  "en": "So you are back at last.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クレスも一緒か！！",
-  "en": "",
+  "en": "Cress is here too!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王子を連れて{nl}海に出たとは聞いていたが{nl}王子も一緒じゃないのか？{nl}",
-  "en": "",
+  "en": "I heard you had put to{nl}sea with the prince. Is{nl}he not with you?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、{nl}ホアグ王子は{nl}フェリスランドだ。{nl}{page}それより{nl}カーラインの状況は{nl}どうなってる？{nl}",
-  "en": "",
+  "en": "No, Prince Foag's on{nl}Ferrisland.{page}{nl}Never mind that. How are{nl}things in Carline?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ご覧のとおりだ・・・・。{page}{nl}君たちが国を出てから{nl}ヘルファーが{nl}帝国と手を結び{nl}軍を掌握したんだ。",
-  "en": "",
+  "en": "As you can see... After{nl}you left the country,{nl}Helfer joined forces{nl}with the Empire and{page}{nl}seized control of the{nl}army.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムルの言ってた{nl}通りか・・・・・",
-  "en": "",
+  "en": "So it's just like Rimul{nl}said...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "じゃあ、宮廷軍が{nl}再編成されたって{nl}話も・・・・・{nl}",
-  "en": "",
+  "en": "Then the story about the{nl}Royal Army being{nl}reorganized...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。以前よりも{nl}強力になった・・・・{page}{nl}一部の反乱軍が{nl}抵抗を企てているが{nl}とてもじゃないが{nl}勝ち目はない。",
-  "en": "",
+  "en": "Is true. It's stronger{nl}than before...{page}{nl}A few rebels are trying{nl}to resist, but they{nl}haven't the slightest{nl}chance of winning.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}どうするの？",
-  "en": "",
+  "en": "{player:0000}, what do we do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファーは今どこに？",
-  "en": "",
+  "en": "Where's Helfer now?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カーライン城だ。{nl}だが　帝国兵が各地を{nl}占拠しているため、{nl}とても近づけない。",
-  "en": "",
+  "en": "In Carline Castle. But{nl}Imperial troops hold the{nl}whole region. There is{nl}no getting near it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "敵がどれだけいようと{nl}俺たちには関係ない。{page}{nl}向かうところは{nl}初めから決まってる。{nl}そうだろ、{nl}{player:0000}？",
-  "en": "",
+  "en": "I don't give a damn how{nl}many of 'em there are.{page}{nl}We've known where we're{nl}headed from the start.{nl}Right, {player:0000}?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1546,9 +1546,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}カーライン城だ。",
-  "en": "",
+  "en": "Yeah. Carline Castle.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,9 +1578,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前たちなら{nl}そう言うと思った。{nl}分かった。{nl}我々が背後を守ろう。",
-  "en": "",
+  "en": "I knew you would say{nl}that. Very well. We will{nl}guard your rear.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1610,9 +1610,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、行こう！{nl}目指すはカーライン城だ！",
-  "en": "",
+  "en": "All right, let's go!{nl}Next stop, Carline{nl}Castle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

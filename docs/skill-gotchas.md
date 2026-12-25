@@ -15,3 +15,13 @@
 - `emulator-qa.md`: a poked state can hang the game and hold an emulator slot: always pass `--timeout`.
 - `pipeline.md` §Width gate: `boxes.py` has no wrap type for a box that cuts a long line off; `self` is the closest.
 - `pipeline.md` §Width gate: `boxes.py` only checks that the shot file exists; 4 of 35 scripted shots were black or showed another box while it said 0 problems. View them all.
+- `translation.md` §Batches: `layout()` strips line breaks and waits from the end of a line; the Japanese ones matter (a menu's rows start after them, the next text would join the line). Restore the original's tail and lint it.
+- `translation.md` §Batches: a menu command can hold a fixed cursor row, so the question above it must take as many rows as in Japanese; check this from the script data, not by eye.
+- `pipeline.md` §Insert: translations written without the closing `{sep}` are only safe in fixed records; in moved strings the game reads on into the next one. A marker that fills every row hides it, so shoot the boxes with the real text too.
+- `platform-ps1.md`: a row that fills the window exactly wraps by itself, so a break after it leaves a blank row in some windows and not in others (check in the Japanese which windows ever do both).
+- `pipeline.md` §Insert: the game may compare letters of text it shows (terrain effects, a cheat name): search the code for the string's words before translating them.
+- `translation.md` §Dispatch: the portrait command in the script is the speaker; a table of portraits gives every line its speaker (`tools/speakers.py`).
+- `batches.py`: `kind()` took a string with ・ for katakana; `has_term` over 1,000 terms needs a substring test first (lint: minutes -> 14 s); stage titles as binding terms gave false alarms; `fix` files have no header line.
+- `graphics.md`: text baked into a PS1 movie can be redrawn in place: decode MDEC v3, change only the macroblocks with text, soften or coarsen until the frame fits its old size (`tools/mdec.py`, `tools/movies.py`).
+- `review_agent.py`: keep reports in one folder per run: a second run over the same names deletes the finished ones first.
+- `emulator-qa.md`: another repo's emulators use the same slot limit; a queued run looks like a hang. The run log says "waiting for a free emulator slot".

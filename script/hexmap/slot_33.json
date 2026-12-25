@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・来たようね。{nl}魔道の力を求める、{nl}新たな来訪者が・・・。",
-  "en": "",
+  "en": "...So you've come. A new{nl}visitor in search of the{nl}power of magic...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "このマップでは、{nl}魔術師がリーダーの{nl}ユニット以外は配置する{nl}ことはできません。{page}{nl}必ず、魔術師もしくは{nl}女魔術師がリーダーの{nl}ユニットを{nl}配置して下さい。",
-  "en": "",
+  "en": "On this map, you can{nl}only place units led by{nl}a mage.{page}{nl}Be sure to place a unit{nl}with a mage or a{nl}sorceress as its leader.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ここは、魔術師のみが{nl}入ることを許された聖堂。{page}{nl}あなたには、ここに{nl}立ち入る資格はないわ。{nl}すぐに、この場から{nl}立ち去りなさい。",
-  "en": "",
+  "en": "Only mages may enter{nl}this hall.{page}{nl}You're not qualified to{nl}set foot in here. Out{nl}you go, right now.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さて、果たして、{nl}『知識の書』を{nl}手にするだけの力が{nl}あるかしら？{page}{nl}あなたの力、{nl}見せてもらうわ。{nl}　{nl}",
-  "en": "",
+  "en": "Now then, are you strong{nl}enough to earn the 'Tome{nl}of Lore'?{page}{nl}Show me what you've got.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふふ、ここまで{nl}よくたどりついたわね。{page}{nl}さあ、{nl}私との勝負が{nl}最後の試練よ。{nl}かかってきなさい。",
-  "en": "",
+  "en": "Heh heh, well done{nl}getting this far.{page}{nl}Now, your last test is a{nl}match against me. Come{nl}on!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど、この腕なら、{nl}上級の魔術師に{nl}なれるだけの{nl}資格はあるわね。{page}{nl}いいわ。{nl}後で、もう１度{nl}聖堂へいらっしゃい。{nl}{page}あなたの求めているもの、{nl}『知識の書』を{nl}授けてあげるわ。{nl}",
-  "en": "",
+  "en": "I see. With skills like{nl}these, you've earned the{nl}right to become a higher{nl}mage.{page}{nl}Good. Drop by the hall{nl}again later.{page}{nl}I'll give you what{nl}you're after, the 'Tome{nl}of Lore'.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "修行が　足りないわよ！{nl}ウィザードへの道は{nl}長く遠いわね。{nl}出直して来なさい。",
-  "en": "",
+  "en": "You need more training!{nl}The road to Wizard is a{nl}long one. Go back and{nl}try again.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "修行が　足りないわよ！{nl}ウィザードへの道は{nl}長く遠いわね。{nl}出直して来なさい。",
-  "en": "",
+  "en": "You need more training!{nl}The road to Wizard is a{nl}long one. Go back and{nl}try again.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

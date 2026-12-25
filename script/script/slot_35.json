@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あら、{nl}みつかっちゃった？{page}{nl}でも、おかしいな。{nl}ここには　入れない{nl}はずなんだけど・・・{nl}",
-  "en": "",
+  "en": "Oh my, have you found{nl}me?{page}{nl}How strange, though.{nl}Nobody should be able to{nl}get in here...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

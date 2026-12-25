@@ -42,9 +42,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ、ここまで{nl}追手が・・・{page}{nl}{player:0000}君、頼む。{nl}急いでくれ。{page}{nl}",
-  "en": "",
+  "en": "Ngh, they've followed us{nl}even here...{page}{nl}{player:0000}, please. We{nl}must hurry.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あの奥の船だ。{nl}あの船で、家臣たちが{nl}待っているはずなんだ。{nl}",
-  "en": "",
+  "en": "It's that ship at the{nl}far end. My retainers{nl}should be waiting{nl}aboard.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やけに騒がしいけど{nl}何かあったのかい？{nl}この辺も、戦争が多くて{nl}イヤになっちまうぜ。{page}{nl}こんな国、{nl}早いとこ出ちまって{nl}コーカサスの{nl}兄貴んとこへ帰るかな。",
-  "en": "",
+  "en": "Awful noisy. Something{nl}going on? All this{nl}fighting around here,{nl}I'm sick of it.{page}{nl}Maybe I should get out{nl}of this country and go{nl}home to my brother in{nl}Caucasus.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、行くぞ！{nl}出航だ！！",
-  "en": "",
+  "en": "All right, let's go!{nl}Cast off!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待てーっ！",
-  "en": "",
+  "en": "Waaait!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "トリフ！！",
-  "en": "",
+  "en": "Truffe!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "兄さん、{nl}兄さんが僕の命を{nl}狙ってるというのは{nl}本当なのか？{page}{nl}僕は王位なんか{nl}狙ってはいない。{nl}それでも、僕が邪魔なら{nl}今ここで・・・・",
-  "en": "",
+  "en": "Brother, is it true? Are{nl}you trying to have me{nl}killed?{page}{nl}I don't want the throne.{nl}But if I'm still in your{nl}way, then here and{nl}now...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何を言ってるんだ、{nl}トリフ。{nl}お前こそ、{nl}私の命を狙って・・・",
-  "en": "",
+  "en": "What are you saying,{nl}Truffe? You are the one{nl}who wants me dead...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "僕が兄さんを？{nl}どういうことだ。{nl}僕は、兄さんが僕を{nl}狙ってるものだと・・・",
-  "en": "",
+  "en": "Me, kill you? What do{nl}you mean? I thought you{nl}were after me...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ホアグ王子、トリフ王子、{nl}これはよかった。{nl}ようやく、{nl}再会されましたな。",
-  "en": "",
+  "en": "Prince Foag, Prince{nl}Truffe, how splendid.{nl}Reunited at last.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファー、{nl}これは、一体{nl}どういうことだ？{nl}",
-  "en": "",
+  "en": "Helfer, what is the{nl}meaning of this?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうやら、{nl}これは王家を狙う何者かの{nl}企みのようですぞ、王子。{nl}",
-  "en": "",
+  "en": "It would seem, Your{nl}Highness, that someone{nl}is plotting against the{nl}royal family.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だまされちゃダメよ！{nl}王子様、すべては{nl}そのヘルファーの企み。{nl}",
-  "en": "",
+  "en": "Don't let him fool you!{nl}Your Highness, it's all{nl}Helfer's plot.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "君は、{nl}あの時の踊り子・・・",
-  "en": "",
+  "en": "You're the dancer from{nl}before...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アリエス・・・！",
-  "en": "",
+  "en": "Aries...!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファーが張本人よ。{nl}二人をだましたのも、{nl}フェルナンドを{nl}そそのかしたのも。{page}{nl}そして、{nl}フェルナンドを操り、{nl}我が一族を{nl}滅ぼしたのも。",
-  "en": "",
+  "en": "Helfer is behind it all.{nl}He tricked you both, and{nl}he put Fernando up to{nl}it.{page}{nl}And he used Fernando to{nl}destroy my family.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "予定外の駒が出てきたな。",
-  "en": "",
+  "en": "Now there's a piece I{nl}hadn't planned on.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "誰だ、貴様！",
-  "en": "",
+  "en": "Who the hell are you!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォード、{nl}予定通り、大陸の港は{nl}すべて封鎖した。{nl}ネコの子一匹入れん。",
-  "en": "",
+  "en": "Gilford, every port on{nl}the continent is sealed,{nl}as planned. Not a single{nl}soul can slip in.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は、リムル・・・！？{nl}どうして帝国が・・・。{nl}{page}司令官、これは{nl}一体どういうことですか？{nl}まさか・・・・！？{nl}",
-  "en": "",
+  "en": "You're Rimul...!? What's{nl}the Empire doing here...{page}{nl}Commander, what's all{nl}this about? Don't tell{nl}me...!?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、すべては{nl}その小娘の言うとおり。{nl}だが、もう手遅れだ。{nl}何もかも動き始めた。{page}{nl}お前たち野ネズミには{nl}思わぬ番狂わせで{nl}随分楽しませてもらったが{nl}それもここまでだ。{page}{nl}王子もろとも{nl}あの世へ送ってやる。",
-  "en": "",
+  "en": "Hmph. It is all just as{nl}that little girl says.{nl}But you are too late.{page}{nl}Everything is already in{nl}motion.{page}{nl}You field rats upset the{nl}game now and then, and{nl}most amusing it was. But{nl}it ends here.{page}{nl}I'll send you to the{nl}next world, princes and{nl}all.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,9 +874,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}早く逃げて！{nl}王子たちを連れて！",
-  "en": "",
+  "en": "{player:0000}, run! Take the{nl}princes and go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,9 +906,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アリエス、君は・・・？{nl}",
-  "en": "",
+  "en": "Aries, what about{nl}you...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファーを倒す！{nl}",
-  "en": "",
+  "en": "I'm taking Helfer down!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おっと、そうはさせん。",
-  "en": "",
+  "en": "Oh no, I can't allow{nl}that.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どけっ！{nl}どかないと貴様も殺すぞ！",
-  "en": "",
+  "en": "Move! Move, or I'll kill{nl}you too!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フフ・・、おもしろい。{nl}やってみろ。",
-  "en": "",
+  "en": "Heh... Interesting. Go{nl}ahead and try.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,9 +1066,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "死ねっ！！",
-  "en": "",
+  "en": "Die!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フッ・・・・{nl}なるほど、確かに{nl}ライトエルフの{nl}末えいのようだな。{page}{nl}だが、その程度の魔法では{nl}この私を{nl}倒すことはできん！！{nl}",
-  "en": "",
+  "en": "Heh... I see. A{nl}descendant of the Light{nl}Elves, sure enough.{page}{nl}But magic that weak will{nl}never bring me down.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そ、そんな・・・{nl}オーラスマッシャーが{nl}きかない・・・？",
-  "en": "",
+  "en": "N-No... Aura Smasher...{nl}did nothing...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,9 +1162,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、滅びるがいい。{nl}知に溺れた弱小種族め！{nl}",
-  "en": "",
+  "en": "Hmph. Then perish, you{nl}feeble race drowned in{nl}your own learning!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,9 +1194,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アリエス！！",
-  "en": "",
+  "en": "Aries!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うわああっ・・・！",
-  "en": "",
+  "en": "Aaaagh...!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫か、アリエス。{nl}よし、船を出すんだ！",
-  "en": "",
+  "en": "Aries, are you all{nl}right? OK, get the ship{nl}moving!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "とりあえず、{nl}これで、邪魔者は{nl}すべていなくなったな。",
-  "en": "",
+  "en": "Well, that clears out{nl}everyone in our way.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかし、トリフまで{nl}逃がしたのは{nl}計算違いだった。{page}{nl}すまぬことをしたな、{nl}ギルフォード。{nl}　{nl}",
-  "en": "",
+  "en": "Still, letting Truffe{nl}escape as well was a{nl}miscalculation.{page}{nl}I owe you an apology,{nl}Gilford.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なに、かまわん。{nl}王家の人間がおらずとも、{nl}たかが{nl}ライトエルフの封印だ。{page}{nl}私が一人で解いてみせる。{nl}さして時間はかかるまい。{nl}　{nl}",
-  "en": "",
+  "en": "No matter. Even without{nl}the royal family, it's{nl}only a Light Elf seal.{nl}I'll undo it myself.{page}{nl}It shouldn't take long.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1402,9 +1402,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前たちに恨みはないが、{nl}悪く思うなよ。{nl}これも、任務なんでな。{nl}",
-  "en": "",
+  "en": "I've got nothing against{nl}you, so don't hold it{nl}against me. A job's a{nl}job.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

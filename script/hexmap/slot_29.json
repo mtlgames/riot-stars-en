@@ -42,9 +42,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど、あれが{nl}この島に残ってる{nl}最後の船か。",
-  "en": "",
+  "en": "I see. So that's the{nl}last ship left on the{nl}island.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はい。{nl}あの通り{nl}オークの巣窟です。{nl}",
-  "en": "",
+  "en": "Yes. And it's a nest of{nl}orcs, as you can see.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "オークなら問題ない。{nl}よし、さっきの魔族が{nl}追ってこないうちに、{nl}あの船を取り戻そう。",
-  "en": "",
+  "en": "Orcs are no problem. OK,{nl}let's get that ship back{nl}before that demon{nl}catches up with us.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、やったぞ！",
-  "en": "",
+  "en": "Yes! We did it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さあ、{player:0000}、{nl}追手が来ないうちに{nl}早く船に乗り込もうよ。{nl}",
-  "en": "",
+  "en": "Come on, {player:0000},{nl}let's hop on board{nl}before they come after{nl}us!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ、あら・・・？{nl}",
-  "en": "",
+  "en": "H-Huh...?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "船が・・・・{nl}",
-  "en": "",
+  "en": "The ship...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・。{nl}{page}新しくやってきた{nl}人間どもだな。{nl}逃げようなどとは{nl}期待はずれなまねを。{page}{nl}それよりも、トレーズを{nl}倒したというその腕で、{nl}直接、俺を倒すつもりは{nl}ないのか？{page}{nl}俺は、今１人だ。{nl}またとないチャンスだと{nl}思うがな。{nl}",
-  "en": "",
+  "en": "...{page}{nl}You're the new humans.{nl}Running away? How{nl}disappointing.{page}{nl}They say you beat{nl}Treize. Don't you want{nl}to try that skill on me?{page}{nl}I'm alone now. You won't{nl}get a better chance.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん、{nl}挑発にのってはだめです。{page}{nl}あれが、魔族のもう１人の{nl}リーダー、ユイティ。{nl}奴の力は、{nl}セティをしのぎます。{page}{nl}私たちに{nl}勝ち目はありません。{nl}早く逃げましょう！{nl}",
-  "en": "",
+  "en": "{player:0000}-san, don't let{nl}him provoke you!{page}{nl}That's Yuiti, the{nl}demons' other leader.{nl}He's even stronger than{nl}Seti.{page}{nl}We can't win. Hurry, we{nl}have to run!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど。{nl}なかなかやってくれる。{nl}これなら、トレーズが{nl}やられたのも納得がいく。{page}{nl}１度出直してきた方が{nl}よさそうだ。{nl}次に会う時を{nl}楽しみにしているぞ。",
-  "en": "",
+  "en": "I see. Not bad at all.{nl}No wonder Treize lost.{page}{nl}I'd better come back{nl}another time. I look{nl}forward to it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この程度か、つまらん。{nl}トレーズを{nl}倒したというから、{nl}期待したのだがな。{page}{nl}これなら、{nl}俺が相手をするまでも{nl}ないだろう。{nl}{page}後は、おまえたちで{nl}始末しておけ。{nl}　{nl}",
-  "en": "",
+  "en": "That's all? Boring. You{nl}beat Treize, so I{nl}expected more.{page}{nl}You're not even worth my{nl}time.{page}{nl}You lot finish them off.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "かかってこないつもりか。{nl}ならば、こちらから{nl}行くまでだ。",
-  "en": "",
+  "en": "Not going to attack?{nl}Then I'll come to you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アイテムを{nl}奪われました。",
-  "en": "",
+  "en": "The item was stolen.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちっ・・・・{nl}・・・逃げたか。{page}{nl}まあいい。{nl}どうせ、奴らに{nl}逃げ道はない。{nl}{page}ゆっくり{nl}追いつめてやるだけ{nl}のことだ。{nl}",
-  "en": "",
+  "en": "Tch... They got away.{page}{nl}Never mind. They have{nl}nowhere to run.{page}{nl}I'll just hunt them{nl}down, nice and slow.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん！{nl}大変です！！{nl}魔族たちが隠れ里に！！{nl}",
-  "en": "",
+  "en": "{player:0000}-san! It's{nl}terrible! The demons are{nl}at the hidden village!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だって！？",
-  "en": "",
+  "en": "What!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "兵隊さんがやって来て、{nl}交戦してくれています！",
-  "en": "",
+  "en": "Some soldiers came, and{nl}they're fighting them{nl}off for us!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -986,9 +986,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺たちの他に、兵隊？{nl}誰だろう・・・？",
-  "en": "",
+  "en": "Soldiers, besides us?{nl}Who could it be...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}とにかく、村へ急ごう。",
-  "en": "",
+  "en": "Whoever they are,{nl}{player:0000}, let's get to{nl}the village, quick.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

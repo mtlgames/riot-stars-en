@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "オ前タチ、ココガ{nl}我ラノ　スミカト{nl}知ッテノ侵入カ！{nl}{page}ココハ我ラガ聖ナル土地。{nl}沼ヲオカス者、{nl}許サナイ、ゲロゲロ！{nl}",
-  "en": "",
+  "en": "You know this our home,{nl}and still you come in!?{page}{nl}This our holy land. Who{nl}defile swamp, we not{nl}forgive! Ribbit!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・！？",
-  "en": "",
+  "en": "...!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "沼オカス、我ラノ敵。{nl}絶対ニ、許サナイ。{nl}ゲロゲロ。{nl}",
-  "en": "",
+  "en": "Defile swamp, you our{nl}enemy. Never forgive.{nl}Ribbit.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ゲロゲロ。{nl}我ラ、強イ種族。{nl}オ前ラ、我ラ倒セナイ。{nl}ココデ、死ヌ。ゲロゲロ。",
-  "en": "",
+  "en": "Ribbit. We strong{nl}people. You not beat us.{nl}You die here. Ribbit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "オ前タチ、{nl}オレタチヨリ、強イ。{nl}一番強イ奴、一番エライ。{nl}ゲロゲロ。",
-  "en": "",
+  "en": "You stronger than us.{nl}Strongest one is best{nl}one. Ribbit.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "今頃、分かったのかい？",
-  "en": "",
+  "en": "Only just figured that{nl}out, pal?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "余計なこと言わないの！{nl}ごめんね、トカゲさん。{nl}私たち沼を侵したりする{nl}つもりはなかったの。",
-  "en": "",
+  "en": "Oh, hush! Sorry, Mister{nl}Lizard. We never meant{nl}to defile your swamp.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リッジったら。{nl}ごめんなさいね。{nl}私たち沼を侵したりする{nl}つもりはなかったのよ。",
-  "en": "",
+  "en": "Oh, Ridge, honestly. I'm{nl}so sorry. We never meant{nl}to defile your swamp.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ソノ事、モウ気ニシナイ。{nl}オ前タチ、強イカラ{nl}我ラ、オ前タチ歓迎スル。{nl}イツデモ立チ寄ルトイイ。",
-  "en": "",
+  "en": "That, we not mind now.{nl}You strong, so we{nl}welcome you. Come any{nl}time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ごめんね、トカゲさん。{nl}私たち沼を侵したりする{nl}つもりはなかったの。{nl}",
-  "en": "",
+  "en": "Sorry, Mister Lizard. We{nl}never meant to defile{nl}your swamp.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ソノ事、モウ気ニシナイ。{nl}オ前タチ、強イカラ{nl}我ラ、オ前タチ歓迎スル。{nl}イツデモ立チ寄ルトイイ。",
-  "en": "",
+  "en": "That, we not mind now.{nl}You strong, so we{nl}welcome you. Come any{nl}time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "トコロデ、{nl}我ラハ、トカゲデハナイ。{nl}誇リ高キ　龍人族ノ{nl}マツエイダ。{page}{nl}ソコノトコロダケ、{nl}ヨロシク頼ム。{nl}ゲロゲロ。{nl}",
-  "en": "",
+  "en": "By the way, we not{nl}lizards. We children of{nl}proud dragonfolk.{page}{nl}Just that one thing,{nl}please remember. Ribbit.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・{nl}龍人って、ゲロゲロなんて{nl}しゃべりかたしたっけ？{nl}",
-  "en": "",
+  "en": "...Do dragonfolk really{nl}go \"ribbit\" when they{nl}talk?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}次はコーカサスだ。{nl}先を急ごう！{nl}",
-  "en": "",
+  "en": "All right, Caucasus is{nl}next. Let's hurry!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

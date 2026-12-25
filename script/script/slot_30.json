@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それにしても{nl}砦の警備ってのは{nl}暇なもんだな。",
-  "en": "",
+  "en": "Man, guarding a fort{nl}sure is boring.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前ら　９軍だな？{nl}こんな所で油売ってないで{nl}さっさと　任務に{nl}ついたら　どうだ？",
-  "en": "",
+  "en": "You're the 9th, right?{nl}Quit loafing around here{nl}and get on with your{nl}mission!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "聞いたかい？{nl}王女様が行方不明に{nl}なったって話。{nl}{page}見つけ出せば{nl}結構な額の報奨金が{nl}もらえるらしいけど、俺は{nl}砦の警備があるからなあ。{page}{nl}王女様、その辺にでも{nl}ひょっこり{nl}出てきてくれないかな。{nl}",
-  "en": "",
+  "en": "Did you hear? They say{nl}the princess has gone{nl}missing.{page}{nl}There's a pretty fat{nl}reward for finding her,{nl}but I'm stuck guarding{nl}the fort.{page}{nl}Wish she'd just pop up{nl}somewhere around here.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王女様を誘拐した犯人は、{nl}ベルナールの教会に{nl}立てこもってたらしいな。{nl}{page}２軍のフェルナンド将軍が{nl}あと一歩の所まで{nl}追いつめたけど、{nl}取り逃したって話だ。",
-  "en": "",
+  "en": "I hear the guy who{nl}kidnapped the princess{nl}was holed up in Bernard{nl}Church.{page}{nl}General Fernando of the{nl}2nd Army almost had him,{nl}but they say he got{nl}away.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "貴官らが　王女様を{nl}救い出したというのは{nl}本当か？{nl}{page}ふーむ、９軍も{nl}なかなか　やるもんだな。",
-  "en": "",
+  "en": "Is it true that you{nl}rescued the princess?{page}{nl}Hmm, so the 9th isn't{nl}half bad.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どうしたんだ？{nl}お前ら、ずいぶん{nl}急いでるみたいだけど。{nl}",
-  "en": "",
+  "en": "What's up? You guys look{nl}like you're in a real{nl}hurry.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、どうやら{nl}ここの守備兵には{nl}まだ　俺たちのことは{nl}伝わってないらしい。{page}{nl}ラッキーだぜ。{nl}今のうちに、{nl}早く　逃げよう。{nl}",
-  "en": "",
+  "en": "{player_s:0000}, looks like the{nl}guards here haven't got{nl}the word about us yet.{page}{nl}Damn lucky. Let's get{nl}out of here while we{nl}can.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５軍と６軍が、反乱軍に{nl}全滅させられたらしい。{nl}帝国との戦争中だってのに{nl}全く、イヤな話だよ。",
-  "en": "",
+  "en": "They say the 5th and 6th{nl}got wiped out by rebels.{nl}And with a war on{nl}against the Empire, too.{page}{nl}What a rotten business.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}フェルナンド派の連中は、{nl}私がここで食い止める。{nl}城の方は頼んだぞ！",
-  "en": "",
+  "en": "{player_s:0000}, I will hold{nl}off Fernando's faction{nl}here. The castle is in{nl}your hands!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "苦労して逃げてきたのに{nl}また戻るの？{nl}やめようよ～。{nl}",
-  "en": "",
+  "en": "We went to all that{nl}trouble to get away, and{nl}now we're going back?{nl}Let's nooot!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "帝国には　かなわないよ。{nl}何てったって{nl}機械兵が　いるからなあ。{nl}",
-  "en": "",
+  "en": "You can't beat the{nl}Empire. I mean, they've{nl}got those automatons.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "城では今、{nl}カーラインと　帝国との{nl}同盟祝賀会が{nl}行われている　はずだ。",
-  "en": "",
+  "en": "Right now, the castle{nl}should be celebrating{nl}the alliance between{nl}Carline and the Empire.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何でも、帝国との同盟は{nl}ヘルファーの{nl}陰謀だったらしいぜ。{nl}{page}俺たち兵隊は{nl}みんな　あいつに{nl}だまされてたんだってよ。{nl}",
-  "en": "",
+  "en": "Word is, the alliance{nl}with the Empire was all{nl}a plot of Helfer's.{page}{nl}He had every one of us{nl}soldiers fooled, they{nl}say.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前たちはいつかの・・・{nl}カーラインと同盟を{nl}結んでから、俺が{nl}ここの警備をしてるのさ。{page}{nl}お前たちに{nl}一ついいことを{nl}教えてやるよ。{nl}{page}俺は　帝国の命令で{nl}機械兵を　探しに{nl}フェリスランドへ{nl}行ったんだが。{page}{nl}あそこで{nl}冒険者のコーネフって{nl}男と　知り合いに{nl}なったんだ。{page}{nl}奴は　今、{nl}アップミーズって{nl}新しくできた{nl}街にいるはずさ。{page}{nl}何でも、謎の神殿を{nl}発見するためだとか{nl}言ってたから、きっと{nl}いい話に　違いないぜ。",
-  "en": "",
+  "en": "Hey, you're the ones{nl}from back then...{page}{nl}Since the alliance with{nl}Carline, I've been on{nl}guard duty here.{page}{nl}Let me tell you lot{nl}something good.{page}{nl}The Empire sent me to{nl}Ferrisland to look for{nl}automatons.{page}{nl}There I got to know an{nl}adventurer named Konev.{page}{nl}He should be in a newly{nl}built town called{nl}Upmeads now.{page}{nl}Said he wants to find{nl}some mysterious temple,{nl}so I bet there's{nl}something good in it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ５５は、{nl}ＯＦＦです。{nl}",
-  "en": "",
+  "en": "Flag 55 is OFF.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ５５は、{nl}ＯＮです。{nl}",
-  "en": "",
+  "en": "Flag 55 is ON.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,9 +778,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ１１１は、{nl}ＯＦＦです。{nl}",
-  "en": "",
+  "en": "Flag 111 is OFF.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ１１１は、{nl}ＯＮです。{nl}",
-  "en": "",
+  "en": "Flag 111 is ON.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,9 +874,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ１８０は、{nl}ＯＦＦです。{nl}",
-  "en": "",
+  "en": "Flag 180 is OFF.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ１８０は、{nl}ＯＮです。{nl}",
-  "en": "",
+  "en": "Flag 180 is ON.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,9 +970,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ２５５は、{nl}ＯＦＦです。{nl}",
-  "en": "",
+  "en": "Flag 255 is OFF.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,9 +1018,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ２５５は、{nl}ＯＮです。{nl}",
-  "en": "",
+  "en": "Flag 255 is ON.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０１：インターミッション{nl}",
-  "en": "",
+  "en": "01: Intermission{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０２：街の音楽{nl}",
-  "en": "",
+  "en": "02: Town Music{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０３：城の音楽{nl}",
-  "en": "",
+  "en": "03: Castle Music{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０４：村の音楽{nl}",
-  "en": "",
+  "en": "04: Village Music{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０５：カジノ{nl}",
-  "en": "",
+  "en": "05: Casino{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０６：マップＯＰ{nl}",
-  "en": "",
+  "en": "06: Map Opening{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,9 +1370,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０７：マップの音楽１{nl}",
-  "en": "",
+  "en": "07: Map Music 1{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０８：マップの音楽２{nl}",
-  "en": "",
+  "en": "08: Map Music 2{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,9 +1466,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "０９：マップの音楽３{nl}",
-  "en": "",
+  "en": "09: Map Music 3{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１０：マップの音楽４{nl}",
-  "en": "",
+  "en": "10: Map Music 4{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,9 +1562,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１１：マップの音楽５{nl}",
-  "en": "",
+  "en": "11: Map Music 5{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1610,9 +1610,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１２：マップの音楽６{nl}",
-  "en": "",
+  "en": "12: Map Music 6{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1658,9 +1658,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１３：マップクリア{nl}",
-  "en": "",
+  "en": "13: Map Clear{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1706,9 +1706,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１４：任務失敗{nl}",
-  "en": "",
+  "en": "14: Mission Failed{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1754,9 +1754,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１５：ゲームオーバー{nl}",
-  "en": "",
+  "en": "15: Game Over{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,9 +1802,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１６：バトル（ザコ戦）{nl}",
-  "en": "",
+  "en": "16: Battle (Small Fry){nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1850,9 +1850,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１７：バトル（ボス戦）{nl}",
-  "en": "",
+  "en": "17: Battle (Boss){nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1898,9 +1898,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１８：バトル（大ボス）{nl}",
-  "en": "",
+  "en": "18: Battle (Big Boss){nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1946,9 +1946,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１９：村でのひととき{nl}",
-  "en": "",
+  "en": "19: Time in the Village{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1994,9 +1994,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２０：仲間との会話{nl}",
-  "en": "",
+  "en": "20: Talk with Friends{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2042,9 +2042,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２１：新しい仲間{nl}",
-  "en": "",
+  "en": "21: A New Friend{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2090,9 +2090,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２２：宿敵{nl}",
-  "en": "",
+  "en": "22: Archenemy{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2138,9 +2138,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２３：伝説の古代文明{nl}",
-  "en": "",
+  "en": "23: Ancients of Legend{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2186,9 +2186,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２４：悲しい話{nl}",
-  "en": "",
+  "en": "24: A Sad Tale{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2234,9 +2234,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "２５：魔族{nl}",
-  "en": "",
+  "en": "25: Demons{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2282,9 +2282,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５０：新曲１{nl}",
-  "en": "",
+  "en": "50: New Song 1{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2330,9 +2330,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５１：新曲２{nl}",
-  "en": "",
+  "en": "51: New Song 2{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2378,9 +2378,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５２：新曲３{nl}",
-  "en": "",
+  "en": "52: New Song 3{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2426,9 +2426,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５３：新曲４{nl}",
-  "en": "",
+  "en": "53: New Song 4{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2474,9 +2474,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "５４：新曲５{nl}",
-  "en": "",
+  "en": "54: New Song 5{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2522,9 +2522,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それでは、{nl}失礼致します。{nl}",
-  "en": "",
+  "en": "Then please excuse me.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

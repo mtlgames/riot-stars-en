@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何だか気味わるいよ。{nl}こんな森、{nl}早く抜け出しましょ。{nl}",
-  "en": "",
+  "en": "This place gives me the{nl}creeps. Let's get out of{nl}these woods, quick!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら、お客様？{nl}帝国軍でも怖がって{nl}近寄らないこの森に{nl}珍しいわね。{page}{nl}マヤもちょっぴり{nl}退屈していたところだし、{nl}暇つぶしに{nl}遊んであげましょ。{page}{nl}さあ、私のかわいい{nl}マスコットたち。{nl}相手をしてあげなさい！{nl}",
-  "en": "",
+  "en": "Oh, visitors? How odd.{nl}Even the Imperial Army's{nl}too scared to come near{nl}these woods.{page}{nl}And Maya was getting a{nl}teeny bit bored, so{nl}let's play and kill some{nl}time.{page}{nl}Come, my cute little{nl}mascots. Go and{nl}entertain them!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・！？",
-  "en": "",
+  "en": "...!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なかなかやるわね。{nl}でも、残念だけど{nl}もう　おしまいよ。{nl}",
-  "en": "",
+  "en": "You're not bad at all.{nl}But too bad, cutie, it's{nl}all over now.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これって正当防衛よ！{page}{nl}こんなマヤに、{nl}止めを刺そうっていうの？{nl}　許してやる{nl}　許してやらない",
-  "en": "",
+  "en": "It was self-defense, I{nl}tell you!{page}{nl}You'd finish off poor{nl}little Maya?{nl}  Spare her{nl}  Don't spare her",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,9 +298,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私を生かしたことは{nl}正解かもよ。{nl}機会があったら{nl}また、会いましょ。",
-  "en": "",
+  "en": "Letting me live might{nl}just be the right call.{nl}See you again some time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}次はコーカサスだ。{nl}先を急ごう！{nl}",
-  "en": "",
+  "en": "All right, Caucasus is{nl}next. Let's hurry!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ま、待って！！{nl}ぐわっ・・・・・！！",
-  "en": "",
+  "en": "W-Wait! Gwah...!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}次はコーカサスだ。{nl}先を急ごう！{nl}",
-  "en": "",
+  "en": "All right, Caucasus is{nl}next. Let's hurry!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}次はコーカサスだ。{nl}先を急ごう！{nl}",
-  "en": "",
+  "en": "All right, Caucasus is{nl}next. Let's hurry!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

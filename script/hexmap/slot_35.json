@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おや？　この館に{nl}お客様とはめずらしい。{nl}よし、ひとつ{nl}相手してやろうかな！",
-  "en": "",
+  "en": "Oh? Guests at my{nl}mansion? How unusual.{nl}All right, let's have a{nl}little fun with them!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ほう、{nl}ここまで来るとは{nl}なかなか{nl}骨のある奴らだね。",
-  "en": "",
+  "en": "Oh-ho, you made it all{nl}the way here? You lot{nl}are pretty tough.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ごめんなさい。{nl}競馬場は　まだ{nl}準備中なの。{page}",
-  "en": "",
+  "en": "Sorry! The race track{nl}isn't open yet.{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "入場の手続きを{nl}してくるから、{nl}ちょっと　待っててね。{nl}",
-  "en": "",
+  "en": "I'll go get us checked{nl}in. Wait here a sec,{nl}okay?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

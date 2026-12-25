@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "またしても、{nl}バウワーの砦か。",
-  "en": "",
+  "en": "Fort Bauer, all over{nl}again.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "「砦の戦い　再び」って{nl}ところだな。",
-  "en": "",
+  "en": "\"Battle of the Fort: The{nl}Return\", eh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "次は、カーライン城か。",
-  "en": "",
+  "en": "Carline Castle's next.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いよいよ、決戦だな。",
-  "en": "",
+  "en": "The final battle, at{nl}last.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

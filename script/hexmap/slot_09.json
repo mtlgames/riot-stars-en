@@ -26,9 +26,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カーライン軍が{nl}動き出したとの{nl}情報が入った。{nl}ここはすべて焼き払え！",
-  "en": "",
+  "en": "We have word that{nl}Carline's army is on the{nl}move. Burn it all!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかしながら、{nl}クリッペン司令官。{nl}工場には　まだ{nl}何人か村の者が・・・。",
-  "en": "",
+  "en": "But, Commander Crippen,{nl}there are still some{nl}villagers in the{nl}factory...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "構わんっ！！{nl}すべて焼き払うのだ！{nl}何なら逃げ遅れた者も{nl}焼き払ってしまえ！！{page}{nl}私はギルフォードとともに{nl}ウエストバリーの{nl}クリミア博士の{nl}もとへ向かう。{page}{nl}お前も{nl}任務が完了次第、{nl}後に続け。{nl}{page}よいか、機械兵の秘密を{nl}一片たりとも{nl}カーラインの奴らに{nl}渡すでないぞっ！！",
-  "en": "",
+  "en": "I don't care! Burn it{nl}all! And burn anyone too{nl}slow to get out!{page}{nl}I'm going to Dr. Crimea{nl}in Westbury with{nl}Gilford.{page}{nl}Follow us as soon as{nl}your task is done.{page}{nl}Listen well: those{nl}Carline rats must not{nl}get one scrap of the{nl}automatons' secret!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "行くぞ、ギルフォード！{nl}",
-  "en": "",
+  "en": "We're leaving, Gilford!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ・・・。",
-  "en": "",
+  "en": "Yes, sir...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クッ、{nl}カーラインの奴ら、{nl}もう来おったか。{page}{nl}全軍、戦闘態勢に入れ！！{nl}奴らを工場に{nl}入れてはならんぞ！！{nl}",
-  "en": "",
+  "en": "Blast it, Carline's here{nl}already!?{page}{nl}All troops, to battle!{nl}Don't let them into the{nl}factory!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、{nl}それほどまでに{nl}この兵器のえじきに{nl}なりたいかっ！！",
-  "en": "",
+  "en": "Hmph! Are you so eager{nl}to fall prey to this{nl}weapon!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "我が帝国の技術の結晶、{nl}機械兵の威力を{nl}思い知るがいい！！{nl}",
-  "en": "",
+  "en": "Taste the might of the{nl}automatons, the crowning{nl}glory of our Empire's{nl}science!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クッ・・・お前らに、{nl}お前らなどに、{nl}機械兵の秘密を{nl}渡すわけにはいかんのだ！{page}",
-  "en": "",
+  "en": "Ngh... I can't let the{nl}likes of you have the{nl}secret of the{nl}automatons!{page}{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,9 +394,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ディール帝国、万歳！！！",
-  "en": "",
+  "en": "Long live the Diel{nl}Empire!!!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかし恐ろしい兵器だ。",
-  "en": "",
+  "en": "That's one terrifying{nl}weapon.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッドたちに{nl}遭遇する前に{nl}始末できたことは{nl}ラッキーだったな。",
-  "en": "",
+  "en": "Lucky for us we got rid{nl}of it before it ran into{nl}Alfred's lot.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さん・・・・{nl}やっぱりいなかったか。",
-  "en": "",
+  "en": "Father... So he wasn't{nl}here after all.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうしたの、セネカ？{nl}浮かない顔して。",
-  "en": "",
+  "en": "What's wrong, Seneca?{nl}You look so glum.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや・・・{nl}何でもないよ・・・。{nl}ただ、油断は出来ないと{nl}思ってね・・・。",
-  "en": "",
+  "en": "Oh... It's nothing... I{nl}was just thinking we{nl}can't let our guard{nl}down...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうね。機械兵を{nl}やっつけたからって{nl}浮かれてるようじゃ{nl}ダメよね。",
-  "en": "",
+  "en": "You're right. We can't{nl}get carried away just{nl}because we beat some{nl}automatons.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そのとおりだ。{nl}これで　帝国の機械兵が{nl}全滅したわけじゃ{nl}ないんだ。{page}{nl}ワーウィックまでは{nl}気が抜けないぜ。",
-  "en": "",
+  "en": "Exactly. The Empire's{nl}got plenty more{nl}automatons where those{nl}came from.{page}{nl}No slacking off till we{nl}reach Warwick.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "誰も　助けになんか{nl}来ちゃくれねぇ。{nl}俺たちゃ、一生{nl}ここで働かされるんだ。{page}{nl}逃げ出した奴もいるが{nl}湖で　トカゲの化けモンに{nl}襲われたってウワサだ。{nl}抵抗しないのが一番さ。{page}{nl}ところで{nl}こいつはいらないか？{nl}帝国兵から{nl}譲ってもらったんだ。",
-  "en": "",
+  "en": "Nobody's coming to save{nl}us. We'll be slaving{nl}away here for life.{page}{nl}Some ran off, but word{nl}is lizard monsters got{nl}'em at the lake. Best{nl}not to resist.{page}{nl}Say, want this? I got it{nl}off an Imperial soldier.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カーライン軍？{nl}やめたほうがいいぜ。{nl}帝国は　あんたらが{nl}考えてるほど甘くないぜ。{page}{nl}それでも{nl}抵抗するってんなら{nl}こいつをやるよ。{nl}何かの役に立つだろう。",
-  "en": "",
+  "en": "Carline's army? I'd give{nl}it up. The Empire's a{nl}lot tougher than you{nl}think.{page}{nl}If you still mean to{nl}resist, take this. Might{nl}come in handy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アイテムを{nl}奪われました。",
-  "en": "",
+  "en": "The item was stolen.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アイテムを{nl}奪われました。",
-  "en": "",
+  "en": "The item was stolen.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アイテムを{nl}奪われました。",
-  "en": "",
+  "en": "The item was stolen.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

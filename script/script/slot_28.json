@@ -26,9 +26,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "留守の　ようだ。{nl}（民家１）{nl}",
-  "en": "",
+  "en": "Nobody seems to be home.{nl}(House 1){nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,9 +74,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "小国ファリーナも{nl}今じゃ　カーラインの{nl}併合国だけど、もとは{nl}独立国だったんだ。{page}{nl}あそこでは　むかし{nl}大変な事件が{nl}あったって　言うぜ。{nl}",
-  "en": "",
+  "en": "Little Farina is part of{nl}Carline now, but it used{nl}to be an independent{nl}country.{page}{nl}They say something{nl}terrible happened there{nl}long ago.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "むかし　ファリーナには、{nl}クレウス様という{nl}立派な司教が{nl}いたらしい。{page}{nl}でも、陰謀に{nl}巻き込まれて、司教一族は{nl}みな殺しになったんだと。{nl}悲惨な話だよな。",
-  "en": "",
+  "en": "They say Farina once had{nl}a fine clergyman in{nl}Bishop Creus.{page}{nl}But he got caught up in{nl}some plot, and his whole{nl}family was slaughtered.{nl}Awful, isn't it?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,9 +170,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ファリーナは１０年前、{nl}カーラインが攻め入って{nl}占領したんだ。{nl}{page}当時、ファリーナの実権を{nl}握ってたクレウスって{nl}司教の一族は、何者かに{nl}皆殺しにされたんだぜ。{page}{nl}今じゃ、誰もその事に{nl}触れたがらないけど、{nl}考えてみりゃ、{nl}ひどい話だよな。",
-  "en": "",
+  "en": "Ten years ago, Carline{nl}invaded Farina and{nl}occupied it.{page}{nl}Back then, the family of{nl}a bishop named Creus{nl}held the real power.{page}{nl}Somebody slaughtered{nl}them all.{page}{nl}Nobody wants to talk{nl}about it now, but when{nl}you think about it, it's{nl}horrible.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,9 +218,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ファリーナの{nl}仇討ち事件を知ってるか？{nl}クレウス司教には{nl}孫が一人、いたらしいぜ。",
-  "en": "",
+  "en": "Heard about that{nl}vendetta in Farina? They{nl}say Bishop Creus had one{nl}grandchild.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,9 +266,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ファリーナで{nl}機械兵が見つかったのは{nl}知ってるか？{nl}{page}なんでも{nl}オリジナル４号機って{nl}呼ばれてる{nl}すごい奴だって話だ。",
-  "en": "",
+  "en": "Did you hear they found{nl}an automaton in Farina?{page}{nl}They say it's an{nl}incredible thing called{nl}Original Unit 4.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ねえねえ、知ってる？{nl}宮廷軍第１軍の{nl}リオン隊長様。{nl}ステキだわ～。{page}{nl}あの方のためだったら{nl}何でもするっていう{nl}女性は{nl}たくさんいるのよ！",
-  "en": "",
+  "en": "Hey, hey, know what?{nl}Captain Lyon of the{nl}Royal Army's 1st Army...{nl}He's so dreamy!{page}{nl}There are loads of women{nl}who'd do anything for{nl}him, you know?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "まったく　リオン様は{nl}たいした　お方だわ。{nl}あの方がいれば{nl}この国も　安泰よ！！",
-  "en": "",
+  "en": "Lord Lyon really is a{nl}great man! As long as we{nl}have him, this country's{nl}safe!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ、今でもリオン様の{nl}死が　悔やまれて{nl}ならないわ。{nl}兵隊さん、仇をとって！！",
-  "en": "",
+  "en": "Oh, I still can't get{nl}over Lord Lyon's death.{nl}Soldiers, avenge him!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "反乱を起こした一味は、{nl}宮廷軍の中にいたって{nl}噂だけど{nl}それって本当かしら？",
-  "en": "",
+  "en": "They say the rebels came{nl}from inside the Royal{nl}Army itself. I wonder if{nl}that's true?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,9 +506,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "リオン様は、{nl}ヘルファーの親衛隊の手で{nl}要塞の地下牢に{nl}捕えられてるらしいの。{page}{nl}兵隊さん、{nl}リオン様を{nl}助けてあげて下さい！{nl}",
-  "en": "",
+  "en": "They say Lord Lyon was{nl}caught by Helfer's guard{nl}and locked up in the{nl}fortress dungeon.{page}{nl}Soldiers, please save{nl}Lord Lyon!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,9 +554,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ちょっと変わった仲間が{nl}ほしいなら、{nl}マーベラスの街へ{nl}行ってみなよ。{page}{nl}『ビーストショップ』で{nl}ドラゴンやゴーレムを{nl}売ってくれるぜ。{nl}",
-  "en": "",
+  "en": "If you want some unusual{nl}allies, try going to{nl}Marvelas.{page}{nl}The 'Beast Shop' there{nl}will sell you Dragons{nl}and Golems.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,9 +602,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "一体、どう{nl}なっちまってるんだい。{nl}王女様は{nl}無事なんだろうな！",
-  "en": "",
+  "en": "What in the world is{nl}going on? The princess{nl}is safe, isn't she!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ヘルファーの{nl}動く島には　気をつけな。{nl}いろんな　ところに{nl}大砲が隠れてるらしいぜ。",
-  "en": "",
+  "en": "Watch out for that{nl}moving island of{nl}Helfer's. I hear it{nl}hides cannons all over.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "一般的に言って、{nl}男の魔術師は炎の魔法を、{nl}女の魔術師は氷の魔法を{nl}使うの。{page}{nl}氷の魔法は、炎の魔法に{nl}比べて威力は落ちるけど、{nl}一定の確率で相手を気絶{nl}させることができるわ。{page}{nl}だから、女の魔術師を{nl}ユニットに入れておくと{nl}粘り強い戦いができるよ。{nl}",
-  "en": "",
+  "en": "Generally speaking, male{nl}Mages use fire magic and{nl}female Mages use ice{nl}magic.{page}{nl}Ice magic is weaker than{nl}fire, but it has a set{nl}chance of knocking the{nl}target out.{page}{nl}So with a female Mage in{nl}your unit, you can hold{nl}out longer in a fight.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,9 +746,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "まったく　戦争、戦争で{nl}イヤに　なってくるぜ。{page}{nl}家族を　捨ててまで{nl}海の外に　新天地を求める{nl}薄情な　野郎も{nl}いるらしいぜ！！",
-  "en": "",
+  "en": "War, war, war. I'm{nl}getting sick of it.{page}{nl}I hear some heartless{nl}jerks even abandon their{nl}families to seek a new{nl}life overseas!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フェリスランドに{nl}新しい街ができたらしい。{nl}行ってみたいけど{nl}船賃が　高くてね。{page}{nl}乗れなくもないが{nl}商売を始めるために{nl}貯めたお金が{nl}なくなっちまうんだ。{page}{nl}カッフィの港に{nl}タダで乗っけてくれる{nl}船長がいると{nl}聞いたけどホントかな。",
-  "en": "",
+  "en": "I hear there's a new{nl}town on Ferrisland. I'd{nl}like to go, but the{nl}fare's so high.{page}{nl}I could just about pay{nl}it, but it'd eat up all{nl}the money I've saved to{nl}start a business.{page}{nl}They say a captain at{nl}Caffi harbor will take{nl}you for free. Wonder if{nl}it's true.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "我々ホビットは、{nl}パーティーアタックの時に{nl}攻撃力が倍増するノロ。{page}{nl}でも、{nl}ジェムを稼ぐ力が{nl}低いから、{nl}{page}自分たちだけでは、{nl}なかなか{nl}パーティーアタックを{nl}出せないノロ。{page}{nl}剣士や武闘家みたいに{nl}ジェムを稼げるキャラと{nl}同じユニットに入れて{nl}もらうと助かるノロよ。",
-  "en": "",
+  "en": "We hobbits hit twice as{nl}hard in a Party Attack,{nl}yup.{page}{nl}But we're not much good{nl}at earning Gems, so on{nl}our own we hardly ever{nl}pull off a Party Attack.{page}{nl}So it helps if our unit{nl}has folks who earn Gems,{page}{nl}like a Swordsman or a{nl}Martial Artist, yup.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,9 +890,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『してんこうせき』って{nl}知ってるノロか？{page}{nl}それがあれば、{nl}強い魔力を帯びた武器が{nl}作れるらしいノロよ。{nl}",
-  "en": "",
+  "en": "You know about 'Seraph{nl}Ore', eh?{page}{nl}They say you can use it{nl}to make weapons full of{nl}strong magic, yup.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ファリーナで、機械兵が{nl}見つかったらしいノロ。{page}{nl}なんでも、古代文明の{nl}オリジナルとかで{nl}お城では{nl}大騒ぎしていたノロ。",
-  "en": "",
+  "en": "They say an automaton{nl}turned up in Farina.{page}{nl}It's some original from{nl}an ancient civilization.{nl}The castle was in a{nl}right fuss, yup.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -986,9 +986,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "わたしたちは、ヒーリング{nl}の能力をもってるけど、{nl}これを使うには、{nl}ジェムの力が必要なの。{page}{nl}だから、ヒーリングは{nl}パーティアタックの時しか{nl}使えないの。不便だけど{nl}かんべんしてね。",
-  "en": "",
+  "en": "We can use healing, but{nl}it takes the power of{nl}Gems.{page}{nl}So we can only heal{nl}during a Party Attack.{nl}It's a bit of a bother,{nl}but forgive us, okay?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "わたしたちって、{nl}シルフやセイレーンまで{nl}クラスチェンジしちゃうと{page}{nl}自分で攻撃魔法を{nl}使うようになるから、{nl}補助魔法やヒーリングは{nl}あんまり使わなくなるの。{page}{nl}ピクシーの時みたいに{nl}サポート中心で{nl}活躍させたい時は、{nl}後衛の両はじに置いてね。{page}{nl}その時は、攻撃魔法よりも{nl}補助系の魔法を{nl}ゆーせんして{nl}使うようにするから。",
-  "en": "",
+  "en": "You know, once we class{nl}change all the way to{nl}Sylph or Siren, we start{nl}using attack magic{page}{nl}ourselves, so we don't{nl}use support magic or{nl}healing very much. If{nl}you want us mainly for{page}{nl}support, like when we{nl}were Pixies, put us at{nl}either end of the back{nl}row.{page}{nl}Then we'll use support{nl}magic before attack{nl}magic.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1082,9 +1082,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ベルナール教会の{nl}神父様たちが{nl}ファリーナの教会に{nl}おもむかれたらしいわ。{page}{nl}ファリーナの{nl}復興する日が　{nl}待ちどおしいよね。{nl}",
-  "en": "",
+  "en": "I hear the priests of{nl}Bernard Church have gone{nl}to the church in Farina.{page}{nl}I can't wait for the day{nl}Farina's back on its{nl}feet!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この島には、{nl}いろんな遺跡があるんだ。{nl}",
-  "en": "",
+  "en": "There are all kinds of{nl}ruins on this island.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,9 +1178,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "北の門が　開かれる時、{nl}そなたは、{nl}機械に　守られし、{nl}古の神殿を　見るだろう。",
-  "en": "",
+  "en": "When the northern gate{nl}is opened, you will{nl}behold an ancient temple{nl}guarded by machines.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,9 +1226,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ここは{nl}大金持ちの街ざます。{nl}{page}チミ達のような{nl}いやしい　軍人は{nl}とっとと{nl}帰るがいいざます。",
-  "en": "",
+  "en": "This is a town for the{nl}very rich.{page}{nl}Common soldiers like you{nl}simply must run along{nl}home.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あ～、チミ、チミ。{nl}{page}この前は　よく　街を{nl}守ってくれたざます。{nl}{page}これからも{nl}何か　あったら{nl}よろしく　頼むざますよ。{nl}",
-  "en": "",
+  "en": "Ah, you there, you{nl}there.{page}{nl}One must say you{nl}defended the town rather{nl}well the other day.{page}{nl}Should anything else{nl}come up, one is counting{nl}on you.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "新しい街が　できて{nl}あちこちから{nl}たくさんの人が{nl}引っ越してくるよ。",
-  "en": "",
+  "en": "With this new town here,{nl}folks are moving in from{nl}all over, dearie.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,9 +1370,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この島の　どこかに{nl}魔術師以外　入れない{nl}聖堂が　あるって{nl}聞いたけど　本当かな。",
-  "en": "",
+  "en": "They say this island has{nl}a hall that only mages{nl}can enter. I wonder if{nl}that's true.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あなた　この島にいる{nl}双子の兄弟の{nl}話　知ってる？{page}{nl}二人とも　同じ顔して{nl}同じ形をした　塔の中で{nl}暮らしているらしいわよ。{nl}何だか　燃えちゃう！！",
-  "en": "",
+  "en": "Have you heard about the{nl}twin brothers on this{nl}island?{page}{nl}They've got the same{nl}face and live in{nl}matching towers! Ooh,{nl}it's kinda thrilling!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,9 +1466,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "誰も彼も、みんな{nl}アップミーズさ。{page}{nl}俺の前に{nl}ここに　住んでた人も{nl}事業をやるとかで{nl}出ていったらしいよ。",
-  "en": "",
+  "en": "Everybody and his{nl}brother's off to{nl}Upmeads.{page}{nl}I hear the one who lived{nl}here before me left to{nl}start a business, too.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、あんたか！！{nl}あんたに　もらった{nl}船の切符の　おかげで{nl}事業は　大成功さ！{page}{nl}お礼に　この{nl}銀のティアラを　やるよ。{nl}俺の感謝の　気持ちさ。{nl}",
-  "en": "",
+  "en": "Oh, it's you! Thanks to{nl}that boat ticket you{nl}gave me, my business is{nl}a huge success!{page}{nl}Here, take this Silver{nl}Tiara. It's my way of{nl}saying thanks.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,9 +1562,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、あんたか！！{nl}あんたの　おかげで{nl}事業は　大成功さ。{nl}感謝してるぜ。",
-  "en": "",
+  "en": "Oh, it's you! Thanks to{nl}you, my business is a{nl}huge success. I'm really{nl}grateful.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1610,9 +1610,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "兵隊さん、{nl}いいものやるノロ！{nl}この鉄クズ、{nl}使い道が　無いノロ。{page}{nl}兵隊さんなら{nl}何かに利用できるかも{nl}知れないノロ。{nl}",
-  "en": "",
+  "en": "Soldiers, I've got{nl}something nice for you,{nl}yup! This scrap iron's{nl}no use to me.{page}{nl}But maybe soldiers like{nl}you can find something{nl}to do with it, eh?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1658,9 +1658,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ええっ！？{nl}タダで　船に{nl}乗っけてくれるって？{nl}そいつは驚きだ！{page}{nl}いやぁ、やっぱり{nl}頼んでみるもんだな。{nl}これで商売ができるよ。{nl}ありがとう、感謝するぜ。",
-  "en": "",
+  "en": "What!? They'll let me on{nl}the boat for free?{nl}That's amazing!{page}{nl}Well, it never hurts to{nl}ask! Now I can start my{nl}business. Thanks, I'm so{nl}grateful!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
