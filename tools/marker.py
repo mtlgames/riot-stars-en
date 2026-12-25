@@ -38,8 +38,8 @@ def fill(tag, n):
 
 
 def marker(e):
-    if e["table_"] in KEEP:
-        return ""
+    if e["table_"] in KEEP or e["table_"] == "small":
+        return e["en"]
     tag, jp = label(e), e["jp"]
     if "slot" not in e and e["table_"] not in insert.MOVABLE | insert.STREAMS:  # fixed record: bare text
         cells = len(TOKEN.sub("", jp))

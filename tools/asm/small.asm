@@ -378,6 +378,48 @@ conv_hook:			; a0 = table, a1 = number -> OUTROW (marks above the letters, 10) a
 	addiu	sp, sp, -0x38
 	j	CONV+8
 	sw	ra, 0x34(sp)
+.if NAMEEND
+; Name entry stores one letter per cell ("C ", "a ", ...). Once the name is confirmed (v0 = 1), pack it into letter pairs;
+; the rest is blank cells (0x8140), where every reader of the name stops.
+name_hook:
+	addiu	t0, zero, 1
+	bne	v0, t0, @@out
+	nop
+	li	t0, HERO
+	move	t1, t0
+	addiu	t2, zero, 4
+@@pair:
+	lhu	t3, 0(t0)
+	lhu	t4, 2(t0)
+	srl	t5, t3, 15
+	beqz	t5, @@one
+	srl	t3, t3, 8
+	addiu	t3, zero, 0x20
+@@one:
+	srl	t5, t4, 15
+	beqz	t5, @@two
+	srl	t4, t4, 8
+	addiu	t4, zero, 0x20
+@@two:
+	sll	t3, t3, 8
+	or	t3, t3, t4
+	addiu	t4, zero, 0x2020
+	bne	t3, t4, @@store
+	addiu	t2, t2, -1
+	ori	t3, zero, 0x8140
+@@store:
+	sh	t3, 0(t1)
+	addiu	t0, t0, 4
+	bnez	t2, @@pair
+	addiu	t1, t1, 2
+	ori	t3, zero, 0x8140
+	sh	t3, 0(t1)
+	sh	t3, 2(t1)
+	sh	t3, 4(t1)
+@@out:
+	jr	ra
+	nop
+.endif
 .endif
 cave3_end:
 .if cave3_end > CAVE3 + 668
@@ -387,7 +429,14 @@ cave3_end:
 .org CONV
 	j	conv_hook
 	nop
+.if NAMEEND
+.org NAMEEND
+	j	name_hook
+	nop
+.endif
 .if KOUSEI
+.org 0x8004869C			; status screen: "LV" written over the end of the merit label
+	nop
 .org DRAW1
 	j	draw1_hook
 	nop

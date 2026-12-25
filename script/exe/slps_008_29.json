@@ -21108,9 +21108,9 @@
   "pad": null,
   "term": null,
   "jp": "あいうえおかきくけこさしすせそたちつてと",
-  "en": "",
+  "en": "A B C D E F G H I J K L M N O P Q R S T ",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21126,9 +21126,9 @@
   "pad": null,
   "term": null,
   "jp": "なにぬねのはひふへほまみむめもやゆよわん",
-  "en": "",
+  "en": "U V W X Y Z . - ' & 0 1 2 3 4 5 6 7 8 9 ",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21144,9 +21144,9 @@
   "pad": null,
   "term": null,
   "jp": "らりるれろぁぃぅぇぉゃゅょっをー゛゜　　",
-  "en": "",
+  "en": "　　　　　　　　　　　　　　　　　　　OK",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21162,9 +21162,9 @@
   "pad": null,
   "term": null,
   "jp": "アイウエオカキクケコサシスセソタチツテト",
-  "en": "",
+  "en": "a b c d e f g h i j k l m n o p q r s t ",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21180,9 +21180,9 @@
   "pad": null,
   "term": null,
   "jp": "ナニヌネノハヒフヘホマミムメモヤユヨワン",
-  "en": "",
+  "en": "u v w x y z . - ' & 0 1 2 3 4 5 6 7 8 9 ",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21198,9 +21198,9 @@
   "pad": null,
   "term": null,
   "jp": "ラリルレロァィゥェォャュョッヲー゛゜　終",
-  "en": "",
+  "en": "　　　　　　　　　　　　　　　　　　　OK",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

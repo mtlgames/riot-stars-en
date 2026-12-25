@@ -9,6 +9,7 @@ Full-width characters still encode through the table (memory-card titles need th
 """
 import collections
 import json
+import re
 import struct
 import subprocess
 from pathlib import Path
@@ -158,10 +159,11 @@ def patch_streams(tree, files, en):
         (tree / path).write_bytes(data)
 
 
-def move_strings(data, es, en):
+def move_strings(data, es, en, small):
     """KOUSEI's variable-length messages: first fit in their own tables, then in unused code; repoint every reference."""
     ptr, pair = refs(data)
     todo = [e for e in es if e.get("table") in MOVABLE and e["status"] != "data" and e["id"] not in UNUSED]
+    todo += [e for e in small if e["en"]]
     pools = []
     for e in sorted(todo, key=lambda e: int(e["offset"], 16)):
         a, b = int(e["offset"], 16), int(e["offset"], 16) + e["len"]
@@ -172,7 +174,11 @@ def move_strings(data, es, en):
     pools += [[lo - LOAD, hi - LOAD] for lo, hi in KOUSEI_SPILL]
     lui = collections.defaultdict(set)  # lui offset -> new high halves (must agree)
     for e in sorted(todo, key=lambda e: -e["len"]):
-        blob = encode(en.get(e["id"], e["jp"]), "<")
+        if e["table"] == "small":  # one byte per 8x8 tile, NUL-ended; shift = the call subtracts 0x40 (it wrote hiragana)
+            assert re.fullmatch(r"[A-Z ]+", e["en"]), f"{e['id']}: the byte font has capitals only"
+            blob = bytes(ord(c) + 0x40 * (e["shift"] and c != " ") for c in e["en"]) + b"\0"
+        else:
+            blob = encode(en.get(e["id"], e["jp"]), "<")
         old = LOAD + int(e["offset"], 16)
         assert ptr[old] or pair[old], f"{e['id']}: nothing points at it"
         need = (len(blob) + 3) & ~3
@@ -215,11 +221,13 @@ def patch_exes(tree, files, en):
                 off = int(e["offset"], 16)
                 data[off:off + e["len"]] = pack(fixed(e, en[e["id"]]), "<")
         if key == "kousei":
-            move_strings(data, es, en)
+            move_strings(data, es, en, files["small/kousei.json"])
         path.write_bytes(data)
         cmd = [str(ARMIPS), "glyph.asm", "-erroronwarning", "-strequ", "EXE", str(path), "-strequ", "FONTBIN",
                str(work / "font.bin"), "-strequ", "SFONTBIN", str(work / "small.bin"), "-equ", "CAVESIZE", str(CAVE_SIZE)]
-        for k, v in {**HOOKS[key], **SMALL[key]}.items():
+        # name entry (SLPS only): NAMEEND = its final `jr ra`, HERO = the 7-cell name in the shared block
+        name = dict(NAMEEND=0x80026374, HERO=0x800F16CE) if key == "slps_008_29" else dict(NAMEEND=0, HERO=0)
+        for k, v in {**HOOKS[key], **SMALL[key], **name}.items():
             cmd += ["-equ", k, hex(v)]
         r = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT / "tools/asm")
         assert r.returncode == 0, r.stdout + r.stderr
