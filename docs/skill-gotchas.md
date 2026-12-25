@@ -46,3 +46,4 @@
 - emulator-qa.md: measure a box in every scene kind that uses it: full-screen narration showed 36 letters in the opening and cut at 32 between battles.
 - emulator-qa.md: string numbers in tour logs shift when a string is added; compare runs of different builds by id (each log keeps its own `strings.tsv`).
 - emulator-qa.md: crop sheets to the box's real height; 4-row crops of 9-row narration hid text from the reviewers.
+- pipeline.md: a harness may start a check with an invalid stdin handle on Windows (WinError 6): give every captured `subprocess.run` in a check script `stdin=subprocess.DEVNULL`.

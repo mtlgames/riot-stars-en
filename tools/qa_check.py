@@ -27,7 +27,9 @@ def main():
         jobs += [[*SK, "inkbox.py", str(s), rect, "--ink", "238,238,230", "--diff", "40", "--tol", "8"] for s in shots]
 
     def run(cmd):
-        return cmd, subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        # stdin: a harness may hand us an invalid stdin handle (WinError 6)
+        return cmd, subprocess.run(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8",
+                                   errors="replace")
 
     with ThreadPoolExecutor(8) as ex:
         bad = [(c, r) for c, r in ex.map(run, jobs) if r.returncode]
