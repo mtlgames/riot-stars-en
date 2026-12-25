@@ -2314,9 +2314,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "！！！{nl}",
-  "en": "",
+  "en": "...!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

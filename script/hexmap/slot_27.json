@@ -634,7 +634,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あとは、坊やたちが{nl}のこってるけど、{nl}どうする？{page}{nl}こいつらも、ついでに{nl}かたずけちゃう？",
-  "en": "That still leaves the{nl}little boys. What do we{nl}do?{page}{nl}Shall we clean them up{nl}too, while we're at it?",
+  "en": "That still leaves the{nl}little boys. What do we{nl}do?{page}{nl}Should we finish them{nl}off too, while we're at{nl}it?",
   "max": null,
   "status": "done",
   "notes": ""

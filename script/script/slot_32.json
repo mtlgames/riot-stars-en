@@ -282,7 +282,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ノーマンさん！{nl}いったい、{nl}何があったんですか、{nl}この有り様は？",
-  "en": "Norman-san! What on{nl}earth happened here?",
+  "en": "Norman-san! What on{nl}earth happened here?{nl}Look at this place!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -314,7 +314,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "兵士たちが{nl}突然やってきて、{nl}有無も言わさず、{nl}城の者たちを・・・",
-  "en": "Soldiers burst in{nl}without warning, and{nl}without a word, they...{nl}everyone in the{page}{nl}castle...",
+  "en": "Soldiers burst in{nl}without warning,{nl}wouldn't hear a word,{nl}and... everyone in the{page}{nl}castle...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "９軍隊長の{nl}{player_s:0000}さん{nl}ですね？{nl}",
-  "en": "Are you {player_s:0000}-san,{nl}Captain of the 9th Army?{nl}",
+  "en": "Are you {player_s:0000}-san,{nl}commander of the 9th{nl}Army?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

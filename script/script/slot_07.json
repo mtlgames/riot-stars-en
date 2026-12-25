@@ -346,7 +346,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうですか。{nl}おやめに　なりますか。{nl}{page}",
-  "en": "I see. You'd rather not.{page}{nl}",
+  "en": "I see. Changed your{nl}mind, then?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""

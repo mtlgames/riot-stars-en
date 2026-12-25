@@ -266,7 +266,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "仲良く？{nl}どこまでおめでたいんだ、{nl}お前らは？{nl}{page}我々は、{nl}敵国の兵同士だぞ！{nl}どこから、仲良くなんて{nl}言葉が出てくる！",
-  "en": "Friends? How naive can{nl}you people be?{page}{nl}We are soldiers of enemy{nl}nations! Where do you{nl}get a word like{nl}'friends'!?",
+  "en": "Friends? How naive can{nl}you be?{page}{nl}We are soldiers of enemy{nl}nations! Where do you{nl}get a word like{nl}'friends'!?",
   "max": null,
   "status": "done",
   "notes": ""

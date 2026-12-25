@@ -1066,7 +1066,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、これくらいは{nl}大丈夫です。{page}{nl}何より、王女様とフェイを{nl}助けていただいたの{nl}ですから、{nl}お礼の言葉もありません。{page}{nl}",
-  "en": "Oh, a little thing like{nl}this is no trouble.{page}{nl}You saved the princess{nl}and Fay, after all. I{nl}can't thank you enough.{page}{nl}",
+  "en": "No, really, this much is{nl}nothing to worry about.{page}{nl}You saved the princess{nl}and Fay, after all. I{nl}can't thank you enough.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1242,7 +1242,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、これくらいは{nl}大丈夫です。{page}{nl}とにかく、王女様が{nl}ご無事だっただけでも、{nl}よしとしなくては。{nl}",
-  "en": "Oh, a little thing like{nl}this is no trouble.{page}{nl}The princess is safe. We{nl}must be glad of that{nl}much.{nl}",
+  "en": "No, really, this much is{nl}nothing to worry about.{page}{nl}The princess is safe. We{nl}must be glad of that{nl}much.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1770,7 +1770,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ、私？{nl}",
-  "en": "Huh? Me?{nl}",
+  "en": "Oh? Me?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2058,7 +2058,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん、{nl}それでは、{nl}よろしくお願いします。{nl}",
-  "en": "{player:0000}-san, I look{nl}forward to working with{nl}you.{nl}",
+  "en": "{player:0000}-san, please{nl}take good care of me.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

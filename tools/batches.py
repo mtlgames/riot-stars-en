@@ -95,8 +95,8 @@ def write_doc(path, doc):
 
 
 def needs_english(entry):
-    jp = TOKEN.sub("", entry["jp"])
-    return entry["status"] != "data" and entry["id"] in _BOX and bool(JAPANESE.search(jp)) and not entry.get("en")
+    text = TOKEN.sub("", entry["jp"]).strip(BLANK) or "{player" in entry["jp"]  # a wide "！" or a lone name counts too
+    return entry["status"] != "data" and entry["id"] in _BOX and bool(text) and not entry.get("en")
 
 
 def entry_key(entry):
@@ -137,7 +137,9 @@ def fold(text, size):
 
 
 def fixed(entry):
-    """Rows the game puts a cursor or a number on: line breaks and spaces stay as written."""
+    """Rows the game puts a cursor or a number on, and Eurus's machine code: line breaks and spaces stay as written."""
+    if re.search("[Ａ-Ｚａ-ｚ]", entry["jp"]) and not JAPANESE.search(TOKEN.sub("", entry["jp"])):
+        return True
     return bool(CHOICE.search(entry["jp"]) or box_of(entry) == "help" and re.search("(^|\\})\u3000{5,}", entry["jp"]))
 
 

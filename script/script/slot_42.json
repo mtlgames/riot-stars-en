@@ -170,7 +170,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あら？{nl}お客様はメダルを{nl}持ってないみたいね。{page}{nl}ゲームをプレイするには、{nl}メダルが必要なの。{nl}まず　メダル交換所で{nl}メダルを買ってね。",
-  "en": "Oh? Looks like you don't{nl}have any tokens, sir.{page}{nl}You need tokens to play.{nl}Go buy some at the Token{nl}Exchange first.",
+  "en": "Oh? Looks like you don't{nl}have any tokens.{page}{nl}You need tokens to play.{nl}Go buy some at the Token{nl}Exchange first.",
   "max": null,
   "status": "done",
   "notes": ""

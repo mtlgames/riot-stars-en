@@ -250,7 +250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "第９軍の{player:0000}{nl}隊長ですね？",
-  "en": "You are Captain {player:0000}{nl}of the 9th Army, yes?",
+  "en": "You're Captain {player:0000}{nl}of the 9th Army, right?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -314,7 +314,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カーライン第７軍{nl}第３分隊隊長、{nl}ベアトリスです。{page}{nl}アルフレッド少尉より、{nl}第９軍へ合流せよとの{nl}指示を受けました。{nl}",
-  "en": "I'm Beatrice, Captain of{nl}the 3rd Squad, 7th Army{nl}of Carline.{page}{nl}Lieutenant Alfred has{nl}ordered me to join the{nl}9th Army.{nl}",
+  "en": "I'm Beatrice, leader of{nl}the 3rd Squad, 7th Army{nl}of Carline.{page}{nl}Lieutenant Alfred has{nl}ordered me to join the{nl}9th Army.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

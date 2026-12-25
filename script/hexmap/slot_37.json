@@ -602,7 +602,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッド、だめだ。{nl}これ以上は持たない。{nl}戦力が違い過ぎる。{nl}ここまでに、戦力の消耗を強いられてきている。{nl}これが限界か・・・{nl}待て、アルフレッド。{nl}あの船は？{nl}来たか、雑草軍団！{nl}",
-  "en": "Alfred, it's no good. We{nl}can't hold any longer.{nl}They're just too strong.{page}{nl}We've been worn down all{nl}the way here.{nl}Is this our limit...{nl}Wait, Alfred.{page}{nl}That ship...{nl}So you came, you weeds!{nl}",
+  "en": "Alfred, it's no good. We{nl}can't hold any longer.{nl}They're just too strong.{page}{nl}We've been worn down all{nl}the way here. Is this{nl}our limit...?{nl}Wait, Alfred.{page}{nl}What's that ship?{nl}So you came, you weeds!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1098,9 +1098,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}！{nl}",
-  "en": "",
+  "en": "{player:0000}!{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クッ、{nl}いまいましい雑草どもが。{nl}目にもの見せてくれるわ。{nl}",
-  "en": "Ngh, you infuriating{nl}weeds. I'll teach you a{nl}lesson.{nl}",
+  "en": "Ngh, you infuriating{nl}weeds. I will make you{nl}regret this.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1210,7 +1210,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あっ・・・！？{nl}あぶないっ・・・！！",
-  "en": "Hey...!? Look out!",
+  "en": "Ah...!? Watch out!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1866,9 +1866,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}！",
-  "en": "",
+  "en": "{player:0000}!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2218,7 +2218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうそう。{nl}リムルさんで恥なら、{nl}９軍なんて大恥だよね。{nl}",
-  "en": "That's right. If you're{nl}a disgrace, Rimul-san,{nl}then the 9th is a huge{nl}disgrace.",
+  "en": "That's right. If that's{nl}shameful, Rimul-san,{nl}then the 9th is a total{nl}disgrace.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2298,7 +2298,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それに、お前には{nl}もう少し{nl}働いてもらわねえと{nl}困るんだ。{page}{nl}帝国とカーラインの{nl}停戦のためにはな。",
-  "en": "Besides, we still need{nl}you to pull a bit more{nl}weight.{page}{nl}For a ceasefire between{nl}the Empire and Carline.",
+  "en": "Besides, we still need a{nl}bit more work out of{nl}you.{page}{nl}For a ceasefire between{nl}the Empire and Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3194,7 +3194,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だから、{nl}降りられないんだってば。",
-  "en": "I keep telling you,{nl}there's no getting off.",
+  "en": "Come on, you can't just{nl}get off up here!",
   "max": null,
   "status": "done",
   "notes": ""

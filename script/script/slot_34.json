@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ここは、我々　７軍が{nl}守り抜く。{page}{nl}君たちは、はやく{nl}ワーウィックの大要塞へ{nl}向かってくれ。{nl}健闘を　祈るよ。",
-  "en": "We of the 7th will hold{nl}this place to the last.{page}{nl}You must hurry on to the{nl}Great Fortress of{nl}Warwick. I wish you{nl}luck.",
+  "en": "The 7th will hold this{nl}place to the last. Hurry{nl}on to the Great Fortress{nl}of Warwick.{page}{nl}I wish you luck.",
   "max": null,
   "status": "done",
   "notes": ""

@@ -42,7 +42,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど、あれが{nl}この島に残ってる{nl}最後の船か。",
-  "en": "I see. So that's the{nl}last ship left on the{nl}island.",
+  "en": "Right. So that's the{nl}last ship left on the{nl}island.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -314,7 +314,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・。{nl}{page}新しくやってきた{nl}人間どもだな。{nl}逃げようなどとは{nl}期待はずれなまねを。{page}{nl}それよりも、トレーズを{nl}倒したというその腕で、{nl}直接、俺を倒すつもりは{nl}ないのか？{page}{nl}俺は、今１人だ。{nl}またとないチャンスだと{nl}思うがな。{nl}",
-  "en": "...{page}{nl}You're the new humans.{nl}Running away? How{nl}disappointing.{page}{nl}They say you beat{nl}Treize. Don't you want{nl}to try that skill on me?{page}{nl}I'm alone now. You won't{nl}get a better chance.{nl}",
+  "en": "...{page}{nl}The newly arrived{nl}humans. Running away?{nl}How disappointing.{page}{nl}They say you beat{nl}Treize. Don't you want{nl}to try that skill on me?{page}{nl}I'm alone now. You won't{nl}get a better chance.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -490,7 +490,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この程度か、つまらん。{nl}トレーズを{nl}倒したというから、{nl}期待したのだがな。{page}{nl}これなら、{nl}俺が相手をするまでも{nl}ないだろう。{nl}{page}後は、おまえたちで{nl}始末しておけ。{nl}　{nl}",
-  "en": "That's all? Boring. You{nl}beat Treize, so I{nl}expected more.{page}{nl}You're not even worth my{nl}time.{page}{nl}You lot finish them off.{nl}",
+  "en": "That's all? Boring. You{nl}beat Treize, so I{nl}expected more.{page}{nl}You're not even worth my{nl}time.{page}{nl}The rest of you, finish{nl}them.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

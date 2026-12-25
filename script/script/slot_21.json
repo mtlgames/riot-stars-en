@@ -1066,7 +1066,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "城や砦にいる間は、{nl}キャラクターの体力が{nl}回復していくわ。{nl}うまく有利することね。",
-  "en": "Characters recover HP{nl}for as long as they're{nl}in a castle or fort.{nl}Make good use of it.",
+  "en": "Characters recover HP{nl}while they're in a{nl}castle or fort. Be sure{nl}to make good use of it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1258,7 +1258,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}！{nl}元気だった？{nl}私、村の人たちとすっかり{nl}仲良しになっちゃったの。{page}{nl}それで聞いたんだけど、{nl}この島には、{nl}たくさんの古代の遺跡が{nl}あるんですって。{page}{nl}いろんな話を聞いたけど{nl}中でも興味をひかれたのは{nl}東の森にある{nl}奇妙な聖堂の話ね。{page}{nl}森に隠されたその聖堂には{nl}魔術師しか{nl}入れないんですって。{nl}誰か住んでるのかしら？{page}{nl}興味があれば{nl}立ち寄ってみれば。",
-  "en": "{player_s:0000}! Have you been{nl}well? I've made great{nl}friends with the{nl}villagers.{page}{nl}They told me this island{nl}has lots of ancient{nl}ruins.{page}{nl}I've heard all sorts of{nl}stories.{page}{nl}The one that intrigues{nl}me most is about a{nl}strange hall in the{nl}eastern woods.{page}{nl}It's hidden in the{nl}forest, and only Mages{nl}can enter. I wonder if{nl}someone lives there?{page}{nl}Do drop by if you're{nl}curious.",
+  "en": "{player_s:0000}! How've you{nl}been? I've made great{nl}friends with the{nl}villagers.{page}{nl}They told me this island{nl}has lots of ancient{nl}ruins.{page}{nl}I've heard all sorts of{nl}stories, and the one{nl}that really got me{nl}curious is about a{page}{nl}strange hall in the{nl}eastern woods.{page}{nl}It's hidden in the{nl}forest, and only Mages{nl}can enter. I wonder if{nl}someone lives there?{page}{nl}You should check it out{nl}if you're curious.",
   "max": null,
   "status": "done",
   "notes": ""

@@ -2106,7 +2106,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "？？{nl}俺は　この通り、{nl}生きてるぞ？{nl}",
-  "en": "Huh? Look at me. I'm{nl}still alive, aren't I?{nl}",
+  "en": "Huh? Hey, look at me.{nl}I'm still alive here!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

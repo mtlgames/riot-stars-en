@@ -1450,7 +1450,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "知らないな。たとえ{nl}知っていたとしても{nl}あんたに{nl}渡したりはしない。",
-  "en": "News to me. And even if{nl}I did, I wouldn't give{nl}it to you.",
+  "en": "Beats me. And even if I{nl}knew, I wouldn't give it{nl}to you.",
   "max": null,
   "status": "done",
   "notes": ""

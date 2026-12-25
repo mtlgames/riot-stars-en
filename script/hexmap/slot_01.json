@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお！{nl}よく　来てくれたノロ。{nl}最近、オークに襲われて{nl}困ってたノロよ。{page}{nl}さっそくノロが、{nl}食料庫の警備を{nl}よろしく　頼むノロ。{nl}",
-  "en": "Oh! Glad you came. Orcs{nl}have been at us lately,{nl}yup.{page}{nl}Hate to rush you, but{nl}please guard our food{nl}store, yup.{nl}",
+  "en": "Oh! Glad you came. Orcs{nl}have been at us lately,{nl}yup.{page}{nl}Hate to rush you, but{nl}please guard our food{nl}store.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

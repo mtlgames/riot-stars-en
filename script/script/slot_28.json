@@ -842,7 +842,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "我々ホビットは、{nl}パーティーアタックの時に{nl}攻撃力が倍増するノロ。{page}{nl}でも、{nl}ジェムを稼ぐ力が{nl}低いから、{nl}{page}自分たちだけでは、{nl}なかなか{nl}パーティーアタックを{nl}出せないノロ。{page}{nl}剣士や武闘家みたいに{nl}ジェムを稼げるキャラと{nl}同じユニットに入れて{nl}もらうと助かるノロよ。",
-  "en": "We hobbits hit twice as{nl}hard in a Party Attack,{nl}yup.{page}{nl}But we're not much good{nl}at earning Gems, so on{nl}our own we hardly ever{nl}pull off a Party Attack.{page}{nl}So it helps if our unit{nl}has folks who earn Gems,{page}{nl}like a Swordsman or a{nl}Martial Artist, yup.",
+  "en": "We hobbits hit twice as{nl}hard in a Party Attack,{nl}yup.{page}{nl}But we're not much good{nl}at earning Gems, so on{nl}our own we hardly ever{nl}pull off a Party Attack.{page}{nl}So it helps if our unit{nl}has folks who earn Gems,{nl}like a Swordsman or a{nl}Martial Artist, yup.",
   "max": null,
   "status": "done",
   "notes": ""

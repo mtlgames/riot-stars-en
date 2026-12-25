@@ -1274,7 +1274,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何だと？",
-  "en": "What was that!?",
+  "en": "What was that?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1866,7 +1866,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "はい。そこで、要塞までの{nl}進攻ルートですが、{nl}手薄と思われるものは{nl}２つあります。{page}{nl}１つは、バージェス峡谷。{nl}もう１つは、{nl}大陸東南に広がる{nl}魔物の砂漠です。{page}{nl}まず、バージェス峡谷{nl}ですが、ここには{nl}『イフリート』という{nl}巨大砲台があります。",
-  "en": "Right. As for the route,{nl}there are two that look{nl}lightly guarded.{page}{nl}One is Burgess Gorge.{page}{nl}The other is the desert{nl}of monsters that covers{nl}the southeast of the{nl}continent.{page}{nl}First, Burgess Gorge. It{nl}has a giant gun called{nl}'Ifrit'.",
+  "en": "Yes. As for the route,{nl}there are two that look{nl}lightly guarded.{page}{nl}One is Burgess Gorge.{page}{nl}The other is the Desert{nl}of Monsters covering the{nl}southeast of the{nl}continent.{page}{nl}First, Burgess Gorge. It{nl}has a giant gun called{nl}'Ifrit'.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2090,7 +2090,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "巨大砲台に{nl}バジリスクの砂漠。{page}{nl}いずれにしても、{nl}簡単に抜けさせては{nl}くれなさそうだな。{nl}",
-  "en": "A giant cannon, or a{nl}desert with a Basilisk.{page}{nl}Neither one'll let us{nl}through easy.{nl}",
+  "en": "A giant gun, or a desert{nl}of Basilisks.{page}{nl}Neither one'll let us{nl}through easy.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フフッ、また{nl}このクリミアの{nl}新型機械兵の餌食に{nl}なりに来おったか！！{page}{nl}よし、戦闘態勢に入れ！{nl}一人残らず{nl}始末してくれるわ！{nl}",
-  "en": "Heh heh, back again to{nl}be prey for Crimea's new{nl}automatons!{page}{nl}Good, prepare for{nl}battle! I will dispose{nl}of every last one!{nl}",
+  "en": "Heh heh, back again to{nl}fall prey to Dr.{nl}Crimea's new automatons!{page}{nl}Good, prepare for{nl}battle! I will dispose{nl}of every last one!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとう。{nl}セネカ、幸せにな！{nl}よし、もう一息だ！{nl}行くぞ！！",
-  "en": "Thanks. Have a good{nl}life, Seneca! All right,{nl}one last push! Let's go!",
+  "en": "Thanks. Be happy,{nl}Seneca! All right, one{nl}last push! Let's go!",
   "max": null,
   "status": "done",
   "notes": ""

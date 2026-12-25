@@ -314,7 +314,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0004}{nl}ですね？{nl}{page}{player_s:0001}ジュエル{nl}になりますが？{nl}",
-  "en": "The {player_s:0004}{nl}is it?{page}{nl}That will be{nl}{player_s:0001} Jewels.{nl}",
+  "en": "The {player_s:0004},{nl}is it?{page}{nl}That will be{nl}{player_s:0001} Jewels.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1066,7 +1066,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いらっしゃいませ！{nl}お客様、ついに{nl}実が　なりましたよ！{nl}{page}おかげで{nl}当店も　大繁盛！！{nl}さあ、これを{nl}お持ち下さい。{page}{nl}あの木から　なった{nl}『進化の木の実』です。{nl}どうぞ、使って下さい。{nl}",
-  "en": "Welcome! Guess what? The{nl}tree has borne fruit at{nl}last! Thanks to you, our{nl}shop is booming, too!{page}{nl}Here, please take this.{nl}It's an Evolution Fruit{nl}from that very tree.{nl}Please use it.",
+  "en": "Welcome, sir! The tree{nl}has borne fruit at last!{nl}Thanks to you, our shop{nl}is booming, too!{page}{nl}Here, please take this.{nl}It's an 'Evolution{nl}Fruit' from that very{nl}tree. Please use it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1146,7 +1146,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いらっしゃいませ！{nl}お客様、ついに{nl}実が　なりましたよ！{nl}おかげで　当店も大繁盛！{page}{nl}ほら、{nl}これをご覧下さい。{nl}あの木から　なった{nl}ミュートフルーツです。{page}{nl}お客様に差し上げようと{nl}とっておいたのですが、{nl}アイテムが{nl}いっぱいのようですね。{page}{nl}今度いらしたときまで{nl}とっときますから{nl}アイテムが減ったら{nl}また　来て下さいね。{page}",
-  "en": "Welcome! Guess what? The{nl}tree has borne fruit at{nl}last! Business is{nl}booming, thanks to you!{page}{nl}Here, have a look. It's{nl}a Mutant Fruit from that{nl}very tree.{page}{nl}I was saving it to give{nl}to you, but it looks{nl}like you can't carry any{nl}more items.{page}{nl}I'll keep it until your{nl}next visit, so come{nl}again when you have{nl}fewer items, okay?{page}{nl}",
+  "en": "Welcome! Guess what? The{nl}tree has borne fruit at{nl}last! Business is{nl}booming, thanks to you!{page}{nl}Here, have a look. It's{nl}an 'Evolution Fruit'{nl}from that very tree.{page}{nl}I was saving it to give{nl}to you, but it looks{nl}like you can't carry any{nl}more items.{page}{nl}I'll keep it until your{nl}next visit, so come{nl}again when you have{nl}fewer items, okay?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""

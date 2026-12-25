@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}",
-  "en": "Yes, sir!{nl}",
+  "en": "At once!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -490,7 +490,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おや。{nl}ようやく、リムル将軍が{nl}来られましたか。{nl}",
-  "en": "Dear me. Has General{nl}Rimul finally arrived?{nl}",
+  "en": "Oh, my. Has General{nl}Rimul finally arrived?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

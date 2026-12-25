@@ -106,7 +106,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、クロスリーには{nl}動きはありませんでした。{nl}敵は別のルートから{nl}来たようです。",
-  "en": "My lady, nothing has{nl}stirred at Crossley. The{nl}enemy seems to have{nl}taken another route.",
+  "en": "No, my lady, nothing has{nl}stirred at Crossley. The{nl}enemy seems to have{nl}taken another route.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -378,7 +378,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}",
-  "en": "Yes, sir!{nl}",
+  "en": "At once!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

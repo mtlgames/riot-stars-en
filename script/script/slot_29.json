@@ -458,7 +458,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "で、用件は　何だ？{nl}",
-  "en": "So, how can I help you?{nl}",
+  "en": "So, what do you need?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

@@ -2026,7 +2026,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あ、{nl}ホビットの村のじいさん！{nl}",
-  "en": "Hey, it's the old man{nl}from the hobbit village!{nl}",
+  "en": "Hey, it's the old fella{nl}from the hobbit village!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2602,7 +2602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "じいさん、ありがとう。{nl}恩にきるよ！",
-  "en": "Thanks, old man. I owe{nl}you one!",
+  "en": "Thanks, Elder. I owe you{nl}one!",
   "max": null,
   "status": "done",
   "notes": ""

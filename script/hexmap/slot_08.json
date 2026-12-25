@@ -1178,7 +1178,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そ、それが、{nl}カーゴの動力が{nl}止まりました。{nl}",
-  "en": "S-Sir, the cargo's{nl}engine has stopped.{nl}",
+  "en": "S-Sir, the Cargo's{nl}engine has stopped.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1242,7 +1242,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかりません。{nl}カーゴの機構を知っている{nl}のは、ほんの一部の技術者{nl}だけですので・・・",
-  "en": "I don't know, sir. Only{nl}a few engineers{nl}understand how the cargo{nl}works...",
+  "en": "I don't know, sir. Only{nl}a few engineers{nl}understand how the Cargo{nl}works...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1306,7 +1306,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くーっ、俺も{nl}ほんとについてねえなあ。{page}{nl}よりによって、{nl}セネカの護送中に{nl}こんなことになるとはよ。{nl}",
-  "en": "Argh, I just can't catch{nl}a break!{page}{nl}Of all the times, it had{nl}to be while I'm{nl}escorting Seneca.{nl}",
+  "en": "Argh, just my luck! Of{nl}all the times, it had to{nl}be while I'm escorting{nl}Seneca.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1370,7 +1370,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}",
-  "en": "Yes, sir!{nl}",
+  "en": "At once!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

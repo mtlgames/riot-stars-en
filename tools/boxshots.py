@@ -93,7 +93,10 @@ def main():
     ap.add_argument("--out", default="work/qa/shots", help="another folder for shots of the English build")
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--keep-states", action="store_true", help="reuse work/ms (same build as last time)")
+    ap.add_argument("--intro", type=int, help="frame of the last story line before the first town: 16170 on the English build")
     a = ap.parse_args()
+    if a.intro:
+        STATES[0]["inter"] = f"intermission@{a.intro + 1500}%{a.intro}:-200 cross6 -100 circle6 -100 circle6 -300 circle6 -200 square6 -200 cross6"
     (ROOT / a.out).mkdir(parents=True, exist_ok=True)
     (ROOT / "work/ms").mkdir(parents=True, exist_ok=True)
     todo = {k: v for k, v in SHOTS.items() if not a.boxes or k in a.boxes}

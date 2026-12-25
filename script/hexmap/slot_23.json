@@ -1498,7 +1498,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だが、リオン。{nl}俺には、このシナリオが{nl}フェルナンドひとりの手で{nl}仕組まれたとは思えない。",
-  "en": "Thing is, Lyon, I can't{nl}believe Fernando cooked{nl}this up all on his own.",
+  "en": "Thing is, Lyon, I can't{nl}believe Fernando wrote{nl}this whole script on his{nl}own.",
   "max": null,
   "status": "done",
   "notes": ""

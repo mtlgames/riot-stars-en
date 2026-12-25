@@ -362,7 +362,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "毎度ありっ！！",
-  "en": "Pleasure doing{nl}business!!",
+  "en": "Pleasure doing business!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1450,7 +1450,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あれ？",
-  "en": "It?",
+  "en": "Huh?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1978,7 +1978,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "このバトウも{nl}ご一緒しましょう",
-  "en": "I, Batou, will accompany{nl}you as well.",
+  "en": "Allow me, Batou, to{nl}accompany you as well.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2378,9 +2378,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}！",
-  "en": "",
+  "en": "{player_s:0000}!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2570,7 +2570,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ご覧のとおりの{nl}荒廃ぶりだ・・・・。{page}{nl}君たちが国を出てから{nl}ヘルファーが{nl}帝国と手を結び{nl}軍を掌握したんだ。{page}{nl}それだけじゃない。{nl}帝国とカーラインは{nl}同盟国として{nl}正式に調印がなされた。",
-  "en": "In ruins, as you can{nl}see... After you left{nl}the country, Helfer{nl}joined hands with the{page}{nl}Empire and seized{nl}control of the army.{page}{nl}And that's not all. The{nl}Empire and Carline have{nl}formally signed a treaty{nl}of alliance.",
+  "en": "In ruins, as you can{nl}see... After you left{nl}the country, Helfer{nl}joined forces with the{page}{nl}Empire and seized{nl}control of the army.{page}{nl}And that's not all. The{nl}Empire and Carline have{nl}formally signed a treaty{nl}of alliance.",
   "max": null,
   "status": "done",
   "notes": ""

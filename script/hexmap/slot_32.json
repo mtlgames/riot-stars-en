@@ -698,7 +698,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったくね。{nl}私たちを本気にさせた{nl}ことの愚かさ、奴らに{nl}思い知らせてあげましょ。",
-  "en": "Isn't it just? Let's{nl}teach them how silly it{nl}was to make us get{nl}serious.",
+  "en": "Seriously. Let's teach{nl}them how silly it was to{nl}make us get serious.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1210,7 +1210,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "黙れ・・・・。",
-  "en": "Quiet...",
+  "en": "Shut up...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1498,7 +1498,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふう・・・{nl}やれば、{nl}何とかなるもんだな。{nl}",
-  "en": "Phew... Give it a go,{nl}and it works out{nl}somehow.{nl}",
+  "en": "Phew... Funny how things{nl}work out when you just{nl}push through.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

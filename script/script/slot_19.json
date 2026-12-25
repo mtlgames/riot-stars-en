@@ -842,7 +842,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "これは・・・{nl}オリジナルと同じ素材だ。{nl}こんなもの、{nl}いったい　どこで・・・{page}{nl}{player_s:0001}ジュエル出すから{nl}譲ってくれないかい？{nl}",
-  "en": "This is... the same{nl}material as the{nl}originals.{page}{nl}Where on earth did you{nl}get something like{nl}this...?{page}{nl}Would you let me have{nl}it? I'll pay{page}{nl}{player_s:0001} Jewels.{nl}How about it?{nl}",
+  "en": "This is... the same{nl}material as the{nl}originals.{page}{nl}Where on earth did you{nl}get something like{nl}this...?{page}{nl}Would you let me have{nl}it?{page}{nl}I'll pay {player_s:0001}{nl}Jewels. How about it?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -938,7 +938,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "う～ん、{nl}丈夫な素材だけど・・・{nl}ちょっと{nl}加工しにくいかな。{page}{nl}{player_s:0001}ジュエルで{nl}引き取るけど、どうだい？{nl}",
-  "en": "Hmm, it's sturdy, but it{nl}may be a bit hard to{nl}work with... I'd pay{page}{nl}{player_s:0001} Jewels.{nl}Deal?{nl}",
+  "en": "Hmm, it's sturdy, but it{nl}may be a bit hard to{nl}work with...{page}{nl}I can pay {player_s:0001}{nl}Jewels. Deal?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

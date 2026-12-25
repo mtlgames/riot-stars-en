@@ -1546,7 +1546,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}{nl}ですか？{nl}{page}それなら、{nl}{player_s:0001}ジュエルで{nl}引き取りましょう。{nl}",
-  "en": "The {player_s:0003}{nl}is it?{page}{nl}For that, I can offer{nl}you {player_s:0001} Jewels.{nl}",
+  "en": "The {player_s:0003},{nl}is it?{page}{nl}For that, I can offer{nl}you {player_s:0001} Jewels.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1626,7 +1626,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それでは、{nl}確かに　引き取らせて{nl}いただきます。{nl}{page}",
-  "en": "Very well, then. I shall{nl}take that from you, sir.{page}{nl}",
+  "en": "Very well, then. I'll{nl}take that from you, sir.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2090,7 +2090,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}ですね？{nl}{page}えーと、それなら{nl}{player_s:0001}ジュエルです。{nl}",
-  "en": "The {player_s:0003}{nl}right?{page}{nl}Um, let's see. That's{nl}{player_s:0001} Jewels.{nl}",
+  "en": "The {player_s:0003},{nl}right?{page}{nl}Um, let's see. That's{nl}{player_s:0001} Jewels.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2410,7 +2410,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}{nl}ですね？{nl}えーと、それなら・・・{nl}{page}{player_s:0001}ジュエルで{nl}引き取ります。{nl}",
-  "en": "The {player_s:0003}{nl}right? Um, let's see.{nl}For that...{page}{nl}I can give you{nl}{player_s:0001} Jewels.{nl}",
+  "en": "The {player_s:0003},{nl}right? Um, let's see.{nl}For that...{page}{nl}I can give you{nl}{player_s:0001} Jewels.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

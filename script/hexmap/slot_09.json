@@ -474,7 +474,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッドたちに{nl}遭遇する前に{nl}始末できたことは{nl}ラッキーだったな。",
-  "en": "Lucky for us we got rid{nl}of it before it ran into{nl}Alfred's lot.",
+  "en": "Lucky for us we got rid{nl}of them before Alfred's{nl}lot ran into them.",
   "max": null,
   "status": "done",
   "notes": ""

@@ -202,7 +202,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "今行くと、見るだけに{nl}なっちゃうけど、いい？{nl}",
-  "en": "We can only watch now.{nl}Is that okay?{nl}",
+  "en": "Go now and we can only{nl}watch. Is that okay?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -362,7 +362,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "６頭の馬から{nl}１・２着になる馬を{nl}予想するの。{nl}{page}例えば、３番・６番なら{nl}３－６っていう感じで。{nl}どちらが１着になっても{nl}３－６でＯＫよ。{page}{nl}予想の時に重要なのは、{nl}馬の「脚質」と{nl}「前走までの順位」、{nl}「今回の調子」の３点よ。{page}{nl}「脚質」は、馬の名前の{nl}右にある矢印でわかるの。{nl}矢印が右の方にある馬は{nl}逃げるのが好きで、{page}{nl}左の方にある馬は{nl}追い込むのが好き、って{nl}いう意味だよ。{nl}{page}それから、「脚質」の{nl}右にある数字が{nl}「前走までの順位」よ。{nl}{page}例えば「１２３４５」って{nl}書いてたら、前走が１着で{nl}５走前が５着だったって{nl}ゆーことを示すの。{page}{nl}馬の「調子」は、{nl}「前走までの順位」から{nl}でもわかるけど、{nl}{page}レース前の{nl}馬のしぐさを見て{nl}推理する方が確実だよ。{nl}{page}なれるまでは難しいけど、{nl}なれてくると、{nl}かなり　馬の調子が{nl}わかるようになるよ。{page}{nl}最後になっちゃったけど、{nl}やめる時は{nl}メダルを賭けてない所で{nl}×ボタンを押してね。{page}",
-  "en": "You guess which 2 of the{nl}6 horses will come in{nl}first and second.{page}{nl}Like, for No. 3 and No.{nl}6, you pick 3-6. Either{nl}one can be first, it{nl}still counts!{page}{nl}Three things matter when{nl}you guess: 'running{nl}style', 'past finishes'{nl}and 'condition today'.{page}{nl}The arrow to the right{nl}of a horse's name is its{nl}'running style'. An{nl}arrow over to the right{page}{nl}means it likes to run{nl}out in front, and one{nl}over to the left means{nl}it likes to catch up{page}{nl}from behind. The numbers{nl}to the right of that are{nl}its 'past finishes'.{page}{nl}So '12345' means it came{nl}first in its last race,{nl}and fifth five races{nl}ago. You can sort of{page}{nl}tell a horse's{nl}'condition' from its{nl}'past finishes', but{nl}it's safer to watch how{page}{nl}it acts before the race.{page}{nl}It's hard at first, but{nl}once you get used to it,{nl}you can read them really{nl}well!{page}{nl}Oh, and last of all: to{nl}quit, press the X button{nl}on a spot where you{nl}haven't bet any tokens.{page}{nl}",
+  "en": "You guess which 2 of the{nl}6 horses will come in{nl}first and second.{page}{nl}Like, for No. 3 and No.{nl}6, you pick 3-6. Either{nl}one can be first, it{nl}still counts!{page}{nl}Three things matter when{nl}you guess: \"running{nl}style\", \"past finishes\"{nl}and \"condition today\".{page}{nl}The arrow to the right{nl}of a horse's name is its{nl}\"running style\". An{nl}arrow over to the right{page}{nl}means it likes to run{nl}out in front, and one{nl}over to the left means{nl}it likes to catch up{page}{nl}from behind. The numbers{nl}to the right of that are{nl}its \"past finishes\".{page}{nl}So \"12345\" means it came{nl}first in its last race,{nl}and fifth five races{nl}ago. You can sort of{page}{nl}tell a horse's{nl}\"condition\" from its{nl}\"past finishes\", but{nl}it's safer to watch how{page}{nl}it acts before the race.{page}{nl}It's hard at first, but{nl}once you get used to it,{nl}you can read them really{nl}well!{page}{nl}Oh, and last of all: to{nl}quit, press the X button{nl}on a spot where you{nl}haven't bet any tokens.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1194,7 +1194,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それでは、景品の{nl}{player_s:0003}です。{nl}{player_s:0001}枚のメダルを{nl}いただきます。",
-  "en": "Here is your prize:{nl}{player_s:0003}{nl}That will be{nl}{player_s:0001} tokens.",
+  "en": "Here is your prize:{nl}{player_s:0003}.{nl}That will be{nl}{player_s:0001} tokens.",
   "max": null,
   "status": "done",
   "notes": ""

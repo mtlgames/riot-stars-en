@@ -11226,9 +11226,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＮＵＭＢＥＲ１　　{nl}",
-  "en": "",
+  "en": "NUMBER1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11244,9 +11244,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＮＵＭＢＥＲ２　　{nl}",
-  "en": "",
+  "en": "NUMBER2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11262,9 +11262,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＮＵＭＢＥＲ３　　{nl}",
-  "en": "",
+  "en": "NUMBER3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11280,9 +11280,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＮＵＭＢＥＲ４　　{nl}",
-  "en": "",
+  "en": "NUMBER4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11298,9 +11298,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＰＲＯＴＯ３　　　{nl}",
-  "en": "",
+  "en": "PROTO3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11316,9 +11316,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＭ９５２　　　{nl}",
-  "en": "",
+  "en": "CLM952",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11334,9 +11334,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＳＰ０１　　　　　{nl}",
-  "en": "",
+  "en": "SP01",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11352,9 +11352,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＳＰ０２　　　　　{nl}",
-  "en": "",
+  "en": "SP02",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11370,9 +11370,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＭ９６４　　　{nl}",
-  "en": "",
+  "en": "CLM964",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11388,9 +11388,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＭ９６５　　　{nl}",
-  "en": "",
+  "en": "CLM965",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11478,9 +11478,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＳ９６２　　　{nl}",
-  "en": "",
+  "en": "CLS962",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11496,9 +11496,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＳ９６３　　　{nl}",
-  "en": "",
+  "en": "CLS963",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11550,9 +11550,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＣ９５５　　　{nl}",
-  "en": "",
+  "en": "CLC955",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11568,9 +11568,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＣ９５３　　　{nl}",
-  "en": "",
+  "en": "CLC953",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11586,9 +11586,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＣ９５４　　　{nl}",
-  "en": "",
+  "en": "CLC954",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11604,9 +11604,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＧ９６７　　　{nl}",
-  "en": "",
+  "en": "CLG967",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11658,9 +11658,9 @@
   "pad": "8140",
   "term": "FFFF",
   "jp": "ＣＬＧ９６１　　　{sep}",
-  "en": "",
+  "en": "CLG961",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18480,9 +18480,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＮＵＭＢＥＲ１　　{nl}",
-  "en": "",
+  "en": "NUMBER1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18498,9 +18498,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＮＵＭＢＥＲ２　　{nl}",
-  "en": "",
+  "en": "NUMBER2",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18516,9 +18516,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＮＵＭＢＥＲ３　　{nl}",
-  "en": "",
+  "en": "NUMBER3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18534,9 +18534,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＮＵＭＢＥＲ４　　{nl}",
-  "en": "",
+  "en": "NUMBER4",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18552,9 +18552,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＰＲＯＴＯ３　　　{nl}",
-  "en": "",
+  "en": "PROTO3",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18570,9 +18570,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＭ９５２　　　{nl}",
-  "en": "",
+  "en": "CLM952",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18588,9 +18588,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＳＰ０１　　　　　{nl}",
-  "en": "",
+  "en": "SP01",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18606,9 +18606,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＳＰ０２　　　　　{nl}",
-  "en": "",
+  "en": "SP02",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18624,9 +18624,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＭ９６４　　　{nl}",
-  "en": "",
+  "en": "CLM964",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18642,9 +18642,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＭ９６５　　　{nl}",
-  "en": "",
+  "en": "CLM965",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18732,9 +18732,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＳ９６２　　　{nl}",
-  "en": "",
+  "en": "CLS962",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18750,9 +18750,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＳ９６３　　　{nl}",
-  "en": "",
+  "en": "CLS963",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18804,9 +18804,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＣ９５５　　　{nl}",
-  "en": "",
+  "en": "CLC955",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18822,9 +18822,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＣ９５３　　　{nl}",
-  "en": "",
+  "en": "CLC953",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18840,9 +18840,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＣ９５４　　　{nl}",
-  "en": "",
+  "en": "CLC954",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18858,9 +18858,9 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ＣＬＧ９６７　　　{nl}",
-  "en": "",
+  "en": "CLG967",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18912,9 +18912,9 @@
   "pad": "8140",
   "term": "FFFF",
   "jp": "ＣＬＧ９６１　　　{sep}",
-  "en": "",
+  "en": "CLG961",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

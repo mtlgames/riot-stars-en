@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この新型機械兵の前に{nl}カーライン軍など{nl}何個隊　来ようとも{nl}紙屑　同然。{page}{nl}この砦は、{nl}このクリミアに{nl}お任せ下さい。{nl}",
-  "en": "Before these new{nl}automatons, Carline can{nl}send as many units as it{nl}likes.{page}{nl}They are so much waste{nl}paper.{page}{nl}Leave this fort to Dr.{nl}Crimea.{nl}",
+  "en": "Before these new{nl}automatons, Carline can{nl}send as many units as it{nl}likes.{page}{nl}They are so much waste{nl}paper.{page}{nl}Leave this fort to me,{nl}the great Crimea!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -810,7 +810,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "！！{nl}お前らは、あの時の・・・{page}{nl}ふっ、奇妙な縁というのは{nl}あるものだな。{page}{nl}しかし、その縁も{nl}ここで終わりだ。{nl}行くぞ！！{nl}",
-  "en": "!! You are the ones from{nl}back then...{page}{nl}Heh. Fate ties people{nl}together in strange{nl}ways.{page}{nl}But our ties end here.{nl}Have at you!{nl}",
+  "en": "...! You are the ones{nl}from back then...{page}{nl}Heh. Strange how fate{nl}keeps crossing our{nl}paths.{page}{nl}But those ties end here.{nl}Prepare yourself!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -922,7 +922,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "危険な芽は{nl}早めに摘ませてもらおう。{nl}見事な奇襲だったよ。{nl}たいしたものだ。{nl}{page}しかし、{nl}私にかなうと{nl}思っているのか？{nl}",
-  "en": "A dangerous bud is best{nl}nipped early. It was a{nl}splendid ambush. I am{nl}impressed.{page}{nl}But do you really think{nl}you are a match for me?{nl}",
+  "en": "I will nip this threat{nl}in the bud. That was a{nl}splendid ambush. I am{nl}impressed.{page}{nl}But do you really think{nl}you are a match for me?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1754,7 +1754,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、{player:0000}達が{nl}今相手にしているのは、{page}{nl}父さんが{nl}機械兵の残骸から{nl}心臓部を抜き出して{nl}造った、レプリカだ。",
-  "en": "No, {player:0000}. The ones{nl}you're fighting now are{nl}only replicas.{page}{nl}My father built them{nl}with cores taken from{nl}the wrecks of{nl}automatons.",
+  "en": "No, the ones {player:0000}{nl}and your unit are{nl}fighting now are only{nl}replicas.{page}{nl}My father built them{nl}with cores taken from{nl}wrecked automatons.",
   "max": null,
   "status": "done",
   "notes": ""

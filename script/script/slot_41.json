@@ -6602,7 +6602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よくできておろう。{nl}それさえあれば{nl}怖いものなどないはず。{nl}さがるがよい。",
-  "en": "Well made, isn't it?{nl}With it, you have{nl}nothing to fear. You may{nl}go.",
+  "en": "Well made, is it not?{nl}With it, you have{nl}nothing to fear. You may{nl}go.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8218,7 +8218,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "本当か！？{nl}行こう、{player_s:0000}。",
-  "en": "For real!? Let's go,{nl}{player_s:0000}.",
+  "en": "You serious!? Let's go,{nl}{player_s:0000}.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8266,7 +8266,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "その通りだ。とにかく{nl}奴を日の当たる場所に{nl}さらけ出すことだ。",
-  "en": "Damn right. First we{nl}drag him out into the{nl}daylight.",
+  "en": "Indeed. First, we must{nl}drag him out into the{nl}light.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9610,7 +9610,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ。",
-  "en": "Yeah.",
+  "en": "Yes.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -12922,7 +12922,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あれ？",
-  "en": "It?",
+  "en": "Huh?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13578,9 +13578,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}！",
-  "en": "",
+  "en": "{player_s:0000}!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14250,7 +14250,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "はい！！",
-  "en": "Yes, sir!",
+  "en": "Yes, Your Highness!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14650,7 +14650,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ。",
-  "en": "Yeah.",
+  "en": "Yes.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14906,7 +14906,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何だと？",
-  "en": "What was that!?",
+  "en": "What was that?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14938,9 +14938,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "＞ｌｈｕ　ｔ５，＄１８{nl}　ｎｏｐ{nl}　ｓｌｌ　ｖ０，ｔ５{nl}　ｓｒａ　ｖ０，＄１０",
-  "en": "",
+  "en": ">lhu t5,$18{nl} nop{nl} sll v0,t5{nl} sra v0,$10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14970,9 +14970,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{nl}　ｏｒｉ　ｖ１，ｚｅｒｏ{nl}　ｓｌｌ　ｖ１，＄００ａ{nl}　ｓｌｌ　ａ１，ｓ５，１",
-  "en": "",
+  "en": "{nl} ori v1,zero{nl} sll v1,$00a{nl} sll a1,s5,1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15002,9 +15002,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{nl}　ｍｏｖｅ　ａ０，ｓ０{nl}　ｓｒａ　ａ１，ａ１，２{nl}　ｊａｌ　ａｉｍ＿ｅｎｅ{nl}　ｏｒｉ　ａ２，ｚｅｒｏ",
-  "en": "",
+  "en": "{nl} move a0,s0{nl} sra a1,a1,2{nl} jal aim_ene{nl} ori a2,zero",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -218,7 +218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何事かと思えば{nl}たかが、ネズミの侵入か。{page}{nl}皆の者、聞いて欲しい！{nl}今、城の中に{nl}ネズミが数匹{nl}迷い込んだらしい。{page}{nl}祝杯の前に{nl}少々、ネズミ退治を行う。{nl}祝いの前の{nl}いい余興になるだろう。",
-  "en": "All this fuss, and it is{nl}only a few rats sneaking{nl}in?{page}{nl}Everyone, lend me your{nl}ears! It seems a few{nl}rats have strayed into{nl}the castle.{page}{nl}Before our toast, we{nl}will do a little rat{nl}catching.{page}{nl}It should make a fine{nl}warm-up for the{nl}celebration.",
+  "en": "All this fuss, and it is{nl}only a few rats sneaking{nl}in?{page}{nl}Everyone, lend me your{nl}ears! It seems a few{nl}rats have strayed into{nl}the castle.{page}{nl}Before our toast, we{nl}will do a little rat{nl}catching.{page}{nl}It should make fine{nl}entertainment before the{nl}celebration.",
   "max": null,
   "status": "done",
   "notes": ""

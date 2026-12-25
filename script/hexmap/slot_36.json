@@ -58,9 +58,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "＞ｌｈｕ　ｔ５，＄１８{nl}　ｎｏｐ{nl}　ｓｌｌ　ｖ０，ｔ５{nl}　ｓｒａ　ｖ０，＄１０",
-  "en": "",
+  "en": ">lhu t5,$18{nl} nop{nl} sll v0,t5{nl} sra v0,$10",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{nl}　ｏｒｉ　ｖ１，ｚｅｒｏ{nl}　ｓｌｌ　ｖ１，＄００ａ{nl}　ｓｌｌ　ａ１，ｓ５，１",
-  "en": "",
+  "en": "{nl} ori v1,zero{nl} sll v1,$00a{nl} sll a1,s5,1",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,9 +122,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{nl}　ｍｏｖｅ　ａ０，ｓ０{nl}　ｓｒａ　ａ１，ａ１，２{nl}　ｊａｌ　ａｉｍ＿ｅｎｅ{nl}　ｏｒｉ　ａ２，ｚｅｒｏ{nl}　ａｄｄｕ　ｖ０，ｓ０{nl}　ｌｈｕ　ｔ５，（ｓｐ）{nl}　ｓｒａ　ａ０，ｔ５{nl}　ｓｈ　ｔ５，２（ｓｐ）{nl}　ｌｕｉ　ａｔ，＄８０{nl}　ｎｏｐ{nl}　ｓｌｌ　ｖ１，＄００ａ{nl}　ｓｌｌ　ａ１，ｓ５，１{nl}　ｍｏｖｅ　ａ０，ｓ０{nl}　ｓｒａ　ａ１，ａ１，２{nl}　ｓｌｌ　ｖ１，＄００ａ{nl}　ｓｌｌ　ａ１，ｓ５，１{nl}　ｍｏｖｅ　ａ０，ｓ０{nl}　ｓｒａ　ａ１，ａ１，２{nl}　ｊａｌ　ａｉｍ＿ｅｎｅ{nl}　ｏｒｉ　ａ２，ｚｅｒｏ{nl}　ａｄｄｕ　ｖ０，ｓ０{nl}　ｌｈｕ　ｔ５，（ｓｐ）{nl}　ｓｒａ　ａ０，ｔ５{nl}　ｓｈ　ｔ５，２（ｓｐ）{nl}　ｌｕｉ　ａｔ，＄８０{nl}　ｎｏｐ{nl}　ｓｌｌ　ｖ１，＄００ａ{nl}　ｓｌｌ　ａ１，ｓ５，１{nl}　ｍｏｖｅ　ａ０，ｓ０{nl}　ｓｒａ　ａ１，ａ１，２{nl}　ｊｒ　ｒａ{nl}　{nl}＞ＴＡＲＧＥＴ{nl}　ＲＥＣＯＧＮＩＺＥＤ{nl}＞{nl}＞ＳＴＡＲＴ",
-  "en": "",
+  "en": "{nl} move a0,s0{nl} sra a1,a1,2{nl} jal aim_ene{nl} ori a2,zero{nl} addu v0,s0{nl} lhu t5,(sp){nl} sra a0,t5{nl} sh t5,2(sp){nl} lui at,$80{nl} nop{nl} sll v1,$00a{nl} sll a1,s5,1{nl} move a0,s0{nl} sra a1,a1,2{nl} sll v1,$00a{nl} sll a1,s5,1{nl} move a0,s0{nl} sra a1,a1,2{nl} jal aim_ene{nl} ori a2,zero{nl} addu v0,s0{nl} lhu t5,(sp){nl} sra a0,t5{nl} sh t5,2(sp){nl} lui at,$80{nl} nop{nl} sll v1,$00a{nl} sll a1,s5,1{nl} move a0,s0{nl} sra a1,a1,2{nl} jr ra{nl} {nl}>TARGET{nl} RECOGNIZED{nl}>{nl}>START",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,9 +154,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{nl}　ＡＴＴＡＣＫＩＮＧ{nl}　ＰＲＯＣＥＤＵＲＥ",
-  "en": "",
+  "en": "{nl} ATTACKING{nl} PROCEDURE",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{nl}＞ＯＫ",
-  "en": "",
+  "en": "{nl}>OK",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,9 +346,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "’Ｔ！｜＆{nl}％ＫＬ＋Ｅ（＃‘＊ＭＦＢ{nl}Ｆ＝＿Ｐ．「Ｅ{nl}　{nl}　{nl}　{nl}＞ｌｈｕ　ｔ５，＄１８{nl}　ｎｏｐ",
-  "en": "",
+  "en": "'T!|&{nl}%KL+E(#'*MFB{nl}F=_P.\"E{nl}{nl}{nl}{nl}>lhu t5,$18{nl} nop",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{nl}　ｓｌｌ　ｖ０，ｔ５{nl}　ｓｒａ　ｖ０，＄１０{nl}　{nl}＞ｏｒｉ　ｖ１，ｚｅｒｏ{nl}　ｓｌｌ　ｖ１，＄００ａ{nl}　ｓｌｌ　ａ１，ｓ５，１{nl}　ｍｏｖｅ　ａ０，ｓ０{nl}　ｓｒａ　ａ１，ａ１，２{nl}　ｊａｌ　ａｉｍ＿ｅｎｅ{nl}　ｏｒｉ　ａ２，ｚｅｒｏ{nl}　ａｄｄｕ　ｖ０，ｓ０{nl}　ｌｈｕ　ｔ５，（ｓｐ）{nl}　ｓｒａ　ａ０，ｔ５{nl}　ｓｈ　ｔ５，２（ｓｐ）{nl}　ｌｕｉ　ａｔ，＄８０{nl}　ｎｏｐ{nl}　ｓｌｌ　ｖ１，＄００ａ{nl}　ｓｌｌ　ａ１，ｓ５，１{nl}　ｍｏｖｅ　ａ０，ｓ０{nl}　ｓｒａ　ａ１，ａ１，２{nl}　ｊｒ　ｒａ{nl}　{nl}＞ＳＥＣＲＥＴ　ＣＯＤＥ{nl}　ＣＯＮＦＩＲＭＥＤ{nl}　{nl}＞ＯＰＥＲＡＴＩＯＮ",
-  "en": "",
+  "en": "{nl} sll v0,t5{nl} sra v0,$10{nl} {nl}>ori v1,zero{nl} sll v1,$00a{nl} sll a1,s5,1{nl} move a0,s0{nl} sra a1,a1,2{nl} jal aim_ene{nl} ori a2,zero{nl} addu v0,s0{nl} lhu t5,(sp){nl} sra a0,t5{nl} sh t5,2(sp){nl} lui at,$80{nl} nop{nl} sll v1,$00a{nl} sll a1,s5,1{nl} move a0,s0{nl} sra a1,a1,2{nl} jr ra{nl} {nl}>SECRET CODE{nl} CONFIRMED{nl} {nl}>OPERATION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{nl}　ＡＣＣＥＰＴＥＤ",
-  "en": "",
+  "en": "{nl} ACCEPTED",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{nl}＞ＯＫ{nl}",
-  "en": "",
+  "en": "{nl}>OK{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

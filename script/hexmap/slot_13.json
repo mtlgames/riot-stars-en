@@ -602,7 +602,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カワイイとこ{nl}あんじゃねえの。",
-  "en": "She's got a cute side,{nl}hasn't she?",
+  "en": "Huh. Turns out she's got{nl}a cute side after all.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -842,7 +842,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そういう訳にはいかない。{nl}俺たちは　この国の{nl}解放のために戦ってる。{nl}この国の兵士は仲間だ。{page}{nl}あいにく　仲間とは{nl}戦わない主義なんでね。{nl}仲間同士で争うより{nl}手を組んだ方が得だぜ。{page}{nl}国王は　必ず助け出す！{nl}約束する。{nl}だから、{nl}力を貸してくれないか？",
-  "en": "I can't do that. We're{nl}fighting to free this{nl}country. Its soldiers{nl}are our friends.{page}{nl}And I make a point of{nl}not fighting friends.{nl}We'd do better to team{nl}up.{page}{nl}We'll rescue your king,{nl}I promise! So, will you{nl}lend us a hand?",
+  "en": "I can't do that. We're{nl}fighting to free this{nl}country.{page}{nl}Its soldiers are our{nl}allies, and I make a{nl}point of not fighting{nl}allies.{page}{nl}We'd do better to team{nl}up. We'll rescue your{nl}king, I promise! So,{nl}will you lend us a hand?",
   "max": null,
   "status": "done",
   "notes": ""

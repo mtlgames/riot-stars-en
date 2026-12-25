@@ -602,7 +602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}{nl}ノロか？{nl}{page}そいつなら、{nl}{player_s:0001}ジュエルで{nl}引き取るけど{nl}いいノロか？{nl}",
-  "en": "The {player_s:0003}{nl}is it, eh? I'll take{nl}that off your hands.{page}{nl}{player_s:0001} Jewels.{nl}All right, eh?{nl}",
+  "en": "The {player_s:0003},{nl}is it, eh? I'll take{nl}that off your hands.{page}{nl}{player_s:0001} Jewels.{nl}All right, eh?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

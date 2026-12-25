@@ -234,7 +234,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、奴らは、{nl}すでに交戦中だ。{nl}しかも、攻撃を受けてる{nl}のは、バトウ神父・・・",
-  "en": "No, they're already in a{nl}fight. And the one{nl}they're attacking is...{nl}Father Batou!?",
+  "en": "No, they're already in a{nl}fight. And the one{nl}they're attacking is...{nl}Father Batou...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -986,7 +986,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "宮廷軍の方の話からすると{nl}ファリーナで{nl}起こった事件に{nl}何か関係があるようです。",
-  "en": "From what the Royal Army{nl}people said, it seems to{nl}have something to do{nl}with the incident in{page}{nl}Farina.",
+  "en": "From what the Royal Army{nl}soldiers said, it seems{nl}to have something to do{nl}with the incident in{page}{nl}Farina.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1018,7 +1018,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ファリーナ・・・？{nl}また、ファリーナか・・・{nl}ファリーナで　いったい{nl}何があったんですか？",
-  "en": "Farina...? Farina{nl}again... What on earth{nl}happened there?",
+  "en": "Farina...? Farina{nl}again... Just what{nl}happened there?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1050,7 +1050,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それが{nl}私にも分からないのです。{nl}とにかく、そのことで{nl}この教会が疑われました。",
-  "en": "I do not know either. In{nl}any case, this church{nl}came under suspicion{nl}because of it.",
+  "en": "I don't know either. In{nl}any case, this church{nl}came under suspicion{nl}because of it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1114,7 +1114,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いいでしょう。{nl}同行しましょう。",
-  "en": "Very well. I will go{nl}with you.",
+  "en": "Very well. I'll go with{nl}you.",
   "max": null,
   "status": "done",
   "notes": ""

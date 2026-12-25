@@ -282,7 +282,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}{nl}ダナ？{nl}{page}{player_s:0001}ジュエル　ニ{nl}ナルガ、イイカ？{nl}",
-  "en": "{player_s:0003} yes?{page}{nl}That {player_s:0001}{nl}Jewels. Good?{nl}",
+  "en": "{player_s:0003}, yes?{page}{nl}That {player_s:0001}{nl}Jewels. Good?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

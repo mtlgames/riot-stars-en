@@ -2,27 +2,28 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (phase 5 engine spike and marker build passed 2026-12-25). Last build:
-  `build/riot-stars_en.bin`, SHA-1 `660c2318bc37c467a2fb6812a0006a0db7cd1afe` (hooks in, no English yet; smoke ok).
+- **Phase:** 7. Insert, fit, check (phase 6, translation, passed 2026-12-25). Last build: `build/riot-stars_en.bin`,
+  SHA-1 `12c24fb9473abf82e42e8fdfd61303a88449018b`, with all text, graphics and movie text in English; smoke ok.
 - **Done:**
-  - Phases 1-4: recon in `docs/re/`; `tools/debug/warp.lua` + `scenes.tsv` (98 scenes); identity build; `script/` JSON
-    (29,225 entries, 16,189 to translate). No earlier patch found.
-  - Phase 5: English draws in all 5 EXEs (two letters a cell, no layout change; proportional 8x8 names), the entered
-    name included. `tools/build.py` now inserts every `en` in `script/`. Design: `docs/re/text.md` §English text.
-    Boxes measured: `docs/boxes.tsv` (41); gate: `tools/boxcheck.py`; all printable ASCII checked with `tools/torture.py`.
-- **Next (phase 6):** copy `batches.py` from the skill, set up `glossary.md`, briefs and batches; use the box limits in
-  `docs/boxes.tsv` as each group's width; redraw the graphics in `docs/re/graphics.md` beside the text.
-- **For the translators' brief:**
-  - Dialogue is 24 letters by 4 lines a page. Battle dialogue wraps mid-word and town dialogue cuts the line off, so break
-    every line yourself.
-  - 6,180 town strings repeat slot 40's class and item descriptions: translate once, copy by `jp`.
-  - Record sizes: chapter number 8 letters, chapter title 12 (tight), names 18. Small-font names also have a pixel limit
-    (unit names 56 px); `boxcheck.py` checks it.
-  - Memory card titles stay full-width Latin, and the chapter digits land on fixed cells.
-  - SCRIPT.BIN slot 41 has only about 350 bytes free: its text can grow by about nothing. `insert.py` stops on overflow.
-- **Later:** translated graphics and movies' text (phase 6); save editor + stress saves (phase 8, no `--sav-cases` yet);
-  `unit_names[455]` differs between EXEs (`レイス` / `ゴースト`).
-- **Open bugs:** none in a build. QA limit: movies can't play headless (`docs/re/engine.md`).
-- **Not checked:** save titles in English (the marker leaves `序章クリア` etc. Japanese: full-width only); the class-change list (labels "OK"/"NO" in `script/small/main1.json`) and the damaged-save message on
-  screen; keyboard input in the PCSX-Redux GUI (needs a person); XA movie audio for speech.
-- **Waiting on the user:** nothing blocking.
+  - Phases 1-5: recon in `docs/re/`; `tools/debug/warp.lua` + `scenes.tsv` (98 scenes); identity build; `script/` JSON;
+    English drawn in all 5 EXEs (`docs/re/text.md` §English text); 41 measured boxes (`docs/boxes.tsv`).
+  - Phase 6: all 42 batches (4,852 distinct strings) translated, each read by the review agent and again chapter by
+    chapter (16 chapters); Critical and Important findings fixed. Names and terms: `glossary.md`; voices:
+    `docs/style-reference.md`; plot: `docs/synopsis.md`. Graphics rows all redrawn (`docs/re/graphics.md`), the staff names
+    in the ending movies and the unit names in the opening too.
+  - Seen in game on the English build: every KOUSEI window, name entry, title menu, a town menu, chapter card 1, the first
+    intermission. `tools/boxshots.py --cue build/riot-stars_en.cue --out work/qa/shots_en --intro 16170` takes them.
+- **Next (phase 7):** set the phase's `check` (lint, boxcheck, `romdiff`-style test in `tests/test_insert.py`, build);
+  tick `docs/polish.md`.
+- **For phase 8 to look at:** the Move/Army/System buttons, popups, race and casino art in motion; healing cost and
+  "learned" rows (numbers drawn into blanks); terrain effects (Evade, Ambush); shops with a 6-digit price; chapter cards
+  2-5; an odd-length hero name (it is padded in front, so `Hey, {player}` shows two spaces for some names).
+- **Later:** save editor + stress saves (phase 8, no `--sav-cases` yet).
+- **Open bugs:** none known. QA limit: movies can't play headless (`docs/re/engine.md`), so movie text was checked as
+  decoded frames only.
+- **Not checked:** the class-change list and the damaged-save message on screen; keyboard input in the PCSX-Redux GUI
+  (needs a person); XA movie audio for speech.
+- **Waiting on the user:** nothing blocking. Two notes:
+  - The readings of some staff names are guesses (`docs/re/graphics.md` §Movies).
+  - About 8,600 movie sectors are encoded again, so the patch carries that much changed video; phase 9's `patchaudit.py`
+    may ask for a ruling on it.

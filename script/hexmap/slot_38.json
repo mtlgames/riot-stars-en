@@ -698,7 +698,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、強がりおって。{nl}このマラナにとっては{nl}お前たちなど{nl}まだまだヒヨッ子だ！{page}{nl}今、降伏するなら{nl}死罪だけは無きよう{nl}進言してやってもよいぞ。{nl}",
-  "en": "Hmph, big words. To the{nl}great Marana, you're{nl}still wet behind the{nl}ears!{page}{nl}Surrender now, and I{nl}might just put in a word{nl}to spare you the death{nl}penalty.",
+  "en": "Hmph, big words. To{nl}Marana, you're still wet{nl}behind the ears!{page}{nl}Surrender now, and I{nl}might just put in a word{nl}to spare you the death{nl}penalty.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1066,7 +1066,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "このまま、北上するなら{nl}僕も一緒に{nl}連れてってくれないか！{nl}{page}僕の父が、この先で{nl}新しい機械兵を連れて{nl}反乱軍を{nl}抑えているらしいんだ。",
-  "en": "If you're heading on{nl}north, please take me{nl}with you!{page}{nl}They say my father is up{nl}ahead, holding down the{nl}rebels with new{nl}automatons.",
+  "en": "If you're heading north,{nl}please take me with you!{page}{nl}They say my father is up{nl}ahead, suppressing the{nl}rebels with new{nl}automatons.",
   "max": null,
   "status": "done",
   "notes": ""

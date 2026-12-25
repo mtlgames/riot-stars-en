@@ -1002,7 +1002,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}",
-  "en": "Yes, sir!{nl}",
+  "en": "At once!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1274,7 +1274,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}",
-  "en": "Yes, sir!{nl}",
+  "en": "At once!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

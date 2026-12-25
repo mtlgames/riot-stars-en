@@ -50,6 +50,7 @@ SMALL = {
 PAD = 0x8140
 # code that compares or writes text itself: address -> (old, new) low half of the instruction, or whole word (None: nop)
 TEXT_CODE = {
+    "main1": {0x800250EC: (6, 8)},  # intermission header: show the 4th cell of "Chapter " (always blank in Japanese)
     "kousei": {  # 80028404 reads letters 11-16 of the terrain text: 回避＄ = evade bonus, 待伏せ = ambush
         0x80028478: (0x89F1, 0x4576), 0x80028488: (0x94F0, 0x6164), 0x8002849C: None,  # "Evad"; the 3rd cell varies
         0x800284B0: (0x91D2, 0x416D), 0x800284C0: (0x959A, 0x6275), 0x800284D4: (0x82B9, 0x7368)},  # "Ambush"

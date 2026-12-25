@@ -858,7 +858,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "その通りだ。そして、{nl}父の不在の間、国政は{nl}政務大臣のツェペリ卿を{nl}中心に取り行っていた。{page}{nl}しかし、{nl}ある日、異変が起こった。{page}{nl}宮廷第２軍の{nl}フェルナンド将軍が、{nl}『獅子の勲章』を持って{nl}現れたのだ。",
-  "en": "Quite so.{page}{nl}And in his absence, the{nl}Minister of State, Lord{nl}Zeppeli, saw to the{nl}affairs of the kingdom.{page}{nl}But one day, something{nl}strange happened.{page}{nl}General Fernando of the{nl}2nd Army appeared,{nl}carrying the \"Lion{nl}Medal\".",
+  "en": "Quite so.{page}{nl}And in his absence, the{nl}Minister of State, Lord{nl}Zeppeli, saw to the{nl}affairs of the kingdom.{page}{nl}But one day, something{nl}strange happened.{page}{nl}General Fernando of the{nl}2nd Army appeared,{nl}carrying the 'Lion{nl}Medal'.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1754,7 +1754,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あれ？",
-  "en": "It?",
+  "en": "Huh?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2410,9 +2410,9 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}！",
-  "en": "",
+  "en": "{player_s:0000}!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

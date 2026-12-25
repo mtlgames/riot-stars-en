@@ -618,7 +618,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}回復",
-  "en": "  {nl}  {nl}Recover",
+  "en": "  {nl}  {nl}Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14666,7 +14666,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "変な　おじいさんが{nl}住み着いてる　ほこらよ。{nl}「生き返りの秘法」なんて{nl}本当に　あるのかなあ。",
-  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}'Art of Revival'.",
+  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}\"Art of Revival\".",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15530,7 +15530,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここに　ほーせきが{nl}あるんだって。",
-  "en": "They say there are{nl}jewels in here!",
+  "en": "They say there's a jewel{nl}here!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15674,7 +15674,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "なんこーふらくの、{nl}バウアーの砦。{nl}まさか、自分たちで{nl}攻めることになるなんて。",
-  "en": "Fort Bauer. It's never{nl}been taken! Who'd have{nl}thought we'd be the ones{nl}attacking it?",
+  "en": "Fort Bauer... It's{nl}im-preg-na-ble! Who'd{nl}have thought we'd be the{nl}ones attacking it?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15770,7 +15770,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "よかった！{nl}飛行船は　ここに{nl}落ちたみたいよ。{nl}急げば　捕まえられるわ。",
-  "en": "Yay! Looks like the{nl}airship came down here.{nl}If we hurry, we can{nl}catch it!",
+  "en": "Yay! Looks like the{nl}airship came down here.{nl}If we hurry, we can{nl}catch them!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15914,7 +15914,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "活気のある港街よ。{nl}でも　品揃えが{nl}マーベラスに　負けるから{nl}いまいち影が薄いのよね。",
-  "en": "It's a lively port town.{nl}But Marvelas has more{nl}stuff to buy, so nobody{nl}really notices it.",
+  "en": "It's a busy port town.{nl}But Marvelas has way{nl}better shops, so nobody{nl}really notices it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16298,7 +16298,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "変な　おじいさんが{nl}住み着いてる　ほこらよ。{nl}「生き返りの秘法」なんて{nl}本当に　あるのかなあ。",
-  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}'Art of Revival'.",
+  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}\"Art of Revival\".",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16538,7 +16538,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "うーん、てーこく軍が{nl}こんな所に　何の用だろ？",
-  "en": "Hmm, what does the{nl}Imperial Army want in a{nl}place like this?",
+  "en": "Hmm, what does the{nl}Empire want in a place{nl}like this?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17962,7 +17962,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "わたしの　ふるさとの村よ{nl}みんな、{nl}元気に　してるかなあ。",
-  "en": "It's my home village! I{nl}wonder how everyone's{nl}doing.",
+  "en": "It's my home village. I{nl}wonder if everybody's{nl}doing okay.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18010,7 +18010,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "変な　おじいさんが{nl}住み着いてる　ほこらよ。{nl}「生き返りの秘法」なんて{nl}本当に　あるのかなあ。",
-  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}'Art of Revival'.",
+  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}\"Art of Revival\".",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18634,7 +18634,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ファリーナは　本当は{nl}カーラインの領地なんだよ{nl}今は　てーこくに{nl}占領されちゃってるけど。",
-  "en": "Farina's really part of{nl}Carline, you know. The{nl}Empire's taken it over{nl}right now, though.",
+  "en": "Farina really belongs to{nl}Carline, you know. But{nl}the Empire's taken it{nl}over for now.",
   "max": null,
   "status": "done",
   "notes": ""

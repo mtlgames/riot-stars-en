@@ -42,6 +42,13 @@ def test_menu_rows():
     assert out.endswith("three.{page}{nl}  Spare her{nl}  No")
 
 
+def test_wide_ascii_needs_english_and_keeps_its_rows():
+    e = ENTRIES["hexmap_36_0005"]  # Eurus's machine code: no kana, starts on a new row
+    assert batches.needs_english({**e, "en": ""})
+    assert batches.needs_english({**ENTRIES["hexmap_43_0116"], "en": ""})  # only the hero's name
+    assert batches.layout(e, "{nl} ori v1,zero{nl} sll v1,$00a") == "{nl} ori v1,zero{nl} sll v1,$00a"
+
+
 def test_fixed_box_too_long():
     e = first("help")
     assert batches.width_problems(e, batches.layout(e, "word " * 30))

@@ -1194,7 +1194,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これなら{nl}何とかなるわ。{nl}少しの間、{nl}踏ん張ってて！！",
-  "en": "I think I can manage{nl}this. Please, hold out{nl}just a little longer!",
+  "en": "This should do it! Hold{nl}on just a little longer!",
   "max": null,
   "status": "done",
   "notes": ""

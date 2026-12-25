@@ -522,7 +522,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとう、助かったわ。{nl}あなた方、宮廷軍ね。{nl}第何軍？",
-  "en": "Thank you, you saved me.{nl}You're Royal Army,{nl}aren't you? Which{nl}division?",
+  "en": "Thank you, you saved me.{nl}You're Royal Army,{nl}aren't you? Which army?",
   "max": null,
   "status": "done",
   "notes": ""

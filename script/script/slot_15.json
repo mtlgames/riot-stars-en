@@ -602,7 +602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}ね？{nl}ええと、それなら{nl}{player_s:0001}ジュエルで{nl}買い取らせてもらうわ。{page}",
-  "en": "The {player_s:0003}{nl}is it? Let me see...{nl}I'll buy that from you{nl}for {player_s:0001} Jewels.{page}{nl}",
+  "en": "The {player_s:0003},{nl}is it? Let me see...{nl}I'll buy that from you{nl}for {player_s:0001} Jewels.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
