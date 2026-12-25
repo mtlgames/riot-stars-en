@@ -30,6 +30,7 @@ STATUS = [("IMDATA/INTER.BIN", 0x27000), ("TACTICS/INICHR.BIN", 0x11000)]
 NAMES = [("IMDATA/INTER.BIN", 0x16000), ("TACTICS/INICHR.BIN", 0)]
 BATTLE = [("TACTICS/INICHR.BIN", 0x66000), ("TACTICS/EFFECT.BIN", 0x11000)]
 RACE = [("IMDATA/KEIBA.BIN", 0x29800)]
+TICKER = [("IMDATA/KEIBA.BIN", 0x148A8)]  # 8 rows of the horses' sheet: raw 8bpp, 256 wide, no TIM header
 CARDS = [("IMDATA/TRUMP.BIN", 0x15800)]
 # copies, cleared rect (x, y, w, h), fill index (a pair: checkerboard; a dict: old index -> new), text, font, text x y, ink, shadow index,
 # shadow offsets. The game puts 総 + ユニット/キャラクター + 数 together from three pieces: now blank + Unit/Member + s.
@@ -47,6 +48,7 @@ ROWS = [
     (BATTLE, (64, 240, 112, 16), 0, "Back Attack", "8x16", (76, 240), 15, 1, RIGHT),
     (RACE, (185, 45, 7, 9), (15, 121), "", "5x8", (0, 0), 9, None, ()),
     (RACE, (145, 54, 47, 10), (15, 121), "to race", "5x8", (149, 55), 9, None, ()),
+    (TICKER, (45, 0, 66, 8), 0, "to race", "5x8", (54, 0), 9, 15, [(1, 0)]),
     (RACE, (96, 104, 33, 10), {37: 88, 38: 88}, "DERBY", "5x8", (99, 104), 37, None, ()),  # sponsor boards behind a hedge
     (RACE, (67, 151, 53, 14), {88: 82, 116: 82}, "GO!", "3x5", (68, 151), 116, None, ()),
     (RACE, (67, 151, 53, 14), {}, "SNOW PARADISE", "3x5", (68, 156), 88, None, ()),
@@ -75,6 +77,9 @@ class Tim:
     """Pixel access to one indexed TIM inside a bytearray."""
 
     def __init__(self, data, at):
+        if data[at:at + 4] != b"\x10\0\0\0":  # raw pixels (TICKER)
+            self.data, self.bpp, self.w, self.h, self.start, self.stride = data, 8, 256, 8, at, 256
+            return
         self.data, self.bpp = data, (4, 8)[struct.unpack_from("<I", data, at + 4)[0] & 3]
         pos = at + 8
         pos += struct.unpack_from("<I", data, pos)[0]
@@ -143,6 +148,8 @@ def main():
         for name, at in copies:
             draw(Tim(work.setdefault(name, bytearray(fresh[name])), at), *row)
     for name, at in seen:
+        if (name, at) in TICKER:
+            continue  # no palette of its own
         a, b = (tim_at(bytes(d[name]), at)[0] for d in (fresh, work))
         both = Image.new("RGB", (a.width * 2 + 4, a.height), (90, 0, 90))
         both.paste(a, (0, 0))

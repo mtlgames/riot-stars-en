@@ -97,6 +97,7 @@ def main():
     a = ap.parse_args()
     if a.intro:
         STATES[0]["inter"] = f"intermission@{a.intro + 1500}%{a.intro}:-200 cross6 -100 circle6 -100 circle6 -300 circle6 -200 square6 -200 cross6"
+        STATES[1]["map"] = "inter+@900:-20 circle6 -300 circle6 -250 circle6 -100 up6"  # one page more to press; end on a town
     (ROOT / a.out).mkdir(parents=True, exist_ok=True)
     (ROOT / "work/ms").mkdir(parents=True, exist_ok=True)
     todo = {k: v for k, v in SHOTS.items() if not a.boxes or k in a.boxes}

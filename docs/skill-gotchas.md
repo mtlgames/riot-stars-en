@@ -25,3 +25,6 @@
 - `graphics.md`: text baked into a PS1 movie can be redrawn in place: decode MDEC v3, change only the macroblocks with text, soften or coarsen until the frame fits its old size (`tools/mdec.py`, `tools/movies.py`).
 - `review_agent.py`: keep reports in one folder per run: a second run over the same names deletes the finished ones first.
 - `emulator-qa.md`: another repo's emulators use the same slot limit; a queued run looks like a hang. The run log says "waiting for a free emulator slot".
+- `graphics.md` §Survey: a TIM-only sweep misses raw pixel sheets: the race ticker existed twice, and the copy on screen had no TIM header. Draw every gap between TIMs as a grey sheet, and photograph each redrawn row in game.
+- `translation.md`: lint that looks for kana/kanji passes lines that are only a name or wide ASCII ({player}！, ＴＡＲＧＥＴ); test for any text outside control codes.
+- `pipeline.md` §Width gate: a box size taken from the record, not from the screen, hid a clipped header (the code mapped 3 of 4 cells).

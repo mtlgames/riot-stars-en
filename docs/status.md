@@ -3,7 +3,7 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 7. Insert, fit, check (phase 6, translation, passed 2026-12-25). Last build: `build/riot-stars_en.bin`,
-  SHA-1 `12c24fb9473abf82e42e8fdfd61303a88449018b`, with all text, graphics and movie text in English; smoke ok.
+  SHA-1 `d846e752e7ffcee489039998046847d5156ceba0`, with all text, graphics and movie text in English; smoke ok.
 - **Done:**
   - Phases 1-5: recon in `docs/re/`; `tools/debug/warp.lua` + `scenes.tsv` (98 scenes); identity build; `script/` JSON;
     English drawn in all 5 EXEs (`docs/re/text.md` §English text); 41 measured boxes (`docs/boxes.tsv`).
@@ -11,11 +11,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     chapter (16 chapters); Critical and Important findings fixed. Names and terms: `glossary.md`; voices:
     `docs/style-reference.md`; plot: `docs/synopsis.md`. Graphics rows all redrawn (`docs/re/graphics.md`), the staff names
     in the ending movies and the unit names in the opening too.
-  - Seen in game on the English build: every KOUSEI window, name entry, title menu, a town menu, chapter card 1, the first
-    intermission. `tools/boxshots.py --cue build/riot-stars_en.cue --out work/qa/shots_en --intro 16170` takes them.
+  - Seen in game on the English build: battle windows, name entry, title menu, chapter card 1, town menu, shop list, world
+    map, Move/Army/System menu, options, save, status and stage screens, the race's bet screen. `tools/boxshots.py --cue build/riot-stars_en.cue --out work/qa/shots_en --intro 16170` takes them.
 - **Next (phase 7):** set the phase's `check` (lint, boxcheck, `romdiff`-style test in `tests/test_insert.py`, build);
-  tick `docs/polish.md`.
-- **For phase 8 to look at:** the Move/Army/System buttons, popups, race and casino art in motion; healing cost and
+  `docs/polish.md` is ticked.
+- **For phase 8 to look at:** popups, race and casino art in motion; healing cost and
   "learned" rows (numbers drawn into blanks); terrain effects (Evade, Ambush); shops with a 6-digit price; chapter cards
   2-5; an odd-length hero name (it is padded in front, so `Hey, {player}` shows two spaces for some names).
 - **Later:** save editor + stress saves (phase 8, no `--sav-cases` yet).
