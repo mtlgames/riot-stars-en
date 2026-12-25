@@ -57,13 +57,13 @@ Portrait numbers: `docs/faces.tsv`; if the portrait and the voice disagree, trus
 | Anselmo | 私, しろ, 穀潰しども | Sneering bureaucrat, orders and insults: "And where have you been loafing?" | "You lot", "Lord Helfer" |
 | Fernando | 私, ておるな, おのれ | Pompous and shrill, brags up, whines down; "How dare they!" | "Your Highness" (oily) |
 | Lyon | 私, だ, 申し遅れた | Calm, honourable officer; short and weighty | "Sykes", `you` |
-| Alfred | 僕, だよ, 君 | Young gentleman: polite, warm, owns his mistakes | Bare names (君 on the hero is dropped) |
+| Alfred | 僕, だよ, 君 | Young gentleman: polite, warm, owns his mistakes | Bare names; the hero `-kun` |
 | Cress | 私, 貴官, だ, 馬鹿者 | Crisp officer's orders; kindness comes out as a scolding. No feminine softeners | The name, "you fool" |
 | Princess Caviar | 私, なさい, わよ | Two registers: girlish and impulsive among the 9th, icy royal "You will..." to courtiers | The name; "Nacor" |
-| Prince Foag | 私, だ, 君 | Soft-spoken, responsible, apologises; a little grander in Upmeads | Hero by bare name; "Truffe", "Caviar" |
-| Prince Truffe | 僕, んだ | Younger brother: earnest, blunt | "Brother"; hero by bare name |
+| Prince Foag | 私, だ, 君 | Soft-spoken, responsible, apologises; a little grander in Upmeads | Hero `-kun`; "Truffe", "Caviar" |
+| Prince Truffe | 僕, んだ | Younger brother: earnest, blunt | "Brother"; hero `-kun` |
 | Marana | 私, せんか！！ | Blustering coward: shouts, flatters, begs | "You there!" |
-| Kings of Rebaque, Leclere | 予/私, ですぞ, おります | Gracious old rulers in plain polite English, "my friend" | "You"; hero by bare name (殿 dropped) |
+| Kings of Rebaque, Leclere | 予/私, ですぞ, おります | Gracious old rulers in plain polite English, "my friend" | "You"; hero `-dono` |
 | Mayor of Limrose | ですぞ, ~で極楽 | Jolly host, rhymes and puns: his motto is "Life's a treat on easy street" | "My dear 9th" |
 
 ## Voices: Empire, demons, monsters
@@ -80,7 +80,7 @@ Portrait numbers: `docs/faces.tsv`; if the portrait and the voice disagree, trus
 | Maya | マヤ for herself, あら, ちょうだい | Spoiled doll: "Maya's bored", "my cuties" | "Cutie", "boys" |
 | Seti | あたし, わね, キャハハ, 坊や | Teasing cat with a mouse: "Aww, time's up!", "little boy" | "Little boy", "Yuiti" |
 | Yuiti | 俺, だな | Flat, bored, minimal | "Humans" |
-| Treize, lesser demons | 我々 / katakana オマエタチ | Treize: haughty race talk. Katakana lines: broken English, "HUMANS NOT ALLOWED" without capitals: "Humans not allowed!" | "Lowly humans" |
+| Treize, lesser demons | 我々 / katakana オマエタチ | Treize: haughty race talk. Katakana lines: broken English: "Never forgive humans! You wreck home." | "Lowly humans" |
 | Lizardmen | all katakana, no particles, ゲロゲロ | Broken grammar, no articles, proud: "You strong. Strong one is best. Ribbit." Keep "Ribbit", Timmie comments on it | "You" |
 | Orcs | ブヒ | "Oink" at the start or end, dim and greedy: "That slab must be worth plenty, oink!" | "You" |
 | Tasim and Kasim | 兄弟, echo questions | Two big children echoing each other: "What do we do, brother?" / "What DO we do, brother?" | "Brother" |

@@ -53,7 +53,10 @@ TOKEN = re.compile(r"\{[^}]*\}|\[[0-9A-F]{2}\]")  # control codes and placeholde
 FREE = {"{nl}", "{page}", "{sep}", "{nul}"}  # layout codes; {sep}/{nul} end fixed records and insert.py adds them
 VARIABLE = r"\{player[^}]*\}"  # a name or number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # kept (D1), but 様 is also "Lord"/"Your Highness" by the glossary, so reviewers judge them
+# kept (D1). 様 is also "Lord"/"Your Highness" by the glossary, so reviewers judge that one
+HONORIFICS = {"さん": "-san", "くん": "-kun", "君": "-kun", "ちゃん": "-chan", "殿": "-dono"}
+HERO = r"\{player(?:_s)?:0000\}(?:\{nl\})?"  # the hero's name is a code, not a glossary row
+COMMON = {"隊長", "踊り子", "ホビット", "オヤジ"}  # glossary rows that are no names: 隊長さん is "Captain"
 NEWLINE = "{nl}"
 PADS = set()
 LISTS = set()
@@ -69,6 +72,7 @@ TAIL = re.compile(r"(\{nl\}|\{page\})*$")
 MENU_AT = re.compile(r"\[FF\]\[F7\]\[00\]\[(..)\]\[00\]\[..\]\[00\]\[(..)\]")  # options, row of the first
 _BOX = {}  # entry id -> box (tools/boxcheck.py)
 _REP = {}  # entry id -> id of the first entry with the same Japanese in the same box: translated once, written to all
+OWN = {"script_41_0807"}  # translated on its own: あれ？ is "Huh?" here and "Have what?" in script_01_0109
 _WIDE = {}  # box -> letters a line in docs/boxes.tsv
 _WHO = {}  # entry id -> speaker
 
@@ -80,7 +84,7 @@ def docs():
         first = {}
         for e, box in boxcheck.boxes(files):
             _BOX[e["id"]] = box
-            _REP[e["id"]] = first.setdefault((e["jp"], box), e["id"])
+            _REP[e["id"]] = e["id"] if e["id"] in OWN else first.setdefault((e["jp"], box), e["id"])
         for r in speakers.rows(ROOT / "docs/boxes.tsv"):
             _WIDE[r[0]] = int(r[2])
         known = speakers.names()
@@ -256,7 +260,8 @@ def story(synopsis):
         elif out and line.lower().startswith("scripts:"):
             for g in line.split(":", 1)[1].split():
                 for path in sorted(SCRIPT.glob(g)):
-                    out[-1][1].extend(files[path])
+                    # an EXE's file is mostly names and menus: only its spoken lines belong to a chapter
+                    out[-1][1].extend(e for e in files[path] if path.parent.name != "exe" or box_of(e) in TALK)
     return out
 
 
@@ -342,6 +347,8 @@ def problems(entry, en, terms):
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
+    if re.search(r"\{player_s:000[1-6]\}[^ {]", en):  # drawn in 2-letter cells: an odd-length name leaves a blank
+        out.append("item, class or number not followed by a space or line end")
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms if not wide else ():  # the memory card titles use the short forms of the menu
@@ -356,9 +363,11 @@ def problems(entry, en, terms):
         out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and re.search(rf"\b{re.escape(a)}\b", en)]
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
-    names = [j for jps, _, _ in terms for j in jps]
+    names = [j for jps, _, _ in terms for j in jps if j not in COMMON]
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+        if jp_form not in jp or en_form.lower() in en.lower():  # before the slow scan over every glossary name
+            continue
+        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) or re.search(HERO + jp_form, jp):
             out.append(f"honorific {jp_form} needs {en_form}")
     return out + width_problems(entry, en) + (stub(en, jp) if box_of(entry) in ("help", "skill_help") else [])
 

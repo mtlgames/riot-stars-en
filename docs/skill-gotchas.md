@@ -28,3 +28,7 @@
 - `graphics.md` §Survey: a TIM-only sweep misses raw pixel sheets: the race ticker existed twice, and the copy on screen had no TIM header. Draw every gap between TIMs as a grey sheet, and photograph each redrawn row in game.
 - `translation.md`: lint that looks for kana/kanji passes lines that are only a name or wide ASCII ({player}！, ＴＡＲＧＥＴ); test for any text outside control codes.
 - `pipeline.md` §Width gate: a box size taken from the record, not from the screen, hid a clipped header (the code mapped 3 of 4 cells).
+- `translation.md` §Review: text shown to reviewers without the waits that layout adds makes every multi-speaker line look run together: say so in the prompt, or show those waits (`tools/review.py` NOTE).
+- `translation.md` §Review: a reviewer always finds new Minors, and two rounds can ask for opposite wordings. Fix Critical/Important plus real defects, then rule on the rest in `docs/polish.md` once a chapter is `ok`; each extra edit costs that chapter another review.
+- `translation.md` §Batches: strings outside the batches (menus, prompts, `small/`) and name tables are easy to leave unreviewed: compare the reviewed ids with all ids before calling the pass done.
+- `graphics.md` §Survey: small labels can be tile numbers written by code or kept as data (race result: 1着, 払い戻し). When the font sheet's kana tiles are reused, look for those numbers in every EXE and force the screen with a poke.

@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クリミア博士、{nl}反乱軍です・・・！！",
-  "en": "Dr. Crimea, it's the{nl}rebels...!!",
+  "en": "Dr. Crimea, it's the{nl}rebels...!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -218,7 +218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さん・・・・！！{nl}もう帰ろう。{nl}昔みたいに{nl}飛行船の研究をしよう。",
-  "en": "Father...!! Let's go{nl}home. Let's work on{nl}airships together, like{nl}we used to.",
+  "en": "Father...! Let's go{nl}home. Let's work on{nl}airships together, like{nl}we used to.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -378,7 +378,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとう！！",
-  "en": "Thank you!!",
+  "en": "Thank you!",
   "max": null,
   "status": "done",
   "notes": ""

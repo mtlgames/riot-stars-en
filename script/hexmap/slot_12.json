@@ -362,7 +362,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "助かったぜ、あんちゃん！{nl}俺は　この街で{nl}道場を開いている{nl}武闘家のシロンってんだ。{page}{nl}助けられついでってわけ{nl}じゃないが、頼みがある。{nl}俺をあんた達の仲間に{nl}加えてくんねえか？{page}{nl}帝国にはちょっとした{nl}因縁があってな。{nl}奴らを許しちゃ{nl}おけねえんだ。{page}{nl}これでも、その道じゃ{nl}名の知れた武闘家だ。{nl}必ず役に立ってみせるぜ。{nl}",
-  "en": "You saved me, buddy!{nl}Name's Shiron. I'm a{nl}martial artist, got a{nl}dojo here in town.{page}{nl}Not to push my luck, but{nl}I've got a favor to ask.{nl}Let me join you, will{nl}you?{page}{nl}I've got a score to{nl}settle with the Empire.{nl}No way I'm letting them{nl}off.{page}{nl}I'm pretty well known in{nl}my line of work. You'll{nl}be glad you've got me,{nl}buddy.",
+  "en": "You saved me, buddy!{nl}Name's Shiron. I'm a{nl}martial artist, got a{nl}dojo here in town.{page}{nl}Not to push my luck, but{nl}I've got a favor to ask.{nl}Let me join you, will{nl}you?{page}{nl}I've got a score to{nl}settle with the Empire.{nl}No way I'm letting them{nl}off.{page}{nl}I'm pretty well known in{nl}my line of work. You'll{nl}be glad you've got me.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

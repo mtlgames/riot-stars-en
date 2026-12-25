@@ -35,7 +35,7 @@ def dialogue_font():
     return bytes(out)
 
 
-SPACE = 3  # advance of a blank in the small font
+SPACE = 2  # advance of a blank in the small font (3 px of air between words)
 
 
 def small_font():
@@ -60,9 +60,9 @@ def small_font():
 
 
 def small_width(text):
-    """Pixels the small font needs for text (tools/asm/small.asm draws at most 72)."""
+    """Pixels the small font needs for text (tools/asm/small.asm draws at most 72); the last letter's shadow may be cut."""
     f = small_font()
-    return sum(f[(ord(c) - 32) * 8] & 7 for c in text.rstrip())
+    return max(0, sum(f[(ord(c) - 32) * 8] & 7 for c in text.rstrip()) - 1)
 
 
 if __name__ == "__main__":

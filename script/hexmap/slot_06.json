@@ -266,7 +266,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は・・・{nl}リッジ！！{nl}よう、サイクスか。{nl}久しぶりだな。{nl}王国一の弓使い、{nl}リッジ様が助太刀してやるぜ{nl}どうして{nl}お前が　こんな所に。{nl}匿名希望のリオンって{nl}おっさんに頼まれてね。{nl}リオンが？{nl}・・・おせっかいな男だ。{nl}ということで{nl}隊長さん、{nl}世話になるぜ。{nl}",
-  "en": "You... Ridge!{nl}Hey, Sykes. Been a{nl}while.{page}{nl}The great Ridge, best{nl}bow in the kingdom, is{nl}here to lend a hand!{page}{nl}What the hell are you{nl}doing here?{page}{nl}Some guy named Lyon,{nl}who'd like to stay{nl}anonymous, asked me to.{page}{nl}Lyon did? ...That damn{nl}busybody.{page}{nl}So there you have it,{nl}Captain. Guess I'm{nl}tagging along.{nl}",
+  "en": "You... Ridge!{page}{nl}Hey, Sykes. Been a{nl}while. The great Ridge,{nl}best bow in the kingdom,{nl}is here to lend a hand!{page}{nl}What the hell are you{nl}doing here?{page}{nl}Some guy named Lyon,{nl}who'd like to stay{nl}anonymous, asked me to.{page}{nl}Lyon did? ...That damn{nl}busybody.{page}{nl}So there you have it,{nl}Captain. Guess I'm{nl}tagging along.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "奴らは、黒の騎士団・・・{nl}帝国ん中でも{nl}札付きの悪党ども{nl}じゃねえか。{page}{nl}こいつは、{nl}いくら何でも{nl}ちょっとヤバいぜ、{nl}９軍の皆さんよぉ。",
-  "en": "That's the Black{nl}Knights... The most{nl}notorious scum in the{nl}whole Empire!{page}{nl}Man, even for me this is{nl}real bad news, folks of{nl}the 9th.",
+  "en": "That's the Black{nl}Knights... The most{nl}notorious scum in the{nl}whole Empire!{page}{nl}Man, this is way too{nl}nasty for you folks in{nl}the 9th.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1354,7 +1354,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "サイクスのおっさんか。{nl}げっ、つ、強えじゃねえか。{nl}しかたねえ。{nl}マーティン、パーシバル、{nl}退くぞ！{nl}甘く見ない方がいいぞ。{nl}あいつが本気になったら、{nl}こんなもんじゃない。{nl}知ってるのか？サイクス。{nl}ああ。カーラインきっての弓使いと呼ばれた男だ。{nl}・・・{nl}",
-  "en": "Old Sykes, is it? Whoa,{nl}h-he's tough! Oh well.{nl}Martin, Percival, fall{nl}back!{page}{nl}Better not underestimate{nl}him. When he gets{nl}serious, he's a damn{nl}sight tougher than that.{page}{nl}You know him, Sykes?{nl}Yeah. They used to call{nl}him the finest archer in{nl}Carline.{page}{nl}...{nl}",
+  "en": "Old Sykes, is it? Whoa,{nl}h-he's tough! Oh well.{nl}Martin, Percival, fall{nl}back!{page}{nl}Better not underestimate{nl}him. When he gets{nl}serious, he's a damn{nl}sight tougher than that.{page}{nl}You know him, Sykes?{page}{nl}Yeah. They used to call{nl}him the finest archer in{nl}Carline.{page}{nl}...{nl}",
   "max": null,
   "status": "done",
   "notes": ""

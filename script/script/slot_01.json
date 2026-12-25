@@ -442,7 +442,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "君が{player_s:0000}君か。{nl}妹が、以前{nl}世話になったそうだね。{nl}",
-  "en": "So you are {player_s:0000}. I{nl}hear you once took good{nl}care of my sister.{nl}",
+  "en": "So you are{nl}{player_s:0000}-kun. I hear you{nl}once took good care of{nl}my sister.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -538,7 +538,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{nl}君たちが{nl}宮廷軍に追われている{nl}という話は聞いている。{page}{nl}しばらくは、{nl}この町に{nl}身を隠すといい。{nl}",
-  "en": "{player_s:0000}, I have heard{nl}that the Royal Army is{nl}after you.{page}{nl}You should lie low in{nl}this town for a while.{nl}",
+  "en": "{player_s:0000}-kun, I have{nl}heard that the Royal{nl}Army is after you.{page}{nl}You should lie low in{nl}this town for a while.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1146,7 +1146,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いや・・・{nl}これではっきりした。{nl}フェルナンド将軍の{nl}勲章は、偽物だ。{page}{nl}{player_s:0000}君、{nl}すまない。{nl}すぐに城へ{nl}向かってくれないか。{page}{nl}偽の勲章を使っていた{nl}ことがわかれば、{nl}フェルナンド将軍を{nl}取り押えることができる。{page}{nl}城へ行って、{nl}ツェペリ卿に{nl}勲章を手渡してくれ。{nl}{page}そうすれば、後は{nl}彼が取りはからって{nl}くれるはずだ。{nl}",
-  "en": "No... Now it is clear.{nl}General Fernando's medal{nl}is a fake.{page}{nl}{player_s:0000}, forgive me,{nl}but could you leave for{nl}the castle at once?{page}{nl}If it comes out that he{nl}has been using a fake{nl}medal, General Fernando{nl}can be arrested.{page}{nl}Go to the castle and{nl}hand the medal to Lord{nl}Zeppeli.{page}{nl}He should see to the{nl}rest.{nl}",
+  "en": "No... Now it is clear.{nl}General Fernando's medal{nl}is a fake.{page}{nl}{player_s:0000}-kun, forgive{nl}me, but could you leave{nl}for the castle at once?{page}{nl}If it comes out that he{nl}has been using a fake{nl}medal, General Fernando{nl}can be arrested.{page}{nl}Go to the castle and{nl}hand the medal to Lord{nl}Zeppeli.{page}{nl}He should see to the{nl}rest.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1450,7 +1450,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{page}{nl}安全を保証すると{nl}言っておきながら{nl}こんな事態になって、{nl}申し訳ない。{page}{nl}だが、事は一刻を争う。{nl}フェルナンド将軍は、{nl}我々が逃げ出したことで{nl}あせっているはずだ。",
-  "en": "{player_s:0000},{page}{nl}I promised you safety,{nl}and now it has come to{nl}this. I am so sorry.{page}{nl}But every moment counts.{nl}Our escape must have{nl}thrown General Fernando{nl}into a panic.",
+  "en": "{player_s:0000}-kun,{page}{nl}I promised you safety,{nl}and now it has come to{nl}this. I am so sorry.{page}{nl}But every moment counts.{nl}Our escape must have{nl}thrown General Fernando{nl}into a panic.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1754,7 +1754,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あれ？",
-  "en": "Huh?",
+  "en": "Have what?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2074,7 +2074,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{nl}そこでお願いがあるのだ。{nl}私と一緒に、城へ{nl}向かってもらえまいか。{page}{nl}フェルナンドが、暴走して{nl}父を殺してしまう{nl}ような事だけは、{nl}何とか避けたいのだ・・・",
-  "en": "{player_s:0000}, that is why I{nl}have a favor to ask.{nl}Would you come to the{nl}castle with me?{page}{nl}If Fernando loses{nl}control, he may kill my{nl}father.{page}{nl}I want to prevent that{nl}at all costs...",
+  "en": "{player_s:0000}-kun, that is{nl}why I have a favor to{nl}ask. Would you come to{nl}the castle with me?{page}{nl}If Fernando loses{nl}control, he may kill my{nl}father.{page}{nl}I want to prevent that{nl}at all costs...",
   "max": null,
   "status": "done",
   "notes": ""

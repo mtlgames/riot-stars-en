@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "タシム、{nl}人間どもが{nl}やって来たぞ！！{nl}",
-  "en": "Tasim, humans are here!!{nl}",
+  "en": "Tasim, humans are here!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -186,7 +186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やっつけよう！！",
-  "en": "Let's bash 'em!!",
+  "en": "Let's bash 'em!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -426,7 +426,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお！！{nl}この島で人間を見るなんて{nl}何年ぶりかのう。{nl}{page}あの塔に　バケモノが{nl}住みついてからというもの{nl}村人の数も{nl}すっかり減ってしまった。{page}{nl}奴ら　何度も{nl}村に　やって来ては{nl}荒らして返るんじゃ。{nl}{page}奴らに何もかも盗られて{nl}これが最後の財産じゃ。{nl}あんたらにやるから、{nl}奴らを退治してくれんか。",
-  "en": "Oh my! How many years{nl}has it been since I saw{nl}a human on this island,{nl}eh?{page}{nl}Ever since those{nl}monsters moved into the{nl}tower, there's hardly a{nl}villager left.{page}{nl}They come to the village{nl}again and again and{nl}wreck the place.{page}{nl}They've robbed us of{nl}everything. This is the{nl}last treasure I've got.{page}{nl}It's yours, sonny, so{nl}won't you get rid of{nl}them for us?",
+  "en": "Well now! How many years{nl}has it been since I saw{nl}a human on this island,{nl}eh?{page}{nl}Ever since those{nl}monsters moved into the{nl}tower, there's hardly a{nl}villager left.{page}{nl}They come to the village{nl}again and again and{nl}wreck the place.{page}{nl}They've robbed us of{nl}everything. This is the{nl}last treasure I've got.{page}{nl}It's yours, so won't you{nl}get rid of them for us?",
   "max": null,
   "status": "done",
   "notes": ""

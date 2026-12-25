@@ -698,7 +698,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}君、{nl}すまない。{page}{nl}急な話だが、{nl}私と妹を連れて{nl}すぐにカッフィの港に{nl}向かってくれないか。",
-  "en": "{player:0000}, forgive me.{page}{nl}This is sudden, but{nl}could you take my sister{nl}and me to the port of{nl}Caffi at once?",
+  "en": "{player:0000}-kun, forgive{nl}me.{page}{nl}This is sudden, but{nl}could you take my sister{nl}and me to the port of{nl}Caffi at once?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -890,7 +890,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "船は、カッフィの港に{nl}用意してある。{page}{nl}{player:0000}君、{nl}事は一刻を争う。{nl}装備を整えたら、すぐに{nl}カッフィへ来てくれ！",
-  "en": "A ship is ready in the{nl}port of Caffi.{page}{nl}{player:0000}, there's not a{nl}moment to lose. Gear up,{nl}then come to Caffi at{nl}once!",
+  "en": "A ship is ready in the{nl}port of Caffi.{page}{nl}{player:0000}-kun, there's{nl}not a moment to lose.{nl}Ready your gear, then{nl}come to Caffi at once!",
   "max": null,
   "status": "done",
   "notes": ""

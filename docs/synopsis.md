@@ -317,3 +317,10 @@ Weapon shops (`12` human, `13` hobbit, `14` lizardman), the members' shop (`15`)
 Marvelas (`18`: Maya's undead shop, the pickpocket's hideout, the lost ring), Seneca's workshop (`19`), the insurance office
 (`22`: pays condolence money for the fallen in the smoothest business tone), the hobbit smith (`25`), casino (`26`, `42`) and
 race track (`27`, `43`).
+
+## Battle quotes
+
+scripts: exe/kousei.json
+
+Lines the battle program itself speaks, not one scene: Sykes falls in battle and is out as a fighter, but stays on as adjutant
+(he and the hero talk); a boss's "Unit 4, defeated!?"; the end of the "... obtained!" message.

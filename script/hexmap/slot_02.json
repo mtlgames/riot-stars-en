@@ -778,7 +778,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったくだっ！{nl}アンゼルモのバカ者が、{nl}ガセネタを{nl}つかませおって。{page}{nl}南の街道の方が{nl}楽だとぉ？{nl}湿地帯で　体中{nl}ドロだらけではないか！",
-  "en": "I'll say it was! That{nl}idiot Anselmo sold me a{nl}load of rubbish!{page}{nl}The south road would be{nl}easier, would it!? It{nl}was a swamp! I'm covered{nl}in mud!",
+  "en": "I'll say it was! That{nl}idiot Anselmo fed me a{nl}load of rubbish!{page}{nl}The south road would be{nl}easier, would it!? It{nl}was a swamp! I'm covered{nl}in mud!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -906,7 +906,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうやら、{nl}北の集落に住む{nl}村人のようです。{page}{nl}助けを求めている{nl}様子ですが、{nl}我々も{nl}救援に向かいますか？",
-  "en": "They look like villagers{nl}from the settlement to{nl}the north.{page}{nl}They seem to be asking{nl}for help. Shall we go to{nl}their aid too?",
+  "en": "They look like villagers{nl}from the settlement to{nl}the north.{page}{nl}They seem to be asking{nl}for help. Should we go{nl}to their aid too?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1210,7 +1210,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうやら、{nl}北の集落に住む{nl}村人のようですね。{page}{nl}助けを求めている{nl}様子ですが、{nl}我々も救援に{nl}向かいますか？",
-  "en": "They look like villagers{nl}from the settlement to{nl}the north.{page}{nl}They seem to be asking{nl}for help. Shall we go to{nl}their aid too?",
+  "en": "They look like villagers{nl}from the settlement to{nl}the north.{page}{nl}They seem to be asking{nl}for help. Should we go{nl}to their aid too?",
   "max": null,
   "status": "done",
   "notes": ""

@@ -4116,7 +4116,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "エリス　　　　{nl}",
-  "en": "Ellis",
+  "en": "Eris",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6096,7 +6096,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "クラップス　　{nl}",
-  "en": "Klapps",
+  "en": "Craps",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11766,7 +11766,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "トレジャーハンター{nl}",
-  "en": "Relic Hunter",
+  "en": "Treasure Hunter",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13746,7 +13746,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "いかづちのけん　　{nl}",
-  "en": "Storm Sword",
+  "en": "Bolt Sword",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13764,7 +13764,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "いかづちのけん＋１{nl}",
-  "en": "Storm Sword +1",
+  "en": "Bolt Sword +1",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13782,7 +13782,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "いかづちのけん＋２{nl}",
-  "en": "Storm Sword +2",
+  "en": "Bolt Sword +2",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14088,7 +14088,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "いかずちのヤリ　　{nl}",
-  "en": "Storm Spear",
+  "en": "Bolt Spear",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14106,7 +14106,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "いかずちのヤリ＋１{nl}",
-  "en": "Storm Spear +1",
+  "en": "Bolt Spear +1",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14124,7 +14124,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "いかずちのヤリ＋２{nl}",
-  "en": "Storm Spear +2",
+  "en": "Bolt Spear +2",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14664,7 +14664,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "いかずちのゆみ　　{nl}",
-  "en": "Storm Bow",
+  "en": "Bolt Bow",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14682,7 +14682,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "いかずちのゆみ＋１{nl}",
-  "en": "Storm Bow +1",
+  "en": "Bolt Bow +1",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14700,7 +14700,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "いかずちのゆみ＋２{nl}",
-  "en": "Storm Bow +2",
+  "en": "Bolt Bow +2",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14772,7 +14772,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "アルテミスのゆみ　{nl}",
-  "en": "Artemis Bow",
+  "en": "Artemis's Bow",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14880,7 +14880,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "クラックガン　　　{nl}",
-  "en": "Krak Gun",
+  "en": "Crack Gun",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14898,7 +14898,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "クラックポッド　　{nl}",
-  "en": "Krak Pod",
+  "en": "Crack Pod",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15870,7 +15870,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "いかずちのゆびわ　{nl}",
-  "en": "Storm Ring",
+  "en": "Bolt Ring",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16860,7 +16860,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ソードダンシング　{nl}",
-  "en": "Sword Dancing",
+  "en": "Sword Dance",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17760,7 +17760,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ブラッドサック　　{nl}",
-  "en": "Blood Suck",
+  "en": "Blood Drain",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18120,7 +18120,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "ロケットランチャー{nl}",
-  "en": "Rocket Launch",
+  "en": "Rocket Launcher",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18138,7 +18138,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "クラックレイン　　{nl}",
-  "en": "Krak Rain",
+  "en": "Crack Rain",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19020,7 +19020,7 @@
   "pad": "8140",
   "term": "FFFE",
   "jp": "トレジャーハンター{nl}",
-  "en": "Relic Hunter",
+  "en": "Treasure Hunter",
   "max": null,
   "status": "done",
   "notes": ""

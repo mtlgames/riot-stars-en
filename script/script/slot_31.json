@@ -2826,7 +2826,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ１２をＯＮにします{nl}３章・マーベラスの街の{nl}「古びた館」でモンスター{nl}を買えるようになります。",
-  "en": "Turning flag 12 ON. You{nl}can buy monsters at the{nl}'Old Mansion' in{nl}Marvelas in Chapter 3.",
+  "en": "Turning flag 12 ON. You{nl}can buy monsters at the{nl}\"Old Mansion\" in{nl}Marvelas in Chapter 3.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2906,7 +2906,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ２９を{nl}ＯＮにします。{nl}「森のほこら」で生き返り{nl}が使えるようになります。",
-  "en": "Turning flag 29 ON. You{nl}can use revival at the{nl}'Forest Shrine'.",
+  "en": "Turning flag 29 ON. You{nl}can use revival at the{nl}\"Forest Shrine\".",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2986,7 +2986,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ５４をＯＮにします{nl}４章で{nl}「アップミーズの街」が{nl}出現するようになります。",
-  "en": "Turning flag 54 ON. The{nl}'town of Upmeads'{nl}appears in Chapter 4.",
+  "en": "Turning flag 54 ON. The{nl}\"town of Upmeads\"{nl}appears in Chapter 4.",
   "max": null,
   "status": "done",
   "notes": ""

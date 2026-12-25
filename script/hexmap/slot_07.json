@@ -618,7 +618,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "な、何を・・・！！{nl}",
-  "en": "Wh-What did you say!?{nl}",
+  "en": "Wh-What are you...!?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -922,7 +922,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なーに、{nl}心配入らないさ。",
-  "en": "Relax, there's nothing{nl}to worry about.",
+  "en": "Aw, there's nothing to{nl}worry about.",
   "max": null,
   "status": "done",
   "notes": ""

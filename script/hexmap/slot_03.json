@@ -474,7 +474,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "了解ノロ！{nl}",
-  "en": "Yup, got it!{nl}",
+  "en": "Got it, yup!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -506,7 +506,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それじゃ、{nl}マーベルさんは、{nl}しばらく{nl}避難していて下さい。",
-  "en": "Then you'd better take{nl}shelter for a while,{nl}Marvel-san.",
+  "en": "Then please take shelter{nl}for a while, Marvel-san.",
   "max": null,
   "status": "done",
   "notes": ""

@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "人間許サナイ！{nl}オマエタチ、住家アラス。{nl}ダカラ、俺タチノ敵！{nl}",
-  "en": "Humans not allowed! You{nl}wreck home. So you our{nl}enemy!{nl}",
+  "en": "Never forgive humans!{nl}You wreck home. So you{nl}our enemy!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1482,7 +1482,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}歯ごたえのある{nl}獲物だといいがな。",
-  "en": "Yeah. I hope they put up{nl}a fight.",
+  "en": "Yeah. Hope the prey puts{nl}up a fight.",
   "max": null,
   "status": "done",
   "notes": ""

@@ -300,7 +300,7 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | かぜ薬 / かぜぐすり | Cold Medicine | 72px | | |
 | メンバーカード | Member Card | 72px | | |
 | アルテミスの石 / アルテミスのいし | Artemis Stone | 72px | | |
-| アルテミスの弓 / アルテミスのゆみ | Artemis Bow | 72px | | |
+| アルテミスの弓 / アルテミスのゆみ | Artemis's Bow | 72px | like Athena's Bow | Artemis Bow |
 | 虹のドレス / にじのドレス | Rainbow Dress | 72px | casino prize | |
 | こおりのゆびわ | Ice Ring | 72px | stolen from Konev | |
 | おどりこの指輪 / おどりこのゆびわ | Dancer's Ring | 72px | | |
@@ -387,7 +387,7 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | フォーチュンテラー | Fortune Teller | 72px |  |  |
 | マーシャルマスター | Martial Master | 72px |  |  |
 | ウォーロック | Warlock | 72px |  |  |
-| トレジャーハンター | Relic Hunter | 72px | 'Treasure Hunter' is 74 px | Treasure Hunter |
+| トレジャーハンター | Treasure Hunter | 72px | | Relic Hunter |
 | エンジニア | Engineer | 72px |  |  |
 | プリンセス | Princess | 72px |  |  |
 | オフィサー | Officer | 72px |  |  |
@@ -458,7 +458,7 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | レーヴァテイン | Laevateinn | 72px | Norse myth | Levatein |
 | アイスブランチ | Ice Brand | 72px | a sword; also +1, +2 | Ice Branch |
 | むらさめ | Murasame | 72px |  |  |
-| いかづちのけん | Storm Sword | 72px | いかずち/いかづち in item names = Storm; サンダー = Thunder; also +1, +2 | Thunder Sword |
+| いかづちのけん | Bolt Sword | 72px | いかずち/いかづち in item names = Bolt; サンダー = Thunder; also +1, +2 | Thunder Sword, Storm Sword |
 | ペトロブレード | Petro Blade | 72px |  |  |
 | してんしのけん | Seraph Sword | 72px | してん = 熾天, seraph | Four Angels Sword |
 | くさなぎ | Kusanagi | 72px |  |  |
@@ -471,11 +471,11 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | パルチザン | Partisan | 72px |  |  |
 | グラディウス | Gladius | 72px |  |  |
 | ほのおのヤリ | Flame Spear | 72px | also +1, +2 |  |
-| いかずちのヤリ | Storm Spear | 72px | 'Thunder Spear +2' does not fit; also +1, +2 | Thunder Spear |
+| いかずちのヤリ | Bolt Spear | 72px | 'Thunder Spear +2' does not fit; also +1, +2 | Thunder Spear, Storm Spear |
 | ホーリーランス | Holy Lance | 72px |  |  |
 | せいりゅうのヤリ | Seiryu Spear | 72px |  |  |
 | グングニル | Gungnir | 72px |  |  |
-| くろきしのやり | Black Lance | 72px | used by the Black Knights | Black Knight Spear |
+| くろきしのやり | Black Lance | 72px | 'Black Knight Spear' is 82 px; a lance is a knight's spear, and the help line names the dark knight | Black Knight Spear |
 | ファフニール | Fafnir | 72px |  |  |
 | トクロフのやり | Tokrov Spear | 72px | wood of the トクロフ tree; coined word |  |
 | つきかげ | Moonlight | 72px | spear | Tsukikage |
@@ -494,7 +494,7 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | エルフィンボウ | Elfin Bow | 72px |  |  |
 | アテナのゆみ | Athena's Bow | 72px |  |  |
 | フレイムボウ | Flame Bow | 72px | also +1, +2 |  |
-| いかずちのゆみ | Storm Bow | 72px | also +1, +2 | Thunder Bow |
+| いかずちのゆみ | Bolt Bow | 72px | also +1, +2 | Thunder Bow, Storm Bow |
 | デモンズボウ | Demon's Bow | 72px |  |  |
 | リリスのゆみ | Lilith's Bow | 72px |  |  |
 | アポロンのゆみ | Apollo's Bow | 72px |  |  |
@@ -503,8 +503,8 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | ハイパーアーム | Hyper Arm | 72px |  |  |
 | ライトニングアーム | Lightning Arm | 72px |  |  |
 | パワーバンカー | Power Bunker | 72px |  |  |
-| クラックガン | Krak Gun | 72px | missile arm | Crack Gun |
-| クラックポッド | Krak Pod | 72px |  | Crack Pod |
+| クラックガン | Crack Gun | 72px | missile arm | Krak Gun |
+| クラックポッド | Crack Pod | 72px |  | Krak Pod |
 | ミサイルアーム | Missile Arm | 72px |  |  |
 | クロムレーザー | Chrome Laser | 72px |  |  |
 | サーチレーザー | Search Laser | 72px |  |  |
@@ -538,7 +538,7 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | さむらいのよろい | Samurai Armor | 72px |  |  |
 | みかがみのよろい | Mirror Armor | 72px |  |  |
 | ほのおのゆびわ | Flame Ring | 72px |  |  |
-| いかずちのゆびわ | Storm Ring | 72px |  | Thunder Ring |
+| いかずちのゆびわ | Bolt Ring | 72px |  | Thunder Ring, Storm Ring |
 | せいなるゆびわ | Holy Ring | 72px |  |  |
 | スピードリング | Speed Ring | 72px |  |  |
 | スキルリング | Skill Ring | 72px |  |  |
@@ -565,7 +565,7 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 #### Skills (complete list)
 | レイブパニッシュ | Rave Punish | 72px |  |  |
 | エナジーバースト | Energy Burst | 72px |  |  |
-| ソードダンシング | Sword Dancing | 72px |  |  |
+| ソードダンシング | Sword Dance | 72px |  | Sword Dancing |
 | ソニックブーム | Sonic Boom | 72px |  |  |
 | ナイトスプラッシュ | Knight Splash | 72px | ナイト = knight (spear combo) | Night Splash |
 | ロイヤルチャージ | Royal Charge | 72px |  |  |
@@ -602,7 +602,7 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | フェアリーソング | Fairy Song | 72px |  |  |
 | ウインドストーム | Windstorm | 72px |  |  |
 | ダークスラッシュ | Dark Slash | 72px |  |  |
-| ブラッドサック | Blood Suck | 72px |  |  |
+| ブラッドサック | Blood Drain | 72px |  | Blood Suck |
 | パラライズ | Paralyze | 72px |  |  |
 | イクスプロード | Explode | 72px |  |  |
 | プリズムボディ | Prism Body | 72px |  |  |
@@ -622,8 +622,8 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | イビルスタンプ | Evil Stamp | 72px |  |  |
 | スタンバレット | Stun Bullet | 72px |  |  |
 | スタンバースト | Stun Burst | 72px |  |  |
-| ロケットランチャー | Rocket Launch | 72px | 'Rocket Launcher' is 73 px | Rocket Launcher |
-| クラックレイン | Krak Rain | 72px | skill | Crack Rain |
+| ロケットランチャー | Rocket Launcher | 72px | | |
+| クラックレイン | Crack Rain | 72px | skill | Krak Rain |
 | サンダーボルト | Thunderbolt | 72px |  |  |
 | スピットファイアー | Spitfire | 72px |  |  |
 | デッドリーレイ | Deadly Ray | 72px |  |  |
@@ -751,7 +751,7 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | ウェンディ | Wendy | 56px |  |  |
 | エマ | Emma | 56px |  |  |
 | エミリー | Emily | 56px |  |  |
-| エリス | Ellis | 56px | doubtful |  |
+| エリス | Eris | 56px | in the women's half of the list | Ellis |
 | オリーブ | Olive | 56px |  |  |
 | オリビア | Olivia | 56px |  |  |
 | カチュア | Catiua | 56px | Tactics Ogre; doubtful |  |
@@ -860,7 +860,7 @@ Most place names are 1950s to 1980s Formula 1 drivers; that settles the spelling
 | ギーザ | Giza | 56px |  |  |
 | キラール | Kilar | 56px | composer Wojciech Kilar |  |
 | クーロン | Kowloon | 56px |  |  |
-| クラップス | Klapps | 56px | doubtful |  |
+| クラップス | Craps | 56px | the dice game | Klapps |
 | グランスル | Groundsel | 56px | Watership Down |  |
 | グリック | Glick | 56px | doubtful |  |
 | グルガオン | Gurgaon | 56px |  |  |

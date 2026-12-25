@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファー様、万歳！！",
-  "en": "Long live Lord Helfer!!",
+  "en": "Long live Lord Helfer!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -90,7 +90,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファー様、万歳！！",
-  "en": "Long live Lord Helfer!!",
+  "en": "Long live Lord Helfer!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さっそく来おったか{nl}ネズミども！{nl}それでは{nl}余興の始まりとしよう。{page}{nl}一匹残らず{nl}退治するのだ！！",
-  "en": "Here already, you rats!{nl}Then let the{nl}entertainment begin.{page}{nl}Exterminate them, down{nl}to the last one!!",
+  "en": "Here already, you rats!{nl}Then let the{nl}entertainment begin.{page}{nl}Exterminate them, down{nl}to the last one!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -346,7 +346,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "野ネズミごときに、{nl}私が出るまでもなかろう。{nl}アンゼルモ、{nl}後はそちが指揮を執れ。",
-  "en": "I need hardly trouble{nl}myself with mere field{nl}rats. Anselmo, take{nl}command from here.",
+  "en": "I need hardly trouble{nl}myself with mere rats.{nl}Anselmo, take command{nl}from here.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -554,7 +554,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くそっ・・・！！{nl}野ネズミども。{nl}こうなったら{nl}俺様が始末してやるわ！",
-  "en": "Damn it...!! You field{nl}rats. Fine, then I'll{nl}get rid of you myself!",
+  "en": "Damn it...! You rats!{nl}Fine, then I'll get rid{nl}of you myself!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -634,7 +634,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "追え！{nl}ヘルファーを追うんだ！！",
-  "en": "After him! After{nl}Helfer!!",
+  "en": "After him! After Helfer!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "船よ、{player:0000}！{nl}船で河を下ったわ！！",
-  "en": "A boat, {player:0000}! He{nl}went down the river by{nl}boat!!",
+  "en": "A boat, {player:0000}! He{nl}went down the river by{nl}boat!",
   "max": null,
   "status": "done",
   "notes": ""

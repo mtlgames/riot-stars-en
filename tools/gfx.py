@@ -21,8 +21,12 @@ ALL = [(-1, -1), (0, -1), (1, -1), (-1, 0), (1, 0), (-1, 1), (0, 1), (1, 1)]
 RIGHT = [(1, 0)]
 HEDGE = range(16, 30)  # KEIBA palette: a board's text stays behind these
 SMALL3 = {" ": "." * 15, "!": ".#..#..#.....#.", "G": "####..#.##.####", "I": "###.#..#..#.###", "P": "####.#####..#..",
-          "R": "##.#.###.#.##.#", "S": "####..###..####", "W": "#.##.##.#####.#", "T": "###.#..#..#..#.", "A": ".#.#.#####.##.#", "K": "#.##.###.#.##.#", "O": "####.##.##.####", "D": "##.#.##.##.###.",
-          "E": "####..##.#..###", "N": "##.#.##.##.##.#"}  # 3x5 letters for the stall signs
+          "R": "##.#.###.#.##.#", "S": "####..###..####", "T": "###.#..#..#..#.", "A": ".#.#.#####.##.#", "K": "#.##.###.#.##.#", "O": "####.##.##.####", "D": "##.#.##.##.###.",
+          "E": "####..##.#..###", "N": "##.#.##.##.##.#",  # 3x5 letters for the stall signs
+          "W": "#..#..#.##.##.#", "w": "#..#..#..#..#..",  # one W, 5 wide: its right leg stands in the next cell
+          "g": "####..#.####", "o": "####.##.####", "|": ".#..#.....#.",  # GO! 4 high, clear of the line below
+          "e": "##.#..##.#..##."}  # E 2 wide
+STALLS = {"TAKO": (0, 3, 7, 11), "ODeN": (0, 4, 8, 11)}  # letter positions: the signs are 14 px wide
 
 # file offsets of every copy of a sheet
 MENU = [("IMDATA/INTER.BIN", 0x2F800), ("TACTICS/INICHR.BIN", 0x8800)]
@@ -42,18 +46,22 @@ ROWS = [
     (MENU, (72, 17, 40, 16), 0, "Unit", "8x16", (72, 17), 15, 2, RIGHT),
     (MENU, (72, 33, 48, 15), 0, "Member", "8x16", (72, 33), 15, 2, RIGHT),
     (STATUS, (192, 32, 64, 16), 0, "Skills", "8x16", (192, 32), 15, 6, RIGHT),
-    (NAMES, (240, 48, 16, 8), 0, "x", "5x8", (241, 48), 15, 1, RIGHT),
-    (NAMES, (232, 240, 24, 8), 0, "Pay", "5x8", (240, 240), 15, 1, RIGHT),
+    # 倍 着 / 枚 払 戻, one 8x8 tile each, used by the race result only; insert.TEXT_CODE says which tile stands where
+    (NAMES, (240, 48, 8, 8), 0, "x", "5x8", (241, 48), 15, 1, RIGHT),
+    (NAMES, (248, 48, 8, 8), 0, "-", "5x8", (249, 48), 15, 1, RIGHT),
+    (NAMES, (232, 240, 8, 8), 0, "", "5x8", (0, 0), 15, 1, RIGHT),
+    (NAMES, (240, 240, 8, 8), 0, "ND", "3x5", (240, 241), 15, 1, RIGHT),
+    (NAMES, (248, 240, 8, 8), 0, "ST", "3x5", (248, 241), 15, 1, RIGHT),
     (BATTLE, (0, 240, 64, 16), 0, "Surround", "8x16", (0, 240), 15, 1, RIGHT),
     (BATTLE, (64, 240, 112, 16), 0, "Back Attack", "8x16", (76, 240), 15, 1, RIGHT),
-    (RACE, (185, 45, 7, 9), (15, 121), "", "5x8", (0, 0), 9, None, ()),
-    (RACE, (145, 54, 47, 10), (15, 121), "to race", "5x8", (149, 55), 9, None, ()),
-    (TICKER, (45, 0, 66, 8), 0, "to race", "5x8", (54, 0), 9, 15, [(1, 0)]),
-    (RACE, (96, 104, 33, 10), {37: 88, 38: 88}, "DERBY", "5x8", (99, 104), 37, None, ()),  # sponsor boards behind a hedge
-    (RACE, (67, 151, 53, 14), {88: 82, 116: 82}, "GO!", "3x5", (68, 151), 116, None, ()),
-    (RACE, (67, 151, 53, 14), {}, "SNOW PARADISE", "3x5", (68, 156), 88, None, ()),
+    (RACE, (184, 46, 8, 10), (15, 121), "", "5x8", (0, 0), 9, None, ()),
+    (RACE, (145, 56, 47, 8), (15, 121), "to race", "5x8", (149, 57), 9, None, ()),
+    (TICKER, (45, 0, 66, 8), 0, "to race", "5x8", (49, 0), 9, 15, [(1, 0)]),
+    (RACE, (96, 104, 34, 10), {37: 88, 38: 88}, "McQUEEN", "5x8", (96, 104), 37, None, ()),  # fans' boards behind a hedge
+    (RACE, (67, 151, 53, 14), {88: 82, 116: 82}, "go|", "3x5", (68, 151), 116, None, ()),
+    (RACE, (67, 151, 53, 14), {}, "SNOWwPARADISE", "3x5", (68, 156), 88, None, ()),
     (RACE, (193, 187, 14, 5), 32, "TAKO", "3x5", (193, 187), 98, None, ()),
-    (RACE, (209, 187, 14, 5), 32, "ODEN", "3x5", (209, 187), 35, None, ()),
+    (RACE, (209, 187, 14, 5), 32, "ODeN", "3x5", (209, 187), 35, None, ()),
     (CARDS, (94, 199, 156, 16), 13, "Double or nothing?", "8x16", (100, 199), 4, 1, RIGHT),
 ]
 
@@ -66,8 +74,8 @@ def glyphs(name):
 def mask(text, name):
     """Set of (x, y) ink pixels of a text at 0, 0."""
     if name == "3x5":
-        step = 3.67 if len(text) == 4 else 4  # the stall signs are 14 px wide
-        return {(int(i * step) + n % 3, n // 3) for i, c in enumerate(text) for n, b in enumerate(SMALL3[c]) if b == "#"}
+        at = STALLS.get(text, range(0, 4 * len(text), 4))
+        return {(x + n % 3, n // 3) for x, c in zip(at, text) for n, b in enumerate(SMALL3[c]) if b == "#"}
     w, h = map(int, name.split("x"))
     return {(i * w + x, y) for i, c in enumerate(text) for y, row in enumerate(glyphs(name)[ord(c)]) for x in range(w)
             if row >> (7 - x) & 1}

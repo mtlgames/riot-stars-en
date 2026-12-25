@@ -794,7 +794,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "確かに納得いかないまま{nl}逃げ回るのも、{nl}しゃくにさわるからな。{nl}行ってみよう。",
-  "en": "True, running around{nl}without knowing why{nl}really ticks me off.{nl}Let's go.",
+  "en": "True, staying on the run{nl}without knowing why{nl}really ticks me off.{nl}Let's go.",
   "max": null,
   "status": "done",
   "notes": ""

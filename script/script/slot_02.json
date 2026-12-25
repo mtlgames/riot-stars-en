@@ -234,7 +234,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "む、申し訳ないが、{nl}どこの隊も　兵が{nl}不足しておってな。{nl}{page}今は　貴官の隊に{nl}兵を　回すだけの{nl}余裕が　ないのだ。{nl}{page}何とか　今の戦力で{nl}戦ってくれんか。{nl}期待しておるぞ。{nl}{page}",
-  "en": "Hm, my apologies, but{nl}every army is short of{nl}men.{page}{nl}At present I have none{nl}to spare for your unit.{page}{nl}You must fight on with{nl}what you have. I expect{nl}great things.{page}{nl}",
+  "en": "Hm, my apologies, but{nl}every army is short of{nl}men. At present I have{nl}none to spare for yours.{page}{nl}You must fight on with{nl}what you have. I expect{nl}great things.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -874,7 +874,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかし、{nl}貴官の隊には{nl}もう　十分に{nl}兵がおるではないか。{page}",
-  "en": "But your unit already{nl}has plenty of soldiers.{page}{nl}",
+  "en": "But your army already{nl}has plenty of soldiers.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1306,7 +1306,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0004}だな？{nl}{page}{player_s:0001}ジュエルに{nl}なるけど、いいかい？{nl}",
-  "en": "{player_s:0004},{nl}right?{page}{nl}That's {player_s:0001}{nl}Jewels. OK with you?{nl}",
+  "en": "{player_s:0004} it{nl}is, then?{page}{nl}That's {player_s:0001}{nl}Jewels. OK with you?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1882,7 +1882,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おたずね者の俺たちが{nl}今、城に入るのは{nl}捕まりに行くようなもの。{nl}やめた方がいい。",
-  "en": "We're wanted men. Walk{nl}into the castle now and{nl}we're begging to be{nl}caught. Bad idea.",
+  "en": "We're wanted fugitives.{nl}Walk into the castle now{nl}and we're begging to be{nl}caught. Bad idea.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7242,7 +7242,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クリミアの量産型機械兵２号機。{nl}ジェムタイプ：緑",
-  "en": "Crimea's mass-built automaton,{nl}Unit 2. Gem Type: Green",
+  "en": "Crimea's mass-produced Unit 2{nl}automaton. Gem Type: Green",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7274,7 +7274,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クリミアの量産型機械兵２号機改良{nl}型。ジェムタイプ：緑",
-  "en": "Crimea's mass-built automaton,{nl}Unit 2 improved. Gem Type: Green",
+  "en": "Crimea's mass-produced Unit 2,{nl}improved. Gem Type: Green",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8074,7 +8074,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "触れる者を凍らせる冷気の剣。{nl}攻撃力＋５",
-  "en": "Cold sword that freezes at touch{nl}Attack +5",
+  "en": "Frost sword. Freezes on contact.{nl}Attack +5",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8106,7 +8106,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "触れる者を凍らせる冷気の剣。{nl}攻撃力＋６",
-  "en": "Cold sword that freezes at touch{nl}Attack +6",
+  "en": "Frost sword. Freezes on contact.{nl}Attack +6",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8874,7 +8874,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "神聖な天の光を宿した槍。{nl}攻撃力＋５",
-  "en": "Spear filled with heaven's light{nl}Attack +5",
+  "en": "Spear full of heaven's light.{nl}Attack +5",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9034,7 +9034,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "暗黒騎士の紋章のついた槍。{nl}攻撃力＋２０　ジェムタイプ：赤",
-  "en": "Spear with a dark knight's crest{nl}Attack +20, Gem Type: Red",
+  "en": "Spear with a dark knight crest.{nl}Attack +20, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9258,7 +9258,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "一撃必殺の破壊力を持つハンマー。{nl}攻撃力＋１６",
-  "en": "Hammer that can kill in one blow{nl}Attack +16",
+  "en": "Hammer that can kill in a blow.{nl}Attack +16",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9450,7 +9450,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷を引き起こすこん棒。{nl}攻撃力＋６",
-  "en": "Club that calls down thunder.{nl}Attack +6",
+  "en": "Club that calls down lightning.{nl}Attack +6",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9482,7 +9482,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷を引き起こすこん棒。{nl}攻撃力＋７　ジェムタイプ：青",
-  "en": "Club that calls down thunder.{nl}Attack +7, Gem Type: Blue",
+  "en": "Club that calls down lightning.{nl}Attack +7, Gem Type: Blue",
   "max": null,
   "status": "done",
   "notes": ""
@@ -10186,7 +10186,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ミサイル機能を持つ発射型アーム。{nl}攻撃力＋０",
-  "en": "Launcher arm that fires missiles{nl}Attack +0",
+  "en": "Launcher arm; fires missiles.{nl}Attack +0",
   "max": null,
   "status": "done",
   "notes": ""
@@ -10826,7 +10826,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "激戦用に厚手の皮で造った鎧。{nl}防御力＋３",
-  "en": "Thick hide armor for hard fights{nl}Defense +3",
+  "en": "Thick hide armor for hard war.{nl}Defense +3",
   "max": null,
   "status": "done",
   "notes": ""
@@ -10890,7 +10890,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "火ネズミの皮から造った強度な服。{nl}防御力＋１　魔法防御＋５",
-  "en": "Tough garb made of fire rat hide{nl}Defense +1, Magic Defense +5",
+  "en": "Tough garb of fire rat hide.{nl}Defense +1, Magic Defense +5",
   "max": null,
   "status": "done",
   "notes": ""
@@ -10954,7 +10954,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "７色の光に守られた魔法のドレス。{nl}防御力＋２　魔法防御＋１０",
-  "en": "Dress guarded by rainbow light.{nl}Defense +2, Magic Defense +10",
+  "en": "Magic dress of rainbow light.{nl}Defense +2, Magic Defense +10",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11434,7 +11434,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷の紋章が刻まれた鎧。{nl}防御力＋４　魔法防御＋２",
-  "en": "Mail etched with a thunder crest{nl}Defense +4, Magic Defense +2",
+  "en": "Armor with a lightning crest.{nl}Defense +4, Magic Defense +2",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11466,7 +11466,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "雷の紋章が刻まれた鎧。{nl}防御力＋５　魔法防御＋３",
-  "en": "Mail etched with a thunder crest{nl}Defense +5, Magic Defense +3",
+  "en": "Armor with a lightning crest.{nl}Defense +5, Magic Defense +3",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11690,7 +11690,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "妖精フィリスの加護を得た鎧。{nl}防御力＋１０　魔法防御＋２",
-  "en": "Armor blessed by fairy Phyllis.{nl}Defense +10, Magic Defense +2",
+  "en": "Blessed by the fairy Phyllis.{nl}Defense +10, Magic Defense +2",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13386,7 +13386,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "太古の文明で使用されたという{nl}伝説の石。",
-  "en": "Legendary stone, they say used{nl}by an ancient civilization.",
+  "en": "Fabled stone, said to have been{nl}used by an ancient civilization.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13482,7 +13482,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ひみつの店の会員証。",
-  "en": "Membership card of a secret shop",
+  "en": "Secret shop membership card.",
   "max": null,
   "status": "done",
   "notes": ""

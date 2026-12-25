@@ -810,7 +810,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "冥界の王、リッチよ！{nl}我が声に応え、{nl}その姿を示せ！！{nl}ＥＬＡＧＬＡ・ＬｉＣＨ！",
-  "en": "Lich, King of the{nl}Underworld! Answer my{nl}voice and show{nl}yourself!! ELAGLA LiCH!",
+  "en": "Lich, King of the{nl}Underworld! Answer my{nl}voice and show yourself!{nl}ELAGLA LiCH!",
   "max": null,
   "status": "done",
   "notes": ""

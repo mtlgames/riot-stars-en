@@ -634,7 +634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "む、貴官が、{nl}{player_s:0000}か。{nl}余は　軍務大臣の{nl}ヘルファーである。{page}{nl}話は士官から聞いた。{nl}帝国の捜し物を奪い、{nl}紅の騎士団を撃退したこと{nl}誠に、見事であったな。{page}{nl}今回の貴官の働きに{nl}国王もお喜びのご様子。{nl}何かほうびを{nl}取らせよとのご命令だ。{page}{nl}そこで　今日より、{nl}貴官を　宮廷軍、{nl}第９軍隊長に　任命する！{nl}{page}ならびに　剣士カイン。{nl}そちも第９軍に配属する。{nl}{player_s:0000}を{nl}支えてやるがよい。",
-  "en": "Ah, so you are{nl}{player_s:0000}. I am Helfer,{nl}Minister of War.{page}{nl}I have heard. You took{nl}the Empire's prize and{nl}drove off the Crimson{nl}Knights. Splendid.{page}{nl}The king is pleased and{nl}wishes you rewarded.{page}{nl}As of today, you command{nl}the Royal Army's 9th{nl}Army!{page}{nl}Swordsman Cain, you too{nl}are assigned to the 9th.{nl}Support {player_s:0000} well.",
+  "en": "Ah, so you are{nl}{player_s:0000}. I am Helfer,{nl}Minister of War.{page}{nl}I have heard. You took{nl}the Empire's prize and{nl}drove off the Crimson{nl}Knights. Splendid.{page}{nl}The king is pleased and{nl}wishes you rewarded.{page}{nl}As of today, you command{nl}the 9th of the Royal{nl}Army!{page}{nl}Swordsman Cain, you too{nl}are assigned to the 9th.{nl}Support {player_s:0000} well.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2410,7 +2410,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "・・・フェルナンドめ、{nl}俺たちがいないのを{nl}いいことに、{nl}適当な報告しやがったな。",
-  "en": "...Damn that Fernando.{nl}We weren't around, so he{nl}told them any old{nl}rubbish.",
+  "en": "...Damn that Fernando.{nl}We weren't around, so he{nl}fed them whatever story{nl}he liked.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3274,7 +3274,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "なりません。{nl}この者達は、{nl}私の命の恩人です。{page}{nl}解隊の令も、{nl}即刻　取り消しなさい！",
-  "en": "No. These people saved{nl}my life.{page}{nl}You will cancel their{nl}disbanding at once!",
+  "en": "I forbid it. These{nl}people saved my life.{page}{nl}You will cancel their{nl}disbanding at once!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4314,7 +4314,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ねえ、セネカ。{nl}どこかの街って、{nl}あては　あるの？{page}{nl}もし　ないなら、{nl}カーラインに{nl}来なよ！{nl}",
-  "en": "Hey, Seneca. Do you know{nl}which town?{page}{nl}If you don't, come to{nl}Carline!{nl}",
+  "en": "Hey, Seneca. Got a town{nl}in mind?{page}{nl}If you don't, come to{nl}Carline!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4874,7 +4874,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ねえ、セネカ。{nl}どこかの街って、{nl}あては　あるの？{page}{nl}もし　ないなら、{nl}カーラインに{nl}来なよ！{nl}",
-  "en": "Hey, Seneca. Do you know{nl}which town?{page}{nl}If you don't, come to{nl}Carline!{nl}",
+  "en": "Hey, Seneca. Got a town{nl}in mind?{page}{nl}If you don't, come to{nl}Carline!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -10954,7 +10954,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ううっ・・・・{nl}やっぱりこうなるのね。{nl}一難去って、また一難に{nl}ならなきゃいいけど・・・",
-  "en": "Urgh... I knew it. Let's{nl}hope it's not out of the{nl}frying pan, into the{nl}fire...",
+  "en": "Urgh... I knew it. Let's{nl}hope it's not just one{nl}thing after another...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -12522,7 +12522,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "俺たちが行きましょう。",
-  "en": "We'll go.",
+  "en": "We'll do it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14874,7 +14874,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どうかな？{nl}やってみるがいい。",
-  "en": "We shall see. Go ahead{nl}and try.",
+  "en": "We will see. Go ahead{nl}and try.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15802,7 +15802,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ようし、{nl}王子を迎える準備に入れ！",
-  "en": "All right, get ready for{nl}the prince!",
+  "en": "All right, get ready to{nl}go fetch the prince!",
   "max": null,
   "status": "done",
   "notes": ""

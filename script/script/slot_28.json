@@ -218,7 +218,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ファリーナの{nl}仇討ち事件を知ってるか？{nl}クレウス司教には{nl}孫が一人、いたらしいぜ。",
-  "en": "Heard about that{nl}vendetta in Farina? They{nl}say Bishop Creus had one{nl}grandchild.",
+  "en": "Heard about the Farina{nl}vendetta? They say{nl}Bishop Creus had one{nl}grandchild.",
   "max": null,
   "status": "done",
   "notes": ""

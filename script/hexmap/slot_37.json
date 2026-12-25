@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何っ・・・・！？{nl}まだ生き残りが・・・。{nl}おい、援軍を呼べ！！{nl}馬を飛ばすんだっ！！",
-  "en": "What...!? Still more of{nl}them... You, call for{nl}reinforcements!! Ride{nl}like the wind!!",
+  "en": "What...!? Still more of{nl}them... You, call for{nl}reinforcements! Ride{nl}like the wind!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -266,7 +266,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、間に合ったぞ！{nl}反乱軍の奴らを{nl}全滅にしてやれ！！{nl}",
-  "en": "Good, we made it in{nl}time! Wipe out those{nl}rebels!!{nl}",
+  "en": "Good, we made it in{nl}time! Wipe out those{nl}rebels!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -330,7 +330,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やはり反乱軍の首謀者は{nl}お前たちだったのか！{nl}今日こそ{nl}決着をつけてやる！！",
-  "en": "So you were the rebel{nl}ringleaders all along!{nl}Today we settle this!!",
+  "en": "So you were the rebel{nl}ringleaders all along!{nl}Today we settle this!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -394,7 +394,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "容赦はしないぞ！！{nl}覚悟しろ！！",
-  "en": "I'll show you no mercy!!{nl}Prepare yourselves!!",
+  "en": "I'll show you no mercy!{nl}Prepare yourselves!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッド、だめだ。{nl}これ以上は持たない。{nl}戦力が違い過ぎる。{nl}ここまでに、戦力の消耗を強いられてきている。{nl}これが限界か・・・{nl}待て、アルフレッド。{nl}あの船は？{nl}来たか、雑草軍団！{nl}",
-  "en": "Alfred, it's no good. We{nl}can't hold any longer.{nl}They're just too strong.{page}{nl}We've been worn down all{nl}the way here. Is this{nl}our limit...?{nl}Wait, Alfred.{page}{nl}What's that ship?{nl}So you came, you weeds!{nl}",
+  "en": "Alfred, it is no good.{nl}We cannot hold any{nl}longer. They are far too{nl}strong.{page}{nl}We've been worn down all{nl}the way here. Is this{nl}our limit...?{page}{nl}Wait, Alfred. What is{nl}that ship?{page}{nl}You made it, you weeds!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1130,7 +1130,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッド！！",
-  "en": "Alfred!!",
+  "en": "Alfred!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1194,7 +1194,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クレスも一緒か！！",
-  "en": "Cress is here too!!",
+  "en": "Cress is here too!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1258,7 +1258,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、{nl}ホアグ王子は{nl}フェリスランドだ。{nl}{page}それより{nl}カーラインの状況は{nl}どうなってる？{nl}",
-  "en": "No, Prince Foag's on{nl}Ferrisland.{page}{nl}Never mind that. How are{nl}things in Carline?{nl}",
+  "en": "No, Prince Foag's on{nl}Ferrisland.{page}{nl}Anyway, how are things{nl}in Carline?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

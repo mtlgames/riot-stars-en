@@ -202,7 +202,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "言ったはずだ。{nl}手を結ぶのは、{nl}魔族を倒すまでだと。{nl}",
-  "en": "I told you. We join{nl}forces only until the{nl}demons are defeated.{nl}",
+  "en": "I told you. Our truce{nl}was only until the{nl}demons were defeated.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1290,7 +1290,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ、わかりました！{nl}リムル様、{nl}どうかご無事で・・・。{nl}",
-  "en": "Yes, my lady! Lady{nl}Rimul, please stay{nl}safe...{nl}",
+  "en": "Understood! Lady Rimul,{nl}please stay safe...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1786,7 +1786,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル・・・。{nl}ふっ、お前たちのことだ、{nl}あの石版の正体は{nl}すぐに自力で{nl}解き明かすだろう。{nl}",
-  "en": "Rimul...{nl}Heh.{page}{nl}Knowing you, you will{nl}soon work out on your{nl}own what that tablet{nl}really is.",
+  "en": "Rimul...{page}{nl}Heh. Knowing you, you{nl}will soon work out on{nl}your own what that{nl}tablet really is.",
   "max": null,
   "status": "done",
   "notes": ""

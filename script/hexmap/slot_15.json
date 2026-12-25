@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ほう、カーライン軍が{nl}来おったか。{nl}ウシャシャシャシャシャ、{nl}おもしろい！！{page}{nl}帝国の技術の粋を集めた、{nl}この巨大砲台イフリートの{nl}前には、カーライン軍など{nl}風の前の塵に同じ！！{page}{nl}紅蓮の炎で{nl}焼き尽くしてくれるわっ！",
-  "en": "Oho, so Carline's army{nl}is here! Gya ha ha ha!{nl}How amusing! Before this{nl}giant gun Ifrit, the{page}{nl}pinnacle of Imperial{nl}science, Carline's army{nl}is dust in the wind!{page}{nl}Burn to ashes in my{nl}crimson flames!",
+  "en": "Oho, so Carline's army{nl}is here! Gya ha ha ha!{nl}How amusing! Before this{nl}giant cannon Ifrit, the{page}{nl}pinnacle of Imperial{nl}science, Carline's army{nl}is dust in the wind!{page}{nl}Burn to ashes in my{nl}crimson flames!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -346,7 +346,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}敵が要塞へ伝令を出した{nl}様子はねえ。{page}{nl}どうやら、多少は{nl}出て来たみたいだぜ、{nl}成功の目が。{nl}",
-  "en": "{player:0000}, no sign{nl}they've sent a messenger{nl}to the fortress.{page}{nl}Damn, looks like we{nl}might actually have a{nl}shot at this.{nl}",
+  "en": "{player:0000}, no sign{nl}they've sent a messenger{nl}to the fortress.{page}{nl}Well, looks like we{nl}might actually have a{nl}shot at this.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

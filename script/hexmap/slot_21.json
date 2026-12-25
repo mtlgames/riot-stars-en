@@ -106,7 +106,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ピッタリ{nl}くっついてきてやがる。{page}{nl}できることなら、{nl}宮廷軍相手に{nl}剣を交えたくはねえが・・{nl}",
-  "en": "Damn it, they're right{nl}on our tail.{page}{nl}I'd rather not cross{nl}swords with the Royal{nl}Army if I can help it...{nl}",
+  "en": "They're stuck right on{nl}our tail.{page}{nl}I'd rather not cross{nl}swords with the Royal{nl}Army if I can help it...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -746,7 +746,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、おかしいと{nl}思っていたのだ、{nl}９軍がワーウィックの{nl}要塞を落としたなどと。{page}{nl}しかし、最初から帝国と{nl}つるんでいたと聞けば、{nl}納得がいく。{nl}この裏切り者め。",
-  "en": "Hmph! I thought it was{nl}odd, the 9th Army taking{nl}the fortress of Warwick.{page}{nl}But if you were in{nl}league with the Empire{nl}from the start, it all{nl}makes sense.{page}{nl}You traitors!",
+  "en": "Hmph! I knew something{nl}was off about the 9th{nl}Army taking the fortress{nl}of Warwick.{page}{nl}But if you were in{nl}league with the Empire{nl}from the start, it all{nl}makes sense.{page}{nl}You traitors!",
   "max": null,
   "status": "done",
   "notes": ""

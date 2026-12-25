@@ -154,7 +154,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "みなさん！！",
-  "en": "Everyone!!",
+  "en": "Everyone!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -186,7 +186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ！？{nl}無事だったのか！！",
-  "en": "Seneca!? You're all{nl}right!!",
+  "en": "Seneca!? You're all{nl}right!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -250,7 +250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "久しぶりだな！！{nl}反乱となれば{nl}お前たちの姿が{nl}あると思ったわ！！{page}{nl}このマラナ、{nl}お前たちと再会するために{nl}地獄の底から{nl}帰ってきたのだ！！",
-  "en": "It's been a while!! A{nl}rebellion, eh? I knew{nl}I'd find you lot in it!!{page}{nl}I, Marana, have come{nl}back from the depths of{nl}hell just to see you{nl}again!!",
+  "en": "It's been a while! A{nl}rebellion, eh? I knew{nl}I'd find you lot in it!{page}{nl}I, Marana, have come{nl}back from the depths of{nl}hell just to see you{nl}again!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しぶとい奴め・・・！！",
-  "en": "You just don't know when{nl}to quit...!!",
+  "en": "You just don't know when{nl}to quit...!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -426,7 +426,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セティ！{nl}それから、ユイティ！！{nl}",
-  "en": "Seti! And Yuiti!!{nl}",
+  "en": "Seti! And Yuiti!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はははっっ！！{nl}私の餌食になれること{nl}軍人として{nl}光栄に思うがいい。",
-  "en": "Ha ha ha!! To fall prey{nl}to me! As soldiers, you{nl}should be honored!",
+  "en": "Ha ha ha! To fall prey{nl}to me! As soldiers, you{nl}should be honored!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン。{nl}悪運の強い奴め！{nl}一度目で死んでいれば{nl}いいものを！！",
-  "en": "Hmph. You've got the{nl}devil's own luck! You{nl}should've stayed dead{nl}the first time!!",
+  "en": "Hmph. You've got the{nl}devil's own luck! You{nl}should've stayed dead{nl}the first time!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -698,7 +698,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、強がりおって。{nl}このマラナにとっては{nl}お前たちなど{nl}まだまだヒヨッ子だ！{page}{nl}今、降伏するなら{nl}死罪だけは無きよう{nl}進言してやってもよいぞ。{nl}",
-  "en": "Hmph, big words. To{nl}Marana, you're still wet{nl}behind the ears!{page}{nl}Surrender now, and I{nl}might just put in a word{nl}to spare you the death{nl}penalty.",
+  "en": "Hmph, big words. To me,{nl}Marana, you're still wet{nl}behind the ears!{page}{nl}Surrender now, and I{nl}might just put in a word{nl}to spare you the death{nl}penalty.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -778,7 +778,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "かつての上官に{nl}１度ならず、{nl}２度も刃を向けるとは。{nl}恥を知れっ！！",
-  "en": "You raise your blades{nl}against your old{nl}commander, not once, but{nl}twice! Shame on you!!",
+  "en": "You raise your blades{nl}against your old{nl}commander, not once, but{nl}twice! Shame on you!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -906,7 +906,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おのれっー！？{nl}もう許さん！！",
-  "en": "Why, youuu!! That does{nl}it!!",
+  "en": "Why, youuu! That does{nl}it!",
   "max": null,
   "status": "done",
   "notes": ""

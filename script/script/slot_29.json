@@ -2010,7 +2010,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あら、おひさしぶり。{nl}ケーキの材料があったら、{nl}また　持ってきてね。{nl}{page}腕に　よりをかけて{nl}作ってあげるから。",
-  "en": "Oh, long time no see. If{nl}you get any cake{nl}ingredients, bring them{nl}to me again.{page}{nl}I'll put my heart into{nl}it and bake you{nl}something special.",
+  "en": "Oh, long time no see. If{nl}you get any cake{nl}ingredients, bring them{nl}to me again.{page}{nl}I'll put my heart into{nl}it and make you{nl}something special.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2634,7 +2634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{nl}　講座１：ジェム／育成{nl}　特にない",
-  "en": "What shall it be, eh?{nl}  1: Gems & Training{nl}  Nothing",
+  "en": "So what'll it be, eh?{nl}  1: Gems & Training{nl}  Nothing",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2682,7 +2682,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{nl}　講座１：ジェム／育成{nl}　講座２：戦闘の相性{nl}　特にない",
-  "en": "What shall it be, eh?{nl}  1: Gems & Training{nl}  2: Class Matchups{nl}  Nothing",
+  "en": "So what'll it be, eh?{nl}  1: Gems & Training{nl}  2: Class Matchups{nl}  Nothing",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2730,7 +2730,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{page}",
-  "en": "What shall it be, eh?{page}{nl}",
+  "en": "So what'll it be, eh?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2810,7 +2810,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{page}",
-  "en": "What shall it be, eh?{page}{nl}",
+  "en": "So what'll it be, eh?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2922,7 +2922,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{page}",
-  "en": "What shall it be, eh?{page}{nl}",
+  "en": "So what'll it be, eh?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3034,7 +3034,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何について聞きたいんだ？{page}",
-  "en": "What shall it be, eh?{page}{nl}",
+  "en": "So what'll it be, eh?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""

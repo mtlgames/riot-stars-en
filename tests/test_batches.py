@@ -55,6 +55,18 @@ def test_fixed_box_too_long():
     assert not batches.width_problems(e, batches.layout(e, "word " * 10))
 
 
+def test_honorifics():
+    e, terms = {**first("town_dialogue"), "jp": "{player_s:0000}{nl}君、隊長さん！"}, [(["隊長"], ["Captain"], [])]
+    assert "honorific 君 needs -kun" in batches.problems(e, "{player_s:0000}, Captain!", terms)
+    assert batches.problems(e, "{player_s:0000}-kun, Captain!", terms) == []  # 隊長 is no name
+    e["jp"] = "{player_s:0000}、君は"  # "you"
+    assert batches.problems(e, "{player_s:0000}, you", terms) == []
+
+
+def test_every_spoken_line_is_in_a_chapter(tmp_path):
+    assert batches.chapters(batches.ROOT / "docs/synopsis.md", tmp_path) == 0
+
+
 def test_shared_translation():
     assert len(ENTRIES) < len(batches._BOX)
     for key, e in ENTRIES.items():

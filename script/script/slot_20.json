@@ -1082,7 +1082,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "要塞の　手前で{nl}倒れていく兵士が{nl}ほとんどらしい。{nl}{page}十分な戦略を立てなきゃ、{nl}巨大な　砲台に守られた{nl}要塞には　近づくことも{nl}できないって　話だ。",
-  "en": "They say most soldiers{nl}fall before they ever{nl}reach the fortress.{page}{nl}It's guarded by giant{nl}cannons. Without a good{nl}strategy, they say, you{nl}can't even get near it.",
+  "en": "They say most soldiers{nl}fall before they ever{nl}reach the fortress.{page}{nl}It's guarded by giant{nl}cannons, and without a{nl}good strategy, you can't{nl}even get near it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3882,7 +3882,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あっ！　{nl}すまん、勘弁してくれ！{nl}だますつもりは{nl}なかったんだよ！！{page}{nl}ほら、これ。{nl}この前の石で　つくった{nl}アルテミスの弓だ！{nl}これを　やるから。",
-  "en": "Ah! Sorry! Have mercy! I{nl}never meant to cheat{nl}you!{page}{nl}Here, look. It's the{nl}Artemis Bow, made from{nl}that stone of yours! You{nl}can have it!",
+  "en": "Ah! Sorry! Have mercy! I{nl}never meant to cheat{nl}you!{page}{nl}Here, look. It's{nl}Artemis's Bow, made from{nl}that stone of yours! You{nl}can have it!",
   "max": null,
   "status": "done",
   "notes": ""

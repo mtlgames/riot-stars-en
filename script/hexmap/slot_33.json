@@ -106,7 +106,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ここは、魔術師のみが{nl}入ることを許された聖堂。{page}{nl}あなたには、ここに{nl}立ち入る資格はないわ。{nl}すぐに、この場から{nl}立ち去りなさい。",
-  "en": "Only mages may enter{nl}this hall.{page}{nl}You're not qualified to{nl}set foot in here. Out{nl}you go, right now.",
+  "en": "Only mages may enter{nl}this hall.{page}{nl}You have no right to set{nl}foot in here. Out you{nl}go, right now.",
   "max": null,
   "status": "done",
   "notes": ""

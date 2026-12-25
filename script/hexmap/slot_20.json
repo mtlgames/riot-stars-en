@@ -762,7 +762,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}敵に奪われないうちに、{nl}逃げよう！{nl}",
-  "en": "All right, let's run{nl}before the enemy gets{nl}it!{nl}",
+  "en": "All right, let's run{nl}before the enemy takes{nl}it from us!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

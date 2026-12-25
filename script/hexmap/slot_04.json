@@ -42,7 +42,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あーあ、{nl}どうしてこんなに{nl}がんばってるのに{nl}解隊されちゃうんだろ。",
-  "en": "Aww, we're trying so{nl}hard. Why do they have{nl}to disband us?",
+  "en": "Ugh, we're trying so{nl}hard. Why do they have{nl}to disband us?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -154,7 +154,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あんたと{nl}一緒にしないで、リッジ。{nl}あーあ、なんか{nl}いい方法ないかなあ・・。",
-  "en": "Don't lump us in with{nl}you, Ridge. Aww, isn't{nl}there anything we can{nl}do...?",
+  "en": "Don't lump us in with{nl}you, Ridge! Ugh, isn't{nl}there anything we can{nl}do...?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -586,7 +586,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "９軍・・・・？{page}{nl}私ね、妖精の森を{nl}探していたところなの。{nl}この近くだと{nl}聞いたんだけど・・・。",
-  "en": "The 9th...?{page}{nl}Um, I was looking for{nl}the fairy forest. I{nl}heard it's near here...",
+  "en": "The 9th...?{page}{nl}You see, I was looking{nl}for the fairy forest. I{nl}heard it's near here...",
   "max": null,
   "status": "done",
   "notes": ""

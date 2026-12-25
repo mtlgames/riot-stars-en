@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この通り、村はすっかり{nl}寂れてしまいました。{nl}何も力になれませんが、{nl}休んでいって下さい。",
-  "en": "As you see, our village{nl}has fallen on hard{nl}times.{page}{nl}We can't offer much{nl}help, but please rest{nl}here a while.",
+  "en": "As you see, our village{nl}is all but deserted now.{page}{nl}We can't offer much{nl}help, but please rest{nl}here a while.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -106,7 +106,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}！{nl}よく来てくれたな。{nl}私たちのことは心配ない。{nl}村の人はみな親切だ。{page}{nl}君たちにばかり{nl}辛い思いをさせるが、{nl}頑張ってくれたまえ。{nl}{page}ところで、キャビアが{nl}何か話があるそうだぞ。{nl}広場にいると思うから{nl}声をかけてやってくれ。",
-  "en": "Ah, {player_s:0000}! It's good{nl}to see you. Don't worry{nl}about us. The villagers{nl}are all very kind.{page}{nl}I'm sorry the hard part{nl}always falls to you.{nl}Please keep it up.{page}{nl}By the way, Caviar wants{nl}a word with you. She{nl}should be in the square.{nl}Do go and talk to her.",
+  "en": "Ah, {player_s:0000}! It's good{nl}to see you. Don't worry{nl}about us. The villagers{nl}are all very kind.{page}{nl}I'm sorry the hard part{nl}always falls to you, but{nl}please stay strong.{page}{nl}By the way, Caviar wants{nl}a word with you. She{nl}should be in the square.{nl}Do go and talk to her.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1018,7 +1018,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君！{nl}戦況の方はどうだ？{nl}僕はときどき{nl}君たちが羨ましくなるよ。{page}{nl}父が亡くなって、{nl}カーラインは　今{nl}僕たち兄弟の手に{nl}かかっているというのに、{page}{nl}僕には、兄のような{nl}政治を動かす才能はない。{nl}僕にできることはないかと{nl}考えてはいるんだが・・・",
-  "en": "{player_s:0000}! How's the{nl}fighting going? You{nl}know, sometimes I envy{nl}you all.{page}{nl}Father is dead, and now{nl}Carline's future rests{nl}with us brothers.{page}{nl}But I don't have my{nl}brother's gift for{nl}politics.{page}{nl}I keep wondering if{nl}there's anything I can{nl}do...",
+  "en": "{player_s:0000}-kun! How's the{nl}fighting going? You{nl}know, sometimes I envy{nl}you all.{page}{nl}Father is dead, and now{nl}Carline's future rests{nl}with us brothers.{page}{nl}But I don't have my{nl}brother's gift for{nl}politics.{page}{nl}I keep wondering if{nl}there's anything I can{nl}do...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1050,7 +1050,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}！{nl}よく来てくれたな。{nl}私たちのことは心配ない。{nl}村の人はみな親切だ。{page}{nl}君たちにばかり{nl}辛い思いをさせるが、{nl}頑張ってくれたまえ。{nl}{page}ところで、キャビアが{nl}何か話があるそうだぞ。{nl}広場にいると思うから{nl}声をかけてやってくれ。",
-  "en": "Ah, {player_s:0000}! It's good{nl}to see you. Don't worry{nl}about us. The villagers{nl}are all very kind.{page}{nl}I'm sorry the hard part{nl}always falls to you.{nl}Please keep it up.{page}{nl}By the way, Caviar wants{nl}a word with you. She{nl}should be in the square.{nl}Do go and talk to her.",
+  "en": "Ah, {player_s:0000}! It's good{nl}to see you. Don't worry{nl}about us. The villagers{nl}are all very kind.{page}{nl}I'm sorry the hard part{nl}always falls to you, but{nl}please stay strong.{page}{nl}By the way, Caviar wants{nl}a word with you. She{nl}should be in the square.{nl}Do go and talk to her.",
   "max": null,
   "status": "done",
   "notes": ""

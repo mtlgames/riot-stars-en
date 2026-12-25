@@ -1514,7 +1514,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様。{nl}すぐに{nl}お戻りいただかなくては、{nl}危険です。",
-  "en": "Your Highness, you've{nl}got to go back right{nl}away. It's dangerous.",
+  "en": "Your Highness, you must{nl}return at once. It's{nl}dangerous.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2058,7 +2058,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん、{nl}それでは、{nl}よろしくお願いします。{nl}",
-  "en": "{player:0000}-san, please{nl}take good care of me.{nl}",
+  "en": "{player:0000}-san, thank you{nl}for having me. I'll do{nl}my best.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

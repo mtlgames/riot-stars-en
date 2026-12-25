@@ -55,7 +55,7 @@ small:
 	b	@@word
 	addiu	s2, s2, 6
 @@drawn:
-	addiu	s4, s4, 7
+	addiu	s4, s4, 6		; the last column holds only shadow: no tile for it alone
 	srl	s4, s4, 3		; tiles
 	beqz	s4, @@out
 	nop
@@ -159,7 +159,7 @@ letter:				; a0 = letter; draws at pen s2 (colour 15, shadow 1), advances; uses 
 	nop
 	andi	t0, t0, 7		; advance
 	addu	t9, s2, t0
-	sltiu	t2, t9, 73
+	sltiu	t2, t9, 74		; 72 px and a shadow column
 	beqz	t2, @@ret
 	move	t2, zero		; row
 @@row:

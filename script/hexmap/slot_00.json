@@ -1610,7 +1610,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふっ、{nl}命拾いしたな・・・。{nl}よし、レンドル。{nl}引き上げるぞ！",
-  "en": "Heh. Fortune smiles on{nl}you... Very well, Lendl.{nl}We are leaving!",
+  "en": "Heh. You are lucky to be{nl}alive... Very well,{nl}Lendl. We are leaving!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2170,7 +2170,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フンッ、{nl}命拾いしたな・・・",
-  "en": "Hmph. Fortune smiles on{nl}you...",
+  "en": "Hmph. You are lucky to{nl}be alive...",
   "max": null,
   "status": "done",
   "notes": ""

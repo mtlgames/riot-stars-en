@@ -682,7 +682,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}敵が要塞へ伝令を出した{nl}様子はねえ。{page}{nl}どうやら、多少は{nl}出て来たみたいだぜ、{nl}成功の目が。{nl}",
-  "en": "{player:0000}, no sign{nl}they've sent a messenger{nl}to the fortress.{page}{nl}Damn, looks like we{nl}might actually have a{nl}shot at this.{nl}",
+  "en": "{player:0000}, no sign{nl}they've sent a messenger{nl}to the fortress.{page}{nl}Well, looks like we{nl}might actually have a{nl}shot at this.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

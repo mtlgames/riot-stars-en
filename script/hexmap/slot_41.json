@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ぬぬっ、あれは{nl}{player:0000}・・・・{nl}９軍か！？{nl}よくぞ戻ってきおったな。{page}{nl}全軍、戦闘態勢に入れ！{nl}よいか、ネズミどもを{nl}一歩たりとも{nl}要塞へ近づけるな！！",
-  "en": "Grr, is that{nl}{player:0000}...? The 9th!?{nl}So you had the gall to{nl}come back!{page}{nl}All troops, prepare for{nl}battle! Don't let those{nl}rats get one step closer{nl}to the fortress!!",
+  "en": "Grr, is that{nl}{player:0000}...? The 9th!?{nl}So you had the gall to{nl}come back!{page}{nl}All troops, prepare for{nl}battle! Don't let those{nl}rats get one step closer{nl}to the fortress!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -186,7 +186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前たちほどの{nl}腕の持ち主だ。{nl}今さら{nl}無念な気持ちはない。{page}{nl}兄も本望だったろう。{nl}マムー兄さん、{nl}今　逝くよ・・・。{nl}",
-  "en": "Against fighters of your{nl}skill, I have no regrets{nl}now.{page}{nl}My brother must have{nl}died content too.{nl}Brother Mamu, I'm coming{nl}to join you...",
+  "en": "Against fighters of your{nl}skill, I have no regrets{nl}now.{page}{nl}My brother must have{nl}died content too.{nl}Mamu... I'm coming to{nl}join you...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -234,7 +234,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この野ネズミが。{nl}大事なときに{nl}邪魔をしやがって！{nl}相手になってやるわ！",
-  "en": "You field rats! Getting{nl}in the way at a time{nl}like this! I'll deal{nl}with you myself!",
+  "en": "You miserable rats!{nl}Getting in the way at a{nl}time like this! I'll{nl}deal with you myself!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -298,7 +298,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さあ、アンゼルモ、{nl}かんねんして{nl}ヘルファーを{nl}引き渡せ！！",
-  "en": "Come on, Anselmo, give{nl}it up and hand over{nl}Helfer!!",
+  "en": "Come on, Anselmo, give{nl}it up and hand over{nl}Helfer!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -362,7 +362,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あっ・・・！？{nl}待てっ！！",
-  "en": "Hey...!? Come back{nl}here!!",
+  "en": "Hey...!? Come back here!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -426,7 +426,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "望むところだ。{nl}ヘルファーともども{nl}決着をつけてやる！{nl}乗り込むぞ！！",
-  "en": "Suits me fine. We'll{nl}settle things with him{nl}and Helfer both! We're{nl}going in!!",
+  "en": "Suits me fine. We'll{nl}settle things with him{nl}and Helfer both! We're{nl}going in!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -474,7 +474,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなたたちは、９軍！？{nl}助かりました！！{nl}私は昔　この城の番人を{nl}していたカーライン兵。{page}{nl}ヘルファーの陰謀を{nl}知ってしまったばかりに{nl}今日の同盟祝賀会の後{nl}処刑されるところでした。{page}{nl}数日前から{nl}ギルフォード将軍の姿が{nl}見えなくなりました。{nl}{page}それなのに{nl}帝国との同盟祝賀会が{nl}開かれることに{nl}なったのです。{page}{nl}ヘルファーは祝賀会を{nl}将軍抜きで行い、{nl}帝国兵の力も{nl}掌握するつもりなのです。{page}{nl}何もかも{nl}ヘルファーの陰謀です。{nl}時間がありません。{nl}急いでください。{page}{nl}私は衰弱のため　一緒に{nl}闘うことはできませんが{nl}せめてもの協力の証として{nl}これを使ってください。",
-  "en": "You're the 9th!? I'm{nl}saved!! I'm a Carline{nl}soldier. I used to be a{nl}guard at this castle. I{page}{nl}found out about Helfer's{nl}plot, so I was to be{nl}executed after today's{nl}alliance celebration.{page}{nl}General Gilford hasn't{nl}been seen for several{nl}days. And yet they{nl}decided to go ahead with{page}{nl}the celebration of the{nl}alliance with the{nl}Empire.{page}{nl}Helfer means to hold it{nl}without the general and{nl}take control of the{nl}Imperial troops as well.{page}{nl}It's all Helfer's plot.{nl}There's no time. Please{nl}hurry.{page}{nl}I'm too weak to fight{nl}beside you, but please{nl}use this. It's the least{nl}I can do.",
+  "en": "You're the 9th!? I'm{nl}saved! I'm a Carline{nl}soldier. I used to be a{nl}guard at this castle. I{page}{nl}found out about Helfer's{nl}plot, so I was to be{nl}executed after today's{nl}alliance celebration.{page}{nl}General Gilford hasn't{nl}been seen for several{nl}days. And yet they{nl}decided to go ahead with{page}{nl}the celebration of the{nl}alliance with the{nl}Empire.{page}{nl}Helfer means to hold it{nl}without the general and{nl}take control of the{nl}Imperial troops as well.{page}{nl}It's all Helfer's plot.{nl}There's no time. Please{nl}hurry.{page}{nl}I'm too weak to fight{nl}beside you, but please{nl}use this. It's the least{nl}I can do.",
   "max": null,
   "status": "done",
   "notes": ""

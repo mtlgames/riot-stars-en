@@ -122,7 +122,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォード！{nl}戻っていたのか。{page}{nl}お前がいてくれれば、{nl}心強い。{nl}早速、貴官の隊も{nl}配備についてくれ。",
-  "en": "Gilford! You are back.{page}{nl}It is good to have you{nl}here. Get your men into{nl}position at once.",
+  "en": "Gilford! You are back.{page}{nl}It is reassuring to have{nl}you here. Get your men{nl}into position at once.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -522,7 +522,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何っ！？{nl}ギルフォードめ。{nl}どういうつもりだ。",
-  "en": "What!? Blast that{nl}Gilford! What is he{nl}playing at?",
+  "en": "What!? Curse that{nl}Gilford! What is he{nl}playing at?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -554,7 +554,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・！{nl}まさか、裏切る気か？{page}{nl}馬鹿者め。{nl}１号機がある限り、{nl}私はそうやすやすとは{nl}負けん。{page}{nl}この私を裏切ったことを、{nl}後で死ぬほど{nl}後悔させてやるぞ！{nl}",
-  "en": "...! Does he mean to{nl}betray me!?{page}{nl}The fool! As long as I{nl}have Unit 1, I won't go{nl}down so easily!{page}{nl}He'll regret betraying{nl}me to his dying day!{nl}",
+  "en": "...! Does he mean to{nl}betray me!?{page}{nl}The fool! As long as I{nl}have Unit 1, I won't go{nl}down so easily!{page}{nl}I'll make him bitterly{nl}regret betraying me!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

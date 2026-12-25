@@ -15,9 +15,9 @@ The build redraws every row marked done: `insert.patch_tree` calls `gfx.patch` a
 | `IM.BIN` 0, 13000, 26000, 39000, 4c000 | chapter cards 1-5 | done, `tools/gfx_cards.py` (card 1 seen in game) |
 | `INTER.BIN` 27000 = `INICHR.BIN` 11000 = `ZDATA.BIN` 9a4000 | 特殊能力 header; あいうえおかき and アチ (test strings, kept) | header done: Skills |
 | `INTER.BIN` 2f800 = `INICHR.BIN` 8800 = `ZDATA.BIN` 99b800 | menu buttons 移動 編成 システム 総数 ユニット キャラクター | done: Move, Army, System, Units, Members |
-| `INTER.BIN` 16000 = `INICHR.BIN` 0 = `ZDATA.BIN` 993000 | font sheet (kana/ASCII) with 枚 払戻 | done: x, Pay; font: see text.md |
+| `INTER.BIN` 16000 = `INICHR.BIN` 0 = `ZDATA.BIN` 993000 | font sheet (kana/ASCII) with 倍 着 (tiles DE, DF) and 枚 払 戻 (map values 27E, 27C, 27D); only the race result shows them | done: x, -, blank, ND, ST; `insert.TEXT_CODE["keiba"]` points the screen at them: 1ST, 2ND, [1]-[5], Paid. Font: see text.md |
 | `INICHR.BIN` 66000, `EFFECT.BIN` 11000, `ZDATA.BIN` 94c000, 9f9000 | 包囲攻撃, バックアタック popups | done: Surround, Back Attack |
-| `KEIBA.BIN` 29800 | STARTで レースかいし; banners (red: ...カップ, white: がんばれ ...); booth signs たこやき / おでん | done: START to race, DERBY, GO! SNOW PARADISE, TAKO, ODEN |
+| `KEIBA.BIN` 29800 | STARTで レースかいし; fans' banners with horse names (red: メイジ マックイーン, white: がんばれ スノーパラダイス); booth signs たこやき / おでん | done: START to race, McQUEEN, GO! SNOW PARADISE, TAKO, ODEN |
 | `KEIBA.BIN` 148a8 (raw 8bpp, 256 wide, no header) | STARTで レースかいし, the ticker the race screen really shows | done: START to race |
 | `TRUMP.BIN` 15800 | ダブルアップしますか？ | done: Double or nothing? |
 | `MUSIC/END01-10.STR` | ending credits: staff names in kanji, baked into the video | done, `tools/movies.py` (D3: English) |

@@ -122,7 +122,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "重傷を負われた{nl}アルフレッド隊長の{nl}意志をついで　ここは{nl}我々７軍が守り抜く。{page}{nl}君たちは、はやく{nl}ワーウィックの大要塞へ{nl}向かってくれ。{nl}健闘を　祈るよ。",
-  "en": "Captain Alfred is badly{nl}wounded. We of the 7th{nl}will carry on his will{nl}and hold this place.{page}{nl}Hurry on to the Great{nl}Fortress of Warwick.{nl}Good luck out there.",
+  "en": "Captain Alfred is badly{nl}wounded. We of the 7th{nl}will honor his wishes{nl}and hold this place.{page}{nl}Hurry on to the Great{nl}Fortress of Warwick.{nl}Good luck out there.",
   "max": null,
   "status": "done",
   "notes": ""

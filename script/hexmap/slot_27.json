@@ -234,7 +234,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル、このままでは、{nl}魔族にやられるだけだ。{nl}魔族を倒すまでの間、{nl}手を組まないか？",
-  "en": "Rimul, the demons will{nl}wipe you out at this{nl}rate. How about we team{nl}up until they're beaten?",
+  "en": "Rimul, the demons will{nl}wipe us both out at this{nl}rate. How about we team{nl}up until they're beaten?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ、無念だ・・・。{nl}",
-  "en": "Ngh, how bitter... to{nl}fall here...{nl}",
+  "en": "Ngh... How bitter...{nl}",
   "max": null,
   "status": "done",
   "notes": ""

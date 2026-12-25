@@ -82,7 +82,8 @@ Translation replaces only runs of Shift-JIS characters and `FFFE`/`FCC0`; every 
   top bit set still takes the BIOS kanji path. An odd run of letters gets a trailing space.
 - **Name font:** English names are drawn proportionally (5x8 letters, up to 72 px) into the 116 tiles of the 8x8 sheet
   that held kana, as a ring; a tile that a tile map still shows is never reused (`small.asm`). So kana can no longer be drawn
-  with that sheet: fixed labels made of kana tiles are listed in `script/small/`. Hooked: the kana converter (KOUSEI
+  with that sheet: fixed labels made of kana tiles are listed in `script/small/`, the race result's (written as tile
+  numbers by code and data) in `insert.TEXT_CODE["keiba"]`. Hooked: the kana converter (KOUSEI
   800316F4, others `CONV` in `insert.py`), KOUSEI's two drawers (80030218, 8004BBF0), KEIBA's horse names (800279C0).
 - **Code space:** three unused library functions in every EXE (3028, 920 and 668 bytes; `tools/deadcode.py`). KOUSEI messages
   that outgrow their table move to its unused code (`KOUSEI_SPILL`) and every pointer is updated (`tools/exeptrs.py`).

@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この新型機械兵の前に{nl}カーライン軍など{nl}何個隊　来ようとも{nl}紙屑　同然。{page}{nl}この砦は、{nl}このクリミアに{nl}お任せ下さい。{nl}",
-  "en": "Before these new{nl}automatons, Carline can{nl}send as many units as it{nl}likes.{page}{nl}They are so much waste{nl}paper.{page}{nl}Leave this fort to me,{nl}the great Crimea!{nl}",
+  "en": "Carline can send as many{nl}units as it likes.{page}{nl}Against these new{nl}automatons, they are no{nl}better than scrap paper.{page}{nl}I, Crimea, will hold{nl}this fort for you.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -298,7 +298,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しまった・・・{nl}敵の新型の{nl}機械兵の威力が{nl}ここまでとは・・・",
-  "en": "Oh no... I never thought{nl}their new automatons{nl}would be this{nl}powerful...",
+  "en": "This is bad... I never{nl}thought their new{nl}automatons would be this{nl}powerful...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -810,7 +810,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "！！{nl}お前らは、あの時の・・・{page}{nl}ふっ、奇妙な縁というのは{nl}あるものだな。{page}{nl}しかし、その縁も{nl}ここで終わりだ。{nl}行くぞ！！{nl}",
-  "en": "...! You are the ones{nl}from back then...{page}{nl}Heh. Strange how fate{nl}keeps crossing our{nl}paths.{page}{nl}But those ties end here.{nl}Prepare yourself!{nl}",
+  "en": "...! You are the ones{nl}from back then...{page}{nl}Heh. Strange, the ties{nl}that fate weaves.{page}{nl}But those ties end here.{nl}Prepare yourselves!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1226,7 +1226,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ・・・！{nl}なるほど、{nl}お前の入れ知恵か。{nl}",
-  "en": "Seneca...! I see. So it{nl}was you who tipped them{nl}off.{nl}",
+  "en": "Seneca...! I see. So you{nl}are the one who tipped{nl}them off.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1258,7 +1258,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さん、もうやめよう！{nl}帝国は、僕たちを{nl}利用しているだけだ。{page}{nl}また、昔みたいに{nl}飛行船の研究を{nl}しようよ！{nl}",
-  "en": "Father, let's stop this!{nl}The Empire is only using{nl}us.{page}{nl}Let's go back to{nl}researching airships,{nl}like we used to!{nl}",
+  "en": "Father, please stop! The{nl}Empire is only using us.{page}{nl}Let's go back to{nl}researching airships,{nl}like we used to!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1658,7 +1658,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "今から１０年前、１人の{nl}男がハイランドの秘宝の{nl}ありかを記した古文書を{nl}帝国に持ち帰った。{page}{nl}周りは誰も{nl}取り合わなかったけど、{nl}その男は傭兵を雇って{nl}探索に乗り出した。{page}{nl}今から考えると、{nl}彼は、なぜか古文書が{nl}本物であることに{nl}確信があったらしい。{page}{nl}そして１年前、{nl}その男、ギルフォードは{nl}ついに、秘宝の発掘に{nl}成功したんだ。{page}{nl}機械兵という、{nl}恐ろしい力を持つ{nl}秘宝の発掘にね。{nl}",
-  "en": "Ten years ago, a man{nl}brought the Empire an{nl}old manuscript that told{nl}where Highland's{page}{nl}treasures lay.{page}{nl}Nobody took him{nl}seriously, but he hired{nl}mercenaries and set out{nl}to search.{page}{nl}Looking back, he somehow{nl}seemed certain that the{nl}old manuscript was{nl}genuine.{page}{nl}And one year ago that{nl}man, Gilford, finally{nl}succeeded in digging up{nl}a treasure.{page}{nl}A treasure of terrifying{nl}power: the automatons.{nl}",
+  "en": "Ten years ago, a man{nl}brought the Empire an{nl}old manuscript that told{nl}where Highland's{page}{nl}treasure lay.{page}{nl}Nobody took him{nl}seriously, but he hired{nl}mercenaries and set out{nl}to search.{page}{nl}Looking back, he somehow{nl}seemed certain that the{nl}old manuscript was{nl}genuine.{page}{nl}And one year ago that{nl}man, Gilford, finally{nl}succeeded in digging up{nl}that treasure.{page}{nl}A treasure of terrifying{nl}power: the automatons.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1754,7 +1754,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、{player:0000}達が{nl}今相手にしているのは、{page}{nl}父さんが{nl}機械兵の残骸から{nl}心臓部を抜き出して{nl}造った、レプリカだ。",
-  "en": "No, the ones {player:0000}{nl}and your unit are{nl}fighting now are only{nl}replicas.{page}{nl}My father built them{nl}with cores taken from{nl}wrecked automatons.",
+  "en": "No, {player:0000}, the ones{nl}your unit is fighting{nl}now are only replicas.{page}{nl}My father built them{nl}with cores taken from{nl}wrecked automatons.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2058,7 +2058,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}でも、かなりの犠牲を{nl}出してしまった。{nl}{page}とにかく、{nl}あの新型の機械兵だ。{nl}あれを打ち破らなければ、{nl}勝ち目はない。",
-  "en": "Yes. But we've suffered{nl}heavy losses.{page}{nl}The problem is those new{nl}automatons. Unless we{nl}break them, we can't{nl}win.",
+  "en": "Yes. But we've suffered{nl}heavy losses.{page}{nl}The problem is those new{nl}automatons. Unless we{nl}defeat them, we can't{nl}win.",
   "max": null,
   "status": "done",
   "notes": ""

@@ -42,7 +42,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}君、{nl}それでは、{nl}我々７軍と５軍は{nl}先に出させてもらうよ。",
-  "en": "Well, {player:0000}, we of{nl}the 7th and the 5th will{nl}go on ahead.",
+  "en": "Well, {player:0000}-kun, the{nl}7th and the 5th will go{nl}on ahead.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -106,7 +106,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クレス少尉、{nl}今回の作戦では、{nl}後方の任務は　偵察と{nl}退路・補給路の確保だ。{page}{nl}戦力構成と機動性を{nl}考えれば、{nl}９軍が適任だよ。{nl}{page}{player:0000}君。{nl}ということで、{nl}しんがりは任せたよ。{nl}",
-  "en": "Lieutenant Cress, the{nl}rear's task this time is{nl}to scout and secure our{nl}lines of retreat and{page}{nl}supply.{page}{nl}Given their makeup and{nl}mobility, the 9th suits{nl}it best.{page}{nl}So, {player:0000}, I leave{nl}the rear to you.{nl}",
+  "en": "Lieutenant Cress, the{nl}rear's task this time is{nl}to scout and secure our{nl}lines of retreat and{page}{nl}supply.{page}{nl}Given their makeup and{nl}mobility, the 9th suits{nl}it best.{page}{nl}So, {player:0000}-kun, I{nl}leave the rear to you.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -618,7 +618,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うん、帝国があそこに{nl}兵器工場を作ったんだ。{nl}そのおかげで、{nl}帝国軍が駐留している。",
-  "en": "Yes. The Empire built a{nl}weapons factory there,{nl}so its troops are{nl}stationed there.",
+  "en": "Yes. The Empire built a{nl}weapons factory, so its{nl}troops are stationed{nl}there.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1466,7 +1466,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "げッ！？・・・しまった。{nl}セネカが{nl}逃げちまったじゃねえか。{nl}{page}く～っ、こりゃ、{nl}大減棒ものだな。{nl}ついてねえぜ。{nl}",
-  "en": "Gah!? ...Oh no. Now{nl}Seneca's got away!{page}{nl}Argh, there goes my pay.{nl}Just my luck.{nl}",
+  "en": "Gah!? ...Damn it. Now{nl}Seneca's got away!{page}{nl}Argh, there goes my pay.{nl}Just my luck.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

@@ -202,7 +202,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なかなかやるわね。{nl}でも、残念だけど{nl}もう　おしまいよ。{nl}",
-  "en": "You're not bad at all.{nl}But too bad, cutie, it's{nl}all over now.{nl}",
+  "en": "You're pretty good.{nl}Shame, cutie, but it's{nl}all over now.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -298,7 +298,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私を生かしたことは{nl}正解かもよ。{nl}機会があったら{nl}また、会いましょ。",
-  "en": "Letting me live might{nl}just be the right call.{nl}See you again some time.",
+  "en": "Letting me live might{nl}just be the right call.{nl}See you again sometime.",
   "max": null,
   "status": "done",
   "notes": ""

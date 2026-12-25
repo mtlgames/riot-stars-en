@@ -39,8 +39,8 @@
   payload bytes a sector, padded with 0xFF. The sector header repeats the frame's code count, magic, quantiser and version
   at offset 20 and its size at 12. A changed frame must fit its old sectors; mkpsxiso computes the EDC/ECC again.
 - Movies: `MUSIC/*.STR`. OPENING, 3SHO_END, 4SHO_TOP, 4TO5, 5TO4 are 2336-byte XA sectors (`str2352.py`); END01-10
-  are 2048-byte video only (`tools/str2048.py`). Japanese on screen: see `graphics.md`. Whether the XA audio has
-  speech was not listened to.
+  are 2048-byte video only (`tools/str2048.py`). Japanese on screen: see `graphics.md`. The XA audio of
+  all five is music and sea sounds, no speech (checked by the phase 6 review).
 
 ## Opening any screen (verified; `tools/debug/poke.lua`, `tools/boxshots.py`)
 From a savestate, write the game's own state variables; `boxshots.py` holds a working recipe for every text box.

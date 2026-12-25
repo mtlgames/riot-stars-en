@@ -250,7 +250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええ、{nl}このあたりにはいつも{nl}ウミネコが飛んでたのに、{nl}それが今日は１羽も・・・{page}{nl}悪いことが起こらなければ{nl}いいんだけど・・・。{nl}　{nl}",
-  "en": "Yes. There are always{nl}black-tailed gulls{nl}flying around here, but{nl}today, not a single{page}{nl}one...{page}{nl}I only hope nothing bad{nl}happens...{nl}",
+  "en": "Yes. There are always{nl}gulls flying around{nl}here, but today, not a{nl}single one...{page}{nl}I only hope nothing bad{nl}happens...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -698,7 +698,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったくね。{nl}私たちを本気にさせた{nl}ことの愚かさ、奴らに{nl}思い知らせてあげましょ。",
-  "en": "Seriously. Let's teach{nl}them how silly it was to{nl}make us get serious.",
+  "en": "Really, now. Let's teach{nl}them how foolish it was{nl}to make us get serious.",
   "max": null,
   "status": "done",
   "notes": ""

@@ -90,7 +90,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いいえ。旅の巡業で{nl}何度か来たことが。{nl}ここは小さいけれど{nl}大好きな国です。",
-  "en": "No, I've been here a few{nl}times on tour. It's a{nl}small country, but I'm{nl}very fond of it.",
+  "en": "No, I've been here a few{nl}times on tour. It's a{nl}small country, but I{nl}love it dearly.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1546,7 +1546,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "火の水晶は、帝国兵が{nl}売り払った後、流れ流れて{nl}カバラという盗賊の{nl}手に渡ったと聞きます。{page}{nl}カバラという盗賊は{nl}珍しい物を盗んでは{nl}どこかに隠していた{nl}そうなのですが、{page}{nl}そのカバラも帝国に{nl}追われて、もう　{nl}この世にいないそうです。{nl}{page}マーベラスの街に{nl}このカバラの財宝を{nl}捜しているトレジャー{nl}ハンターがおります。{page}{nl}コーネフというのですが{nl}彼なら何か手がかりを{nl}知っていることと{nl}思います。",
-  "en": "They say that after it{nl}was sold, the Fire{nl}Crystal passed from hand{nl}to hand, and ended up{page}{nl}with a thief named{nl}Cabala.{page}{nl}Cabala stole rare things{nl}and hid them away{nl}somewhere.{page}{nl}But the Empire hunted{nl}him down, and it seems{nl}he is no longer alive.{page}{nl}In the town of Marvelas,{nl}there is a Relic Hunter{nl}searching for Cabala's{nl}hoard.{page}{nl}His name is Konev. I'm{nl}sure he knows something{nl}that could help you.",
+  "en": "They say that after it{nl}was sold, the Fire{nl}Crystal passed from hand{nl}to hand, and ended up{page}{nl}with a thief named{nl}Cabala.{page}{nl}Cabala stole rare things{nl}and hid them away{nl}somewhere.{page}{nl}But the Empire hunted{nl}him down, and it seems{nl}he is no longer alive.{page}{nl}In the town of Marvelas,{nl}there is a Treasure{nl}Hunter searching for{nl}Cabala's hoard.{page}{nl}His name is Konev. I'm{nl}sure he knows something{nl}that could help you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1786,7 +1786,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ソロン！？{nl}ソロンじゃねぇか！！",
-  "en": "Solon!? Hey, it's you,{nl}Solon!",
+  "en": "Solon!? Solon, is that{nl}you!?",
   "max": null,
   "status": "done",
   "notes": ""

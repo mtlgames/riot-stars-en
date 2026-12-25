@@ -1034,7 +1034,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{nl}妹が、以前にずいぶん{nl}世話になったそうだね。{nl}",
-  "en": "{player_s:0000}, I hear you{nl}took good care of my{nl}sister a while ago.{nl}",
+  "en": "{player_s:0000}-kun, I hear you{nl}took good care of my{nl}sister a while ago.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1450,7 +1450,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あれ？",
-  "en": "Huh?",
+  "en": "Have what?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1770,7 +1770,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{nl}そこでお願いがあるのだ。{nl}私と一緒に、城へ{nl}向かってもらえまいか。{page}{nl}フェルナンドが、暴走して{nl}父を殺してしまう{nl}ような事だけは、{nl}何とか避けたいのだ・・・",
-  "en": "{player_s:0000}, that is why I{nl}have a favor to ask.{nl}Would you come to the{nl}castle with me?{page}{nl}If Fernando loses{nl}control, he may kill my{nl}father.{page}{nl}I want to prevent that{nl}at all costs...",
+  "en": "{player_s:0000}-kun, that is{nl}why I have a favor to{nl}ask. Would you come to{nl}the castle with me?{page}{nl}If Fernando loses{nl}control, he may kill my{nl}father.{page}{nl}I want to prevent that{nl}at all costs...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1978,7 +1978,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "このバトウも{nl}ご一緒しましょう",
-  "en": "Allow me, Batou, to{nl}accompany you as well.",
+  "en": "I, Batou, will accompany{nl}you as well.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2410,7 +2410,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アルフレッド！！",
-  "en": "Alfred!!",
+  "en": "Alfred!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2474,7 +2474,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{nl}クレスも一緒か！！",
-  "en": "Hey, Cress is here too!!",
+  "en": "Hey, Cress is here too!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2538,7 +2538,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いや、{nl}ホアグ王子は{nl}フェリスランドだ。{nl}{page}それより{nl}カーラインの状況は{nl}どうなってる？{nl}",
-  "en": "No, Prince Foag's on{nl}Ferrisland.{page}{nl}Never mind that. How are{nl}things in Carline?{nl}",
+  "en": "No, Prince Foag's on{nl}Ferrisland.{page}{nl}Anyway, how are things{nl}in Carline?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

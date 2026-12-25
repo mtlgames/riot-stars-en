@@ -426,7 +426,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "　{nl}　{nl}キャラクター育成",
-  "en": "  {nl}  {nl}Train Characters",
+  "en": "  {nl}  {nl}Training",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7466,7 +7466,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "クリミアの量産型機械兵２号機。{nl}ジェムタイプ：緑",
-  "en": "Crimea's mass-built automaton,{nl}Unit 2. Gem Type: Green",
+  "en": "Crimea's mass-produced Unit 2{nl}automaton. Gem Type: Green",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7498,7 +7498,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "クリミアの量産型機械兵２号機改良{nl}型。ジェムタイプ：緑",
-  "en": "Crimea's mass-built automaton,{nl}Unit 2 improved. Gem Type: Green",
+  "en": "Crimea's mass-produced Unit 2,{nl}improved. Gem Type: Green",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8298,7 +8298,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "触れる者を凍らせる冷気の剣。{nl}攻撃力＋５",
-  "en": "Cold sword that freezes at touch{nl}Attack +5",
+  "en": "Frost sword. Freezes on contact.{nl}Attack +5",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8330,7 +8330,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "触れる者を凍らせる冷気の剣。{nl}攻撃力＋６",
-  "en": "Cold sword that freezes at touch{nl}Attack +6",
+  "en": "Frost sword. Freezes on contact.{nl}Attack +6",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9098,7 +9098,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "神聖な天の光を宿した槍。{nl}攻撃力＋５",
-  "en": "Spear filled with heaven's light{nl}Attack +5",
+  "en": "Spear full of heaven's light.{nl}Attack +5",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9258,7 +9258,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "暗黒騎士の紋章のついた槍。{nl}攻撃力＋２０　ジェムタイプ：赤",
-  "en": "Spear with a dark knight's crest{nl}Attack +20, Gem Type: Red",
+  "en": "Spear with a dark knight crest.{nl}Attack +20, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9482,7 +9482,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "一撃必殺の破壊力を持つハンマー。{nl}攻撃力＋１６",
-  "en": "Hammer that can kill in one blow{nl}Attack +16",
+  "en": "Hammer that can kill in a blow.{nl}Attack +16",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9674,7 +9674,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷を引き起こすこん棒。{nl}攻撃力＋６",
-  "en": "Club that calls down thunder.{nl}Attack +6",
+  "en": "Club that calls down lightning.{nl}Attack +6",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9706,7 +9706,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷を引き起こすこん棒。{nl}攻撃力＋７　ジェムタイプ：青",
-  "en": "Club that calls down thunder.{nl}Attack +7, Gem Type: Blue",
+  "en": "Club that calls down lightning.{nl}Attack +7, Gem Type: Blue",
   "max": null,
   "status": "done",
   "notes": ""
@@ -10410,7 +10410,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ミサイル機能を持つ発射型アーム。{nl}攻撃力＋０",
-  "en": "Launcher arm that fires missiles{nl}Attack +0",
+  "en": "Launcher arm; fires missiles.{nl}Attack +0",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11050,7 +11050,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "激戦用に厚手の皮で造った鎧。{nl}防御力＋３",
-  "en": "Thick hide armor for hard fights{nl}Defense +3",
+  "en": "Thick hide armor for hard war.{nl}Defense +3",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11114,7 +11114,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "火ネズミの皮から造った強度な服。{nl}防御力＋１　魔法防御＋５",
-  "en": "Tough garb made of fire rat hide{nl}Defense +1, Magic Defense +5",
+  "en": "Tough garb of fire rat hide.{nl}Defense +1, Magic Defense +5",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11178,7 +11178,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "７色の光に守られた魔法のドレス。{nl}防御力＋２　魔法防御＋１０",
-  "en": "Dress guarded by rainbow light.{nl}Defense +2, Magic Defense +10",
+  "en": "Magic dress of rainbow light.{nl}Defense +2, Magic Defense +10",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11658,7 +11658,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷の紋章が刻まれた鎧。{nl}防御力＋４　魔法防御＋２",
-  "en": "Mail etched with a thunder crest{nl}Defense +4, Magic Defense +2",
+  "en": "Armor with a lightning crest.{nl}Defense +4, Magic Defense +2",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11690,7 +11690,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "雷の紋章が刻まれた鎧。{nl}防御力＋５　魔法防御＋３",
-  "en": "Mail etched with a thunder crest{nl}Defense +5, Magic Defense +3",
+  "en": "Armor with a lightning crest.{nl}Defense +5, Magic Defense +3",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11914,7 +11914,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "妖精フィリスの加護を得た鎧。{nl}防御力＋１０　魔法防御＋２",
-  "en": "Armor blessed by fairy Phyllis.{nl}Defense +10, Magic Defense +2",
+  "en": "Blessed by the fairy Phyllis.{nl}Defense +10, Magic Defense +2",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13610,7 +13610,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "太古の文明で使用されたという{nl}伝説の石。",
-  "en": "Legendary stone, they say used{nl}by an ancient civilization.",
+  "en": "Fabled stone, said to have been{nl}used by an ancient civilization.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13706,7 +13706,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ひみつの店の会員証。",
-  "en": "Membership card of a secret shop",
+  "en": "Secret shop membership card.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16922,7 +16922,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "それ以上は分からないわ！",
-  "en": "And that's all I know!",
+  "en": "I don't know any more{nl}than that!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17402,7 +17402,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あー、カーラインの{nl}きれいな湖に　要塞が！！{nl}ヘルファーのやつ、{nl}ぜーったい許さないから。",
-  "en": "Ah! There's a fortress{nl}in Carline's pretty{nl}lake! I'll never, EVER{nl}forgive that Helfer!",
+  "en": "Hey! There's a fortress{nl}in Carline's pretty{nl}lake! I'll never, EVER{nl}forgive that Helfer!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18202,7 +18202,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには{nl}まだまだ　関門が{nl}多いわね。",
-  "en": "There's still loads to{nl}get past before we can{nl}go there.",
+  "en": "There's still lots to{nl}get past before we can{nl}go there.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18250,7 +18250,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには{nl}まだまだ　関門が{nl}多いわね。",
-  "en": "There's still loads to{nl}get past before we can{nl}go there.",
+  "en": "There's still lots to{nl}get past before we can{nl}go there.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18298,7 +18298,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "何だ、おまえらは？{nl}ヨソモノは、{nl}入れるワケに{nl}いかないな。",
-  "en": "Who are you lot? We{nl}can't let outsiders in.",
+  "en": "Who are you people? We{nl}can't let outsiders in.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18346,7 +18346,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには{nl}まだまだ　関門が{nl}多いわね。{nl}",
-  "en": "There's still loads to{nl}get past before we can{nl}go there.{nl}",
+  "en": "There's still lots to{nl}get past before we can{nl}go there.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18394,7 +18394,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "何だ、おまえらは？{nl}ヨソモノは、{nl}入れるワケに{nl}いかないな。",
-  "en": "Who are you lot? We{nl}can't let outsiders in.",
+  "en": "Who are you people? We{nl}can't let outsiders in.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18538,7 +18538,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには、{nl}まだまだ　関門が{nl}多いわね。",
-  "en": "There's still loads to{nl}get past before we can{nl}go there.",
+  "en": "There's still lots to{nl}get past before we can{nl}go there.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18730,7 +18730,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには{nl}まだまだ　関門が{nl}多いわね。",
-  "en": "There's still loads to{nl}get past before we can{nl}go there.",
+  "en": "There's still lots to{nl}get past before we can{nl}go there.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18874,7 +18874,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あそこに　行くまでには{nl}まだまだ　関門が{nl}多いわね。",
-  "en": "There's still loads to{nl}get past before we can{nl}go there.",
+  "en": "There's still lots to{nl}get past before we can{nl}go there.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19402,7 +19402,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "{player_s:0000}！{nl}９軍のみんな！{page}{nl}この前は　ありがとう。{nl}おかげで　立派な工房が{nl}できたよ。{nl}{page}みんなにも{nl}見てもらいたいから、{nl}後で{nl}寄っていっておくれ。",
-  "en": "{player_s:0000}! Everyone from{nl}the 9th!{page}{nl}Thank you for the other{nl}day. Thanks to you, I've{nl}got a great workshop{nl}now.{page}{nl}I'd like you all to see{nl}it, so please stop by{nl}later.",
+  "en": "{player_s:0000}! Everyone from{nl}the 9th!{page}{nl}Thank you for the other{nl}day. With your help,{nl}I've got a great{nl}workshop now.{page}{nl}I'd like you all to see{nl}it, so please stop by{nl}later.",
   "max": null,
   "status": "done",
   "notes": ""

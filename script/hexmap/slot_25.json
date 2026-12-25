@@ -42,7 +42,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ、ここまで{nl}追手が・・・{page}{nl}{player:0000}君、頼む。{nl}急いでくれ。{page}{nl}",
-  "en": "Ngh, they've followed us{nl}even here...{page}{nl}{player:0000}, please. We{nl}must hurry.{page}{nl}",
+  "en": "Ngh, they've followed us{nl}even here...{page}{nl}{player:0000}-kun, please. We{nl}must hurry.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -810,7 +810,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は、リムル・・・！？{nl}どうして帝国が・・・。{nl}{page}司令官、これは{nl}一体どういうことですか？{nl}まさか・・・・！？{nl}",
-  "en": "You're Rimul...!? What's{nl}the Empire doing here...{page}{nl}Commander, what's all{nl}this about? Don't tell{nl}me...!?{nl}",
+  "en": "You... Rimul...!? What's{nl}the Empire doing{nl}here...?{page}{nl}Commander, what's all{nl}this about? Don't tell{nl}me...!?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1258,7 +1258,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫か、アリエス。{nl}よし、船を出すんだ！",
-  "en": "Aries, are you all{nl}right? Right, get the{nl}ship moving!",
+  "en": "Aries, are you all{nl}right? Come on, get the{nl}ship moving!",
   "max": null,
   "status": "done",
   "notes": ""

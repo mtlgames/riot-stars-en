@@ -906,7 +906,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あのとおり{nl}勝ち目はありません。",
-  "en": "You see? We don't stand{nl}a chance.",
+  "en": "You saw that... We don't{nl}stand a chance.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1018,7 +1018,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あのとおり{nl}勝ち目はないわ。",
-  "en": "You see? We don't stand{nl}a chance.",
+  "en": "You saw that... We don't{nl}stand a chance.",
   "max": null,
   "status": "done",
   "notes": ""

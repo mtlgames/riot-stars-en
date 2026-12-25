@@ -906,7 +906,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "我が友、{nl}ギルフォードの無念・・・{nl}そして、{nl}我が部下たちの恨み・・・{page}{nl}今こそ{nl}思い知るがいい！！",
-  "en": "For my friend Gilford,{nl}who died in{nl}bitterness...{page}{nl}And for my soldiers, who{nl}died cursing you...{page}{nl}Now you will pay!!",
+  "en": "For my friend Gilford,{nl}who died in{nl}bitterness...{page}{nl}And for my soldiers, who{nl}died cursing you...{page}{nl}Now you will pay!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1210,7 +1210,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あっ・・・！？{nl}あぶないっ・・・！！",
-  "en": "Ah...!? Watch out!",
+  "en": "Ah...!? Look out!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1386,7 +1386,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "マズい、自爆装置だ！！{nl}ヘルファーが倒れたら{nl}起動するように{nl}セットしてあったんだ！",
-  "en": "This is bad. A{nl}self-destruct device!!{nl}It was set to go off if{nl}Helfer fell!",
+  "en": "This is bad. A{nl}self-destruct device! It{nl}was set to go off if{nl}Helfer fell!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1594,7 +1594,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "解除装置なんて{nl}どこにもないよ！",
-  "en": "There's no disarming{nl}thingy anywhere!",
+  "en": "There's no disarming{nl}device anywhere!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1738,7 +1738,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そんな・・・・。{nl}わたしたち、{nl}死んじゃうの・・・？{nl}",
-  "en": "No way... Are we going{nl}to die...?{nl}",
+  "en": "Oh no... Are we going to{nl}die...?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1946,7 +1946,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "理由は後で。{nl}とにかく、一刻も早く{nl}ここから脱出するんだ！{nl}僕について来て！！",
-  "en": "I'll explain later. We{nl}have to get out of here,{nl}right away! Follow me!!",
+  "en": "I'll explain later. We{nl}have to get out of here,{nl}right away! Follow me!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2218,7 +2218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうそう。{nl}リムルさんで恥なら、{nl}９軍なんて大恥だよね。{nl}",
-  "en": "That's right. If that's{nl}shameful, Rimul-san,{nl}then the 9th is a total{nl}disgrace.",
+  "en": "That's right. If even{nl}you're a disgrace,{nl}Rimul-san, then the 9th{nl}is a total disgrace.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3066,7 +3066,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それに、{nl}燃料も積んでないから、{nl}帰りはカーラインまで{nl}持つかどうか・・・。",
-  "en": "And I haven't loaded any{nl}fuel, so I'm not certain{nl}it will last all the way{nl}to Carline...",
+  "en": "And I haven't loaded any{nl}spare fuel, so I'm not{nl}certain it will make it{nl}back to Carline...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3562,7 +3562,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それに、{nl}燃料も積んでないから、{nl}帰りはカーラインまで{nl}持つかどうか・・・。",
-  "en": "And I haven't loaded any{nl}fuel, so I'm not certain{nl}it will last all the way{nl}to Carline...",
+  "en": "And I haven't loaded any{nl}spare fuel, so I'm not{nl}certain it will make it{nl}back to Carline...",
   "max": null,
   "status": "done",
   "notes": ""
