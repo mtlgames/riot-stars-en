@@ -154,7 +154,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ、それが{nl}一度は保護したのですが{nl}敵軍の襲撃に会いまして。{nl}",
-  "en": "Well, sir, we had him in{nl}our care, but then the{nl}enemy attacked us.{nl}",
+  "en": "Sir! We did have him in{nl}custody, but then the{nl}enemy attacked us.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1226,7 +1226,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ・・・！{nl}なるほど、{nl}お前の入れ知恵か。{nl}",
-  "en": "Seneca...! I see. So you{nl}are the one who tipped{nl}them off.{nl}",
+  "en": "Seneca...! I see. So{nl}this was your doing.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

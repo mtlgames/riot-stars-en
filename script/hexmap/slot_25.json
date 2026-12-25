@@ -682,7 +682,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファーが張本人よ。{nl}二人をだましたのも、{nl}フェルナンドを{nl}そそのかしたのも。{page}{nl}そして、{nl}フェルナンドを操り、{nl}我が一族を{nl}滅ぼしたのも。",
-  "en": "Helfer is behind it all.{nl}He tricked you both, and{nl}he put Fernando up to{nl}it.{page}{nl}And he used Fernando to{nl}destroy my family.",
+  "en": "Helfer is behind it all.{nl}He tricked you both, and{nl}he goaded Fernando into{nl}this.{page}{nl}And he used Fernando to{nl}destroy my family.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1162,7 +1162,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、滅びるがいい。{nl}知に溺れた弱小種族め！{nl}",
-  "en": "Hmph. Then perish, you{nl}feeble race drowned in{nl}your own learning!{nl}",
+  "en": "Hmph. Then perish, you{nl}feeble race drowned in{nl}your own knowledge!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

@@ -218,7 +218,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　ジュエルを受け取る{nl}　説明を聞く{nl}　店を出る",
-  "en": "  Collect Jewels{nl}  Hear the details{nl}  Leave the shop",
+  "en": "  Collect Jewels{nl}  Hear the details{nl}  Leave the office",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "他にご用はございますか？{nl}",
-  "en": "Anything else for you?{nl}",
+  "en": "Anything else, sir?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

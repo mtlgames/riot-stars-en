@@ -1978,7 +1978,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "このバトウも{nl}ご一緒しましょう",
-  "en": "I, Batou, will accompany{nl}you as well.",
+  "en": "Allow me, Batou, to{nl}accompany you as well.",
   "max": null,
   "status": "done",
   "notes": ""

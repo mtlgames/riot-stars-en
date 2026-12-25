@@ -602,7 +602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかし、あの船は{nl}オークに襲われて、{nl}やつらの・・・{nl}",
-  "en": "But the orcs attacked{nl}it, and now that ship is{nl}their...{nl}",
+  "en": "But the orcs attacked{nl}it, and now it's in{nl}their...{nl}",
   "max": null,
   "status": "done",
   "notes": ""

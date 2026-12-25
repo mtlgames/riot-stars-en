@@ -778,7 +778,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお！助けに{nl}来てくれたノロか！{nl}助かったノロ、{nl}恩にきるノロ。{page}{nl}力にはなれないノロが、{nl}せめてこれを{nl}持っていってくれノロ。{nl}きっと役に立つノロ。",
-  "en": "Oh! You came to save us,{nl}eh? Much obliged, we owe{nl}you one, yup!{page}{nl}We're no use in a fight,{nl}but at least take this.{nl}It's sure to come in{nl}handy, yup.",
+  "en": "Oh! You came to save us,{nl}eh? Much obliged, we owe{nl}you one!{page}{nl}We're no use in a fight,{nl}but at least take this.{nl}It's sure to come in{nl}handy, yup.",
   "max": null,
   "status": "done",
   "notes": ""

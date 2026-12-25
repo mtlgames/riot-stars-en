@@ -19354,7 +19354,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あーら、お元気？{nl}レバークのお城はダメよ、{nl}いい男が来ないから。{nl}ここに場所がえしたの！{page}{nl}マヤのお店、{nl}今後とも{nl}ごひいきに。{nl}",
-  "en": "Well, hi there! Rebaque{nl}Castle was no good. No{nl}cute guys ever come! So{nl}Maya moved here!{page}{nl}Keep coming to Maya's{nl}shop, boys.{nl}",
+  "en": "Well, how have you been?{nl}Rebaque Castle was no{nl}good. No cute guys ever{nl}come!{page}{nl}So Maya moved here! Keep{nl}coming to Maya's shop,{nl}boys.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

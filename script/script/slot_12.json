@@ -1818,7 +1818,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "他にご用はございますか？{nl}",
-  "en": "Anything else for you?{nl}",
+  "en": "Anything else, sir?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

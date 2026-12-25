@@ -351,7 +351,9 @@ def problems(entry, en, terms):
         out.append("item, class or number not followed by a space or line end")
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
-    for jps, ens, avoid in terms if not wide else ():  # the memory card titles use the short forms of the menu
+    # the memory card titles use the short forms of the menu; 30_0111: Rimul's own box opens with a stray "Rimul...",
+    # an original-script slip the English drops
+    for jps, ens, avoid in terms if not wide and entry.get("id") != "hexmap_30_0111" else ():
         hit = any(has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")

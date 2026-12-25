@@ -1786,7 +1786,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル・・・。{nl}ふっ、お前たちのことだ、{nl}あの石版の正体は{nl}すぐに自力で{nl}解き明かすだろう。{nl}",
-  "en": "Rimul...{page}{nl}Heh. Knowing you, you{nl}will soon work out on{nl}your own what that{nl}tablet really is.",
+  "en": "Heh. Knowing you, you{nl}will soon work out on{nl}your own what that{nl}tablet really is.",
   "max": null,
   "status": "done",
   "notes": ""

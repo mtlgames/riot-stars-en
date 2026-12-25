@@ -970,7 +970,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "包囲して　攻撃すれば、{nl}威力は違うぜ。{nl}敵を　包囲するのが{nl}戦いの　基本だな。",
-  "en": "Attack an enemy you've{nl}surrounded and you hit{nl}harder.{page}{nl}Surrounding the foe is{nl}the basics of battle.",
+  "en": "Attack an enemy you've{nl}surrounded and you hit{nl}harder. Surrounding the{nl}enemy is basic tactics.",
   "max": null,
   "status": "done",
   "notes": ""

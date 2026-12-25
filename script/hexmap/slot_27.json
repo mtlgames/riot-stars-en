@@ -202,7 +202,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は・・・！{page}{nl}そうか。王子を連れて{nl}国を出たと聞いていたが、{nl}まさか{nl}こんな所で会うとはな。",
-  "en": "It is you...!{page}{nl}I see. I heard you had{nl}left the country with{nl}the princes, but I never{nl}expected to meet you{page}{nl}here.",
+  "en": "You...!{page}{nl}I see. I heard you had{nl}left the country with{nl}the princes, but I never{nl}expected to meet you{page}{nl}here.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -746,7 +746,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ、人間だと思って{nl}ナメてたら、{nl}やってくれるじゃないの。{nl}",
-  "en": "Ngh! I underestimated{nl}you because you're{nl}human... You've got some{nl}fight in you!",
+  "en": "Ngh... Shouldn't have{nl}taken you humans{nl}lightly. You've got some{nl}fight in you!",
   "max": null,
   "status": "done",
   "notes": ""

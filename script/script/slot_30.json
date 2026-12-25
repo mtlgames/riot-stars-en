@@ -634,7 +634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前たちはいつかの・・・{nl}カーラインと同盟を{nl}結んでから、俺が{nl}ここの警備をしてるのさ。{page}{nl}お前たちに{nl}一ついいことを{nl}教えてやるよ。{nl}{page}俺は　帝国の命令で{nl}機械兵を　探しに{nl}フェリスランドへ{nl}行ったんだが。{page}{nl}あそこで{nl}冒険者のコーネフって{nl}男と　知り合いに{nl}なったんだ。{page}{nl}奴は　今、{nl}アップミーズって{nl}新しくできた{nl}街にいるはずさ。{page}{nl}何でも、謎の神殿を{nl}発見するためだとか{nl}言ってたから、きっと{nl}いい話に　違いないぜ。",
-  "en": "Hey, you're the ones{nl}from back then...{page}{nl}Since the alliance with{nl}Carline, I've been on{nl}guard duty here.{page}{nl}Let me tell you lot{nl}something good.{page}{nl}The Empire sent me to{nl}Ferrisland to look for{nl}automatons.{page}{nl}There I got to know an{nl}adventurer named Konev.{page}{nl}He should be in a newly{nl}built town called{nl}Upmeads now.{page}{nl}Said he wants to find{nl}some mysterious temple,{nl}so I bet there's{nl}something good in it.",
+  "en": "Hey, you're the ones{nl}from back then...{page}{nl}Since the alliance with{nl}Carline, I've been on{nl}guard duty here. Let me{nl}give you a good tip.{page}{nl}The Empire sent me to{nl}Ferrisland to look for{nl}automatons.{page}{nl}There I got to know an{nl}adventurer named Konev.{page}{nl}He should be in a newly{nl}built town called{nl}Upmeads now.{page}{nl}Said he wants to find{nl}some mysterious temple,{nl}so I bet it's worth{nl}checking out.",
   "max": null,
   "status": "done",
   "notes": ""

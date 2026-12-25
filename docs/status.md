@@ -2,9 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (phase 6, translation, passed 2026-12-25; its review failed, all Critical and Important
-  findings fixed 2026-12-26). Last build: `build/riot-stars_en.bin`, SHA-1 `d6cf12de4b34e8c47f11431c80c6581b77cebcc4`,
-  with all text, graphics and movie text in English; smoke ok.
+- **Phase:** 8. QA in the emulator (phase 7 passed 2026-12-26). Last build: `build/riot-stars_en.bin`, SHA-1
+  `f4f5b58bb778615a8db47ab607bbd7f5478124f7`, with all text, graphics and movie text in English; smoke ok.
 - **Done:**
   - Phases 1-5: recon in `docs/re/`; `tools/debug/warp.lua` + `scenes.tsv` (98 scenes); identity build; `script/` JSON;
     English drawn in all 5 EXEs (`docs/re/text.md` §English text); 41 measured boxes (`docs/boxes.tsv`).
@@ -17,12 +16,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     map, Move/Army/System menu, options, save, status and stage screens, the race's bet screen, the race itself and its
     result (1ST, 2ND, 1-5, Paid). `tools/boxshots.py --cue build/riot-stars_en.cue --out work/qa/shots_en --intro 16170`
     takes them (race: `shots.py`, state `keiba`).
-- **Next (phase 7):**
-  - Polish pass: the unticked lines in `docs/polish.md` (Minors of the last story round). A changed chapter needs its story
-    review again: `batches.py chapters`, `qa_gate.py init`, `review.py story CHAPTER`, `qa_gate.py verdict`.
-  - Set the phase's `check`: `batches.py lint`, `batches.py chapters`, `boxcheck.py`, `qa_gate.py check
-    work/qa/story/manifest.tsv work/qa/story/verdicts --polish docs/polish.md`, a `romdiff`-style test in
-    `tests/test_insert.py`, build.
+  - Phase 7: polish pass (`docs/polish.md`, all ticked), write-range test on the full English build
+    (`tests/test_insert.py`; movies not covered). A changed chapter needs its story review again: `batches.py chapters`,
+    `qa_gate.py init`, `review.py story CHAPTER`, `qa_gate.py verdict`.
+- **Next (phase 8):** set its `check`; visual QA of changed scenes, `inkbox.py`, `textcover.py`, stress saves.
 - **For phase 8 to look at:** popups and casino art in motion; healing cost and
   "learned" rows (numbers drawn into blanks); terrain effects (Evade, Ambush); shops with a 6-digit price; chapter cards
   2-5; an odd-length hero name (it is padded in front, so `Hey, {player}` shows two spaces for some names).

@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}。{nl}９軍の　みんなも{nl}元気か！！{nl}{page}",
-  "en": "Ah, {player_s:0000}. Is{nl}everyone in the 9th Army{nl}doing well?{page}{nl}",
+  "en": "Ah, {player_s:0000}! Is{nl}everyone in the 9th Army{nl}doing well!?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""

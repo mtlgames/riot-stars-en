@@ -1418,7 +1418,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『コアプラント』・・・？{page}{nl}そういえば、{nl}てーこくの機械兵を{nl}倒した時に拾ったことが{nl}あったよね。",
-  "en": "A 'Core Plant'...?{page}{nl}Come to think of it, we{nl}picked one up when we{nl}beat an Empire{nl}automaton, didn't we?",
+  "en": "A 'Core Plant'...?{page}{nl}Come to think of it, we{nl}picked one up when we{nl}beat an Imperial{nl}automaton, didn't we?",
   "max": null,
   "status": "done",
   "notes": ""

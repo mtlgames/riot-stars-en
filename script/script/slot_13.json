@@ -826,7 +826,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ノロ？{nl}売れるものを　持ってない{nl}みたいノロよ？{page}",
-  "en": "Eh? Looks like you've{nl}got nothing to sell,{nl}nope.{page}{nl}",
+  "en": "Eh? Looks like you've{nl}got nothing to sell,{nl}yup.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""

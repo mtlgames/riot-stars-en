@@ -250,7 +250,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0004}で{nl}いいのね？{nl}{page}{player_s:0001}ジュエル{nl}だけど？{nl}",
-  "en": "The {player_s:0004}{nl}it is, then?{page}{nl}That's {player_s:0001}{nl}Jewels, you know?{nl}",
+  "en": "So you want{nl}{player_s:0004}{nl}right?{page}{nl}That's {player_s:0001}{nl}Jewels, you know?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

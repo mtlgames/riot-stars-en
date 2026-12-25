@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル！リムルは{nl}どこへ行ったのだ！{page}{nl}ギルフォードも{nl}姿が見えんではないか！{nl}ええい、この非常時に。{nl}",
-  "en": "Rimul! Where has Rimul{nl}got to!?{page}{nl}And there's no sign of{nl}Gilford either! Blast{nl}it, at a time like this!{nl}",
+  "en": "Rimul! Where has Rimul{nl}gone!?{page}{nl}And there's no sign of{nl}Gilford either! Blast{nl}it, at a time like this!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

@@ -1690,7 +1690,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王国の長い歴史の中では{nl}ほんの些細な　この出来事が{nl}やがて　王国の存亡に大きな影響を{nl}与えることになるのだが、{nl}この時は　当の本人たちでさえ{nl}そのことを{nl}知る由もなかった。{nl}",
-  "en": "A mere trifle in the kingdom's{nl}long history, yet in time it would{nl}help decide whether it lived or{nl}died. Not even they themselves had{nl}any idea.{nl}",
+  "en": "A mere trifle in the kingdom's{nl}long history, yet in time it would{nl}help decide whether Carline lived{nl}or died. Not even they themselves{nl}had any idea.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11050,7 +11050,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ここに何をしにきた。{nl}事と次第によっては、{nl}この場で決着を{nl}つけなけりゃならんが。",
-  "en": "Why are you here?{nl}Depending on the answer,{nl}we may have to settle{nl}this now.",
+  "en": "What're you doing here?{nl}Depending on your{nl}answer, we might have to{nl}settle this right now.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11498,7 +11498,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ここに何をしにきた。{nl}事と次第によっては、{nl}この場で決着を{nl}つけなけりゃならんが。",
-  "en": "Why are you here?{nl}Depending on the answer,{nl}we may have to settle{nl}this now.",
+  "en": "What're you doing here?{nl}Depending on your{nl}answer, we might have to{nl}settle this right now.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13114,7 +13114,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "えっ、まさか追うつもり？{nl}今からなら、{nl}まだ　追いつけるけど、{nl}でも、祝杯が・・・・",
-  "en": "Huh? You're not gonna{nl}chase her? We could{nl}still catch up, but the{nl}feast...",
+  "en": "Huh? Don't tell me{nl}you're gonna chase her!{nl}We could still catch up,{nl}but the feast...",
   "max": null,
   "status": "done",
   "notes": ""

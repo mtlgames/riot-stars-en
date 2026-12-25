@@ -1258,7 +1258,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとうございました。{nl}私は、ファリーナの自治官{nl}フェリクスと申します。{nl}{page}本当に、あなたがたの{nl}援軍がなければ、{nl}今ごろはどうなって{nl}いたことか。",
-  "en": "Thank you so much. I am{nl}Felix, Governor of{nl}Farina.{page}{nl}Truly, had you not come{nl}to our aid, I shudder to{nl}think where we would be{nl}now.",
+  "en": "Thank you so much. I am{nl}Felix, Governor of{nl}Farina.{page}{nl}Truly, without your{nl}reinforcements, I{nl}shudder to think where{nl}we would be now.",
   "max": null,
   "status": "done",
   "notes": ""

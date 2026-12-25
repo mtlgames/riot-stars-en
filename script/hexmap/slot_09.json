@@ -362,7 +362,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クッ・・・お前らに、{nl}お前らなどに、{nl}機械兵の秘密を{nl}渡すわけにはいかんのだ！{page}",
-  "en": "Ngh... To you... To the{nl}likes of you, I can't{nl}hand over the secret of{nl}the automatons!{page}{nl}",
+  "en": "Ngh... I'll never let{nl}the likes of you get the{nl}secret of the{nl}automatons!{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""

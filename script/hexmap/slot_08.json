@@ -650,7 +650,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まずいな。{nl}シェルビーは、{nl}５軍と７軍の{nl}進攻ルートの真南に当る。{page}{nl}その話が本当なら、{nl}アルフレッドたちが{nl}挟撃を受ける{nl}危険性があるぞ。",
-  "en": "Damn. Shelby's due south{nl}of the route the 5th and{nl}7th are taking.{page}{nl}If that's true, Alfred{nl}and Cress could get{nl}caught in a pincer.",
+  "en": "Not good. Shelby's due{nl}south of the route the{nl}5th and 7th are taking.{page}{nl}If that's true, Alfred{nl}and Cress could get{nl}caught in a pincer.",
   "max": null,
   "status": "done",
   "notes": ""

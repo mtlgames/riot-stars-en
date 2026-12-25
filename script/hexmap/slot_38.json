@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なにを、{nl}そんなおっさん相手に{nl}てこずってんのよ。{page}{nl}あんたは、{nl}わたしたちに{nl}勝ったんだからね、{nl}{page}そんな奴くらい、{nl}一撃で決めなきゃ、{nl}ダメでしょ。{nl}",
-  "en": "What's taking you so{nl}long with a geezer like{nl}that?{page}{nl}You beat us, remember?{page}{nl}So you should be{nl}finishing him off in one{nl}blow, silly.{nl}",
+  "en": "What's taking you so{nl}long with a geezer like{nl}that?{page}{nl}You beat us, remember?{page}{nl}You ought to be{nl}finishing a guy like{nl}that in one blow!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン。{nl}悪運の強い奴め！{nl}一度目で死んでいれば{nl}いいものを！！",
-  "en": "Hmph. You've got the{nl}devil's own luck! You{nl}should've stayed dead{nl}the first time!",
+  "en": "Hmph. You've got the{nl}devil's own luck! You{nl}should've died the first{nl}time!",
   "max": null,
   "status": "done",
   "notes": ""

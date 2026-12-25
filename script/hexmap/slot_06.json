@@ -730,7 +730,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ん？{nl}お前は、９軍の・・・。{nl}さては、お前らが{nl}王女様を。{page}",
-  "en": "Hm? You're from the{nl}9th... Aha, so it was{nl}you lot who took the{nl}princess!{page}{nl}",
+  "en": "Hm? You're from the{nl}9th... Aha, so you're{nl}the ones with the{nl}princess...{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""

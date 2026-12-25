@@ -346,7 +346,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "とにかく、カーラインを{nl}出てしまえば、{nl}こっちのものだ。{page}{nl}何がなんでも、{nl}逃げ延びてやるぞ！{nl}　{nl}",
-  "en": "Once I'm out of Carline,{nl}I'm home free.{page}{nl}I'll get away, whatever{nl}it takes!{nl}",
+  "en": "Once I'm out of Carline,{nl}the day is mine.{page}{nl}I'll get away, whatever{nl}it takes!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

@@ -2106,7 +2106,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "兵隊さん、{nl}帝国の拠点は　もう{nl}叩きつぶしたんだろ？{nl}{page}でもその割には、城や砦の{nl}警戒が随分厳重なようだ。{nl}勝ってカブトの・・・って{nl}やつなのかな？",
-  "en": "Say, soldier, you've{nl}already crushed the{nl}Empire's base, right?{page}{nl}Yet the castle and forts{nl}still seem awfully{nl}tightly guarded.{page}{nl}Is it that 'never rest{nl}on your...' thing?",
+  "en": "Say, soldier, you've{nl}already crushed the{nl}Empire's base, right?{page}{nl}Yet the castle and forts{nl}still seem awfully{nl}tightly guarded.{page}{nl}Is it that 'never let{nl}your guard...' thing?",
   "max": null,
   "status": "done",
   "notes": ""

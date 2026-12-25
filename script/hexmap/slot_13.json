@@ -394,7 +394,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "仲間を見捨てては{nl}おけなかったからね。",
-  "en": "We couldn't just abandon{nl}our friends.",
+  "en": "We couldn't just leave{nl}our own behind.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら、{nl}ひどい言いわれようね。",
-  "en": "Well! That's a fine way{nl}to say thanks!",
+  "en": "Hey! Some way to say{nl}thanks!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -810,7 +810,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私がどこの兵士であろうと{nl}そっちには　関係ない。{page}{nl}お前たちを倒さないと{nl}囚われの身となった{nl}我がルクレール国王を{nl}危険にさらすことになる。{page}{nl}さあ、つべこべ言わず{nl}剣を抜けっ！！",
-  "en": "Whose soldier I am is no{nl}concern of yours.{page}{nl}If I don't defeat you,{nl}our captive King of{nl}Leclere will be in{nl}danger.{page}{nl}Now stop talking and{nl}draw your sword!",
+  "en": "Who I serve is no{nl}concern of yours.{page}{nl}If I don't defeat you,{nl}our captive King of{nl}Leclere will be in{nl}danger.{page}{nl}Now stop talking and{nl}draw your sword!",
   "max": null,
   "status": "done",
   "notes": ""

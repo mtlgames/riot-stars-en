@@ -586,7 +586,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わざわざ　殺されに{nl}やってくるとは{nl}いい度胸じゃないの。{page}{nl}望みどおり、{nl}こらしめてあげましょ。{nl}　{nl}",
-  "en": "Coming all this way just{nl}to get killed? They've{nl}got some nerve.{page}{nl}Let's give them the{nl}lesson they came for.{nl}",
+  "en": "Coming all this way just{nl}to get killed? They've{nl}got some nerve.{page}{nl}Let's oblige them and{nl}teach them a little{nl}lesson.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -698,7 +698,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったくね。{nl}私たちを本気にさせた{nl}ことの愚かさ、奴らに{nl}思い知らせてあげましょ。",
-  "en": "Really, now. Let's teach{nl}them how foolish it was{nl}to make us get serious.",
+  "en": "Seriously. Let's teach{nl}them how foolish it was{nl}to make us get serious.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -874,7 +874,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "な、何！？{nl}火山の噴火か！{nl}",
-  "en": "What!? The volcano's{nl}erupting!{nl}",
+  "en": "Wh-What!? The volcano's{nl}erupting!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
