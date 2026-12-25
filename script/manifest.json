@@ -1,0 +1,1543 @@
+{
+ "files": {
+  "TACTICS/HEXMAP.BIN": {
+   "sha1": "e2fcf92d11c17288bc1d10bf0a2404c628f7fd8e",
+   "table": "tbl/jp_be.tbl",
+   "endian": "be",
+   "slots": [
+    {
+     "slot": 0,
+     "file": "hexmap/slot_00.json",
+     "start": "0x25000",
+     "end": "0x264f6",
+     "bytes": 5366,
+     "entries": 143,
+     "translatable": 65
+    },
+    {
+     "slot": 1,
+     "file": "hexmap/slot_01.json",
+     "start": "0x4f800",
+     "end": "0x4fffa",
+     "bytes": 2042,
+     "entries": 67,
+     "translatable": 26
+    },
+    {
+     "slot": 2,
+     "file": "hexmap/slot_02.json",
+     "start": "0x7a000",
+     "end": "0x7acd2",
+     "bytes": 3282,
+     "entries": 82,
+     "translatable": 34
+    },
+    {
+     "slot": 3,
+     "file": "hexmap/slot_03.json",
+     "start": "0xa4800",
+     "end": "0xa5210",
+     "bytes": 2576,
+     "entries": 80,
+     "translatable": 31
+    },
+    {
+     "slot": 4,
+     "file": "hexmap/slot_04.json",
+     "start": "0xcf000",
+     "end": "0xcf896",
+     "bytes": 2198,
+     "entries": 65,
+     "translatable": 23
+    },
+    {
+     "slot": 5,
+     "file": "hexmap/slot_05.json",
+     "start": "0xf9800",
+     "end": "0xfaf40",
+     "bytes": 5952,
+     "entries": 149,
+     "translatable": 60
+    },
+    {
+     "slot": 6,
+     "file": "hexmap/slot_06.json",
+     "start": "0x124000",
+     "end": "0x124cf4",
+     "bytes": 3316,
+     "entries": 87,
+     "translatable": 34
+    },
+    {
+     "slot": 7,
+     "file": "hexmap/slot_07.json",
+     "start": "0x14e800",
+     "end": "0x14fa98",
+     "bytes": 4760,
+     "entries": 172,
+     "translatable": 73
+    },
+    {
+     "slot": 8,
+     "file": "hexmap/slot_08.json",
+     "start": "0x179000",
+     "end": "0x17a0e0",
+     "bytes": 4320,
+     "entries": 113,
+     "translatable": 49
+    },
+    {
+     "slot": 9,
+     "file": "hexmap/slot_09.json",
+     "start": "0x1a3800",
+     "end": "0x1a40aa",
+     "bytes": 2218,
+     "entries": 61,
+     "translatable": 22
+    },
+    {
+     "slot": 10,
+     "file": "hexmap/slot_10.json",
+     "start": "0x1ce000",
+     "end": "0x1ce542",
+     "bytes": 1346,
+     "entries": 42,
+     "translatable": 14
+    },
+    {
+     "slot": 11,
+     "file": "hexmap/slot_11.json",
+     "start": "0x1f8800",
+     "end": "0x1f8b98",
+     "bytes": 920,
+     "entries": 31,
+     "translatable": 10
+    },
+    {
+     "slot": 12,
+     "file": "hexmap/slot_12.json",
+     "start": "0x223000",
+     "end": "0x223582",
+     "bytes": 1410,
+     "entries": 29,
+     "translatable": 8
+    },
+    {
+     "slot": 13,
+     "file": "hexmap/slot_13.json",
+     "start": "0x24d800",
+     "end": "0x24e36c",
+     "bytes": 2924,
+     "entries": 58,
+     "translatable": 24
+    },
+    {
+     "slot": 14,
+     "file": "hexmap/slot_14.json",
+     "start": "0x278000",
+     "end": "0x2784e4",
+     "bytes": 1252,
+     "entries": 47,
+     "translatable": 18
+    },
+    {
+     "slot": 15,
+     "file": "hexmap/slot_15.json",
+     "start": "0x2a2800",
+     "end": "0x2a2f1c",
+     "bytes": 1820,
+     "entries": 55,
+     "translatable": 21
+    },
+    {
+     "slot": 16,
+     "file": "hexmap/slot_16.json",
+     "start": "0x2cd000",
+     "end": "0x2ce65e",
+     "bytes": 5726,
+     "entries": 148,
+     "translatable": 61
+    },
+    {
+     "slot": 17,
+     "file": "hexmap/slot_17.json",
+     "start": "0x2f7800",
+     "end": "0x2f8474",
+     "bytes": 3188,
+     "entries": 104,
+     "translatable": 38
+    },
+    {
+     "slot": 18,
+     "file": "hexmap/slot_18.json",
+     "start": "0x322000",
+     "end": "0x3226cc",
+     "bytes": 1740,
+     "entries": 52,
+     "translatable": 20
+    },
+    {
+     "slot": 19,
+     "file": "hexmap/slot_19.json",
+     "start": "0x34c800",
+     "end": "0x34db3c",
+     "bytes": 4924,
+     "entries": 121,
+     "translatable": 50
+    },
+    {
+     "slot": 20,
+     "file": "hexmap/slot_20.json",
+     "start": "0x377000",
+     "end": "0x377a8c",
+     "bytes": 2700,
+     "entries": 116,
+     "translatable": 36
+    },
+    {
+     "slot": 21,
+     "file": "hexmap/slot_21.json",
+     "start": "0x3a1800",
+     "end": "0x3a21e2",
+     "bytes": 2530,
+     "entries": 84,
+     "translatable": 32
+    },
+    {
+     "slot": 22,
+     "file": "hexmap/slot_22.json",
+     "start": "0x3cc000",
+     "end": "0x3cc99e",
+     "bytes": 2462,
+     "entries": 70,
+     "translatable": 28
+    },
+    {
+     "slot": 23,
+     "file": "hexmap/slot_23.json",
+     "start": "0x3f6800",
+     "end": "0x3f7658",
+     "bytes": 3672,
+     "entries": 109,
+     "translatable": 41
+    },
+    {
+     "slot": 24,
+     "file": "hexmap/slot_24.json",
+     "start": "0x421000",
+     "end": "0x421d2e",
+     "bytes": 3374,
+     "entries": 89,
+     "translatable": 38
+    },
+    {
+     "slot": 25,
+     "file": "hexmap/slot_25.json",
+     "start": "0x44b800",
+     "end": "0x44c3d8",
+     "bytes": 3032,
+     "entries": 91,
+     "translatable": 38
+    },
+    {
+     "slot": 26,
+     "file": "hexmap/slot_26.json",
+     "start": "0x476000",
+     "end": "0x476c06",
+     "bytes": 3078,
+     "entries": 95,
+     "translatable": 42
+    },
+    {
+     "slot": 27,
+     "file": "hexmap/slot_27.json",
+     "start": "0x4a0800",
+     "end": "0x4a1000",
+     "bytes": 2048,
+     "entries": 64,
+     "translatable": 26
+    },
+    {
+     "slot": 28,
+     "file": "hexmap/slot_28.json",
+     "start": "0x4cb000",
+     "end": "0x4cb952",
+     "bytes": 2386,
+     "entries": 75,
+     "translatable": 26
+    },
+    {
+     "slot": 29,
+     "file": "hexmap/slot_29.json",
+     "start": "0x4f5800",
+     "end": "0x4f5fee",
+     "bytes": 2030,
+     "entries": 66,
+     "translatable": 19
+    },
+    {
+     "slot": 30,
+     "file": "hexmap/slot_30.json",
+     "start": "0x520000",
+     "end": "0x5210c8",
+     "bytes": 4296,
+     "entries": 132,
+     "translatable": 54
+    },
+    {
+     "slot": 31,
+     "file": "hexmap/slot_31.json",
+     "start": "0x54a800",
+     "end": "0x54b3c8",
+     "bytes": 3016,
+     "entries": 81,
+     "translatable": 32
+    },
+    {
+     "slot": 32,
+     "file": "hexmap/slot_32.json",
+     "start": "0x575000",
+     "end": "0x5765e0",
+     "bytes": 5600,
+     "entries": 128,
+     "translatable": 50
+    },
+    {
+     "slot": 33,
+     "file": "hexmap/slot_33.json",
+     "start": "0x59f800",
+     "end": "0x59fd86",
+     "bytes": 1414,
+     "entries": 37,
+     "translatable": 8
+    },
+    {
+     "slot": 34,
+     "file": "hexmap/slot_34.json",
+     "start": "0x5ca000",
+     "end": "0x5ca3a8",
+     "bytes": 936,
+     "entries": 32,
+     "translatable": 12
+    },
+    {
+     "slot": 35,
+     "file": "hexmap/slot_35.json",
+     "start": "0x5f4800",
+     "end": "0x5f499e",
+     "bytes": 414,
+     "entries": 16,
+     "translatable": 2
+    },
+    {
+     "slot": 36,
+     "file": "hexmap/slot_36.json",
+     "start": "0x61f000",
+     "end": "0x61f97c",
+     "bytes": 2428,
+     "entries": 41,
+     "translatable": 17
+    },
+    {
+     "slot": 37,
+     "file": "hexmap/slot_37.json",
+     "start": "0x649800",
+     "end": "0x64a34e",
+     "bytes": 2894,
+     "entries": 103,
+     "translatable": 43
+    },
+    {
+     "slot": 38,
+     "file": "hexmap/slot_38.json",
+     "start": "0x674000",
+     "end": "0x674c06",
+     "bytes": 3078,
+     "entries": 81,
+     "translatable": 31
+    },
+    {
+     "slot": 39,
+     "file": "hexmap/slot_39.json",
+     "start": "0x69e800",
+     "end": "0x69eeb2",
+     "bytes": 1714,
+     "entries": 42,
+     "translatable": 15
+    },
+    {
+     "slot": 40,
+     "file": "hexmap/slot_40.json",
+     "start": "0x6c9000",
+     "end": "0x6c90c0",
+     "bytes": 192,
+     "entries": 12,
+     "translatable": 4
+    },
+    {
+     "slot": 41,
+     "file": "hexmap/slot_41.json",
+     "start": "0x6f3800",
+     "end": "0x6f3e5c",
+     "bytes": 1628,
+     "entries": 39,
+     "translatable": 13
+    },
+    {
+     "slot": 42,
+     "file": "hexmap/slot_42.json",
+     "start": "0x71e000",
+     "end": "0x71e7b0",
+     "bytes": 1968,
+     "entries": 49,
+     "translatable": 20
+    },
+    {
+     "slot": 43,
+     "file": "hexmap/slot_43.json",
+     "start": "0x748800",
+     "end": "0x74a3d2",
+     "bytes": 7122,
+     "entries": 236,
+     "translatable": 96
+    }
+   ]
+  },
+  "IMDATA/SCRIPT.BIN": {
+   "sha1": "a10f63d04bb80af3e00af8b90ab2f4d20207eecd",
+   "table": "tbl/jp_be.tbl",
+   "endian": "be",
+   "slots": [
+    {
+     "slot": 0,
+     "file": "script/slot_00.json",
+     "start": "0x384",
+     "end": "0x1684",
+     "bytes": 4864,
+     "entries": 92,
+     "translatable": 33
+    },
+    {
+     "slot": 1,
+     "file": "script/slot_01.json",
+     "start": "0xa384",
+     "end": "0xc252",
+     "bytes": 7886,
+     "entries": 173,
+     "translatable": 80
+    },
+    {
+     "slot": 2,
+     "file": "script/slot_02.json",
+     "start": "0x14384",
+     "end": "0x19cec",
+     "bytes": 22888,
+     "entries": 851,
+     "translatable": 395
+    },
+    {
+     "slot": 3,
+     "file": "script/slot_03.json",
+     "start": "0x1e384",
+     "end": "0x230de",
+     "bytes": 19802,
+     "entries": 799,
+     "translatable": 369
+    },
+    {
+     "slot": 4,
+     "file": "script/slot_04.json",
+     "start": "0x28384",
+     "end": "0x2cc20",
+     "bytes": 18588,
+     "entries": 783,
+     "translatable": 361
+    },
+    {
+     "slot": 5,
+     "file": "script/slot_05.json",
+     "start": "0x32384",
+     "end": "0x3879c",
+     "bytes": 25624,
+     "entries": 817,
+     "translatable": 378
+    },
+    {
+     "slot": 6,
+     "file": "script/slot_06.json",
+     "start": "0x3c384",
+     "end": "0x40576",
+     "bytes": 16882,
+     "entries": 733,
+     "translatable": 336
+    },
+    {
+     "slot": 7,
+     "file": "script/slot_07.json",
+     "start": "0x46384",
+     "end": "0x4a538",
+     "bytes": 16820,
+     "entries": 729,
+     "translatable": 334
+    },
+    {
+     "slot": 8,
+     "file": "script/slot_08.json",
+     "start": "0x50384",
+     "end": "0x54a3c",
+     "bytes": 18104,
+     "entries": 755,
+     "translatable": 347
+    },
+    {
+     "slot": 9,
+     "file": "script/slot_09.json",
+     "start": "0x5a384",
+     "end": "0x5e6dc",
+     "bytes": 17240,
+     "entries": 735,
+     "translatable": 337
+    },
+    {
+     "slot": 10,
+     "file": "script/slot_10.json",
+     "start": "0x64384",
+     "end": "0x650de",
+     "bytes": 3418,
+     "entries": 73,
+     "translatable": 32
+    },
+    {
+     "slot": 11,
+     "file": "script/slot_11.json",
+     "start": "0x6e384",
+     "end": "0x6e504",
+     "bytes": 384,
+     "entries": 17,
+     "translatable": 6
+    },
+    {
+     "slot": 12,
+     "file": "script/slot_12.json",
+     "start": "0x78384",
+     "end": "0x7d1ec",
+     "bytes": 20072,
+     "entries": 835,
+     "translatable": 387
+    },
+    {
+     "slot": 13,
+     "file": "script/slot_13.json",
+     "start": "0x82384",
+     "end": "0x865b4",
+     "bytes": 16944,
+     "entries": 745,
+     "translatable": 342
+    },
+    {
+     "slot": 14,
+     "file": "script/slot_14.json",
+     "start": "0x8c384",
+     "end": "0x90588",
+     "bytes": 16900,
+     "entries": 745,
+     "translatable": 342
+    },
+    {
+     "slot": 15,
+     "file": "script/slot_15.json",
+     "start": "0x96384",
+     "end": "0x9a5c4",
+     "bytes": 16960,
+     "entries": 749,
+     "translatable": 344
+    },
+    {
+     "slot": 16,
+     "file": "script/slot_16.json",
+     "start": "0xa0384",
+     "end": "0xa4996",
+     "bytes": 17938,
+     "entries": 757,
+     "translatable": 348
+    },
+    {
+     "slot": 17,
+     "file": "script/slot_17.json",
+     "start": "0xaa384",
+     "end": "0xae442",
+     "bytes": 16574,
+     "entries": 733,
+     "translatable": 336
+    },
+    {
+     "slot": 18,
+     "file": "script/slot_18.json",
+     "start": "0xb4384",
+     "end": "0xb8f32",
+     "bytes": 19374,
+     "entries": 797,
+     "translatable": 368
+    },
+    {
+     "slot": 19,
+     "file": "script/slot_19.json",
+     "start": "0xbe384",
+     "end": "0xc2f92",
+     "bytes": 19470,
+     "entries": 795,
+     "translatable": 367
+    },
+    {
+     "slot": 20,
+     "file": "script/slot_20.json",
+     "start": "0xc8384",
+     "end": "0xcacd0",
+     "bytes": 10572,
+     "entries": 265,
+     "translatable": 86
+    },
+    {
+     "slot": 21,
+     "file": "script/slot_21.json",
+     "start": "0xd2384",
+     "end": "0xd302e",
+     "bytes": 3242,
+     "entries": 81,
+     "translatable": 25
+    },
+    {
+     "slot": 22,
+     "file": "script/slot_22.json",
+     "start": "0xdc384",
+     "end": "0xdc88c",
+     "bytes": 1288,
+     "entries": 45,
+     "translatable": 16
+    },
+    {
+     "slot": 23,
+     "file": "script/slot_23.json",
+     "start": "0xe6384",
+     "end": "0xe7d98",
+     "bytes": 6676,
+     "entries": 185,
+     "translatable": 83
+    },
+    {
+     "slot": 24,
+     "file": "script/slot_24.json",
+     "start": "0xf0384",
+     "end": "0xf04ee",
+     "bytes": 362,
+     "entries": 20,
+     "translatable": 7
+    },
+    {
+     "slot": 25,
+     "file": "script/slot_25.json",
+     "start": "0xfa384",
+     "end": "0xfe7ca",
+     "bytes": 17478,
+     "entries": 748,
+     "translatable": 344
+    },
+    {
+     "slot": 26,
+     "file": "script/slot_26.json",
+     "start": "0x104384",
+     "end": "0x104430",
+     "bytes": 172,
+     "entries": 7,
+     "translatable": 2
+    },
+    {
+     "slot": 27,
+     "file": "script/slot_27.json",
+     "start": "0x10e384",
+     "end": "0x10e412",
+     "bytes": 142,
+     "entries": 7,
+     "translatable": 2
+    },
+    {
+     "slot": 28,
+     "file": "script/slot_28.json",
+     "start": "0x118384",
+     "end": "0x1197e8",
+     "bytes": 5220,
+     "entries": 106,
+     "translatable": 35
+    },
+    {
+     "slot": 29,
+     "file": "script/slot_29.json",
+     "start": "0x122384",
+     "end": "0x125546",
+     "bytes": 12738,
+     "entries": 245,
+     "translatable": 94
+    },
+    {
+     "slot": 30,
+     "file": "script/slot_30.json",
+     "start": "0x12c384",
+     "end": "0x12d0c2",
+     "bytes": 3390,
+     "entries": 160,
+     "translatable": 53
+    },
+    {
+     "slot": 31,
+     "file": "script/slot_31.json",
+     "start": "0x136384",
+     "end": "0x137504",
+     "bytes": 4480,
+     "entries": 197,
+     "translatable": 67
+    },
+    {
+     "slot": 32,
+     "file": "script/slot_32.json",
+     "start": "0x140384",
+     "end": "0x140a76",
+     "bytes": 1778,
+     "entries": 55,
+     "translatable": 24
+    },
+    {
+     "slot": 33,
+     "file": "script/slot_33.json",
+     "start": "0x14a384",
+     "end": "0x14f5da",
+     "bytes": 21078,
+     "entries": 800,
+     "translatable": 370
+    },
+    {
+     "slot": 34,
+     "file": "script/slot_34.json",
+     "start": "0x154384",
+     "end": "0x15451c",
+     "bytes": 408,
+     "entries": 10,
+     "translatable": 3
+    },
+    {
+     "slot": 35,
+     "file": "script/slot_35.json",
+     "start": "0x15e384",
+     "end": "0x15e3fc",
+     "bytes": 120,
+     "entries": 4,
+     "translatable": 1
+    },
+    {
+     "slot": 36,
+     "file": "script/slot_36.json",
+     "start": "0x168384",
+     "end": "0x16888a",
+     "bytes": 1286,
+     "entries": 39,
+     "translatable": 13
+    },
+    {
+     "slot": 37,
+     "file": "script/slot_37.json",
+     "start": "0x172384",
+     "end": "0x172414",
+     "bytes": 144,
+     "entries": 7,
+     "translatable": 2
+    },
+    {
+     "slot": 38,
+     "file": "script/slot_38.json",
+     "start": "0x17c384",
+     "end": "0x17c496",
+     "bytes": 274,
+     "entries": 12,
+     "translatable": 4
+    },
+    {
+     "slot": 39,
+     "file": "script/slot_39.json",
+     "start": "0x186384",
+     "end": "0x1863e6",
+     "bytes": 98,
+     "entries": 7,
+     "translatable": 2
+    },
+    {
+     "slot": 40,
+     "file": "script/slot_40.json",
+     "start": "0x190000",
+     "end": "0x197866",
+     "bytes": 30822,
+     "entries": 1277,
+     "translatable": 580
+    },
+    {
+     "slot": 41,
+     "file": "script/slot_41.json",
+     "start": "0x19a384",
+     "end": "0x1a3ea0",
+     "bytes": 39708,
+     "entries": 1007,
+     "translatable": 460
+    },
+    {
+     "slot": 42,
+     "file": "script/slot_42.json",
+     "start": "0x1a4384",
+     "end": "0x1a8b70",
+     "bytes": 18412,
+     "entries": 758,
+     "translatable": 349
+    },
+    {
+     "slot": 43,
+     "file": "script/slot_43.json",
+     "start": "0x1ae384",
+     "end": "0x1b2cba",
+     "bytes": 18742,
+     "entries": 767,
+     "translatable": 353
+    }
+   ]
+  },
+  "SLPS_008.29": {
+   "sha1": "a07c398cd62acce0dfb5639c7f2e92a7a6ee53d5",
+   "table": "tbl/jp_le.tbl",
+   "endian": "le",
+   "file": "exe/slps_008_29.json",
+   "tables": [
+    {
+     "table": "save_prompts",
+     "kind": "fixed_len",
+     "start": "0x9b0",
+     "end": "0x9f0",
+     "bytes": 64,
+     "entries": 2,
+     "translatable": 2
+    },
+    {
+     "table": "save_labels",
+     "kind": "single",
+     "start": "0xa50",
+     "end": "0xaba",
+     "bytes": 106,
+     "entries": 6,
+     "translatable": 6
+    },
+    {
+     "table": "title_and_name",
+     "kind": "single",
+     "start": "0xb8c",
+     "end": "0xc28",
+     "bytes": 156,
+     "entries": 8,
+     "translatable": 8
+    },
+    {
+     "table": "chapters",
+     "kind": "fixed_fffe",
+     "start": "0x457d8",
+     "end": "0x4580a",
+     "bytes": 50,
+     "entries": 5,
+     "translatable": 5
+    },
+    {
+     "table": "chap_sub",
+     "kind": "fixed_fffe",
+     "start": "0x4580c",
+     "end": "0x45852",
+     "bytes": 70,
+     "entries": 5,
+     "translatable": 5
+    },
+    {
+     "table": "stages",
+     "kind": "fixed_fffe",
+     "start": "0x45854",
+     "end": "0x45e2c",
+     "bytes": 1496,
+     "entries": 44,
+     "translatable": 44
+    },
+    {
+     "table": "places",
+     "kind": "fixed_fffe",
+     "start": "0x45e2c",
+     "end": "0x46160",
+     "bytes": 820,
+     "entries": 41,
+     "translatable": 41
+    },
+    {
+     "table": "unit_names",
+     "kind": "fixed_fffe",
+     "start": "0x46170",
+     "end": "0x480b0",
+     "bytes": 8000,
+     "entries": 500,
+     "translatable": 500
+    },
+    {
+     "table": "classes",
+     "kind": "fixed_fffe",
+     "start": "0x480b4",
+     "end": "0x48ba4",
+     "bytes": 2800,
+     "entries": 140,
+     "translatable": 140
+    },
+    {
+     "table": "weapons",
+     "kind": "fixed_fffe",
+     "start": "0x48ba8",
+     "end": "0x499e0",
+     "bytes": 3640,
+     "entries": 182,
+     "translatable": 182
+    },
+    {
+     "table": "skills_1",
+     "kind": "fixed_fffe",
+     "start": "0x4cce8",
+     "end": "0x4cfb8",
+     "bytes": 720,
+     "entries": 36,
+     "translatable": 36
+    },
+    {
+     "table": "skills_2",
+     "kind": "fixed_fffe",
+     "start": "0x4cfbc",
+     "end": "0x4d340",
+     "bytes": 900,
+     "entries": 45,
+     "translatable": 45
+    },
+    {
+     "table": "classes_k",
+     "kind": "fixed_fffe",
+     "start": "0x4d344",
+     "end": "0x4de34",
+     "bytes": 2800,
+     "entries": 140,
+     "translatable": 140
+    },
+    {
+     "table": "memcard",
+     "kind": "fixed_len",
+     "start": "0x51b2c",
+     "end": "0x5266c",
+     "bytes": 2880,
+     "entries": 18,
+     "translatable": 18
+    },
+    {
+     "table": "name_entry_grid",
+     "kind": "fixed_len",
+     "start": "0x5266c",
+     "end": "0x5275c",
+     "bytes": 240,
+     "entries": 6,
+     "translatable": 6
+    }
+   ]
+  },
+  "MAIN1.EXE": {
+   "sha1": "a8c9c2cd3423d291ad574a8262bd86587d6f925a",
+   "table": "tbl/jp_le.tbl",
+   "endian": "le",
+   "file": "exe/main1.json",
+   "tables": [
+    {
+     "table": "save_prompts",
+     "kind": "fixed_len",
+     "start": "0x13fc",
+     "end": "0x143c",
+     "bytes": 64,
+     "entries": 2,
+     "translatable": 2
+    },
+    {
+     "table": "save_labels",
+     "kind": "single",
+     "start": "0x149c",
+     "end": "0x1506",
+     "bytes": 106,
+     "entries": 6,
+     "translatable": 6
+    },
+    {
+     "table": "now_loading",
+     "kind": "single",
+     "start": "0x1540",
+     "end": "0x155e",
+     "bytes": 30,
+     "entries": 1,
+     "translatable": 1
+    },
+    {
+     "table": "unit_names",
+     "kind": "fixed_fffe",
+     "start": "0x5ecfc",
+     "end": "0x60c3c",
+     "bytes": 8000,
+     "entries": 500,
+     "translatable": 500
+    },
+    {
+     "table": "classes_k",
+     "kind": "fixed_fffe",
+     "start": "0x60c40",
+     "end": "0x61730",
+     "bytes": 2800,
+     "entries": 140,
+     "translatable": 140
+    },
+    {
+     "table": "classes",
+     "kind": "fixed_fffe",
+     "start": "0x61734",
+     "end": "0x62224",
+     "bytes": 2800,
+     "entries": 140,
+     "translatable": 140
+    },
+    {
+     "table": "chapters",
+     "kind": "fixed_fffe",
+     "start": "0x62228",
+     "end": "0x6225a",
+     "bytes": 50,
+     "entries": 5,
+     "translatable": 5
+    },
+    {
+     "table": "chap_sub",
+     "kind": "fixed_fffe",
+     "start": "0x6225c",
+     "end": "0x622a2",
+     "bytes": 70,
+     "entries": 5,
+     "translatable": 5
+    },
+    {
+     "table": "stages",
+     "kind": "fixed_fffe",
+     "start": "0x622a4",
+     "end": "0x6287c",
+     "bytes": 1496,
+     "entries": 44,
+     "translatable": 44
+    },
+    {
+     "table": "places",
+     "kind": "fixed_fffe",
+     "start": "0x6287c",
+     "end": "0x62bb0",
+     "bytes": 820,
+     "entries": 41,
+     "translatable": 41
+    },
+    {
+     "table": "map_places",
+     "kind": "fixed_fffe",
+     "start": "0x62bc0",
+     "end": "0x6328c",
+     "bytes": 1740,
+     "entries": 87,
+     "translatable": 87
+    },
+    {
+     "table": "skills_1",
+     "kind": "fixed_fffe",
+     "start": "0x63290",
+     "end": "0x63560",
+     "bytes": 720,
+     "entries": 36,
+     "translatable": 36
+    },
+    {
+     "table": "skills_2",
+     "kind": "fixed_fffe",
+     "start": "0x63564",
+     "end": "0x638e8",
+     "bytes": 900,
+     "entries": 45,
+     "translatable": 45
+    },
+    {
+     "table": "weapons",
+     "kind": "fixed_fffe",
+     "start": "0x638ec",
+     "end": "0x64724",
+     "bytes": 3640,
+     "entries": 182,
+     "translatable": 182
+    },
+    {
+     "table": "memcard",
+     "kind": "fixed_len",
+     "start": "0x71d44",
+     "end": "0x72884",
+     "bytes": 2880,
+     "entries": 18,
+     "translatable": 18
+    }
+   ]
+  },
+  "KOUSEI.EXE": {
+   "sha1": "9a242f72e885bed90f12ee601f78c392f374ee77",
+   "table": "tbl/jp_le.tbl",
+   "endian": "le",
+   "file": "exe/kousei.json",
+   "tables": [
+    {
+     "table": "save_clear_fmt",
+     "kind": "single",
+     "start": "0x1a58",
+     "end": "0x1a88",
+     "bytes": 48,
+     "entries": 2,
+     "translatable": 2
+    },
+    {
+     "table": "misc_arakure",
+     "kind": "single",
+     "start": "0x3448",
+     "end": "0x3458",
+     "bytes": 16,
+     "entries": 1,
+     "translatable": 1
+    },
+    {
+     "table": "terrain_info",
+     "kind": "term_ffff",
+     "start": "0xe29f8",
+     "end": "0xe3176",
+     "bytes": 1918,
+     "entries": 159,
+     "translatable": 80
+    },
+    {
+     "table": "victory_conds",
+     "kind": "term_ffff",
+     "start": "0xe3578",
+     "end": "0xe4196",
+     "bytes": 3102,
+     "entries": 78,
+     "translatable": 45
+    },
+    {
+     "table": "retreat_quote",
+     "kind": "le_script",
+     "start": "0xe436a",
+     "end": "0xe44c4",
+     "bytes": 346,
+     "entries": 10,
+     "translatable": 5
+    },
+    {
+     "table": "battle_menu",
+     "kind": "fixed_len",
+     "start": "0xe62f0",
+     "end": "0xe64b0",
+     "bytes": 448,
+     "entries": 16,
+     "translatable": 16
+    },
+    {
+     "table": "battle_prompts",
+     "kind": "term_ffff",
+     "start": "0xe64f0",
+     "end": "0xe6834",
+     "bytes": 836,
+     "entries": 18,
+     "translatable": 13
+    },
+    {
+     "table": "misc_aiueo",
+     "kind": "single",
+     "start": "0xe68bc",
+     "end": "0xe68c6",
+     "bytes": 10,
+     "entries": 1,
+     "translatable": 1
+    },
+    {
+     "table": "item_get",
+     "kind": "term_ffff",
+     "start": "0xe6950",
+     "end": "0xe6968",
+     "bytes": 24,
+     "entries": 1,
+     "translatable": 1
+    },
+    {
+     "table": "suspend_titles",
+     "kind": "fixed_len",
+     "start": "0xe6f88",
+     "end": "0xe7108",
+     "bytes": 384,
+     "entries": 6,
+     "translatable": 6
+    },
+    {
+     "table": "kousei_memcard",
+     "kind": "term_ffff",
+     "start": "0xe75b4",
+     "end": "0xe78e0",
+     "bytes": 812,
+     "entries": 17,
+     "translatable": 12
+    },
+    {
+     "table": "skill_descs",
+     "kind": "term_ffff",
+     "start": "0xeb15c",
+     "end": "0xebc00",
+     "bytes": 2724,
+     "entries": 55,
+     "translatable": 37
+    },
+    {
+     "table": "boss_quote_4",
+     "kind": "le_script",
+     "start": "0xebca2",
+     "end": "0xebcce",
+     "bytes": 44,
+     "entries": 2,
+     "translatable": 1
+    },
+    {
+     "table": "ss_skill_prompts",
+     "kind": "term_ffff",
+     "start": "0xebd54",
+     "end": "0xebe7a",
+     "bytes": 294,
+     "entries": 10,
+     "translatable": 6
+    },
+    {
+     "table": "unit_names",
+     "kind": "fixed_fffe",
+     "start": "0xee770",
+     "end": "0xf06b0",
+     "bytes": 8000,
+     "entries": 500,
+     "translatable": 500
+    },
+    {
+     "table": "weapons",
+     "kind": "fixed_fffe",
+     "start": "0xf06b4",
+     "end": "0xf14ec",
+     "bytes": 3640,
+     "entries": 182,
+     "translatable": 182
+    },
+    {
+     "table": "items_extra",
+     "kind": "fixed_fffe",
+     "start": "0xf14ec",
+     "end": "0xf185c",
+     "bytes": 880,
+     "entries": 44,
+     "translatable": 44
+    },
+    {
+     "table": "classes_k_no0",
+     "kind": "fixed_fffe",
+     "start": "0xf297c",
+     "end": "0xf3458",
+     "bytes": 2780,
+     "entries": 139,
+     "translatable": 139
+    },
+    {
+     "table": "skills_1",
+     "kind": "fixed_fffe",
+     "start": "0xf3458",
+     "end": "0xf3728",
+     "bytes": 720,
+     "entries": 36,
+     "translatable": 36
+    },
+    {
+     "table": "skills_2",
+     "kind": "fixed_fffe",
+     "start": "0xf3728",
+     "end": "0xf3aac",
+     "bytes": 900,
+     "entries": 45,
+     "translatable": 45
+    }
+   ]
+  },
+  "CASINO.EXE": {
+   "sha1": "3c9cf5d7802dcb42b1e9ebb15edd2dd5cb5350f1",
+   "table": "tbl/jp_le.tbl",
+   "endian": "le",
+   "file": "exe/casino.json",
+   "tables": [
+    {
+     "table": "save_prompts",
+     "kind": "fixed_len",
+     "start": "0x8d0",
+     "end": "0x910",
+     "bytes": 64,
+     "entries": 2,
+     "translatable": 2
+    },
+    {
+     "table": "save_labels",
+     "kind": "single",
+     "start": "0x970",
+     "end": "0x9da",
+     "bytes": 106,
+     "entries": 6,
+     "translatable": 6
+    },
+    {
+     "table": "unit_names",
+     "kind": "fixed_fffe",
+     "start": "0x432f4",
+     "end": "0x45234",
+     "bytes": 8000,
+     "entries": 500,
+     "translatable": 500
+    },
+    {
+     "table": "classes",
+     "kind": "fixed_fffe",
+     "start": "0x45238",
+     "end": "0x45d28",
+     "bytes": 2800,
+     "entries": 140,
+     "translatable": 140
+    },
+    {
+     "table": "weapons",
+     "kind": "fixed_fffe",
+     "start": "0x45d2c",
+     "end": "0x46b64",
+     "bytes": 3640,
+     "entries": 182,
+     "translatable": 182
+    },
+    {
+     "table": "skills_1",
+     "kind": "fixed_fffe",
+     "start": "0x49e6c",
+     "end": "0x4a13c",
+     "bytes": 720,
+     "entries": 36,
+     "translatable": 36
+    },
+    {
+     "table": "skills_2",
+     "kind": "fixed_fffe",
+     "start": "0x4a140",
+     "end": "0x4a4c4",
+     "bytes": 900,
+     "entries": 45,
+     "translatable": 45
+    },
+    {
+     "table": "classes_k",
+     "kind": "fixed_fffe",
+     "start": "0x4a4c8",
+     "end": "0x4afb8",
+     "bytes": 2800,
+     "entries": 140,
+     "translatable": 140
+    },
+    {
+     "table": "chapters",
+     "kind": "fixed_fffe",
+     "start": "0x4afbc",
+     "end": "0x4afee",
+     "bytes": 50,
+     "entries": 5,
+     "translatable": 5
+    },
+    {
+     "table": "chap_sub",
+     "kind": "fixed_fffe",
+     "start": "0x4aff0",
+     "end": "0x4b036",
+     "bytes": 70,
+     "entries": 5,
+     "translatable": 5
+    },
+    {
+     "table": "stages",
+     "kind": "fixed_fffe",
+     "start": "0x4b038",
+     "end": "0x4b610",
+     "bytes": 1496,
+     "entries": 44,
+     "translatable": 44
+    },
+    {
+     "table": "places",
+     "kind": "fixed_fffe",
+     "start": "0x4b610",
+     "end": "0x4b944",
+     "bytes": 820,
+     "entries": 41,
+     "translatable": 41
+    },
+    {
+     "table": "memcard",
+     "kind": "fixed_len",
+     "start": "0x4f110",
+     "end": "0x4fc50",
+     "bytes": 2880,
+     "entries": 18,
+     "translatable": 18
+    }
+   ]
+  },
+  "KEIBA.EXE": {
+   "sha1": "09312f5aaec29389f50f0acc2162ebb3d45c2c94",
+   "table": "tbl/jp_le.tbl",
+   "endian": "le",
+   "file": "exe/keiba.json",
+   "tables": [
+    {
+     "table": "save_prompts",
+     "kind": "fixed_len",
+     "start": "0x8d0",
+     "end": "0x910",
+     "bytes": 64,
+     "entries": 2,
+     "translatable": 2
+    },
+    {
+     "table": "save_labels",
+     "kind": "single",
+     "start": "0x970",
+     "end": "0x9da",
+     "bytes": 106,
+     "entries": 6,
+     "translatable": 6
+    },
+    {
+     "table": "unit_names",
+     "kind": "fixed_fffe",
+     "start": "0x36000",
+     "end": "0x37f40",
+     "bytes": 8000,
+     "entries": 500,
+     "translatable": 500
+    },
+    {
+     "table": "classes",
+     "kind": "fixed_fffe",
+     "start": "0x37f44",
+     "end": "0x38a34",
+     "bytes": 2800,
+     "entries": 140,
+     "translatable": 140
+    },
+    {
+     "table": "weapons",
+     "kind": "fixed_fffe",
+     "start": "0x38a38",
+     "end": "0x39870",
+     "bytes": 3640,
+     "entries": 182,
+     "translatable": 182
+    },
+    {
+     "table": "skills_1",
+     "kind": "fixed_fffe",
+     "start": "0x3cb78",
+     "end": "0x3ce48",
+     "bytes": 720,
+     "entries": 36,
+     "translatable": 36
+    },
+    {
+     "table": "skills_2",
+     "kind": "fixed_fffe",
+     "start": "0x3ce4c",
+     "end": "0x3d1d0",
+     "bytes": 900,
+     "entries": 45,
+     "translatable": 45
+    },
+    {
+     "table": "classes_k",
+     "kind": "fixed_fffe",
+     "start": "0x3d1d4",
+     "end": "0x3dcc4",
+     "bytes": 2800,
+     "entries": 140,
+     "translatable": 140
+    },
+    {
+     "table": "chapters",
+     "kind": "fixed_fffe",
+     "start": "0x3dcc8",
+     "end": "0x3dcfa",
+     "bytes": 50,
+     "entries": 5,
+     "translatable": 5
+    },
+    {
+     "table": "chap_sub",
+     "kind": "fixed_fffe",
+     "start": "0x3dcfc",
+     "end": "0x3dd42",
+     "bytes": 70,
+     "entries": 5,
+     "translatable": 5
+    },
+    {
+     "table": "stages",
+     "kind": "fixed_fffe",
+     "start": "0x3dd44",
+     "end": "0x3e31c",
+     "bytes": 1496,
+     "entries": 44,
+     "translatable": 44
+    },
+    {
+     "table": "places",
+     "kind": "fixed_fffe",
+     "start": "0x3e31c",
+     "end": "0x3e650",
+     "bytes": 820,
+     "entries": 41,
+     "translatable": 41
+    },
+    {
+     "table": "memcard",
+     "kind": "fixed_len",
+     "start": "0x41e1c",
+     "end": "0x4295c",
+     "bytes": 2880,
+     "entries": 18,
+     "translatable": 18
+    },
+    {
+     "table": "horse_names",
+     "kind": "fixed_fffe",
+     "start": "0x4296c",
+     "end": "0x42bb0",
+     "bytes": 580,
+     "entries": 29,
+     "translatable": 29
+    }
+   ]
+  }
+ }
+}

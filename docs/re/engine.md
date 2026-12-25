@@ -9,6 +9,8 @@
 - **guess** (from the file names each EXE holds): `MAIN1` = field/town, `CASINO`/`KEIBA` = mini-games.
 - **verified**: each EXE holds data file paths spaced 0x11C bytes apart (SLPS file offset 0x4F4F0 on). What the rest of
   each record holds (a stored LBA or size?) is unknown: check before any file moves or grows.
+- **verified** (EXE string scan): `ZDATA.BIN` (28.6 MB) is not referenced by any EXE; it holds older leftover builds of
+  `KOUSEI.EXE` and `HEXMAP.BIN` data (padding/dummy file).
 
 ## Stage number, shared block and debug warps
 - **verified** (disasm + warps): EXEs pass state through VRAM. A 0x3E00-byte block is uploaded to rect (896,256,64,124)
