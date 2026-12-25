@@ -314,7 +314,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "兵士たちが{nl}突然やってきて、{nl}有無も言わさず、{nl}城の者たちを・・・",
-  "en": "Soldiers burst in{nl}without warning,{nl}wouldn't hear a word,{nl}and... everyone in the{page}{nl}castle...",
+  "en": "Soldiers burst in{nl}without warning,{nl}wouldn't hear a word,{nl}and... everyone in{page}{nl}the castle...",
   "max": null,
   "status": "done",
   "notes": ""

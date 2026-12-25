@@ -1178,7 +1178,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなたが、{nl}{player:0000}さんね？{nl}いつも、ティミーが{nl}お世話になっています。",
-  "en": "{nl}You must be{nl}{player:0000}-san. Thank you{nl}for always looking{nl}after Timmie.",
+  "en": "You must be{nl}{player:0000}-san. Thank you{nl}for always looking{nl}after Timmie.",
   "max": null,
   "status": "done",
   "notes": ""

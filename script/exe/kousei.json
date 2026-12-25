@@ -5006,7 +5006,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "このユニットは、離脱します。再びマップに登場することは{nl}出来ません。{nl}離脱してよろしいですか？{nl}{nl}　　　　　はい　　いいえ{sep}",
-  "en": "This unit will leave the map{nl}and cannot return to it.{nl}Leave the map?{nl}{nl}          Yes     No",
+  "en": "This unit will leave and{nl}cannot come back.{nl}Leave the map?{nl}{nl}          Yes     No",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6553,7 +6553,7 @@
   "pad": null,
   "term": null,
   "jp": "馬鹿な！！！{nl}４号機が敗れただとっ！？{nl}",
-  "en": "Impossible!! Unit{nl}4, defeated!?{nl}",
+  "en": "Impossible!!{nl}Unit 4, defeated!?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

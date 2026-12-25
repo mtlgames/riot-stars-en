@@ -122,7 +122,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "　レース場{nl}　メダル交換所{nl}　店を出る",
-  "en": "  Race track{nl}  Token Exchange{nl}  Leave",
+  "en": "  Race Track{nl}  Token Exchange{nl}  Leave",
   "max": null,
   "status": "done",
   "notes": ""
@@ -826,7 +826,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "メダルは{nl}１枚２ジュエルです。{nl}お客様は{player_s:0006}枚の{nl}メダルを　お持ちです。{page}",
-  "en": "Tokens are 2 Jewels{nl}each. You have{nl}{player_s:0006}{nl}tokens, sir.{page}{nl}",
+  "en": "Tokens are 2 Jewels{nl}each. You have{nl}{player_s:0006} now, sir.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""

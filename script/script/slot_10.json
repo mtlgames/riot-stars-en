@@ -794,7 +794,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "島の中央にある{nl}大渓谷を抜けた所に{nl}東の海岸があります。{nl}そこに最後の１そうが。{page}{nl}しかし　オークどもが{nl}住み着いて　奴らの{nl}砦と化しています。{nl}",
-  "en": "Past the great gorge in{nl}the middle of the island{nl}lies the east coast. The{nl}last ship is there.{page}{nl}But orcs have moved in{nl}and made it{nl}their fortress.{nl}",
+  "en": "Past the Great Gorge in{nl}the middle of the island{nl}lies the east coast. The{nl}last ship is there.{page}{nl}But orcs have moved in{nl}and made it{nl}their fortress.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

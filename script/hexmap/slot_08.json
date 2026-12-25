@@ -106,7 +106,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クレス少尉、{nl}今回の作戦では、{nl}後方の任務は　偵察と{nl}退路・補給路の確保だ。{page}{nl}戦力構成と機動性を{nl}考えれば、{nl}９軍が適任だよ。{nl}{page}{player:0000}君。{nl}ということで、{nl}しんがりは任せたよ。{nl}",
-  "en": "Lieutenant Cress, the{nl}rear's task this time is{nl}to scout and secure our{nl}lines of retreat and{page}{nl}supply.{page}{nl}Given their makeup and{nl}mobility, the 9th suits{nl}it best.{page}{nl}So, {player:0000}-kun, I{nl}leave the rear to you.{nl}",
+  "en": "Lieutenant Cress, the{nl}rear's task this time is{nl}to scout and secure our{nl}lines of retreat{page}{nl}and supply.{page}{nl}Given their makeup and{nl}mobility, the 9th suits{nl}it best.{page}{nl}So, {player:0000}-kun, I{nl}leave the rear to you.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

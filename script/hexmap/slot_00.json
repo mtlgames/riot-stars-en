@@ -1290,7 +1290,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ドースンはどこだ？{nl}まさか、{nl}お前たちが・・・・{nl}",
-  "en": "{nl}Where is Dawson? Do not{nl}tell me you two...{nl}",
+  "en": "Where is Dawson? Do not{nl}tell me you two...{nl}",
   "max": null,
   "status": "done",
   "notes": ""

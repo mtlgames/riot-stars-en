@@ -2986,7 +2986,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フラグ５４をＯＮにします{nl}４章で{nl}「アップミーズの街」が{nl}出現するようになります。",
-  "en": "Turning flag 54 ON. The{nl}\"town of Upmeads\"{nl}appears in Chapter 4.",
+  "en": "Turning flag 54 ON. The{nl}\"Town of Upmeads\"{nl}appears in Chapter 4.",
   "max": null,
   "status": "done",
   "notes": ""

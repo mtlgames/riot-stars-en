@@ -63,7 +63,7 @@ LISTS = set()
 
 # box -> (letters a line, lines a page, joins pages). Boxes not listed: one line, width from docs/boxes.tsv.
 # town/battle boxes scroll and {page} only waits for a button, so layout() puts a wait after every 4 lines.
-WRAP = {"town_dialogue": (24, 4, True), "battle_dialogue": (24, 4, True), "narration": (34, 9, False), "help": (32, 2, False),
+WRAP = {"town_dialogue": (24, 4, True), "battle_dialogue": (24, 4, True), "narration": (32, 9, False), "help": (32, 2, False),
         "skill_help": (32, 3, False), "victory_cond": (32, 8, False)}
 CHOICE = re.compile("はい\u3000+いいえ")  # the cursor stops at fixed cells: spaces stay as written
 MENU = re.compile("(?:^|\\{nl\\}|\\{page\\})((?:\u3000[^\u3000{][^{]*(?:\\{nl\\}|$)){2,})$")  # options, a cell free for the cursor
@@ -72,7 +72,8 @@ TAIL = re.compile(r"(\{nl\}|\{page\})*$")
 MENU_AT = re.compile(r"\[FF\]\[F7\]\[00\]\[(..)\]\[00\]\[..\]\[00\]\[(..)\]")  # options, row of the first
 _BOX = {}  # entry id -> box (tools/boxcheck.py)
 _REP = {}  # entry id -> id of the first entry with the same Japanese in the same box: translated once, written to all
-OWN = {"script_41_0807"}  # translated on its own: あれ？ is "Huh?" here and "Have what?" in script_01_0109
+OWN = {"script_41_0807",  # translated on its own: あれ？ is "Huh?" here and "Have what?" in script_01_0109
+       "hexmap_05_0073"}  # starts in an empty box; hexmap_05_0062 follows another text and needs a line break first
 _WIDE = {}  # box -> letters a line in docs/boxes.tsv
 _WHO = {}  # entry id -> speaker
 

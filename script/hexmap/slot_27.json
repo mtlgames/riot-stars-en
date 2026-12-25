@@ -202,7 +202,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は・・・！{page}{nl}そうか。王子を連れて{nl}国を出たと聞いていたが、{nl}まさか{nl}こんな所で会うとはな。",
-  "en": "You...!{page}{nl}I see. I heard you had{nl}left the country with{nl}the princes, but I never{nl}expected to meet you{page}{nl}here.",
+  "en": "You...!{page}{nl}I see. I heard you had{nl}left the country with{nl}the princes, but I never{nl}expected to meet{page}{nl}you here.",
   "max": null,
   "status": "done",
   "notes": ""

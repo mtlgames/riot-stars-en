@@ -122,7 +122,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うふふふ。{nl}見つけた・・・・。{page}{nl}あれが、トレーズを{nl}倒した人間どもね。{nl}どれほどの力を持ってるか{nl}見せてもらおうじゃない。",
-  "en": "{nl}Hee hee hee.{nl}Found them...{page}{nl}So those are the humans{nl}who beat Treize. Let's{nl}see just how strong{nl}they are.",
+  "en": "Hee hee hee.{nl}Found them...{page}{nl}So those are the humans{nl}who beat Treize. Let's{nl}see just how strong{nl}they are.",
   "max": null,
   "status": "done",
   "notes": ""

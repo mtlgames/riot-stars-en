@@ -2682,7 +2682,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こんなものに頼らねえと{nl}何もできねえような奴に{nl}指導者の資格は{nl}ねえってこった。",
-  "en": "What it means is, a guy{nl}who can't do a damn{nl}thing without a toy like{nl}this has no right to{page}{nl}lead.",
+  "en": "What it means is, a guy{nl}who can't do a damn{nl}thing without a toy like{nl}this has no right{page}{nl}to lead.",
   "max": null,
   "status": "done",
   "notes": ""

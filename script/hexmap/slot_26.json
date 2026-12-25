@@ -1450,7 +1450,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "オッケー。{nl}楽しい狩りの始まりね。",
-  "en": "{nl}Okay! Time for a fun{nl}little hunt.",
+  "en": "Okay! Time for a fun{nl}little hunt.",
   "max": null,
   "status": "done",
   "notes": ""

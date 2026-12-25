@@ -778,7 +778,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "仕組みは{nl}わかったノロか？{nl}",
-  "en": "Got how it works,{nl}eh?{nl}",
+  "en": "So, have you got{nl}how it works, eh?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

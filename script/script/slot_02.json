@@ -2634,7 +2634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よし、みんな、行くぞ！{nl}イートンの森だ！",
-  "en": "All right, everyone,{nl}let's go! To the{nl}Eaton woods!",
+  "en": "All right, everyone,{nl}let's go! To the{nl}Eaton Woods!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2714,7 +2714,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}か。{nl}よく参った。{nl}お前たちの上官が来るまで{nl}少し話をしておこう。{page}{nl}戦場で功績を積むのも{nl}もちろん大切だが、{nl}それだけでは{nl}能力は上がらん。{page}{nl}『編成』画面で、{nl}『キャラクター育成』を{nl}選び、レベルアップを行う{nl}のを忘れてはならんぞ。{page}{nl}それから、{nl}兵の補充についてだが・・・",
-  "en": "Ah, {player_s:0000}. Good of{nl}you to come. Let us talk{nl}a little until your{nl}superior arrives.{page}{nl}Distinguishing yourself{nl}in battle matters, of{nl}course, but that alone{nl}will not make you{page}{nl}stronger.{page}{nl}On the 'Army' screen,{nl}choose 'Training', and{nl}do not forget to{nl}level up.{page}{nl}Now, as for{nl}new soldiers...",
+  "en": "Ah, {player_s:0000}. Good of{nl}you to come. Let us talk{nl}a little until your{nl}superior arrives.{page}{nl}Distinguishing yourself{nl}in battle matters, of{nl}course, but that alone{nl}will not make{page}{nl}you stronger.{page}{nl}On the 'Army' screen,{nl}choose 'Training', and{nl}do not forget to{nl}level up.{page}{nl}Now, as for{nl}new soldiers...",
   "max": null,
   "status": "done",
   "notes": ""

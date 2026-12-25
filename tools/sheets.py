@@ -11,6 +11,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
+import boxcheck
+import insert
 import tour
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -60,11 +62,13 @@ def pages(tiles, out, prefix, zoom, cols, rows):
 def dialogue(folder, plain):
     all_slots, _ = tour.slots(plain)
     boxes, full = [], []
+    full_screen = {e["id"] for e, box in boxcheck.boxes(insert.load_script()) if box == "narration"}  # up to 9 rows
     for d in sorted(folder.iterdir()):
+        ids = dict(line.split("\t")[:2] for line in (d / "shots.tsv").read_text(encoding="utf-8").splitlines())
         for log in sorted(d.glob("r*/log.txt"), key=lambda p: int(p.parent.name[1:])):
             for m in re.finditer(r"^SHOT (\S+) (\w+) (\w+)", log.read_text(encoding="utf-8"), re.M):
                 png = d / f"{log.parent.name[1:]}_{m[1]}"
-                crop = box_of(all_slots[d.name], int(m[2], 16), int(m[3], 16))
+                crop = ALL if ids.get(png.name, "").split(" ")[0] in full_screen else box_of(all_slots[d.name], int(m[2], 16), int(m[3], 16))
                 (full if crop == ALL else boxes).append((f"{d.name}/{png.stem}", png, crop))
     return boxes, full
 

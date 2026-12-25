@@ -2138,7 +2138,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "わしの息子は、{nl}カーライン東部にある{nl}メルザリオの森に{nl}住んでるノロ。{page}{nl}遠く離れてさびしいのは{nl}やまやまノロが、{nl}元気でやってるみたいで{nl}何よりノロよ。",
-  "en": "My boy lives in the{nl}Merzario woods, over in{nl}the east of Carline.{page}{nl}I miss him, being so far{nl}off, sure. But he's{nl}doing well, and that's{nl}what counts, yup.",
+  "en": "My boy lives in the{nl}Merzario Woods, over in{nl}the east of Carline.{page}{nl}I miss him, being so far{nl}off, sure. But he's{nl}doing well, and that's{nl}what counts, yup.",
   "max": null,
   "status": "done",
   "notes": ""

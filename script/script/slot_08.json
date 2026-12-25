@@ -698,7 +698,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "南東の小島に　古びた館を{nl}見つけたのだが、{nl}少し　妙なことが{nl}あってな。{page}{nl}完全な空き家なのにも{nl}関わらず、{nl}時折　獣のうなり声が{nl}聞こえるというのだ。{page}{nl}よかったら、{nl}調査してみてくれないか。{nl}",
-  "en": "We found an old mansion{nl}on an islet to the{nl}southeast, but there's{nl}something strange about{page}{nl}it.{page}{nl}The place is completely{nl}empty, yet now and then{nl}people hear a{nl}beast growling.{page}{nl}If you don't mind, could{nl}you look into it?{nl}",
+  "en": "We found an old mansion{nl}on an islet to the{nl}southeast, but there's{nl}something strange{page}{nl}about it.{page}{nl}The place is completely{nl}empty, yet now and then{nl}people hear a{nl}beast growling.{page}{nl}If you don't mind, could{nl}you look into it?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

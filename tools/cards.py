@@ -155,7 +155,7 @@ def graphics(boxes, out):
     """the words drawn as pictures that no other set shows: attack popups, blackjack, race (KEIBA, TRUMP, INICHR, EFFECT)"""
     yield "battle", [], [("popups", "801157d4=01,80115980=01,80115a0c=00000000,80116130=1e,80115de8=00,80116094=08", [], 40, [])]
     yield "map", [], [
-        ("casino", "80043ee8=f5d9000c06000424,!", keys("-20 circle6 -1230 circle6"), 180, []),
+        ("casino", "80043ee8=f5d9000c06000424,!", keys("-20 circle12 -1230 circle6"), 180, []),
         ("", "", keys("down6 -30 circle6 -200 circle6 -100 circle6"), 420, []),
         ("blackjack", "8002851c=0800e00301000224,80068d78=64000000,80068c84=64000000,!", [], 5, []),
         ("double", "80068d6c=0700", [], 250, [])]
@@ -304,7 +304,7 @@ def unproven(got, pixels):
     """(shots that count, names of those that don't): one picture under two different texts proves neither"""
     texts = {}
     for png, t in got:
-        texts.setdefault(pixels(png), set()).add(tuple(t))
+        texts.setdefault(pixels(png), set()).add(tuple(t) or re.sub(r"\d*\.png$", "", png))  # no text: its name, less the number of a film's frame
     bad = [png for png, _ in got if len(texts[pixels(png)]) > 1]
     return [g for g in got if g[0] not in bad], bad
 

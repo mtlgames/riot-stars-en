@@ -2,7 +2,7 @@
 # box	wrap (self / stored / none / px, see the skill's boxes.py)	letters per line (px: pixels)	shot	note
 battle_dialogue	self	24	work/qa/shots/battle_dialogue.png	HEXMAP.BIN, quotes, item found. 4 lines a page; wraps at 24 mid-word, so break lines yourself
 town_dialogue	self	24	work/qa/shots/town_dialogue.png	SCRIPT.BIN. 4 lines a page; CUTS OFF past 24, no wrap (JP lines of 13 cells hang a full stop; slot 5 has debug text)
-narration	stored	36	work/qa/shots/narration.png	SCRIPT.BIN text at fixed speed 2: full screen from x=32 (36 letters reach the screen edge; JP runs to 32)
+narration	stored	32	work/qa/shots/narration.png	SCRIPT.BIN text at fixed speed 2: full screen from x=32 (the opening shows 36, but slot 41 cuts at 32; JP runs to 32)
 help	stored	32	work/qa/shots/help.png	2 lines: help messages, class and item descriptions, places in town
 organise_heading	stored	26	work/qa/shots/organise_heading.png	one line; the text starts with two blank lines
 system_menu	self	30	work/qa/shots/system_menu.png	7 rows from 4 lines of two columns: letters 1-14 are rows 1-4, letters 17-30 are rows 5-7 on the same lines

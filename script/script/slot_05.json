@@ -1434,7 +1434,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "まあ、そのような小隊では{nl}大した期待もできんが、{nl}潔く玉砕することくらいは{nl}できるかもしれんな。{page}{nl}まかり間違って、{nl}要塞でも落ちようものなら{nl}その時は、約束しよう。{nl}{page}アルフレッドたちの{nl}処罰、取り消しするとな。{nl}さあ、どうする？{nl}",
-  "en": "Well, one can't expect{nl}much of such a puny{nl}unit, but perhaps you{nl}could at least die with{page}{nl}honor.{page}{nl}And if by some fluke the{nl}fortress should fall,{nl}then I promise you this.{page}{nl}Alfred and Cress will go{nl}unpunished. Well? What{nl}will it be?{nl}",
+  "en": "Well, one can't expect{nl}much of such a puny{nl}unit, but perhaps you{nl}could at least die{page}{nl}with honor.{page}{nl}And if by some fluke the{nl}fortress should fall,{nl}then I promise you this.{page}{nl}Alfred and Cress will go{nl}unpunished. Well? What{nl}will it be?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

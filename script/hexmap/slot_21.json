@@ -986,7 +986,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "宮廷軍の方の話からすると{nl}ファリーナで{nl}起こった事件に{nl}何か関係があるようです。",
-  "en": "From what the Royal Army{nl}soldiers said, it seems{nl}to have something to do{nl}with the incident in{page}{nl}Farina.",
+  "en": "From what the Royal Army{nl}soldiers said, it seems{nl}to have something to do{nl}with the incident{page}{nl}in Farina.",
   "max": null,
   "status": "done",
   "notes": ""

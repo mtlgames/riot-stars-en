@@ -1690,7 +1690,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王国の長い歴史の中では{nl}ほんの些細な　この出来事が{nl}やがて　王国の存亡に大きな影響を{nl}与えることになるのだが、{nl}この時は　当の本人たちでさえ{nl}そのことを{nl}知る由もなかった。{nl}",
-  "en": "A mere trifle in the kingdom's{nl}long history, yet in time it would{nl}help decide whether Carline lived{nl}or died. Not even they themselves{nl}had any idea.{nl}",
+  "en": "A mere trifle in the kingdom's{nl}long history, yet in time it{nl}would help decide whether{nl}Carline lived or died. Not even{nl}they themselves had any idea.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1738,7 +1738,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "初仕事は、まず{nl}及第点というところだな。{page}{nl}さて、次の任務だが、{nl}マーベラスの街に向かって{nl}帝国軍が{nl}進攻して来ている。{page}{nl}これを２軍と共同で{nl}撃退してほしい。{page}{nl}２軍は、マーベラスの東、{nl}メルザリオの街道で{nl}待機中だ。{nl}{page}９軍もすぐに現地に{nl}向かってほしい。{nl}よろしく頼むぞ。{nl}",
-  "en": "A bare pass for your{nl}first job.{page}{nl}Next, Imperial troops{nl}are advancing on the{nl}city of Marvelas.{page}{nl}Drive them off together{nl}with the 2nd Army.{page}{nl}It is waiting on the{nl}Merzario highway, east{nl}of Marvelas.{page}{nl}The 9th will go there at{nl}once. See to it.{nl}",
+  "en": "A bare pass for your{nl}first job.{page}{nl}Next, Imperial troops{nl}are advancing on the{nl}city of Marvelas.{page}{nl}Drive them off together{nl}with the 2nd Army.{page}{nl}It is waiting on the{nl}Merzario Highway, east{nl}of Marvelas.{page}{nl}The 9th will go there at{nl}once. See to it.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3754,7 +3754,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さて、王女の誘拐騒ぎから{nl}時を数えること　１ヶ月。{nl}今度は、戦史という観点から見て{nl}重大な事件が起こった。{nl}第１軍を中心とする{nl}カーライン宮廷軍が{nl}大陸東南の王国、{nl}レバークを解放したのである。{nl}",
-  "en": "A month after the kidnapping scare{nl}came an event of real weight in{nl}the war. Carline's Royal Army, led{nl}by the 1st, freed Rebaque, a{nl}kingdom in the{nl}continent's southeast.{nl}",
+  "en": "A month after the kidnapping{nl}scare came an event of real{nl}weight in the war. Carline's{nl}Royal Army, led by the 1st,{nl}freed Rebaque, a kingdom in the{nl}continent's southeast.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3786,7 +3786,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "これを機と見た宮廷軍司令部は、{nl}帝国の拠点、{nl}ワーウィックの要塞への{nl}大規模な遠征を計画した。{nl}そして、{nl}我らが９軍も　この大遠征に{nl}参加することになったのである。{nl}",
-  "en": "Seeing its chance, high command{nl}planned a great expedition against{nl}the Empire's stronghold, Warwick{nl}fortress. And our own 9th Army was{nl}to take part.{nl}",
+  "en": "Seeing its chance, high command{nl}planned a great expedition{nl}against the Empire's stronghold,{nl}Warwick fortress. And our own{nl}9th Army was to take part.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5434,7 +5434,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかしながら、この無謀な遠征で{nl}甚大な兵力を犠牲にした{nl}カーライン軍もまた{nl}それ以上の進攻を続ける力は{nl}残っておらず、{nl}戦いは、小康状態へと{nl}突入することになった。{nl}",
-  "en": "But Carline had thrown away a huge{nl}number of men on its reckless{nl}expedition, and had no strength{nl}left to push on. The war settled{nl}into a lull.{nl}",
+  "en": "But Carline had thrown away a{nl}huge number of men on its{nl}reckless expedition, and had no{nl}strength left to push on. The{nl}war settled into a lull.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5562,7 +5562,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ちょうどよかったよ！{nl}いつかのメルザリオの森で{nl}出会ったマーベルさん、{nl}おぼえてる？{page}{nl}彼女から手紙が来てたの！{nl}今回の要塞陥落成功の{nl}お祝いをしてくれるって。{nl}行ってみない？",
-  "en": "Perfect timing! Remember{nl}Marvel-san, from the{nl}Merzario woods?{page}{nl}She sent us a letter!{nl}She wants to throw us a{nl}party for taking the{nl}fortress. Wanna go?",
+  "en": "Perfect timing! Remember{nl}Marvel-san, from the{nl}Merzario Woods?{page}{nl}She sent us a letter!{nl}She wants to throw us a{nl}party for taking the{nl}fortress. Wanna go?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5818,7 +5818,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "至れり尽くせりだな。{nl}休暇の一日目にここまで{nl}楽しんじゃ、あとあと{nl}退屈しそうだな。",
-  "en": "You thought of{nl}everything. After a day{nl}one like this, the rest{nl}will be dull.",
+  "en": "You thought of{nl}everything. After a{nl}first day like this, the{nl}rest will be dull.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9402,7 +9402,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "目指すは　フェリスランド。{nl}岩礁に囲まれ、{nl}古来より{nl}争いとは無縁とされてきた{nl}小さな島である。{nl}",
-  "en": "They were bound for Ferrisland, a{nl}small reef-ringed island that had{nl}known no strife since{nl}ancient times.{nl}",
+  "en": "They were bound for Ferrisland,{nl}a small reef-ringed island that{nl}had known no strife since{nl}ancient times.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14282,7 +14282,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そのころ　カーラインでは、{nl}帝国と　手を結んだ{nl}ヘルファーによる{nl}恐怖政治が　行われていた。{nl}一部のレジスタンスの反乱も{nl}その強大な力の前には{nl}為すすべもなく、{nl}ただ　ひれ伏すだけだった。{nl}",
-  "en": "Meanwhile, Helfer had joined hands{nl}with the Empire and ruled Carline{nl}by terror. A few rebels rose up,{nl}but before his might they could{nl}only bow down.{nl}",
+  "en": "Meanwhile, Helfer had joined{nl}hands with the Empire and ruled{nl}Carline by terror. A few rebels{nl}rose up, but before his might{nl}they could only bow down.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
