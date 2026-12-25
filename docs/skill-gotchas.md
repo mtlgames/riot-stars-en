@@ -43,3 +43,6 @@
 - emulator-qa.md: states reached by presses at fixed frames break when text is re-wrapped (one page more or less). Use a button that also does nothing at the goal (cross ends pages, then rests on Exit), and look at every state's last frame after a rebuild.
 - translation.md: "no one-word last line" is cheapest in the wrapper (move one word down), not as review findings.
 - emulator-qa.md: before fixing odd joins or missing lines a reviewer reports, play the same event on the original disc: a line sent to a closed box is lost there too.
+- emulator-qa.md: measure a box in every scene kind that uses it: full-screen narration showed 36 letters in the opening and cut at 32 between battles.
+- emulator-qa.md: string numbers in tour logs shift when a string is added; compare runs of different builds by id (each log keeps its own `strings.tsv`).
+- emulator-qa.md: crop sheets to the box's real height; 4-row crops of 9-row narration hid text from the reviewers.

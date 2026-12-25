@@ -39,6 +39,15 @@ def write_strings(path=ROOT / "build/strings.tsv"):
     path.write_text("".join(f"{first[t]}\t{n:x}\n" for t, n in strings(en).items()), encoding="utf-8")
 
 
+def shown_in(folder, en):
+    """texts the runs in FOLDER showed. Each log's numbers belong to the strings.tsv beside it, which may be an older build's"""
+    texts = set()
+    for log in folder.glob("*/text/log.txt"):
+        ids = {n: i for i, n in (line.split("\t") for line in (log.parent / "strings.tsv").read_text(encoding="utf-8").splitlines())}
+        texts |= {en.get(ids[n]) for n in log.read_text(encoding="utf-8").split()[1::2]}
+    return texts
+
+
 def write_log(out, nums):
     """OUT/text/log.txt for textcover.py, with the strings.tsv its numbers belong to"""
     (out / "text").mkdir(exist_ok=True)
@@ -203,9 +212,9 @@ def main():
     a = ap.parse_args()
     got, en = slots(bool(a.plain))
     number = strings(en)
-    seen = {int(n, 16) for p in (ROOT / a.plain).glob("*/text/log.txt") for n in p.read_text().split()[1::2]} if a.plain else ()
+    seen = shown_in(ROOT / a.plain, en) if a.plain else set()
     write_strings()
-    plan = choose(got, en, a.all, {t for t, n in number.items() if n in seen})
+    plan = choose(got, en, a.all, seen)
     if a.events:
         plan = {a.names[0]: [got[a.names[0]].events[int(k)] for k in a.events.split(",")]}
     plan = {k: v for k, v in plan.items() if not a.names or k in a.names}
