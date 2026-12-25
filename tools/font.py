@@ -35,7 +35,41 @@ def dialogue_font():
     return bytes(out)
 
 
+SPACE = 3  # advance of a blank in the small font
+
+
+def small_font():
+    """Spleen 5x8, each letter moved to the left edge: 8 rows with the pixels in bits 7-3, the advance in row 0's low bits."""
+    g = read_bdf(ROOT / "fonts/spleen-5x8.bdf")
+    out = bytearray()
+    for c in range(0x20, 0x7F):
+        rows = [r & 0xF8 for r in g[c]]
+        assert len(rows) == 8, chr(c)
+        ink = 0
+        for r in rows:
+            ink |= r
+        if not ink:
+            out += bytes([SPACE] + [0] * 7)
+            continue
+        left = 8 - ink.bit_length()
+        rows = [(r << left) & 0xFF for r in rows]
+        width = 8 - ((ink & -ink).bit_length() - 1) - left
+        rows[0] |= width + 1  # one blank column, which also takes the shadow
+        out += bytes(rows)
+    return bytes(out)
+
+
+def small_width(text):
+    """Pixels the small font needs for text (tools/asm/small.asm draws at most 72)."""
+    f = small_font()
+    return sum(f[(ord(c) - 32) * 8] & 7 for c in text.rstrip())
+
+
 if __name__ == "__main__":
+    s = small_font()
+    for r in range(8):
+        print("".join(f"{s[(ord(c) - 32) * 8 + r] & 0xF8:08b}"[:s[(ord(c) - 32) * 8] & 7] for c in "Leather Armor Wgj").replace("0", ".").replace("1", "#"))
+    assert small_width("Leather Armor") <= 72
     f = dialogue_font()
     for r in range(ROWS):
         print("".join(f"{f[(ord(c) - 32) * ROWS + r]:08b}".replace("0", ".").replace("1", "#") for c in "Agj|_Q"))

@@ -51,9 +51,11 @@ glyph:				; a0 = code -> v0 = 15 rows of 2 bytes, like Krom2RawAdd
 	.align	4
 cell:	.fill	32, 0
 font:	.incbin	FONTBIN
+sfont:	.incbin	SFONTBIN		; small.asm: 8 bytes per letter, 5 pixels per row, advance in the low bits of row 0
 	.align	4
 cave_end:
 .if cave_end > CAVE + CAVESIZE
 	.error "code cave overflow"
 .endif
+.include "small.asm"
 .close

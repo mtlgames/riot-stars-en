@@ -29,6 +29,21 @@ HOOKS = {"slps_008_29": dict(KROM=0x8002CD08, CALL1=0x8001E9F0, CALL2=0x8001E9F0
          "keiba": dict(KROM=0x8002B51C, CALL1=0x80023ABC, CALL2=0x80023ABC, CAVE=0x80040EA8),
          "kousei": dict(KROM=0x800BD688, CALL1=0x80015DA0, CALL2=0x80015F40, CAVE=0x800E08CC)}
 CAVE_SIZE = 3028
+# small.asm: CAVE2 (920 bytes) and CAVE3 (668) are two more unused library functions. MAP1/MAP2 = the tile maps that show
+# names, with their size in halfwords; LO1/LO2 = the map value of the first tile of each kana block.
+_SHEET = dict(KOUSEI=0, LO1=0x61, LO2=0xA7, MAP1N=2402, MAP2N=2402, DRAW1=0, DRAW2=0)
+SMALL = {
+    "slps_008_29": dict(_SHEET, CAVE2=0x8002EC08, CAVE3=0x8002E958, LOADIMAGE=0x8002F664, DRAWSYNC=0x8002F43C, CONV=0x8001E658,
+                        GETCHAR=0x8001E860, OUTROW=0x800A7058, MAP1=0x800EF138, MAP2=0x800F03FC),
+    "main1": dict(_SHEET, CAVE2=0x8004777C, CAVE3=0x800474CC, LOADIMAGE=0x800481D8, DRAWSYNC=0x80047FB0, CONV=0x8003A1E0,
+                  GETCHAR=0x8003A3E8, OUTROW=0x8009EF60, MAP1=0x800E71F8, MAP2=0x800E84BC),
+    "casino": dict(_SHEET, CAVE2=0x8002D094, CAVE3=0x8002CDE4, LOADIMAGE=0x8002DAF0, DRAWSYNC=0x8002D8C8, CONV=0x80023484,
+                   GETCHAR=0x8002368C, OUTROW=0x8006BAA0, MAP1=0x800AEB78, MAP2=0x800AFE3C),
+    "keiba": dict(_SHEET, CAVE2=0x8002C148, CAVE3=0x8002BE98, LOADIMAGE=0x8002CBA4, DRAWSYNC=0x8002C97C, CONV=0x80023724,
+                  GETCHAR=0x8002392C, OUTROW=0x80062800, MAP1=0x800A68F0, MAP2=0x800A7BB4),
+    "kousei": dict(KOUSEI=1, LO1=0xA1, LO2=0x67, MAP1=0x801DB2F8, MAP1N=1160, MAP2=0x801650FC, MAP2N=1400, CAVE2=0x800C38F0,
+                   CAVE3=0x800C3640, LOADIMAGE=0x800BE2E0, DRAWSYNC=0x800BE0B8, CONV=0x800316F4, DRAW1=0x80030218,
+                   DRAW2=0x8004BBF0, GETCHAR=0, OUTROW=0)}
 # unused code in KOUSEI (tools/deadcode.py) for messages that outgrow their table
 KOUSEI_SPILL = [(0x800741A4, 0x80075064), (0x80076120, 0x80076880)]
 MOVABLE = {"terrain_info", "victory_conds", "battle_prompts", "item_get", "kousei_memcard", "skill_descs", "ss_skill_prompts"}
@@ -183,6 +198,7 @@ def patch_exes(tree, files, en):
     work = tree.parent / "asm"
     work.mkdir(exist_ok=True)
     (work / "font.bin").write_bytes(font.dialogue_font())
+    (work / "small.bin").write_bytes(font.small_font())
     for key, exe in EXES.items():
         path = tree / exe
         data = bytearray(path.read_bytes())
@@ -201,12 +217,11 @@ def patch_exes(tree, files, en):
         if key == "kousei":
             move_strings(data, es, en)
         path.write_bytes(data)
-        h = HOOKS[key]
-        cmd = [str(ARMIPS), str(ROOT / "tools/asm/glyph.asm"), "-erroronwarning", "-strequ", "EXE", str(path), "-strequ", "FONTBIN",
-               str(work / "font.bin"), "-equ", "CAVESIZE", str(CAVE_SIZE)]
-        for k, v in h.items():
+        cmd = [str(ARMIPS), "glyph.asm", "-erroronwarning", "-strequ", "EXE", str(path), "-strequ", "FONTBIN",
+               str(work / "font.bin"), "-strequ", "SFONTBIN", str(work / "small.bin"), "-equ", "CAVESIZE", str(CAVE_SIZE)]
+        for k, v in {**HOOKS[key], **SMALL[key]}.items():
             cmd += ["-equ", k, hex(v)]
-        r = subprocess.run(cmd, capture_output=True, text=True)
+        r = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT / "tools/asm")
         assert r.returncode == 0, r.stdout + r.stderr
 
 
