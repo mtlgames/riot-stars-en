@@ -1,8 +1,10 @@
 """The English side of the build: letter pairs, fonts, code caves, and the box every string is assigned to."""
 import shutil
+import struct
 import sys
 from pathlib import Path
 
+import numpy as np
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -10,7 +12,9 @@ sys.path.insert(0, str(ROOT / "tools"))
 import boxcheck  # noqa: E402
 import font  # noqa: E402
 import gfx  # noqa: E402
+import gfx_cards  # noqa: E402
 import insert  # noqa: E402
+import movies  # noqa: E402
 
 TREE = ROOT / "work/tree"
 needs_tree = pytest.mark.skipif(not (TREE / "KOUSEI.EXE").is_file() or not insert.ARMIPS.is_file(),
@@ -35,7 +39,9 @@ def hook_ranges(key):
     """File ranges of one EXE's hooks, caves and patched instructions."""
     eq = {**insert.HOOKS[key], **insert.SMALL[key]}
     ok = [(eq["CAVE"], insert.CAVE_SIZE), (eq["CAVE2"], 920), (eq["CAVE3"], 668), (eq["CALL1"], 4), (eq["CALL2"], 4),
-          (eq["CONV"], 8), (0x80026374, 8), (0x800279C0, 8)]
+          (eq["CONV"], 8)]
+    ok += [(0x80026374, 8)] if key == "slps_008_29" else []  # name entry
+    ok += [(0x800279C0, 8)] if key == "keiba" else []  # horse names
     ok += [(eq.get("DRAW1"), 8), (eq.get("DRAW2"), 8)]  # the tile-map drawers, only KOUSEI has them
     ok += [(a, 4) for a in insert.TEXT_CODE.get(key, {})]
     ok += [(0x8004869C, 4)] if key == "kousei" else []  # small.asm: "LV" on the status screen
@@ -59,17 +65,44 @@ def test_patch_touches_only_known_places(tmp_path):
         assert not stray, f"{exe}: writes at {[hex(i + insert.LOAD) for i in stray[:5]]}"
 
 
+def allow_graphics(masks):
+    """Add the bits the redraws may change, read from the TIM headers and the declared rectangles, not from gfx.py's
+    drawing: a pixel outside a row's rectangle, or a header byte, stays protected."""
+    def word(d, o):
+        return struct.unpack_from("<I", d, o)[0]
+
+    for copies, (x, y, w, h), *_ in gfx.ROWS:
+        for name, at in copies:
+            d = (TREE / name).read_bytes()
+            if (name, at) in gfx.TICKER:  # raw 8bpp pixels, no header
+                start, stride, bpp, height = at, 256, 8, 8
+            else:
+                flags = word(d, at + 4)
+                assert word(d, at) == 0x10 and flags in (0, 1, 8, 9), f"{name} {at:x}: not an indexed TIM"
+                pos = at + 8 + (word(d, at + 8) if flags & 8 else 0)
+                stride, height = struct.unpack_from("<HH", d, pos + 8)
+                start, stride, bpp = pos + 12, stride * 2, 8 if flags & 1 else 4
+            assert x + w <= stride * 8 // bpp and y + h <= height, f"{name} {at:x}: rectangle outside the sheet"
+            for j in range(y, y + h):
+                for i in range(x, x + w):
+                    masks[name][start + j * stride + i * bpp // 8] |= 0xFF if bpp == 8 else 0x0F << (i & 1) * 4
+    d = (TREE / "IMDATA/IM.BIN").read_bytes()
+    for at in gfx_cards.AT:  # the whole picture and 255 colours of its palette
+        assert (word(d, at), word(d, at + 4), word(d, at + 8)) == (0x10, 9, 524), f"card {at:x}: header"
+        assert struct.unpack_from("<HH", d, at + 540) == (160, 240), f"card {at:x}: not 320x240"
+        for a, n in ((at + 20, 510), (at + 544, 320 * 240)):
+            masks["IMDATA/IM.BIN"][a:a + n] = b"\xff" * n
+
+
 @needs_tree
 def test_english_build_writes_only_allowed_ranges(tmp_path):
-    """romdiff of the files the full English build touches. Movies (override given) are not covered."""
+    """romdiff of the files the full English build touches, but the movies (next test)."""
     names = {*insert.EXES.values(), "TACTICS/HEXMAP.BIN", "IMDATA/SCRIPT.BIN", "IMDATA/IM.BIN",
              *(name for copies, *_ in gfx.ROWS for name, _ in copies)}
-    built, art = tmp_path / "built", tmp_path / "art"
-    for tree in (built, art):
-        for name in names:
-            (tree / name).parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy(TREE / name, tree / name)
-    gfx.patch(art)  # the drawn rectangles: gfx.draw asserts that each stays inside its own
+    built = tmp_path / "built"
+    for name in names:
+        (built / name).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(TREE / name, built / name)
     insert.patch_tree(built, lambda e: e["en"])
     assert {p.relative_to(built).as_posix() for p in built.rglob("*") if p.is_file()} == names
 
@@ -94,14 +127,59 @@ def test_english_build_writes_only_allowed_ranges(tmp_path):
     for key, exe in insert.EXES.items():
         allowed[exe] += hook_ranges(key)
 
+    masks = {name: bytearray((TREE / name).stat().st_size) for name in names}  # the bits allowed to change
+    for name, spans in allowed.items():
+        for a, b in spans:
+            masks[name][a:b] = b"\xff" * (b - a)
+    allow_graphics(masks)
+
     for name in sorted(names):
-        old, new, drawn = (TREE / name).read_bytes(), (built / name).read_bytes(), (art / name).read_bytes()
+        old, new = (TREE / name).read_bytes(), (built / name).read_bytes()
         assert len(old) == len(new), name
-        ok = bytearray(a != b for a, b in zip(old, drawn))
-        for a, b in allowed[name]:
-            ok[a:b] = b"\1" * (b - a)
-        stray = [hex(i) for i, (a, b) in enumerate(zip(old, new)) if a != b and not ok[i]]
+        a, b, ok = (np.frombuffer(x, np.uint8) for x in (old, new, masks[name]))
+        stray = [hex(i) for i in np.flatnonzero((a ^ b) & ~ok)]
         assert not stray, f"{name}: {len(stray)} stray bytes at {stray[:5]}"
+
+
+@needs_tree
+def test_movies_change_only_the_named_frames(tmp_path):
+    """In the video sectors of the frames movies.py names, only the payload, the length and the copy of the frame header;
+    audio sectors and every other frame stay as they were."""
+    films = {"OPENING": (2336, 8, movies.OPENING),
+             **{f"END{n:02d}": (2048, 0, rows) for n, rows in movies.CREDITS.items()}}
+    (tmp_path / "MUSIC").mkdir()
+    for stem in films:
+        shutil.copy(TREE / f"MUSIC/{stem}.STR", tmp_path / "MUSIC")
+    movies.patch(tmp_path)
+    for stem, (sector, header, rows) in films.items():
+        old, new = ((root / f"MUSIC/{stem}.STR").read_bytes() for root in (TREE, tmp_path))
+        assert len(old) == len(new), stem
+        ok = np.zeros(len(old), bool)
+        for o in range(header, len(old) - 2047, sector):
+            magic, kind, _, _, number = struct.unpack_from("<4HI", old, o)
+            if (magic, kind) == (0x160, 0x8001) and any(row[0] <= number <= row[1] for row in rows):
+                for a, b in ((12, 16), (20, 28), (32, 2048)):
+                    ok[o + a:o + b] = True
+        changed = np.frombuffer(old, np.uint8) != np.frombuffer(new, np.uint8)
+        assert changed.any(), f"{stem}: untouched"
+        assert not (changed & ~ok).any(), f"{stem}: stray bytes at {np.flatnonzero(changed & ~ok)[:5]}"
+
+
+@needs_tree
+def test_changed_hook_site_is_refused():
+    data = bytearray((TREE / "KOUSEI.EXE").read_bytes())
+    insert.check_original(data, "kousei")
+    data[0x8002849C - insert.LOAD] ^= 1
+    with pytest.raises(AssertionError):
+        insert.check_original(data, "kousei")
+
+
+def test_second_write_to_a_place_is_refused():
+    log, data = {}, bytearray(8)
+    insert.put(log, data, 0, b"ab")
+    insert.put(log, data, 1, b"bc")  # the same byte twice is harmless
+    with pytest.raises(AssertionError):
+        insert.put(log, data, 2, b"x")
 
 
 def test_overlong_fixed_text_is_refused():

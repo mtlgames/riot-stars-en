@@ -19,6 +19,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 7: polish pass (`docs/polish.md`, all ticked), write-range test on the full English build
     (`tests/test_insert.py`; movies not covered). A changed chapter needs its story review again: `batches.py chapters`,
     `qa_gate.py init`, `review.py story CHAPTER`, `qa_gate.py verdict`.
+  - Phase 7 review fixes: `check.py` runs `batches.py lint` + `boxcheck.py`; write-range tests take graphics ranges from
+    TIM headers and cover the movies; `insert.py` checks hook sites' original words and refuses overlapping text writes.
+    Its 4 Minor findings are not done (`../.harness/reviews/riot-stars-en-phase7.md`).
 - **Next (phase 8):** set its `check`; visual QA of changed scenes, `inkbox.py`, `textcover.py`, stress saves.
 - **For phase 8 to look at:** popups and casino art in motion; healing cost and
   "learned" rows (numbers drawn into blanks); terrain effects (Evade, Ambush); shops with a 6-digit price; chapter cards

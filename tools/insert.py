@@ -63,6 +63,17 @@ TEXT_CODE = {
             0: (0x82B5, 0x4865), 8: (0x82E3, 0x726F), 16: (0x82B6, PAD), 24: (0x82F1, PAD), 32: (0x82B1, PAD),
             40: (0x82A4, PAD)}.items()}},
 }
+# the original words at every fixed place the build overwrites without reading them: the armips hook sites (besides the
+# CALLs, which must be `jal KROM`) and the one instruction TEXT_CODE nops
+_PROLOGUE, _DRAW = (0x27BDFFC8, 0xAFBF0034), (0x97AE0010, 0x00073C00)
+ORIGINAL = {
+    "slps_008_29": {0x8001E658: _PROLOGUE, 0x80026374: (0x03E00008, 0)},
+    "main1": {0x8003A1E0: _PROLOGUE},
+    "casino": {0x80023484: _PROLOGUE},
+    "keiba": {0x80023724: _PROLOGUE, 0x800279C0: (0x00002821, 0x3C088006)},
+    "kousei": {0x800316F4: (0x00A03821, 0x00004821), 0x80030218: _DRAW, 0x8004BBF0: _DRAW, 0x8004869C: (0x0C012E0D,),
+               0x8002849C: (0x14620003,)},
+}
 # unused code in KOUSEI (tools/deadcode.py) for messages that outgrow their table
 KOUSEI_SPILL = [(0x800741A4, 0x80075064), (0x80076120, 0x80076880)]
 MOVABLE = {"terrain_info", "victory_conds", "battle_prompts", "item_get", "kousei_memcard", "skill_descs", "ss_skill_prompts"}
@@ -202,7 +213,21 @@ def window_letters(files):
     return {e["id"]: int(wide[box]) for e, box in boxcheck.boxes(files) if e.get("table") in MOVABLE}
 
 
-def move_strings(data, es, en, small, letters):
+def put(log, data, off, blob):
+    """Write blob at off, refusing to change what an earlier write put there."""
+    for i, b in enumerate(blob, off):
+        assert log.setdefault(i, b) == b, f"two writes at {LOAD + i:x}"
+    data[off:off + len(blob)] = blob
+
+
+def check_original(data, key):
+    jal = 0x0C000000 | HOOKS[key]["KROM"] >> 2 & 0x3FFFFFF
+    sites = {HOOKS[key]["CALL1"]: (jal,), HOOKS[key]["CALL2"]: (jal,), **ORIGINAL[key]}
+    for addr, words in sites.items():
+        assert struct.unpack_from(f"<{len(words)}I", data, addr - LOAD) == words, f"{key} {addr:x}: not the hooked code"
+
+
+def move_strings(log, data, es, en, small, letters):
     """KOUSEI's variable-length messages: first fit in their own tables, then in unused code; repoint every reference."""
     ptr, pair = refs(data)
     todo = [e for e in es if e.get("table") in MOVABLE and e["status"] != "data" and e["id"] not in UNUSED]
@@ -229,17 +254,17 @@ def move_strings(data, es, en, small, letters):
         pool = next((p for p in pools if ((p[1]) - ((p[0] + 3) & ~3)) >= need), None)
         assert pool, f"{e['id']}: no room for {need} bytes"
         off = (pool[0] + 3) & ~3
-        data[off:off + len(blob)] = blob
+        put(log, data, off, blob)
         pool[0] = off + need
         new = LOAD + off
         for o in ptr[old]:
-            struct.pack_into("<I", data, o, new)
+            put(log, data, o, struct.pack("<I", new))
         for hi_off, lo_off in pair[old]:
             w = struct.unpack_from("<I", data, lo_off)[0]
             hi = new >> 16 if w >> 26 == 13 else (new + 0x8000) >> 16
             lui[hi_off].add(hi)
-            struct.pack_into("<H", data, lo_off, new & 0xFFFF)
-            struct.pack_into("<H", data, hi_off, hi)
+            put(log, data, lo_off, struct.pack("<H", new & 0xFFFF))
+            put(log, data, hi_off, struct.pack("<H", hi))
     clash = {hex(LOAD + k): v for k, v in lui.items() if len(v) > 1}
     assert not clash, f"one lui serves two moved strings: {clash}"
 
@@ -251,7 +276,8 @@ def patch_exes(tree, files, en):
     (work / "small.bin").write_bytes(font.small_font())
     for key, exe in EXES.items():
         path = tree / exe
-        data = bytearray(path.read_bytes())
+        data, log = bytearray(path.read_bytes()), {}
+        check_original(data, key)
         es = files[f"exe/{key}.json"]
         for table in STREAMS:  # quotes played like a script: only their start is referenced
             run = [e for e in es if e.get("table") == table]
@@ -259,21 +285,22 @@ def patch_exes(tree, files, en):
                 a, size = int(run[0]["offset"], 16), sum(e["len"] for e in run)
                 new = b"".join(encode(en.get(e["id"], e["jp"]), "<") for e in run)
                 assert len(new) <= size, f"{table}: {len(new)} bytes, room for {size}"
-                data[a:a + size] = new.ljust(size, b"\0")
+                put(log, data, a, new.ljust(size, b"\0"))
         for e in es:
             if e["id"] in en and e.get("table") not in MOVABLE | STREAMS:
-                off = int(e["offset"], 16)
-                data[off:off + e["len"]] = pack(fixed(e, en[e["id"]]), "<")
+                blob = pack(fixed(e, en[e["id"]]), "<")
+                assert len(blob) == e["len"], f"{e['id']}: {len(blob)} bytes, record of {e['len']}"
+                put(log, data, int(e["offset"], 16), blob)
         for e in files.get("small/main1.json", []) if key == "main1" else []:  # 8x8 tile indexes, one halfword each
             off, n = int(e["offset"], 16), e["len"] // 2
             assert len(e["en"]) <= n, f"{e['id']}: over {n} tiles"
-            struct.pack_into(f"<{n}H", data, off, *(ord(c) - 0x20 for c in e["en"].ljust(n)))
+            put(log, data, off, struct.pack(f"<{n}H", *(ord(c) - 0x20 for c in e["en"].ljust(n))))
         if key == "kousei":
-            move_strings(data, es, en, files["small/kousei.json"], window_letters(files))
+            move_strings(log, data,es, en, files["small/kousei.json"], window_letters(files))
         for addr, change in TEXT_CODE.get(key, {}).items():
             if change:
                 assert struct.unpack_from("<H", data, addr - LOAD)[0] == change[0], f"{exe} {addr:x}: not the text code"
-            struct.pack_into(*(("<H", data, addr - LOAD, change[1]) if change else ("<I", data, addr - LOAD, 0)))
+            put(log, data, addr - LOAD, struct.pack("<H", change[1]) if change else bytes(4))
         path.write_bytes(data)
         cmd = [str(ARMIPS), "glyph.asm", "-erroronwarning", "-strequ", "EXE", str(path), "-strequ", "FONTBIN",
                str(work / "font.bin"), "-strequ", "SFONTBIN", str(work / "small.bin"), "-equ", "CAVESIZE", str(CAVE_SIZE)]
@@ -284,6 +311,9 @@ def patch_exes(tree, files, en):
             cmd += ["-equ", k, hex(v)]
         r = subprocess.run(cmd, stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=ROOT / "tools/asm")
         assert r.returncode == 0, r.stdout + r.stderr
+        built = path.read_bytes()
+        lost = [hex(LOAD + i) for i, b in log.items() if built[i] != b]
+        assert not lost, f"{exe}: armips wrote over text at {lost[:5]}"
 
 
 def patch_tree(tree, override=None):
