@@ -122,7 +122,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しまった。{nl}囲まれた・・・？{page}{nl}まずいわ。{nl}このままじゃ、{nl}王女様だけじゃなく、{nl}村まで襲われちゃう・・。{page}{nl}ティータ、合流して。{nl}戦うわよ。{nl}　{nl}",
-  "en": "Oh no. Are we{nl}surrounded...?{page}{nl}This is bad. At this{nl}rate they'll attack the{nl}village too, not just{nl}the princess...{page}{nl}Tita, join up with me.{nl}We're going to fight.{nl}",
+  "en": "Oh no. Are{nl}we surrounded...?{page}{nl}This is bad. At this{nl}rate they'll attack the{nl}village too, not just{nl}the princess...{page}{nl}Tita, join up with me.{nl}We're going to fight.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -170,7 +170,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いたわ、王女様よ！！{nl}",
-  "en": "There! It's the{nl}princess!{nl}",
+  "en": "There! It's{nl}the princess!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -218,7 +218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いた、王女様だ！{nl}",
-  "en": "Hey, there's the{nl}princess!{nl}",
+  "en": "Hey, there's{nl}the princess!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェイ！{nl}助けに来たよ！{nl}ティミー！？{nl}どうして、あなたが・・・？{nl}細かい話は、後で。{nl}それより、{nl}早く村に戻って！{page}{nl}王女様は、{nl}わたしたちが{nl}何とかするから！{nl}",
-  "en": "Fay! We came to help!{page}{nl}Timmie!? What are you{nl}doing here...?{page}{nl}I'll explain later! Just{nl}hurry back to the{nl}village!{page}{nl}We'll take care of the{nl}princess!{nl}",
+  "en": "Fay! We came to help!{page}{nl}Timmie!? What are you{nl}doing here...?{page}{nl}I'll explain later! Just{nl}hurry back to{nl}the village!{page}{nl}We'll take care of{nl}the princess!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -490,7 +490,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかった。{nl}ティミー、ありがとう！{nl}ティミー、あの子は？{nl}氷龍使いのフェイ。{nl}妖精の森の守り神よ。{nl}",
-  "en": "All right. Thank you,{nl}Timmie!{page}{nl}Timmie, who's that?{page}{nl}Fay, the ice-dragon{nl}tamer. She's the{nl}guardian of the fairy{nl}forest!",
+  "en": "All right. Thank{nl}you, Timmie!{page}{nl}Timmie, who's that?{page}{nl}Fay, the ice-dragon{nl}tamer. She's the{nl}guardian of the{nl}fairy forest!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -634,7 +634,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ・・・{nl}間に合わなかったか・・・",
-  "en": "Ngh... We were too{nl}late...",
+  "en": "Ngh... We were{nl}too late...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -682,7 +682,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "最近　この森には{nl}オークたちが出没して{nl}気の休まる時が{nl}ありません・・・・。{page}{nl}今日も　大事な　{nl}お客様を　迎えに{nl}行ってくれた子が{nl}まだ帰ってこないんです。{page}{nl}森で　オークたちに{nl}出くわしてなければ{nl}いいんだけど・・・・。{nl}{page}あ、それはそうと{nl}これをさしあげましょう。{nl}きっとお役にたつと{nl}思いますから。",
-  "en": "Orcs have been prowling{nl}this forest of late. We{nl}never have a moment's{nl}peace...{page}{nl}Today a girl went to{nl}meet an important guest,{nl}and she still isn't{nl}back.{page}{nl}I do hope she hasn't run{nl}into the orcs in the{nl}woods...{page}{nl}Oh, that reminds me.{nl}Please take this. I'm{nl}sure it will be of use{nl}to you.",
+  "en": "Orcs have been prowling{nl}this forest of late. We{nl}never have a{nl}moment's peace...{page}{nl}Today a girl went to{nl}meet an important guest,{nl}and she still{nl}isn't back.{page}{nl}I do hope she hasn't run{nl}into the orcs in{nl}the woods...{page}{nl}Oh, that reminds me.{nl}Please take this. I'm{nl}sure it will be of use{nl}to you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -746,7 +746,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェイ、王女様は{nl}ご無事でしたか？{nl}オークたちが　また{nl}暴れだしたようだけど。{page}{nl}そうですか。{nl}宮廷軍の方が。{nl}それは　頼もしいですね！{nl}あなたも気を付けなさい。{page}{nl}さあ、フェイ。{nl}これを持っていきなさい。{nl}そして　くれぐれも{nl}無理をしないようにね。",
-  "en": "Fay, is the princess{nl}safe? The orcs seem to{nl}be on the rampage again.{page}{nl}I see. The Royal Army is{nl}here. How reassuring!{nl}You be careful too.{page}{nl}Here, Fay, take this{nl}with you. And please,{nl}don't push yourself too{nl}hard.",
+  "en": "Fay, is the princess{nl}safe? The orcs seem to{nl}be on the rampage again.{page}{nl}I see. The Royal Army is{nl}here. How reassuring!{nl}You be careful too.{page}{nl}Here, Fay, take this{nl}with you. And please,{nl}don't push yourself{nl}too hard.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -794,7 +794,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様、ご無事でしたか。{nl}え、兵隊さんが・・・？{nl}それはよかった。{nl}{page}長旅でお疲れでしょう。{nl}村で　ゆっくりと{nl}休んでいってください。{nl}{page}あ、それはそうと{nl}王女様は　珍しいものが{nl}お好きだそうですね。{nl}これをさしあげましょう。",
-  "en": "Your Highness, you're{nl}safe! Oh, some{nl}soldiers...? What a{nl}relief.{page}{nl}You must be tired from{nl}your long journey.{nl}Please have a good rest{nl}in the village.{page}{nl}Oh, that reminds me. I{nl}hear you're fond of rare{nl}things. Please take{nl}this.",
+  "en": "Your Highness, you're{nl}safe! Oh, some{nl}soldiers...? What{nl}a relief.{page}{nl}You must be tired from{nl}your long journey.{nl}Please have a good rest{nl}in the village.{page}{nl}Oh, that reminds me. I{nl}hear you're fond of rare{nl}things. Please{nl}take this.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -842,7 +842,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1002,7 +1002,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなたが、{nl}{player:0000}さんね？{nl}いつも、ティミーが{nl}お世話になっています。",
-  "en": "You must be{nl}{player:0000}-san. Thank you{nl}for always looking after{nl}Timmie.",
+  "en": "{nl}You must be{nl}{player:0000}-san. Thank you{nl}for always looking{nl}after Timmie.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1098,7 +1098,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{nl}しかも、今回は、{nl}村を救っていただいて、{nl}その上、王女様とフェイを{nl}助けていただいて・・・。{page}{nl}本当に、{nl}お礼の言葉も{nl}ありません。{nl}{page}",
-  "en": "And this time you saved{nl}the village, and the{nl}princess and Fay as{nl}well...{page}{nl}Truly, I can't thank you{nl}enough.{page}{nl}",
+  "en": "And this time you saved{nl}the village, and the{nl}princess and Fay{nl}as well...{page}{nl}Truly, I can't thank{nl}you enough.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1178,7 +1178,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなたが、{nl}{player:0000}さんね？{nl}いつも、ティミーが{nl}お世話になっています。",
-  "en": "You must be{nl}{player:0000}-san. Thank you{nl}for always looking after{nl}Timmie.",
+  "en": "{nl}You must be{nl}{player:0000}-san. Thank you{nl}for always looking{nl}after Timmie.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1242,7 +1242,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、これくらいは{nl}大丈夫です。{page}{nl}とにかく、王女様が{nl}ご無事だっただけでも、{nl}よしとしなくては。{nl}",
-  "en": "No, really, this much is{nl}nothing to worry about.{page}{nl}The princess is safe. We{nl}must be glad of that{nl}much.{nl}",
+  "en": "No, really, this much is{nl}nothing to worry about.{page}{nl}The princess is safe. We{nl}must be glad of{nl}that much.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1290,7 +1290,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "でも、俺たちが{nl}遅れたばっかりに、{nl}獣使いの女の子が・・・{nl}",
-  "en": "But because we were{nl}late, that beast-tamer{nl}girl...{nl}",
+  "en": "But because we were{nl}late, that{nl}beast-tamer girl...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1386,7 +1386,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ！？{nl}フィリス様、いいの？{page}{nl}人間の兵隊なんかが{nl}出入りしたら、{nl}この森が・・・{nl}",
-  "en": "What!? Is that OK, Lady{nl}Phyllis?{page}{nl}If human soldiers start{nl}coming and going, our{nl}forest will...{nl}",
+  "en": "What!? Is that OK,{nl}Lady Phyllis?{page}{nl}If human soldiers start{nl}coming and going, our{nl}forest will...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1514,7 +1514,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様。{nl}すぐに{nl}お戻りいただかなくては、{nl}危険です。",
-  "en": "Your Highness, you must{nl}return at once. It's{nl}dangerous.",
+  "en": "Your Highness, you must{nl}return at once.{nl}It's dangerous.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1610,7 +1610,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "黙りなさい。{nl}宮廷軍は王家のもの。{nl}王家の人間のために{nl}尽くすのが宮廷軍の務め。{page}{nl}逆らうことは{nl}許しません。{nl}　{nl}",
-  "en": "Silence. The Royal Army{nl}belongs to the royal{nl}family. Your duty is to{nl}serve us.{page}{nl}I will not allow you to{nl}disobey.{nl}",
+  "en": "Silence. The Royal Army{nl}belongs to the royal{nl}family. Your duty is to{nl}serve us.{page}{nl}I will not allow you{nl}to disobey.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1642,7 +1642,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・{nl}相変わらずだな、{nl}このワガママぶりは。{nl}",
-  "en": "...Spoiled as ever, that{nl}princess.{nl}",
+  "en": "...Spoiled as ever,{nl}that princess.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1674,7 +1674,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ぶつぶつ言ってないで、{nl}行きますわよ！{nl}",
-  "en": "Stop muttering and come{nl}along!{nl}",
+  "en": "Stop muttering and{nl}come along!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1802,7 +1802,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうだわ！{nl}フェイが来てくれれば、{nl}すごい戦力アップに{nl}なるよ！",
-  "en": "Ooh, yes! With Fay{nl}along, we'd be sooo much{nl}stronger!",
+  "en": "Ooh, yes! With Fay{nl}along, we'd be sooo{nl}much stronger!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1930,7 +1930,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫。{nl}オークたちなら、きっと{nl}当分、襲っては来ないわ。{page}{nl}あんなに{nl}こてんぱんに{nl}撃退されたのは、{nl}初めてだもの。{page}{nl}それに、今の私たちは、{nl}あまりにもあなたに{nl}頼り過ぎています。{nl}{page}そろそろ、{nl}自分たちのことは{nl}自分たちで守るように{nl}しなくちゃ。そうでしょ？",
-  "en": "We'll be fine. I doubt{nl}the orcs will attack{nl}again for quite some{nl}time.{page}{nl}They've never been{nl}beaten so soundly{nl}before.{page}{nl}Besides, we have come to{nl}lean on you far too{nl}much.{page}{nl}It's high time we{nl}learned to protect{nl}ourselves. Don't you{nl}think?",
+  "en": "We'll be fine. I doubt{nl}the orcs will attack{nl}again for quite{nl}some time.{page}{nl}They've never been{nl}beaten so{nl}soundly before.{page}{nl}Besides, we have come to{nl}lean on you far{nl}too much.{page}{nl}It's high time we{nl}learned to protect{nl}ourselves. Don't{nl}you think?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1994,7 +1994,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェイ、あなたが{nl}いなくなるのは寂しいわ。{nl}私の娘も同然ですもの。{page}{nl}でも、あなたを大切に{nl}思ってるからこそ、{nl}しばりつけたくないの。{nl}{page}フェイ、{nl}ティミーと一緒に{nl}外の世界を{nl}見ていらっしゃい。",
-  "en": "Fay, I'll be lonely{nl}without you. You're like{nl}a daughter to me.{page}{nl}But it's because I care{nl}for you that I don't{nl}want to tie you down.{page}{nl}Go and see the world{nl}outside with Timmie,{nl}Fay.",
+  "en": "Fay, I'll be lonely{nl}without you. You're like{nl}a daughter to me.{page}{nl}But it's because I care{nl}for you that I don't{nl}want to tie you down.{page}{nl}Go and see the world{nl}outside with{nl}Timmie, Fay.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2026,7 +2026,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・フィリス様。{nl}ありがとう。{nl}",
-  "en": "...Lady Phyllis. Thank{nl}you.{nl}",
+  "en": "...Lady Phyllis.{nl}Thank you.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2186,7 +2186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ま、いいんじゃないの？{nl}もう、報奨金どかーんは{nl}確実だもの。{page}{nl}王女様の{nl}わがままぐらい、{nl}聞いてあげましょ。{nl}",
-  "en": "Aw, why not? That big{nl}fat reward's as good as{nl}ours now!{page}{nl}We can put up with a{nl}spoiled princess for a{nl}bit.{nl}",
+  "en": "Aw, why not? That big{nl}fat reward's as good as{nl}ours now!{page}{nl}We can put up with a{nl}spoiled princess for{nl}a bit.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2314,7 +2314,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうそう。{nl}もう、報奨金どかーんは{nl}確実だもの。{page}{nl}王女様のわがままぐらい、{nl}聞いてあげましょ。",
-  "en": "Yeah, yeah! That big fat{nl}reward's as good as ours{nl}now!{page}{nl}We can put up with a{nl}spoiled princess for a{nl}bit.",
+  "en": "Yeah, yeah! That big fat{nl}reward's as good as{nl}ours now!{page}{nl}We can put up with a{nl}spoiled princess for{nl}a bit.",
   "max": null,
   "status": "done",
   "notes": ""

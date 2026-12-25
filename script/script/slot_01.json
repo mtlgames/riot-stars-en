@@ -122,7 +122,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "やあ、元気かね？{nl}大変なことになったが、{nl}我々は、君たちに{nl}全面協力させてもらうよ。",
-  "en": "Hello there, keeping{nl}well?{page}{nl}Things have taken a bad{nl}turn, but we'll give you{nl}all the help we can.",
+  "en": "Hello there,{nl}keeping well?{page}{nl}Things have taken a bad{nl}turn, but we'll give you{nl}all the help we can.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -218,7 +218,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "やあ、元気かね！{nl}最近、あちこちの広場に{nl}出没する　詐欺師の{nl}噂を知ってるかね。{page}{nl}なんでも、{nl}行商のフリをして{nl}民衆から　モノを{nl}安く取引してるらしい。{page}{nl}まったく、{nl}困ったもんだ。",
-  "en": "Hello there, keeping{nl}well?{page}{nl}Have you heard about the{nl}swindler who's been{nl}popping up in town{nl}squares?{page}{nl}They say he poses as a{nl}peddler and buys things{nl}off people on the cheap.{page}{nl}Honestly, what a{nl}nuisance.",
+  "en": "Hello there,{nl}keeping well?{page}{nl}Have you heard about the{nl}swindler who's been{nl}popping up in{nl}town squares?{page}{nl}They say he poses as a{nl}peddler and buys things{nl}off people on the cheap.{page}{nl}Honestly, what{nl}a nuisance.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -314,7 +314,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}どんなワナがあるか{nl}わからん。{nl}気を抜くなよ。",
-  "en": "{player_s:0000}, there's no{nl}telling what kind of{nl}trap this is. Stay{nl}sharp.",
+  "en": "{player_s:0000}, there's no{nl}telling what kind of{nl}trap this is.{nl}Stay sharp.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}言ったでしょ？{nl}王家の人間は決して{nl}恩を忘れないって。",
-  "en": "{player_s:0000}, didn't I tell{nl}you? The royal family{nl}never forgets a{nl}kindness.",
+  "en": "{player_s:0000}, didn't I tell{nl}you? The royal family{nl}never forgets{nl}a kindness.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -826,7 +826,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "確か、トリフ王子、{nl}ヘルファー司令官とともに{nl}レバークをご訪問中と{nl}聞いています。",
-  "en": "I've heard he's visiting{nl}Rebaque with Prince{nl}Truffe and Commander{nl}Helfer.",
+  "en": "I've heard he's visiting{nl}Rebaque with Prince{nl}Truffe and{nl}Commander Helfer.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -858,7 +858,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "その通りだ。そして、{nl}父の不在の間、国政は{nl}政務大臣のツェペリ卿を{nl}中心に取り行っていた。{page}{nl}しかし、{nl}ある日、異変が起こった。{page}{nl}宮廷第２軍の{nl}フェルナンド将軍が、{nl}『獅子の勲章』を持って{nl}現れたのだ。",
-  "en": "Quite so.{page}{nl}And in his absence, the{nl}Minister of State, Lord{nl}Zeppeli, saw to the{nl}affairs of the kingdom.{page}{nl}But one day, something{nl}strange happened.{page}{nl}General Fernando of the{nl}2nd Army appeared,{nl}carrying the 'Lion{nl}Medal'.",
+  "en": "Quite so.{page}{nl}And in his absence, the{nl}Minister of State, Lord{nl}Zeppeli, saw to the{nl}affairs of the kingdom.{page}{nl}But one day, something{nl}strange happened.{page}{nl}General Fernando of the{nl}2nd Army appeared,{nl}carrying the{nl}'Lion Medal'.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -922,7 +922,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ、緊急時にしか{nl}使われることのないもの{nl}だから、知っている者は{nl}少ないとは思うがね。{page}{nl}『獅子の勲章』は古くから{nl}王家に伝わる勲章で、{nl}国王のみが持ち出すことを{nl}許された勲章なんだ。{page}{nl}平時には友好同盟などに。{nl}戦時には国王から選ばれた{nl}指揮官のみが持つことを{nl}許されたという。{page}{nl}フェルナンド将軍は、{nl}国王から勲章を{nl}託されたと言って、{nl}宮廷軍の実権を握った。{page}{nl}そして、{nl}キャビアと私を{nl}軟禁状態に置いたのだ。{nl}",
-  "en": "Yes. It is only used in{nl}an emergency, so I{nl}imagine few people know{nl}of it.{page}{nl}The 'Lion Medal' has{nl}been handed down in the{nl}royal family since{nl}ancient times.{page}{nl}Only the king may take{nl}it out.{page}{nl}In peacetime it is used{nl}for alliances and the{nl}like.{page}{nl}In war, only a commander{nl}chosen by the king may{nl}hold it. General{nl}Fernando claimed that{page}{nl}the king had entrusted{nl}the medal to him, and{nl}seized control of the{nl}Royal Army.{page}{nl}Then he placed Caviar{nl}and me under house{nl}arrest.{nl}",
+  "en": "Yes. It is only used in{nl}an emergency, so I{nl}imagine few people know{nl}of it.{page}{nl}The 'Lion Medal' has{nl}been handed down in the{nl}royal family since{nl}ancient times.{page}{nl}Only the king may take{nl}it out.{page}{nl}In peacetime it is used{nl}for alliances and{nl}the like.{page}{nl}In war, only a commander{nl}chosen by the king may{nl}hold it. General{nl}Fernando claimed that{page}{nl}the king had entrusted{nl}the medal to him, and{nl}seized control of the{nl}Royal Army.{page}{nl}Then he placed Caviar{nl}and me under{nl}house arrest.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -986,7 +986,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "正直なところ、{nl}将軍の真意はわからない。{nl}ただ、彼は私たちを使って{nl}何かを企んでいたようだ。",
-  "en": "To be honest, I do not{nl}know what the General is{nl}after.{page}{nl}But he seems to have{nl}been plotting to use us{nl}somehow.",
+  "en": "To be honest, I do not{nl}know what the General{nl}is after.{page}{nl}But he seems to have{nl}been plotting to use{nl}us somehow.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1018,7 +1018,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ホアグ王子・・・{nl}この勲章を{nl}見てもらえますか。{nl}",
-  "en": "Prince Foag... Would you{nl}take a look at this{nl}medal?{nl}",
+  "en": "Prince Foag... Would you{nl}take a look at{nl}this medal?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1146,7 +1146,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いや・・・{nl}これではっきりした。{nl}フェルナンド将軍の{nl}勲章は、偽物だ。{page}{nl}{player_s:0000}君、{nl}すまない。{nl}すぐに城へ{nl}向かってくれないか。{page}{nl}偽の勲章を使っていた{nl}ことがわかれば、{nl}フェルナンド将軍を{nl}取り押えることができる。{page}{nl}城へ行って、{nl}ツェペリ卿に{nl}勲章を手渡してくれ。{nl}{page}そうすれば、後は{nl}彼が取りはからって{nl}くれるはずだ。{nl}",
-  "en": "No... Now it is clear.{nl}General Fernando's medal{nl}is a fake.{page}{nl}{player_s:0000}-kun, forgive{nl}me, but could you leave{nl}for the castle at once?{page}{nl}If it comes out that he{nl}has been using a fake{nl}medal, General Fernando{nl}can be arrested.{page}{nl}Go to the castle and{nl}hand the medal to Lord{nl}Zeppeli.{page}{nl}He should see to the{nl}rest.{nl}",
+  "en": "No... Now it is clear.{nl}General Fernando's medal{nl}is a fake.{page}{nl}{player_s:0000}-kun, forgive{nl}me, but could you leave{nl}for the castle at once?{page}{nl}If it comes out that he{nl}has been using a fake{nl}medal, General Fernando{nl}can be arrested.{page}{nl}Go to the castle and{nl}hand the medal to{nl}Lord Zeppeli.{page}{nl}He should see to{nl}the rest.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1242,7 +1242,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "えっ、おおごとって、{nl}どうして？{page}{nl}こっちには{nl}王子様がいるんだから、{nl}大手ふって城まで{nl}行けばいいんじゃないの？",
-  "en": "Huh? Why's it a tall{nl}order?{page}{nl}We've got a prince on{nl}our side! Can't we just{nl}march right up to the{nl}castle?",
+  "en": "Huh? Why's it a{nl}tall order?{page}{nl}We've got a prince on{nl}our side! Can't we just{nl}march right up to{nl}the castle?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1274,7 +1274,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いや、だめだ。{nl}リオンやアルフレッドが{nl}相手なら大丈夫だろうが、{nl}宮廷軍の中でも、{page}{nl}フェルナンドの息の{nl}かかってる連中は、{nl}王子と勲章を{nl}血眼で探している。{page}{nl}王子を連れていけば、{nl}王子の身を危険に{nl}さらすことになる。{nl}{page}とにかく、{nl}信頼できる人間以外には、{nl}俺たちが王子の命で{nl}動いてることも、{page}{nl}勲章を持っていることも{nl}知られない方がいい。",
-  "en": "No, that won't work.{page}{nl}Lyon or Alfred would be{nl}fine, but not everyone{nl}in the Royal Army's like{nl}them. Fernando's got his{page}{nl}own damn lot in there,{nl}and they're hunting high{nl}and low for the prince{nl}and the medal.{page}{nl}If we take the prince{nl}along, we'd put his life{nl}in danger.{page}{nl}So outside of people we{nl}can trust, nobody should{nl}know we're acting on the{nl}prince's orders.{page}{nl}Or that we've got the{nl}medal.",
+  "en": "No, that won't work.{page}{nl}Lyon or Alfred would be{nl}fine, but not everyone{nl}in the Royal Army's like{nl}them. Fernando's got his{page}{nl}own damn lot in there,{nl}and they're hunting high{nl}and low for the prince{nl}and the medal.{page}{nl}If we take the prince{nl}along, we'd put his life{nl}in danger.{page}{nl}So outside of people we{nl}can trust, nobody should{nl}know we're acting on the{nl}prince's orders.{page}{nl}Or that we've got{nl}the medal.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1354,7 +1354,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いいんじゃねえの？{nl}今までだって、{nl}似たようなもん{nl}だったんだし。",
-  "en": "So what? Relax. It's not{nl}like it's ever been much{nl}different.",
+  "en": "So what? Relax. It's not{nl}like it's ever been{nl}much different.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1402,7 +1402,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ま、今までだって、{nl}似たようなもん{nl}だったけどね。{nl}",
-  "en": "Oh well, it's not like{nl}it's ever been much{nl}different.{nl}",
+  "en": "Oh well, it's not like{nl}it's ever been{nl}much different.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1658,7 +1658,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "君たちも、城でひどい目に{nl}あったそうだが、{nl}あのとおり、今　城の中は{nl}騒然としている。{page}{nl}切り札であった{nl}我々が逃げ出したからね。",
-  "en": "I hear you had a{nl}terrible time at the{nl}castle, too. As you saw,{nl}it's in an uproar now.{page}{nl}After all, we were his{nl}trump card, and we{nl}escaped.",
+  "en": "I hear you had a{nl}terrible time at the{nl}castle, too. As you saw,{nl}it's in an uproar now.{page}{nl}After all, we were his{nl}trump card, and{nl}we escaped.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1722,7 +1722,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さあ、これからが本題だ。{nl}その踊り子から聞いたよ。{nl}君たちが　あれを{nl}持っているそうだね。",
-  "en": "Now, to the real matter.{nl}That dancer told us. I{nl}hear you have it with{nl}you.",
+  "en": "Now, to the real matter.{nl}That dancer told us. I{nl}hear you have it{nl}with you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1914,7 +1914,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この勲章は　古くから{nl}王家に伝わる勲章で、{nl}国王のみが持ち出すことを{nl}許された勲章なの。{page}{nl}平時には友好同盟などに。{nl}戦時には国王から選ばれた{nl}指揮官のみが持つことを{nl}許されたというわ。{page}{nl}しかも　国王から、{nl}その勲章を託された{nl}指揮官は、絶対の権限を{nl}持つと言われるの。{page}{nl}ただ、お父様が{nl}即位されてからは{nl}たった一度、１０年前に{nl}使われたきりだそうよ。{page}{nl}そうでしょ、兄さん。",
-  "en": "The medal has been{nl}handed down in the royal{nl}family since ancient{nl}times.{page}{nl}Only the king may take{nl}it out.{page}{nl}In peacetime it's used{nl}for alliances and the{nl}like.{page}{nl}In war, only a commander{nl}chosen by the king may{nl}hold it.{page}{nl}And they say that a{nl}commander entrusted with{nl}it by the king has{nl}absolute authority.{page}{nl}But since Father took{nl}the throne, it's been{nl}used only once, ten{nl}years ago.{page}{nl}Isn't that right,{nl}Brother?",
+  "en": "The medal has been{nl}handed down in the royal{nl}family since{nl}ancient times.{page}{nl}Only the king may take{nl}it out.{page}{nl}In peacetime it's used{nl}for alliances and{nl}the like.{page}{nl}In war, only a commander{nl}chosen by the king may{nl}hold it.{page}{nl}And they say that a{nl}commander entrusted with{nl}it by the king has{nl}absolute authority.{page}{nl}But since Father took{nl}the throne, it's been{nl}used only once, ten{nl}years ago.{page}{nl}Isn't that{nl}right, Brother?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1978,7 +1978,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "皆殺し・・・・{nl}どうして、そこまで？",
-  "en": "The whole family... Why{nl}would anybody go that{nl}far?",
+  "en": "The whole family... Why{nl}would anybody go{nl}that far?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2042,7 +2042,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "将軍は今、{nl}この勲章の偽物を掲げて{nl}クーデターを起こそうと{nl}しているのよ。",
-  "en": "And now the General is{nl}waving around a fake{nl}medal, trying to stage a{nl}coup.",
+  "en": "And now the General is{nl}waving around a fake{nl}medal, trying to stage{nl}a coup.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2074,7 +2074,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君、{nl}そこでお願いがあるのだ。{nl}私と一緒に、城へ{nl}向かってもらえまいか。{page}{nl}フェルナンドが、暴走して{nl}父を殺してしまう{nl}ような事だけは、{nl}何とか避けたいのだ・・・",
-  "en": "{player_s:0000}-kun, that is{nl}why I have a favor to{nl}ask. Would you come to{nl}the castle with me?{page}{nl}If Fernando loses{nl}control, he may kill my{nl}father.{page}{nl}I want to prevent that{nl}at all costs...",
+  "en": "{player_s:0000}-kun, that is{nl}why I have a favor to{nl}ask. Would you come to{nl}the castle with me?{page}{nl}If Fernando loses{nl}control, he may kill{nl}my father.{page}{nl}I want to prevent that{nl}at all costs...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2170,7 +2170,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "彼の言うとおり{nl}かもないわ、兄さん。{nl}兄さんの身に{nl}もしもの事があったら。{page}{nl}だから、将軍のことは{nl}{player_s:0000}たちに{nl}任せましょう。{nl}きっと大丈夫よ。",
-  "en": "He may be right,{nl}Brother. What if{nl}something happened to{nl}you?{page}{nl}Let {player_s:0000} and the{nl}others handle the{nl}General. I'm sure it'll{nl}be all right.",
+  "en": "He may be right,{nl}Brother. What if{nl}something happened{nl}to you?{page}{nl}Let {player_s:0000} and the{nl}others handle the{nl}General. I'm sure it'll{nl}be all right.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2282,7 +2282,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ふむ、あなたたちは{nl}宮廷防衛軍だね。{nl}で、こんな港町の町長に{nl}どんなご用かな？",
-  "en": "Hm, you folks are with{nl}the Royal Army, aren't{nl}you?{page}{nl}So, what brings you to{nl}the mayor of a little{nl}port like this?",
+  "en": "Hm, you folks are with{nl}the Royal Army,{nl}aren't you?{page}{nl}So, what brings you to{nl}the mayor of a little{nl}port like this?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2666,7 +2666,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "でも、{nl}どうして王子と王女が？",
-  "en": "But why would anyone{nl}lock up the prince and{nl}princess?",
+  "en": "But why would anyone{nl}lock up the prince{nl}and princess?",
   "max": null,
   "status": "done",
   "notes": ""

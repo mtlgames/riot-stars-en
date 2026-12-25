@@ -378,7 +378,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "うむ。{nl}では、下がるが　よい。{nl}活躍を　期待しておるぞ。{nl}",
-  "en": "Very well. You may go. I{nl}expect great deeds of{nl}you.{nl}",
+  "en": "Very well. You may go. I{nl}expect great deeds{nl}of you.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -938,7 +938,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "最近、{nl}街の　あちこちで{nl}不穏な噂を　耳にする。{nl}{page}しかし　どれも{nl}戦場にいない民たちの{nl}たわごとに　過ぎん。{nl}そんな噂に惑わされるな。{page}{nl}カーラインのために{nl}戦うことが{nl}お前たち兵士の{nl}使命なのだ。{page}",
-  "en": "Of late I hear{nl}disturbing rumors all{nl}over town.{page}{nl}But they are only the{nl}prattle of people who{nl}have never seen battle.{nl}Do not be misled.{page}{nl}You soldiers have one{nl}mission: to fight for{nl}Carline.{page}{nl}",
+  "en": "Of late I hear{nl}disturbing rumors all{nl}over town.{page}{nl}But they are only the{nl}prattle of people who{nl}have never seen battle.{nl}Do not be misled.{page}{nl}You soldiers have one{nl}mission: to fight{nl}for Carline.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1034,7 +1034,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "うむ。{nl}では、下がるが　よい。{nl}活躍を　期待しておるぞ。{nl}",
-  "en": "Very well. You may go. I{nl}expect great deeds of{nl}you.{nl}",
+  "en": "Very well. You may go. I{nl}expect great deeds{nl}of you.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1482,7 +1482,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "最近、地殻の変動が{nl}激しいのか　あちこちで{nl}妙な噂を　聞くぜ。{nl}昨日まで　海の向こうに{page}{nl}見えてた島が、{nl}今朝には　沈んじまって{nl}なくなってるそうだ。{nl}まったく　恐ろしいぜ。{page}",
-  "en": "Maybe the earth's{nl}shifting -- I keep{nl}hearing weird rumors{nl}lately.{page}{nl}An island visible across{nl}the sea yesterday sank{nl}by morning. Gives me the{nl}creeps.{page}{nl}",
+  "en": "Maybe the earth's{nl}shifting -- I keep{nl}hearing weird{nl}rumors lately.{page}{nl}An island visible across{nl}the sea yesterday sank{nl}by morning. Gives me{nl}the creeps.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1674,7 +1674,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうかい。{nl}じゃ、気を付けてな！{nl}",
-  "en": "All right. Take care out{nl}there!{nl}",
+  "en": "All right. Take care{nl}out there!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1722,7 +1722,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おや？　そなたは{nl}９軍の隊長に{nl}任命された{nl}{player_s:0000}殿。",
-  "en": "Oh? You must be{nl}{player_s:0000}-dono, the new{nl}commander of the 9th{nl}Army.",
+  "en": "Oh? You must be{nl}{player_s:0000}-dono, the new{nl}commander of the{nl}9th Army.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1786,7 +1786,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "申し遅れて　すまない。{nl}私は　第１軍隊長の{nl}リオンだ。{nl}{page}これからは、共同作戦を{nl}とることも　あるだろう。{nl}その時は、{nl}よろしく　頼む。{page}{nl}では、また　会おう。{nl}",
-  "en": "Forgive me, I should{nl}have said. I am Lyon,{nl}commander of the 1st{nl}Army.{page}{nl}We may well fight side{nl}by side from now on.{nl}I'll be counting on you{nl}then.{page}{nl}Until we meet again.{nl}",
+  "en": "Forgive me, I should{nl}have said. I am Lyon,{nl}commander of the{nl}1st Army.{page}{nl}We may well fight side{nl}by side from now on.{nl}I'll be counting on{nl}you then.{page}{nl}Until we meet again.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1834,7 +1834,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "だめよ。{nl}私は、教会へ行くの。{nl}それまでは、{nl}お城へは戻らないわ。",
-  "en": "No. I'm going to the{nl}church. I won't go back{nl}to the castle until I{nl}have.",
+  "en": "No. I'm going to the{nl}church. I won't go back{nl}to the castle until{nl}I have.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1930,7 +1930,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そういえば、{nl}貴官に客が来ておったぞ。{page}{nl}兵舎の方に{nl}お通ししてあるはずだ。{nl}会っていくがよい。{nl}",
-  "en": "That reminds me. You{nl}have a visitor.{page}{nl}He should be waiting in{nl}the barracks. Go and see{nl}him.{nl}",
+  "en": "That reminds me. You{nl}have a visitor.{page}{nl}He should be waiting in{nl}the barracks. Go and{nl}see him.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2122,7 +2122,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "息子たちを助けてもらった{nl}お礼にと思って、{nl}村でとれたジャガイモを{nl}持って来たノロよ。{page}{nl}よく　ふかして、{nl}バターをたっぷりつけて{nl}食べるノロ。{nl}{page}涙が出そうなくらい、{nl}うまいノロよ。",
-  "en": "Brought you potatoes{nl}from the village, yup. A{nl}thank-you for saving my{nl}boys.{page}{nl}Steam 'em good, pile on{nl}the butter, and eat up.{page}{nl}So tasty they'll bring a{nl}tear to your eye, yup.",
+  "en": "Brought you potatoes{nl}from the village, yup. A{nl}thank-you for saving{nl}my boys.{page}{nl}Steam 'em good, pile on{nl}the butter, and eat up.{page}{nl}So tasty they'll bring a{nl}tear to your eye, yup.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2218,7 +2218,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "わたしたち、{nl}とかいじんの悩みは{nl}そんなことで{nl}解決しないのよ。{page}{nl}ほんとに{nl}のんきなんだから、{nl}村長さんは。{nl}",
-  "en": "Us city folk have{nl}problems you can't fix{nl}like that!{page}{nl}You sure are carefree,{nl}Elder.{nl}",
+  "en": "Us city folk have{nl}problems you can't fix{nl}like that!{page}{nl}You sure are{nl}carefree, Elder.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2250,7 +2250,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ま、そういうな。{nl}じいさんの言うことにも{nl}一理あるさ。{page}{nl}確かに、{nl}あせっても仕方ねえんだ。{nl}ごちそうになると{nl}しようぜ。",
-  "en": "Aw, don't be like that.{nl}The old fella's got a{nl}point.{page}{nl}True, panicking won't{nl}help any. Let's dig in.",
+  "en": "Aw, don't be like that.{nl}The old fella's got{nl}a point.{page}{nl}True, panicking won't{nl}help any. Let's dig in.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2474,7 +2474,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ホビットは、{nl}うそつかんノロ。{nl}",
-  "en": "Hobbits don't tell lies,{nl}yup.{nl}",
+  "en": "Hobbits don't tell{nl}lies, yup.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2506,7 +2506,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}イートンっていえば、{nl}私の生まれた村があるの。{page}{nl}王女様、きっと、{nl}妖精の村を{nl}見に行ったんだわ。{nl}",
-  "en": "{player_s:0000}, Eaton's where{nl}my home village is!{page}{nl}I bet the princess went{nl}to see the fairy{nl}village!{nl}",
+  "en": "{player_s:0000}, Eaton's where{nl}my home village is!{page}{nl}I bet the princess went{nl}to see the{nl}fairy village!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2570,7 +2570,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "妖精の村へ行けば、{nl}王女様がいる！！",
-  "en": "If we go to the fairy{nl}village, we'll find the{nl}princess!",
+  "en": "If we go to the fairy{nl}village, we'll find{nl}the princess!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2602,7 +2602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "じいさん、ありがとう。{nl}恩にきるよ！",
-  "en": "Thanks, Elder. I owe you{nl}one!",
+  "en": "Thanks, Elder. I owe{nl}you one!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2634,7 +2634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よし、みんな、行くぞ！{nl}イートンの森だ！",
-  "en": "All right, everyone,{nl}let's go! To the Eaton{nl}woods!",
+  "en": "All right, everyone,{nl}let's go! To the{nl}Eaton woods!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2714,7 +2714,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}か。{nl}よく参った。{nl}お前たちの上官が来るまで{nl}少し話をしておこう。{page}{nl}戦場で功績を積むのも{nl}もちろん大切だが、{nl}それだけでは{nl}能力は上がらん。{page}{nl}『編成』画面で、{nl}『キャラクター育成』を{nl}選び、レベルアップを行う{nl}のを忘れてはならんぞ。{page}{nl}それから、{nl}兵の補充についてだが・・・",
-  "en": "Ah, {player_s:0000}. Good of{nl}you to come. Let us talk{nl}a little until your{nl}superior arrives.{page}{nl}Distinguishing yourself{nl}in battle matters, of{nl}course, but that alone{nl}will not make you{page}{nl}stronger.{page}{nl}On the 'Army' screen,{nl}choose 'Training', and{nl}do not forget to level{nl}up.{page}{nl}Now, as for new{nl}soldiers...",
+  "en": "Ah, {player_s:0000}. Good of{nl}you to come. Let us talk{nl}a little until your{nl}superior arrives.{page}{nl}Distinguishing yourself{nl}in battle matters, of{nl}course, but that alone{nl}will not make you{page}{nl}stronger.{page}{nl}On the 'Army' screen,{nl}choose 'Training', and{nl}do not forget to{nl}level up.{page}{nl}Now, as for{nl}new soldiers...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2746,7 +2746,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ヘルファー様、{nl}遅くなりました。",
-  "en": "Lord Helfer, forgive my{nl}lateness.",
+  "en": "Lord Helfer, forgive{nl}my lateness.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2810,7 +2810,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "今日から、{nl}お前たちの上官を{nl}務めることになった{nl}アンゼルモ中尉だ。{page}{nl}さっそくだが、{nl}お前の昇進に際して{nl}国王からの{nl}ご厚意をたまわった。{page}{nl}お前たち９軍に{nl}新しく兵士を配属する{nl}ようにとのことだ。{nl}{page}どのようなタイプの兵が{nl}よいか、希望を申せ。",
-  "en": "I am First Lieutenant{nl}Anselmo. As of today, I{nl}am your superior.{page}{nl}To business. The King{nl}has seen fit to mark{nl}your promotion with a{nl}favor.{page}{nl}New soldiers are to be{nl}assigned to your 9th{nl}Army.{page}{nl}State what type of{nl}soldier you want.",
+  "en": "I am First Lieutenant{nl}Anselmo. As of today, I{nl}am your superior.{page}{nl}To business. The King{nl}has seen fit to mark{nl}your promotion with{nl}a favor.{page}{nl}New soldiers are to be{nl}assigned to your{nl}9th Army.{page}{nl}State what type of{nl}soldier you want.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3098,7 +3098,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "念のため忠告しておくが、{nl}新しく配属される{nl}兵士たちは、最初は{nl}ユニットを組んでおらん。{page}{nl}そのままでは戦闘に{nl}参加することはできんから{nl}ユニットを編成した後、{nl}戦場に向かうように。{page}{nl}ユニットを編成するには、{nl}『編成』画面で{nl}『キャラを入れる』を{nl}使うのだ。{page}{nl}以上で、話は終わりだ。{nl}では、さっそく{nl}任務に向かってもらう。{nl}{page}最初の任地は、{nl}チェコットの丘。{nl}王国西部の丘陵地帯だ。{nl}{page}準備が整ったら、{nl}すぐに{nl}現地に向かうように。{nl}健闘を祈るぞ。",
-  "en": "A word of warning. Your{nl}new soldiers do not{nl}belong to a unit at{nl}first.{page}{nl}They cannot fight like{nl}that, so form them into{nl}units before you head{nl}into battle.{page}{nl}To form a unit, use 'Add{nl}Character' on the 'Army'{nl}screen.{page}{nl}That is all. Now, off to{nl}your mission.{page}{nl}Your first post is{nl}Cecotto Hill, in the{nl}kingdom's western hills.{page}{nl}Go there as soon as you{nl}are ready. I wish you{nl}luck.",
+  "en": "A word of warning. Your{nl}new soldiers do not{nl}belong to a unit{nl}at first.{page}{nl}They cannot fight like{nl}that, so form them into{nl}units before you head{nl}into battle.{page}{nl}To form a unit, use 'Add{nl}Character' on the{nl}'Army' screen.{page}{nl}That is all. Now, off to{nl}your mission.{page}{nl}Your first post is{nl}Cecotto Hill, in the{nl}kingdom's western hills.{page}{nl}Go there as soon as you{nl}are ready. I wish{nl}you luck.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4746,7 +4746,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7722,7 +7722,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9898,7 +9898,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

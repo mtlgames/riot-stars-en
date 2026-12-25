@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど、{nl}ここが奴らの根城か。",
-  "en": "I see. So this is their{nl}lair.",
+  "en": "I see. So this is{nl}their lair.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -90,7 +90,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "奴らはこの先の{nl}火山の麓にいるはずです。",
-  "en": "They should be up ahead,{nl}at the foot of the{nl}volcano.",
+  "en": "They should be up ahead,{nl}at the foot of{nl}the volcano.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -186,7 +186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、大丈夫。ただ{nl}ちょっと胸騒ぎがして・・{nl}何だか、空が・・・{nl}静かすぎるから。",
-  "en": "No, I'm fine. I just{nl}have a bad feeling...{nl}The sky... It's too{nl}quiet.",
+  "en": "No, I'm fine. I just{nl}have a bad feeling...{nl}The sky... It's{nl}too quiet.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -250,7 +250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええ、{nl}このあたりにはいつも{nl}ウミネコが飛んでたのに、{nl}それが今日は１羽も・・・{page}{nl}悪いことが起こらなければ{nl}いいんだけど・・・。{nl}　{nl}",
-  "en": "Yes. There are always{nl}gulls flying around{nl}here, but today, not a{nl}single one...{page}{nl}I only hope nothing bad{nl}happens...{nl}",
+  "en": "Yes. There are always{nl}gulls flying around{nl}here, but today, not a{nl}single one...{page}{nl}I only hope nothing{nl}bad happens...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "気のせいだよ、ねえさん。{nl}魔族を目の前にして{nl}気が高ぶってるだけさ。{nl}{page}さあ、{nl}{player:0000}さん。{nl}行きましょう。{nl}",
-  "en": "You're imagining it,{nl}sis. We're right on the{nl}demons' doorstep. It's{nl}just nerves.{page}{nl}Come, {player:0000}-san.{nl}Let's go.{nl}",
+  "en": "You're imagining it,{nl}sis. We're right on the{nl}demons' doorstep. It's{nl}just nerves.{page}{nl}OK, {player:0000}-san.{nl}Let's go.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -586,7 +586,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わざわざ　殺されに{nl}やってくるとは{nl}いい度胸じゃないの。{page}{nl}望みどおり、{nl}こらしめてあげましょ。{nl}　{nl}",
-  "en": "Coming all this way just{nl}to get killed? They've{nl}got some nerve.{page}{nl}Let's oblige them and{nl}teach them a little{nl}lesson.{nl}",
+  "en": "Coming all this way just{nl}to get killed? They've{nl}got some nerve.{page}{nl}Let's oblige them and{nl}teach them a{nl}little lesson.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちょっと{nl}遊んでやれば、{nl}つけあがる。{page}{nl}人間風情が調子に{nl}のってるのを見るのは、{nl}気分が悪いもんだな。{nl}",
-  "en": "Play with them a little{nl}and it goes to their{nl}heads.{page}{nl}Mere humans, getting{nl}cocky. It's an ugly{nl}sight.{nl}",
+  "en": "Play with them a little{nl}and it goes to{nl}their heads.{page}{nl}Mere humans, getting{nl}cocky. It's an{nl}ugly sight.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -746,7 +746,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やっぱり、{nl}何かおかしい・・・{nl}イヤな予感がするわ。{page}{nl}みなさん、火山から{nl}離れてください。{nl}できるだけ遠く・・・。{nl}",
-  "en": "I knew it, something's{nl}wrong... I have a bad{nl}feeling.{page}{nl}Everyone, please get{nl}away from the volcano.{nl}As far as you can...{nl}",
+  "en": "I knew it, something's{nl}wrong... I have a{nl}bad feeling.{page}{nl}Everyone, please get{nl}away from the volcano.{nl}As far as you can...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -826,7 +826,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "な、何！？{nl}{page}あーっ、あの洞窟、{nl}気に入ってたのに・・・",
-  "en": "Wh-What!?{page}{nl}Aww, and I liked that{nl}cave...",
+  "en": "Wh-What!?{page}{nl}Aww, and I liked{nl}that cave...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -874,7 +874,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "な、何！？{nl}火山の噴火か！{nl}",
-  "en": "Wh-What!? The volcano's{nl}erupting!{nl}",
+  "en": "Wh-What!? The{nl}volcano's erupting!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -986,7 +986,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あーっ、あの洞窟、{nl}気に入ってたのに・・・",
-  "en": "Aww, and I liked that{nl}cave...",
+  "en": "Aww, and I liked{nl}that cave...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1242,7 +1242,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "少しでいい。{nl}俺たちの話を聞いてくれ。{nl}話し合えば、きっと{nl}分かってもらえるはずだ。",
-  "en": "Just give us a minute{nl}and hear us out. If we{nl}talk, I'm sure you'll{nl}understand.",
+  "en": "Just give us a minute{nl}and hear us out. If we{nl}talk, I'm sure{nl}you'll understand.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1274,7 +1274,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "話し合いだと？{page}{nl}ふざけたことを言う奴だ。{nl}よかろう、俺を倒せたら、{nl}話を聞いてやってもいい。{nl}倒せたらの話だがな。",
-  "en": "Talk?{page}{nl}You must be joking.{nl}Fine. Beat me and I'll{nl}listen. If you can beat{nl}me.",
+  "en": "Talk?{page}{nl}You must be joking.{nl}Fine. Beat me and I'll{nl}listen. If you can{nl}beat me.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちょっと待ってくれ。{nl}俺たちは、あんたたちと{nl}これ以上、{nl}戦うつもりはない。",
-  "en": "Wait a second. We don't{nl}want to fight you{nl}anymore.",
+  "en": "Wait a second. We don't{nl}want to fight{nl}you anymore.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1354,7 +1354,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あんた、{nl}何言ってるの？",
-  "en": "What are you talking{nl}about?",
+  "en": "What are you{nl}talking about?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1418,7 +1418,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あんた、あたしたちを{nl}仲間にしようって言うの？{nl}キャハハハハハハ、{nl}おもしろいこと言うわね。{page}{nl}あんたたちは人間なのよ。{nl}そのあんたたちに{nl}あたしたちダークエルフが{nl}ひれ伏すとでも思って？{page}{nl}もう少し、自分の身を{nl}考えた方がよさそうね、{nl}坊や。{nl}",
-  "en": "You want us to join you?{nl}Ahahahaha! You're a{nl}funny one!{page}{nl}You're humans. Did you{nl}think we Dark Elves{nl}would bow down to the{nl}likes of you?{page}{nl}You'd better worry about{nl}your own skin, little{nl}boy.{nl}",
+  "en": "You want us to join you?{nl}Ahahahaha! You're a{nl}funny one!{page}{nl}You're humans. Did you{nl}think we Dark Elves{nl}would bow down to the{nl}likes of you?{page}{nl}You'd better worry about{nl}your own skin,{nl}little boy.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1642,7 +1642,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さあ、約束通り{nl}話し合おうじゃないか。{page}{nl}これ以上、目的もなく{nl}島の人たちを苦しめるのは{nl}やめてくれないか。{nl}",
-  "en": "OK, let's have that{nl}talk, like you promised.{page}{nl}Will you stop tormenting{nl}the islanders for no{nl}reason?{nl}",
+  "en": "OK, let's have that{nl}talk, like you promised.{page}{nl}Will you stop tormenting{nl}the islanders for{nl}no reason?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1674,7 +1674,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "目的もなく？{nl}お前たち人間とて{nl}狩りと称して動物たちを{nl}無作為に殺しているだろ。{page}{nl}我々ダークエルフにとって{nl}お前たち人間を殺すのは{nl}お前たちが、動物狩りを{nl}するのと　同じことだ。",
-  "en": "No reason? You humans{nl}kill animals at random{nl}too, and call it{nl}hunting.{page}{nl}To us Dark Elves,{nl}killing humans is no{nl}different from you{nl}hunting animals.",
+  "en": "No reason? You humans{nl}kill animals at random{nl}too, and call{nl}it hunting.{page}{nl}To us Dark Elves,{nl}killing humans is no{nl}different from you{nl}hunting animals.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1706,7 +1706,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "その下等種族である{nl}俺たちからお願いする。{nl}あんたたちの力を{nl}ぜひ貸してくれないか？",
-  "en": "Then we lower life forms{nl}have a favor to ask.{nl}Won't you lend us your{nl}power?",
+  "en": "Then we lower life forms{nl}have a favor to ask.{nl}Won't you lend us{nl}your power?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1770,7 +1770,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうか、よく分かった。{nl}じゃ、一つだけ{nl}約束してくれないか。{nl}もう２度と島の人たちに{nl}危害を加えないと。",
-  "en": "All right, I get it.{nl}Then promise me just one{nl}thing.{page}{nl}That you'll never harm{nl}the islanders again.",
+  "en": "All right, I get it.{nl}Then promise me just{nl}one thing.{page}{nl}That you'll never harm{nl}the islanders again.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1802,7 +1802,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・分かった。{nl}それは約束しよう。",
-  "en": "...Fine. That much I{nl}promise.",
+  "en": "...Fine. That much{nl}I promise.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1834,7 +1834,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、{player:0000}。{nl}このまま逃がしてしまって{nl}本当にいいのか？{nl}",
-  "en": "Wait, {player:0000}. You sure{nl}it's OK to just let 'em{nl}go?{nl}",
+  "en": "Wait, {player:0000}. You sure{nl}it's OK to just let{nl}'em go?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1898,7 +1898,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待て。１つだけ{nl}教えておいてやろう。{page}{nl}俺たちよりも先に、{nl}１人のダークエルフが{nl}目覚めている。{nl}{page}そいつは、{nl}俺たちのような{nl}戦士階級ではなく、{nl}科学者階級の男だ。{page}{nl}奴は、俺たちとは違って、{nl}本気でハイランドの復興を{nl}考えている。{nl}気を付けるんだな。",
-  "en": "Wait. I'll tell you one{nl}thing.{page}{nl}One Dark Elf woke before{nl}us.{page}{nl}He's not of the warrior{nl}caste, like us. He's of{nl}the scientist caste.{page}{nl}Unlike us, he's serious{nl}about bringing Highland{nl}back. Watch yourselves.",
+  "en": "Wait. I'll tell you{nl}one thing.{page}{nl}One Dark Elf woke{nl}before us.{page}{nl}He's not of the warrior{nl}caste, like us. He's of{nl}the scientist caste.{page}{nl}Unlike us, he's serious{nl}about bringing Highland{nl}back. Watch yourselves.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2010,7 +2010,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする？{nl}いや、助けよう。{nl}えっ？{nl}ちょっと待て。{nl}お前、何を言ってるのか{nl}わかってるのか？{nl}ああ。だけど、{nl}仲間が殺されたから、{nl}こっちも向こうを殺せば{nl}いいってもんでもないだろ。{nl}人間ども、{nl}最後に１つだけ{nl}教えておいてやろう。{nl}いや、話せばわかってくれるような気がする。{nl}・・・しょうがねえな。{nl}リムル様、大変です！{nl}どうした、レンドル？{nl}船は、すでに奴らに{nl}襲われていました。{nl}くっ・・・{nl}抜け目の無い・・・{nl}じゃあ、結局、{nl}奴らを倒すしかないってことか。{nl}・・・俺たちを逃がせば、{nl}また他の人間を襲うかも{nl}しれないんだぞ。{nl}その時は、また{nl}やっつけるだけだ。{nl}・・・まったく、下等生物の相手は疲れる。{nl}・・ふう、まさか、人間どもと{nl}こんな約束をすることになるとはな。{nl}もし、奴の思惑通り、{nl}４号機が目覚め、浮遊島の{nl}封印が解かれたなら、{nl}お前たちは滅びるぞ。{nl}１２３４５６７８９０１２{nl}{player:0000}、１つだけ{nl}教えておいてやろう。{nl}俺達よりも先に、{nl}１人のダークエルフが{nl}目覚めている。{nl}俺達のような戦士階級ではなく、{nl}科学者階級の男だ。{nl}奴は、俺たちとは違って、{nl}本気でハイランドの復興を{nl}考えている。{nl}正直言って、{nl}『ノトス』が目覚めたら、{nl}我々でさえ{nl}太刀打ちはできない。{nl}ああ、下手をすれば、{nl}お前ら人間どもは全滅だろうな。{nl}４号機自体は、ほとんど無敵{nl}シェルは、知能を持たない。{nl}ただ、自分が主人と認識したものを{nl}最善の方法で守ろうとする。{nl}それが、シェルの「ルール」だ。{nl}奴は、機械兵を復活させるために{nl}まあ、約束だからね。{nl}",
-  "en": "What do we do? No, let's{nl}spare them.{nl}Huh? Hold on. Do you{nl}know what you're saying?{page}{nl}Yeah. But they killed{nl}our friends, so we kill{nl}them? That's not how it{nl}works.{page}{nl}Humans, I'll tell you{nl}one last thing.{page}{nl}No, I think they'll{nl}understand if we talk.{nl}...Oh, all right.{page}{nl}Lady Rimul, it's{nl}terrible!{nl}What is it, Lendl?{page}{nl}They had already{nl}attacked the ship.{nl}Ngh... They miss{nl}nothing...{page}{nl}So in the end we have to{nl}beat them?{page}{nl}...Let us go and we may{nl}attack other humans{nl}again.{page}{nl}Then we'll just beat you{nl}again.{page}{nl}...Dealing with lower{nl}life forms is tiring.{nl}...Phew.{page}{nl}Never thought I'd make a{nl}promise like this with{nl}humans.{page}{nl}If things go his way and{nl}Unit 4 wakes, breaking{nl}the seal on the floating{nl}island, you're finished.{page}{nl}123456789012{nl}{player:0000}, I'll tell you{nl}one thing. One Dark Elf{nl}woke before us.{page}{nl}He's not of the warrior{nl}caste, like us. He's of{nl}the scientist caste.{page}{nl}Unlike us, he's serious{nl}about bringing Highland{nl}back.{page}{nl}Honestly, if 'Notus'{nl}wakes, even we can't{nl}stand up to it.{nl}Yeah.{page}{nl}At worst, you humans{nl}will be wiped out.{nl}Unit 4 itself is all but{nl}invincible.{page}{nl}The Shell has no mind.{nl}It only protects whoever{nl}it sees as its master,{nl}in the best way it can.{page}{nl}That is the Shell's{nl}'rule'.{nl}To revive the{nl}automatons, he...{page}{nl}Well, a promise is a{nl}promise.{nl}",
+  "en": "What do we do? No, let's{nl}spare them.{nl}Huh? Hold on. Do you{nl}know what you're saying?{page}{nl}Yeah. But they killed{nl}our friends, so we kill{nl}them? That's not how{nl}it works.{page}{nl}Humans, I'll tell you{nl}one last thing.{page}{nl}No, I think they'll{nl}understand if we talk.{nl}...Oh, all right.{page}{nl}Lady Rimul,{nl}it's terrible!{nl}What is it, Lendl?{page}{nl}They had already{nl}attacked the ship.{nl}Ngh... They{nl}miss nothing...{page}{nl}So in the end we have to{nl}beat them?{page}{nl}...Let us go and we may{nl}attack other{nl}humans again.{page}{nl}Then we'll just beat{nl}you again.{page}{nl}...Dealing with lower{nl}life forms is tiring.{nl}...Phew.{page}{nl}Never thought I'd make a{nl}promise like this{nl}with humans.{page}{nl}If things go his way and{nl}Unit 4 wakes, breaking{nl}the seal on the floating{nl}island, you're finished.{page}{nl}{player:0000}, I'll tell you{nl}one thing. One Dark Elf{nl}woke before us.{page}{nl}He's not of the warrior{nl}caste, like us. He's of{nl}the scientist caste.{page}{nl}Unlike us, he's serious{nl}about bringing{nl}Highland back.{page}{nl}Honestly, if 'Notus'{nl}wakes, even we can't{nl}stand up to it.{nl}Yeah.{page}{nl}At worst, you humans{nl}will be wiped out.{nl}Unit 4 itself is all{nl}but invincible.{page}{nl}The Shell has no mind.{nl}It only protects whoever{nl}it sees as its master,{nl}in the best way it can.{page}{nl}That is the{nl}Shell's 'rule'.{nl}To revive the{nl}automatons, he...{page}{nl}Well, a promise is{nl}a promise.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

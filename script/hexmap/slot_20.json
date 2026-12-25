@@ -90,7 +90,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうした、{nl}見つかったかっ！？",
-  "en": "What is it? Did you find{nl}it!?",
+  "en": "What is it? Did you{nl}find it!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -218,7 +218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "バカもん、{nl}わしは帝国の将校だぞ！{nl}将軍とよばんか、{nl}将軍と！！",
-  "en": "You idiot, I'm an{nl}officer of the Empire!{nl}It's General! Call me{nl}General!",
+  "en": "You idiot, I'm an{nl}officer of the Empire!{nl}It's General! Call{nl}me General!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -858,7 +858,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、おかしら、{nl}宮廷軍の奴らに{nl}やられちまった{nl}みたいだぜ。",
-  "en": "Hey, looks like the{nl}Royal Army did the boss{nl}in.",
+  "en": "Hey, looks like the{nl}Royal Army did the{nl}boss in.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1034,7 +1034,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ようし、よくやった！{nl}ずらかるぞ！",
-  "en": "Good work, men! Let's{nl}scram!",
+  "en": "Good work, men!{nl}Let's scram!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これが、火の水晶か・・・",
-  "en": "So this is the Fire{nl}Crystal...",
+  "en": "So this is the{nl}Fire Crystal...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1386,7 +1386,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら？アリエスさん、{nl}何してるの？{page}{nl}ねえ、{nl}アリエスさんも、{nl}こっちへ来て、{nl}宝石を見なよ。",
-  "en": "Huh? What are you doing,{nl}Aries-san?{page}{nl}Hey, come over here and{nl}look at the jewel!",
+  "en": "Huh? What are you{nl}doing, Aries-san?{page}{nl}Hey, come over here and{nl}look at the jewel!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1418,7 +1418,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん、{nl}宝石が埋まっていた所に{nl}こんなものが。{nl}",
-  "en": "{player:0000}-san, I found{nl}this where the jewel was{nl}buried.{nl}",
+  "en": "{player:0000}-san, I found{nl}this where the jewel{nl}was buried.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1658,7 +1658,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら・・・？{nl}アリエスさん、{nl}どうしたの？{nl}",
-  "en": "Huh...? What is it,{nl}Aries-san?{nl}",
+  "en": "Huh...? What is{nl}it, Aries-san?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

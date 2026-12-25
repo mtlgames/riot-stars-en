@@ -218,7 +218,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『すごい魔術師に{nl}　　　　　　　なれる本』{nl}２冊セットを手に入れた。",
-  "en": "Got the 2-volume set of{nl}'How to Be an Amazing{nl}Mage'.",
+  "en": "Got the 2-volume set of{nl}'How to Be an{nl}Amazing Mage'.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -298,7 +298,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アイテムが{nl}いっぱいみたいだから、{nl}とりあえず{nl}今回は１冊だけね。",
-  "en": "Your bag looks full, so{nl}it's just one volume for{nl}now.",
+  "en": "Your bag looks full, so{nl}it's just one volume{nl}for now.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -426,7 +426,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}{nl}・・・っと、{nl}なんだ、{nl}これ以上アイテムを{nl}持ち切れないじゃない。{page}{nl}いらないアイテムを{nl}処分してから、{nl}また来なさい。{nl}",
-  "en": "{page}{nl}...Oh, wait. You can't{nl}carry any more items!{page}{nl}Get rid of what you{nl}don't need, then come{nl}back.{nl}",
+  "en": "{page}{nl}...Oh, wait. You can't{nl}carry any more items!{page}{nl}Get rid of what you{nl}don't need, then{nl}come back.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -474,7 +474,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "また魔道書が欲しいって？{nl}ダメよ、欲張っちゃ。{page}{nl}あれは、１人の人間が{nl}何冊も持ってて{nl}いいもんじゃないの。{nl}",
-  "en": "You want another magic{nl}book? No, no, don't be{nl}greedy.{page}{nl}One person has no{nl}business owning a pile{nl}of those.{nl}",
+  "en": "You want another magic{nl}book? No, no, don't{nl}be greedy.{page}{nl}One person has no{nl}business owning a pile{nl}of those.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それじゃね。{nl}どんな時でも、{nl}修行を怠っちゃダメよ。",
-  "en": "See you, then. Never{nl}skip training, no matter{nl}what!",
+  "en": "See you, then. Never{nl}skip training, no{nl}matter what!",
   "max": null,
   "status": "done",
   "notes": ""

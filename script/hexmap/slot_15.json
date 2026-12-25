@@ -74,7 +74,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "巨大砲台か・・・。",
-  "en": "So that's the giant{nl}gun...",
+  "en": "So that's the{nl}giant gun...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -202,7 +202,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だけど、それじゃ{nl}あの兵隊が・・・・。",
-  "en": "But then that{nl}soldier's...",
+  "en": "But then{nl}that soldier's...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -426,7 +426,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ねえ、あなたたち、{nl}カーラインの{nl}兵隊さんだよね？{nl}{page}お願い！{nl}私もいっしょに{nl}連れてって！{nl}私、妹の仇が取りたいの！",
-  "en": "Hey, you're soldiers{nl}from Carline, aren't{nl}you?{page}{nl}Please! Take me with{nl}you! I want to avenge my{nl}sister!",
+  "en": "Hey, you're soldiers{nl}from Carline,{nl}aren't you?{page}{nl}Please! Take me with{nl}you! I want to avenge{nl}my sister!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -474,7 +474,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "助かったよ。{nl}僕は６軍のニール。{nl}この砲台の前に{nl}６軍は全滅さ。{page}{nl}君たちは９軍だね？{nl}ここから先は{nl}やめた方がいい。{nl}援軍を待とう。",
-  "en": "You saved me. I'm Neil,{nl}6th Army. That gun wiped{nl}out all the rest of us.{page}{nl}You're the 9th Army,{nl}right? Better not go any{nl}farther. Let's wait for{nl}reinforcements.",
+  "en": "You saved me. I'm Neil,{nl}6th Army. That gun wiped{nl}out all the rest of us.{page}{nl}You're the 9th Army,{nl}right? Better not go any{nl}farther. Let's wait{nl}for reinforcements.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ニール、{nl}そういうワケには{nl}いかないんだ。{nl}俺たちは要塞へ行く。",
-  "en": "Can't do that, Neil.{nl}We're going to the{nl}fortress.",
+  "en": "Can't do that, Neil.{nl}We're going to{nl}the fortress.",
   "max": null,
   "status": "done",
   "notes": ""

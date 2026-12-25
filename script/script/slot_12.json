@@ -58,7 +58,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{nl}「本日、棚卸しのため{nl}　　　　休業いたします」",
-  "en": "\"Closed today for{nl}inventory.\"",
+  "en": "\"Closed today{nl}for inventory.\"",
   "max": null,
   "status": "done",
   "notes": ""
@@ -682,7 +682,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}{nl}かい？{nl}{page}そいつなら、{nl}{player_s:0001}ジュエルで{nl}引き取るけど、どうだい？{nl}",
-  "en": "Selling the{nl}{player_s:0003} then?{nl}I'll take that off your{nl}hands.{page}{nl}{player_s:0001} Jewels.{nl}How about it?{nl}",
+  "en": "Selling the{nl}{player_s:0003} then?{nl}I'll take that off{nl}your hands.{page}{nl}{player_s:0001} Jewels.{nl}How about it?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1178,7 +1178,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どれに　なさいますか？{nl}",
-  "en": "Which one would you{nl}like?{nl}",
+  "en": "Which one would{nl}you like?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1498,7 +1498,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どの品を{nl}売ってもらえますか？{nl}",
-  "en": "What would you like to{nl}sell?{nl}",
+  "en": "What would you like{nl}to sell?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1674,7 +1674,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうですか。{nl}誠に　残念です。{nl}{page}",
-  "en": "I see. That is truly a{nl}pity.{page}{nl}",
+  "en": "I see. That is truly{nl}a pity.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2042,7 +2042,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どれが　いいですか？{nl}",
-  "en": "Which one would you{nl}like?{nl}",
+  "en": "Which one would{nl}you like?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2170,7 +2170,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お買いあげ、{nl}ありがとうございます！{nl}{page}",
-  "en": "Thank you for your{nl}purchase!{page}{nl}",
+  "en": "Thank you for{nl}your purchase!{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2314,7 +2314,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "でも、{nl}これ以上は　アイテムを{nl}持ちきれない{nl}みたいですね。",
-  "en": "But it looks like you{nl}can't carry any more{nl}items.",
+  "en": "But it looks like you{nl}can't carry any{nl}more items.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2490,7 +2490,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それでは、{nl}引き取らせて{nl}いただきます。{nl}{page}",
-  "en": "Then I'll take that from{nl}you.{page}{nl}",
+  "en": "Then I'll take that{nl}from you.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2586,7 +2586,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ごめんなさい。{nl}それは　買い取り金額が{nl}わからないです・・・。{page}",
-  "en": "I'm sorry. I don't know{nl}how much we pay for{nl}that...{page}{nl}",
+  "en": "I'm sorry. I don't know{nl}how much we pay{nl}for that...{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2634,7 +2634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あれ？{nl}でも、お客さん、{nl}アイテムを持ってない{nl}みたいだけど・・・{page}",
-  "en": "Huh? But it looks like{nl}you don't have any{nl}items...{page}{nl}",
+  "en": "Huh? But it looks like{nl}you don't have{nl}any items...{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2874,7 +2874,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、これは、これは！{nl}この前もらった{nl}かぜ薬のおかげで{nl}すっかり良くなったよ！{page}{nl}お礼と言っちゃ{nl}なんだが、{nl}これを　もらってくれ！{nl}デビルズラックだ！！{page}{nl}なあに、{nl}感謝のしるしだよ！！{nl}",
-  "en": "Oh, well, well, it's{nl}you! Thanks to that Cold{nl}Medicine, I'm as good as{nl}new!{page}{nl}It's not much of a{nl}thank-you, but take{nl}this! It's a Devil's{nl}Luck!{page}{nl}Aw, think nothing of it.{nl}It's a token of my{nl}thanks!{nl}",
+  "en": "Oh, well, well, it's{nl}you! Thanks to that Cold{nl}Medicine, I'm as good{nl}as new!{page}{nl}It's not much of a{nl}thank-you, but take{nl}this! It's a{nl}Devil's Luck!{page}{nl}Aw, think nothing of it.{nl}It's a token of{nl}my thanks!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4490,7 +4490,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7466,7 +7466,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9642,7 +9642,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

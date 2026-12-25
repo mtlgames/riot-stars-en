@@ -794,7 +794,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "気を　つけなさい！{nl}ウェストバリーには、{nl}帝国きっての　精鋭部隊が{nl}守りを　固めているとか。",
-  "en": "Take care! They say the{nl}finest troops in the{nl}Empire are guarding{nl}Westbury.",
+  "en": "Take care! They say the{nl}finest troops in the{nl}Empire are{nl}guarding Westbury.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -842,7 +842,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "大要塞までは、あと一息。{nl}もう　何も{nl}言うことはあるまい。{nl}期待しておりますぞ！",
-  "en": "The Great Fortress is{nl}only a step away. I have{nl}nothing left to tell{nl}you.{page}{nl}We expect great things,{nl}my friend!",
+  "en": "The Great Fortress is{nl}only a step away. I have{nl}nothing left to{nl}tell you.{page}{nl}We expect great things,{nl}my friend!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -890,7 +890,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "クレス少尉、{nl}この責任はどうとるつもりだ！{nl}・・・・。{nl}こんな無茶な遠征を{nl}計画しといて、{nl}よく言うぜ。{nl}最初っから無理な{nl}遠征だったってのに。{nl}何だと？{nl}このままでは、ヘルファー様に何と報告すれば・・・{nl}そういえば、{nl}９軍はまだ{nl}おおかた、{nl}７軍の後ろをくっついてウロチョロしてただけの９軍はまだ戦力が残ってるようだな。{nl}この穀潰しどもが。{nl}せめて、最後ぐらいは{nl}活躍を見せたらどうだ？{nl}アンゼルモ中尉、{nl}ウエストバリーを{nl}落としたのは、{nl}９軍の功績です。{nl}彼らは決して{nl}穀潰しなどでは{nl}ありません。{nl}だまれ、アルフレッド。{nl}９軍に助けられただと？{nl}恥さらしが。{nl}お前らは　したらしいな。{nl}この際、{nl}何だと！？{nl}{player_s:0000}、{nl}乗るんじゃねえぞ。{nl}お前はそれでも、{nl}カーラインの軍人か？{nl}祖国のために{nl}戦おうとは思わんのかっ？！{nl}ほお、それでは、{nl}これを聞いてもまだ{nl}{player_s:0000}！{nl}何だ、作戦会議中だぞ！{nl}わかったんだよ、{nl}薬の持ち主が。{nl}薬の在処が。{nl}黒幕が。{nl}ゼファー・クリッペン。{nl}帝国の司令官だ。{nl}・・・・。{nl}どうやら、行かなきゃ{nl}ならねえみたいだな、{nl}大要塞へ。{nl}ああ。{nl}アンゼルモ、{nl}さっきのは取り消しだ。{nl}大要塞への侵攻、{nl}引き受ける。{nl}なんだと？{nl}いいだろ、{nl}これでてめえも{nl}体面が保てるんだ。{nl}いくぞ、本当の{nl}作戦会議の開始だ。{nl}",
-  "en": "Lieutenant Cress, how do{nl}you mean to answer for{nl}this!?{nl}...{page}{nl}That's rich, coming from{nl}the man who planned this{nl}crazy expedition.{page}{nl}It was hopeless from the{nl}start.{nl}What was that!?{page}{nl}What am I to report to{nl}Lord Helfer now...?{page}{nl}Come to think of it, the{nl}9th still has strength{nl}left.{page}{nl}No doubt you only{nl}trotted around behind{nl}the 7th.{nl}You freeloaders!{page}{nl}Why not make yourselves{nl}useful at the very end,{nl}at least?{page}{nl}First Lieutenant{nl}Anselmo, it was the 9th{nl}Army that took Westbury.{nl}They are no freeloaders.{page}{nl}Silence, Alfred. Saved{nl}by the 9th, were you?{nl}You disgrace.{nl}You lot did, I hear.{page}{nl}In that case...{nl}What!?{nl}{player_s:0000}, don't take the{nl}bait.{page}{nl}And you call yourself a{nl}soldier of Carline?{nl}Won't you fight for your{nl}homeland!?{page}{nl}Oh? Then even after you{nl}hear this...{nl}{player_s:0000}!{nl}What is it?{page}{nl}We're in a war council!{nl}We found out who has the{nl}medicine.{nl}Where the medicine is.{page}{nl}Who's behind it all.{nl}Zephyr Crippen. The{nl}Imperial Commander.{nl}...{page}{nl}Looks like we've got to{nl}go, then. To the Great{nl}Fortress.{nl}Yeah.{page}{nl}Anselmo, scratch what I{nl}said. We'll take on the{nl}attack on the Great{nl}Fortress.{page}{nl}What?{nl}Fine by you, right? Now{nl}you get to save face,{nl}too.{page}{nl}Come on. Time for the{nl}real war council.{nl}",
+  "en": "Lieutenant Cress, how do{nl}you mean to answer{nl}for this!?{nl}...{page}{nl}That's rich, coming from{nl}the man who planned this{nl}crazy expedition.{page}{nl}It was hopeless from{nl}the start.{nl}What was that!?{page}{nl}What am I to report to{nl}Lord Helfer now...?{page}{nl}Come to think of it, the{nl}9th still has{nl}strength left.{page}{nl}No doubt you only{nl}trotted around behind{nl}the 7th.{nl}You freeloaders!{page}{nl}Why not make yourselves{nl}useful at the very end,{nl}at least?{page}{nl}First Lieutenant{nl}Anselmo, it was the 9th{nl}Army that took Westbury.{nl}They are no freeloaders.{page}{nl}Silence, Alfred. Saved{nl}by the 9th, were you?{nl}You disgrace.{nl}You lot did, I hear.{page}{nl}In that case...{nl}What!?{nl}{player_s:0000}, don't take{nl}the bait.{page}{nl}And you call yourself a{nl}soldier of Carline?{nl}Won't you fight for{nl}your homeland!?{page}{nl}Oh? Then even after you{nl}hear this...{nl}{player_s:0000}!{nl}What is it?{page}{nl}We're in a war council!{nl}We found out who has{nl}the medicine.{nl}Where the medicine is.{page}{nl}Who's behind it all.{nl}Zephyr Crippen. The{nl}Imperial Commander.{nl}...{page}{nl}Looks like we've got to{nl}go, then. To the{nl}Great Fortress.{nl}Yeah.{page}{nl}Anselmo, scratch what I{nl}said. We'll take on the{nl}attack on the{nl}Great Fortress.{page}{nl}What?{nl}Fine by you, right? Now{nl}you get to save{nl}face, too.{page}{nl}Come on. Time for the{nl}real war council.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -938,7 +938,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "１２３４５６７８９０１２{nl}いいか？{nl}敵の戦力は、{nl}こっちの十倍はある。{page}{nl}向こうには{nl}地の利もあれば、{nl}機械兵って切り札もある。{nl}{page}まともにいきゃ、{nl}どうやったって{nl}勝ち目はねえ。{nl}{page}だが、小戦力だからこそ{nl}できることもある。{nl}行軍の速さと隠匿性をいかした、{nl}奇襲攻撃だ。{nl}でも、ゲリラが{nl}要塞を落としたなんて話、{nl}聞いたこと無いぜ。{nl}だが、小戦力ゆえの{nl}メリットもある。{nl}俺たちは、部隊の規模が{nl}小さい分だけ、{nl}行軍の速さと{nl}戦力の薄いところを{nl}ピンポイントで{nl}突破する。{nl}幸い、俺たちには{nl}帝国側の事情に詳しい{nl}ブレーンがいる。{nl}セネカ、説明してくれ。{nl}はい。{nl}近々、帝国は{nl}クロスリーの丘で{nl}２号機の起動実験を{nl}行います。{nl}暴走した時にそなえて、{nl}多くの兵士達が{nl}動員されるはずです。{nl}つまり、起動実験の間、{nl}一時的に、{nl}要塞の守備が手薄になります。{nl}つまり、その間一時的に{nl}要塞の守備が{nl}手薄になるってことだ。{nl}奴らに悟られずに{nl}要塞までたどり着く{nl}ことができれば、{nl}勝ち目はある。{nl}なるほど、敵に悟られずに{nl}要塞へたどり着くことが{nl}できれば、{nl}勝ち目はある。{nl}何とかなるってことか。{nl}じゃあ、問題は{nl}要塞へたどりつくまで{nl}ってことか。{nl}要塞まではどうするんだ？{nl}はい。そこで、要塞までの{nl}進攻ルートですが、{nl}手薄と思われるものは{nl}２つあります。{nl}１２３４５６７８９０１２{nl}１つは、バージェス峡谷。{nl}もう１つは、{nl}大陸東南に広がる{nl}魔物の砂漠です。{nl}１２３４５６７８９０１２{nl}まず、バージェス峡谷{nl}ですが、ここには{nl}『イフリート』という{nl}巨大砲台があります。{nl}噂に聞く炎の雨ってやつか。{nl}レバークとの戦いでは、{nl}数百人のレバーク兵を{nl}あっという間に{nl}焼き払ったって話だな。{nl}はい。{nl}とてつもない攻撃力を{nl}持っています。{nl}ただ、今では{nl}近づこうとする兵士はいません。{nl}そのため、{nl}イフリートさえ{nl}何とかできれば、{nl}要塞へ連絡される前に{nl}落とす事も可能です。{nl}簡単に言ってくれるぜ。{nl}近隣のもバージェスには{nl}ほとんど攻め込もうと{nl}しません。{nl}極めて強力な兵器です。{nl}しかし、その分、{nl}配備されている戦力は{nl}手薄になっています。{nl}守備隊は少数しか{nl}配備していないはずです。{nl}誰もが恐れて近づこうとしません。{nl}次に、魔物の砂漠ですが{nl}ここは、その名の通り{nl}モンスターたちの{nl}巣窟になっています。{nl}中でも厄介なのが・・・{nl}バジリスクね。{nl}はい。{nl}この砂漠を{nl}不毛の土地にした{nl}元凶のモンスターです。{nl}触れたものを{nl}石に変えてしまう{nl}能力を持っています。{nl}砂漠を越えたところに{nl}砦が１つありますが、{nl}帝国もここにはほとんど{nl}兵を置いていません。{nl}帝国がいねえのはいいけど、{nl}もうちょっとマシな{nl}ルートはないのかよ。{nl}今回の作戦では、{nl}帝国に動きを察知{nl}されないことが重要だ。{nl}意外性のあるルートを{nl}通った方が効果がある。{nl}多少のリスクは覚悟の上だ。{nl}巨大砲台に{nl}バジリスクの砂漠。{nl}いずれにしても、{nl}簡単に抜けさせては{nl}くれなさそうだな。{nl}ああ。{nl}{player_s:0000}、{nl}どちらを通るかはお前が決めてくれ。{nl}ルートが決まったら、{nl}進軍開始だ。{nl}出発しよう。{nl}了解。{nl}",
-  "en": "123456789012{nl}Listen up. The enemy's{nl}got ten times our{nl}strength.{page}{nl}They've got the terrain,{nl}and they've got the{nl}automatons up their{nl}sleeve.{page}{nl}Fight 'em head-on and we{nl}don't have a damn{nl}chance.{page}{nl}But a small force can do{nl}things a big one can't.{nl}March fast, stay hidden,{nl}and hit 'em by surprise.{page}{nl}I've never heard of{nl}guerrillas taking a{nl}fortress, though.{page}{nl}Being small has its{nl}merits.{page}{nl}We march faster, and we{nl}punch through right{nl}where they're thin.{page}{nl}Luckily, we've got a{nl}brain who knows the{nl}Empire inside out.{page}{nl}Seneca, explain it to{nl}them.{nl}Right.{page}{nl}The Empire will soon{nl}hold an activation test{nl}of Unit 2 on the hill of{nl}Crossley.{page}{nl}Many soldiers will be{nl}called there in case it{nl}runs wild.{page}{nl}So during the test, the{nl}fortress will be lightly{nl}guarded for a while.{page}{nl}In other words, for a{nl}while the fortress'll be{nl}lightly guarded.{page}{nl}If we can reach the{nl}fortress unnoticed,{nl}we've got a chance.{nl}I see.{page}{nl}If we can reach the{nl}fortress unnoticed,{nl}we've got a chance.{nl}So it can be done.{page}{nl}So the problem's getting{nl}to the fortress.{nl}How do we get there?{nl}Right.{page}{nl}As for the route, there{nl}are two that look{nl}lightly guarded.{page}{nl}123456789012 One is{nl}Burgess Gorge.{page}{nl}The other is the desert{nl}of monsters that covers{nl}the southeast of the{nl}continent.{page}{nl}123456789012{nl}First, Burgess Gorge. It{nl}has a giant gun called{nl}'Ifrit'.{page}{nl}The rain of fire we've{nl}heard about, huh?{page}{nl}They say it burned up{nl}hundreds of Rebaque's{nl}soldiers in no time.{nl}Yes.{page}{nl}Its power is tremendous.{nl}But these days no{nl}soldier will go near it.{nl}So if we can just deal{page}{nl}with Ifrit, we could{nl}take the place before{nl}word reaches the{nl}fortress.{page}{nl}You make it sound easy.{nl}The neighboring{nl}countries hardly ever{nl}attack Burgess, either.{page}{nl}It's an extremely{nl}powerful weapon. But{nl}because of that, few{nl}troops are posted there.{page}{nl}The garrison should be{nl}small.{nl}Everyone is too afraid{nl}to go near.{page}{nl}Next, the desert of{nl}monsters. As the name{nl}says, it's a nest of{nl}them.{page}{nl}The worst of all is...{nl}The Basilisk.{nl}Yes.{page}{nl}That monster is what{nl}turned the desert into a{nl}wasteland.{page}{nl}It can turn whatever it{nl}touches to stone.{page}{nl}There's one fort beyond{nl}the desert, but the{nl}Empire keeps hardly any{nl}soldiers there.{page}{nl}No Empire, great, but{nl}isn't there a better{nl}route?{page}{nl}What matters this time{nl}is that the Empire{nl}doesn't catch on.{page}{nl}A route they won't{nl}expect works best.{nl}I'm ready to take a few{nl}risks.{page}{nl}A giant gun, or a desert{nl}with a Basilisk. Neither{nl}one'll let us through{nl}easy.{page}{nl}Yeah. {player_s:0000}, you{nl}decide which way we go.{nl}Once the route's set, we{nl}march.{page}{nl}Let's move out.{nl}Roger.{nl}",
+  "en": "Listen up. The enemy's{nl}got ten times{nl}our strength.{page}{nl}They've got the terrain,{nl}and they've got the{nl}automatons up{nl}their sleeve.{page}{nl}Fight 'em head-on and we{nl}don't have a{nl}damn chance.{page}{nl}But a small force can do{nl}things a big one can't.{nl}March fast, stay hidden,{nl}and hit 'em by surprise.{page}{nl}I've never heard of{nl}guerrillas taking a{nl}fortress, though.{page}{nl}Being small has{nl}its merits.{page}{nl}We march faster, and we{nl}punch through right{nl}where they're thin.{page}{nl}Luckily, we've got a{nl}brain who knows the{nl}Empire inside out.{page}{nl}Seneca, explain it{nl}to them.{nl}Right.{page}{nl}The Empire will soon{nl}hold an activation test{nl}of Unit 2 on the hill{nl}of Crossley.{page}{nl}Many soldiers will be{nl}called there in case it{nl}runs wild.{page}{nl}So during the test, the{nl}fortress will be lightly{nl}guarded for a while.{page}{nl}In other words, for a{nl}while the fortress'll be{nl}lightly guarded.{page}{nl}If we can reach the{nl}fortress unnoticed,{nl}we've got a chance.{nl}I see.{page}{nl}If we can reach the{nl}fortress unnoticed,{nl}we've got a chance.{nl}So it can be done.{page}{nl}So the problem's getting{nl}to the fortress.{nl}How do we get there?{nl}Right.{page}{nl}As for the route, there{nl}are two that look{nl}lightly guarded. One is{nl}Burgess Gorge.{page}{nl}The other is the desert{nl}of monsters that covers{nl}the southeast of{nl}the continent.{page}{nl}First, Burgess Gorge. It{nl}has a giant gun{nl}called 'Ifrit'.{page}{nl}The rain of fire we've{nl}heard about, huh?{page}{nl}They say it burned up{nl}hundreds of Rebaque's{nl}soldiers in no time.{nl}Yes.{page}{nl}Its power is tremendous.{nl}But these days no{nl}soldier will go near it.{nl}So if we can just deal{page}{nl}with Ifrit, we could{nl}take the place before{nl}word reaches{nl}the fortress.{page}{nl}You make it sound easy.{nl}The neighboring{nl}countries hardly ever{nl}attack Burgess, either.{page}{nl}It's an extremely{nl}powerful weapon. But{nl}because of that, few{nl}troops are posted there.{page}{nl}The garrison should{nl}be small.{nl}Everyone is too afraid{nl}to go near.{page}{nl}Next, the desert of{nl}monsters. As the name{nl}says, it's a nest{nl}of them.{page}{nl}The worst of all is...{nl}The Basilisk.{nl}Yes.{page}{nl}That monster is what{nl}turned the desert into{nl}a wasteland.{page}{nl}It can turn whatever it{nl}touches to stone.{page}{nl}There's one fort beyond{nl}the desert, but the{nl}Empire keeps hardly any{nl}soldiers there.{page}{nl}No Empire, great, but{nl}isn't there a{nl}better route?{page}{nl}What matters this time{nl}is that the Empire{nl}doesn't catch on.{page}{nl}A route they won't{nl}expect works best.{nl}I'm ready to take a{nl}few risks.{page}{nl}A giant gun, or a desert{nl}with a Basilisk. Neither{nl}one'll let us{nl}through easy.{page}{nl}Yeah. {player_s:0000}, you{nl}decide which way we go.{nl}Once the route's set,{nl}we march.{page}{nl}Let's move out.{nl}Roger.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -986,7 +986,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "やっと戻ったな。{nl}お前たち、９軍だろ。{nl}城の中は今、大変だぞ。{nl}{page}５軍と７軍の敗退で{nl}中尉もカンカンだ。{nl}全軍撤退の噂も出てる。{nl}{page}クレス、アルフレッドの{nl}両少尉は今回の作戦ミスで{nl}軍事裁判にかけられる{nl}ことになったそうだぜ。{page}{nl}たった今、{nl}捕らえられたところさ。",
-  "en": "Back at last. You're the{nl}9th Army, right? The{nl}castle's in an uproar.{page}{nl}The 5th and 7th got{nl}beaten, and the First{nl}Lieutenant's livid.{page}{nl}There's talk of a full{nl}retreat.{page}{nl}They say Lieutenants{nl}Cress and Alfred will be{nl}court-martialed for{nl}botching the operation.{page}{nl}They were arrested just{nl}now.",
+  "en": "Back at last. You're the{nl}9th Army, right? The{nl}castle's in an uproar.{page}{nl}The 5th and 7th got{nl}beaten, and the First{nl}Lieutenant's livid.{page}{nl}There's talk of a{nl}full retreat.{page}{nl}They say Lieutenants{nl}Cress and Alfred will be{nl}court-martialed for{nl}botching the operation.{page}{nl}They were arrested{nl}just now.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1018,7 +1018,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何だって？",
-  "en": "What!?",
+  "en": "{nl}What!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1082,7 +1082,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}何か、やっかいなことに{nl}なってるようだぜ。",
-  "en": "{player_s:0000}, sounds like{nl}we've got a real mess{nl}here.",
+  "en": "{player_s:0000}, sounds like{nl}we've got a real{nl}mess here.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1210,7 +1210,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そんなことを聞いて{nl}どうするつもりだ？{page}{nl}５軍、７軍の敗退で{nl}今回の遠征が大失敗に{nl}終わったことは明白だ。{nl}責任は彼らにある。{page}{nl}このままでは、{nl}ヘルファー様に{nl}何と報告すればいいか。{nl}私の面目も丸つぶれだ。{page}{nl}彼らには、それなりの{nl}処罰は受けてもらう。",
-  "en": "And what do you intend{nl}to do about it?{page}{nl}The 5th and 7th were{nl}beaten. This expedition{nl}is plainly a disaster,{nl}and they are to blame.{page}{nl}What am I to tell Lord{nl}Helfer? My reputation is{nl}in ruins.{page}{nl}They will be punished{nl}accordingly.",
+  "en": "And what do you intend{nl}to do about it?{page}{nl}The 5th and 7th were{nl}beaten. This expedition{nl}is plainly a disaster,{nl}and they are to blame.{page}{nl}What am I to tell Lord{nl}Helfer? My reputation is{nl}in ruins.{page}{nl}They will be{nl}punished accordingly.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1338,7 +1338,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "アルフレッドたちが{nl}ミスをしたわけじゃない。{nl}予想以上の苦難に{nl}強いられただけだ。{page}{nl}そっちの都合だけで{nl}優秀な兵士が{nl}処罰さられたんじゃ{nl}たまんないぜ。{page}{nl}",
-  "en": "Alfred and Cress didn't{nl}slip up. They just had{nl}it far worse than anyone{nl}expected.{page}{nl}I'll be damned if good{nl}soldiers get punished{nl}just because it suits{nl}you.{page}{nl}",
+  "en": "Alfred and Cress didn't{nl}slip up. They just had{nl}it far worse than{nl}anyone expected.{page}{nl}I'll be damned if good{nl}soldiers get punished{nl}just because it{nl}suits you.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1562,7 +1562,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "本当に落とせればな。",
-  "en": "If you really can take{nl}it.",
+  "en": "If you really can{nl}take it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1642,7 +1642,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いいか？{nl}敵の戦力は、{nl}こっちの十倍はある。{page}{nl}向こうには{nl}地の利もあれば、{nl}機械兵って切り札もある。{nl}{page}まともにいきゃ、{nl}どうやったって{nl}勝ち目はねえ。{nl}{page}だが、小戦力だからこそ{nl}できることもある。{nl}行軍の速さと隠匿性を{nl}生かした奇襲攻撃だ。",
-  "en": "Listen up. The enemy's{nl}got ten times our{nl}strength.{page}{nl}They've got the terrain,{nl}and they've got the{nl}automatons up their{nl}sleeve.{page}{nl}Fight 'em head-on and we{nl}don't have a damn{nl}chance.{page}{nl}But a small force can do{nl}things a big one can't.{nl}March fast, stay hidden,{nl}and hit 'em by surprise.",
+  "en": "Listen up. The enemy's{nl}got ten times{nl}our strength.{page}{nl}They've got the terrain,{nl}and they've got the{nl}automatons up{nl}their sleeve.{page}{nl}Fight 'em head-on and we{nl}don't have a{nl}damn chance.{page}{nl}But a small force can do{nl}things a big one can't.{nl}March fast, stay hidden,{nl}and hit 'em by surprise.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1706,7 +1706,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "幸い、俺たちには{nl}帝国側の事情に詳しい{nl}ブレーンがいる。{nl}セネカ、説明してくれ。",
-  "en": "Luckily, we've got an{nl}expert who knows the{nl}Empire inside out.{page}{nl}Seneca, explain it to{nl}them.",
+  "en": "Luckily, we've got an{nl}expert who knows the{nl}Empire inside out.{page}{nl}Seneca, explain it{nl}to them.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1866,7 +1866,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "はい。そこで、要塞までの{nl}進攻ルートですが、{nl}手薄と思われるものは{nl}２つあります。{page}{nl}１つは、バージェス峡谷。{nl}もう１つは、{nl}大陸東南に広がる{nl}魔物の砂漠です。{page}{nl}まず、バージェス峡谷{nl}ですが、ここには{nl}『イフリート』という{nl}巨大砲台があります。",
-  "en": "Yes. As for the route,{nl}there are two that look{nl}lightly guarded.{page}{nl}One is Burgess Gorge.{page}{nl}The other is the Desert{nl}of Monsters covering the{nl}southeast of the{nl}continent.{page}{nl}First, Burgess Gorge. It{nl}has a giant cannon{nl}called 'Ifrit'.",
+  "en": "Yes. As for the route,{nl}there are two that look{nl}lightly guarded.{page}{nl}One is Burgess Gorge.{page}{nl}The other is the Monster{nl}Desert covering the{nl}southeast of{nl}the continent.{page}{nl}First, Burgess Gorge. It{nl}has a giant cannon{nl}called 'Ifrit'.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1930,7 +1930,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "極めて強力な兵器です。{nl}しかし、その分、{nl}配備されている戦力は{nl}手薄になっています。{page}{nl}次に、魔物の砂漠ですが{nl}ここは、その名の通り{nl}モンスターたちの{nl}巣窟になっています。{page}{nl}中でも厄介なのが・・・",
-  "en": "It's an extremely{nl}powerful weapon. But{nl}because of that, few{nl}troops are posted there.{page}{nl}Next, the Desert of{nl}Monsters. As the name{nl}says, it's a nest of{nl}them.{page}{nl}The worst of all is...",
+  "en": "It's an extremely{nl}powerful weapon. But{nl}because of that, few{nl}troops are posted there.{page}{nl}Next, the Monster{nl}Desert. As the name{nl}says, it's a nest{nl}of them.{page}{nl}The worst of all is...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2026,7 +2026,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "帝国がいねえのはいいけど{nl}もうちょっとマシな{nl}ルートはないのかよ。{nl}",
-  "en": "No Empire, great, but{nl}isn't there a better{nl}route?{nl}",
+  "en": "No Empire, great, but{nl}isn't there a{nl}better route?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2058,7 +2058,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "今回の作戦では、{nl}帝国に動きを察知{nl}されないことが重要だ。{nl}{page}意外性のあるルートを{nl}通った方が効果がある。{nl}多少のリスクは覚悟の上だ。{nl}",
-  "en": "What matters this time{nl}is that the Empire{nl}doesn't catch on.{page}{nl}A route they won't{nl}expect works best. We'll{nl}have to accept some{nl}risk.",
+  "en": "What matters this time{nl}is that the Empire{nl}doesn't catch on.{page}{nl}A route they won't{nl}expect works best. We'll{nl}have to accept{nl}some risk.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4202,7 +4202,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7178,7 +7178,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9354,7 +9354,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

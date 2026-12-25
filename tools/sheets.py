@@ -16,7 +16,7 @@ import tour
 ROOT = Path(__file__).resolve().parents[1]
 UPPER, LOWER, ALL = (0, 0, 320, 92), (0, 148, 320, 92), (0, 0, 320, 240)
 # set -> crop, zoom, columns, rows; not named: whole frames, 3 x 3, doubled
-CARDS = {"names": ((95, 60, 225, 120), 2, 3, 6), "terrain": ((180, 170, 140, 60), 3, 3, 7), "victory": (ALL, 2, 2, 3),
+CARDS = {"names": ((5, 5, 115, 140), 2, 5, 5), "terrain": ((160, 150, 160, 90), 2, 4, 5), "victory": (ALL, 2, 2, 3),
          "skill": ((0, 150, 320, 90), 2, 2, 8), "battle_system": (ALL, 2, 2, 3), "help": ((15, 175, 290, 60), 2, 2, 12),
          "heading": ((0, 0, 320, 50), 2, 2, 11), "stages": ((0, 95, 320, 50), 2, 2, 11), "map_places": ((0, 0, 320, 60), 2, 2, 10),
          "places": ((0, 0, 320, 60), 2, 2, 10), "battle_menu": ((30, 170, 260, 60), 2, 2, 8)}
@@ -28,6 +28,10 @@ def box_of(slot, lo, hi):
     if not e:
         return ALL
     w = slot.words[(e[1] - slot.base) // 2:(hi - slot.base) // 2]
+    while w and not 0x2000 <= w[-1] < 0xF000:  # the game may have read on to the next box
+        w = w[:-1]
+    if any(x in (0xFA10, 0xFA11) and set(w[i + 1:i + 3]) != {0} for i, x in enumerate(w)):  # a box somewhere else
+        return ALL
     last = next((x for x in reversed(w) if x in (0xFC50, 0xFC51)), None)
     if last is None:
         return ALL if slot.start(e) == e[1] else LOWER
@@ -71,8 +75,8 @@ def main():
     out.mkdir(parents=True)
     for part in ("events", "plain"):
         boxes, full = dialogue(src / part, part == "plain")
-        for kind in ("battle", "town"):
-            pages([t for t in boxes if t[0].startswith(kind)], out, f"{part}_{kind}", 2, 2, 10)
+        for slot in sorted({t[0].split("/")[0] for t in boxes}):  # by slot: a fix changes only its own slot's sheets
+            pages([t for t in boxes if t[0].startswith(slot + "/")], out, f"{part}_{slot}", 2, 2, 10)
         pages(full, out, f"{part}_full", 2, 2, 3)
     for d in sorted((src / "cards").iterdir()):
         crop, zoom, cols, rows = CARDS.get(d.name, (ALL, 2, 2, 3))

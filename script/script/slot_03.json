@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "大歓迎ノロ！！{nl}ゆっくり{nl}休むがいいノロよ。",
-  "en": "You're very welcome{nl}here! Have a good rest,{nl}yup.",
+  "en": "You're very welcome{nl}here! Have a good{nl}rest, yup.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -202,7 +202,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どれがいいノロ？{nl}",
-  "en": "Which one do you want,{nl}eh?{nl}",
+  "en": "Which one do you{nl}want, eh?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -682,7 +682,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお！お前たち、{nl}無事だったノロか？{page}{nl}いやいや、お前たちが{nl}帝国と一緒に反乱を{nl}企てて、それがバレて{nl}とっ捕まって、{page}{nl}それでもって、{nl}市中引きずり回しの刑を{nl}受けたって聞いたてたから{nl}すごく心配してたノロよ。",
-  "en": "Oh! You folks are all{nl}right, eh? See, I heard{nl}you'd plotted a{nl}rebellion with the{page}{nl}Empire, got found out,{nl}got nabbed, and got{nl}dragged all round town{nl}as punishment.{page}{nl}I was awful worried,{nl}yup.",
+  "en": "Oh! You folks are all{nl}right, eh? See, I heard{nl}you'd plotted a{nl}rebellion with the{page}{nl}Empire, got found out,{nl}got nabbed, and got{nl}dragged all round town{nl}as punishment.{page}{nl}I was awful{nl}worried, yup.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -714,7 +714,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "・・・なんか、{nl}すごい話になってるな。",
-  "en": "...Damn. That story's{nl}sure grown in the{nl}telling.",
+  "en": "...Damn. That story's{nl}sure grown in{nl}the telling.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -842,7 +842,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どれがいいノロ？{nl}",
-  "en": "Which one do you want,{nl}eh?{nl}",
+  "en": "Which one do you{nl}want, eh?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -970,7 +970,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "こいつは　きっと{nl}戦力になること{nl}間違いなし　ノロよ！{page}",
-  "en": "This one'll be a real{nl}good fighter for you,{nl}yup!{page}{nl}",
+  "en": "This one'll be a real{nl}good fighter for{nl}you, yup!{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1066,7 +1066,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "国王様は、第２王子の{nl}トリフ様を連れて{nl}今、レバーク城に{nl}訪問されてるそうノロよ。{page}{nl}国王様は、お歳を{nl}召されているだけに{nl}長旅は心配ノロね。{nl}",
-  "en": "They say the king's off{nl}visiting Rebaque Castle{nl}with Prince Truffe, the{nl}second prince.{page}{nl}Such a long trip is a{nl}worry at the king's age,{nl}yup.{nl}",
+  "en": "They say the king's off{nl}visiting Rebaque Castle{nl}with Prince Truffe, the{nl}second prince.{page}{nl}Such a long trip is a{nl}worry at the king's{nl}age, yup.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1482,7 +1482,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どれがいいノロ？{nl}",
-  "en": "Which one do you want,{nl}eh?{nl}",
+  "en": "Which one do you{nl}want, eh?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1610,7 +1610,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "こいつは　きっと{nl}戦力になること{nl}間違いなし　ノロよ！{page}",
-  "en": "This one'll be a real{nl}good fighter for you,{nl}yup!{page}{nl}",
+  "en": "This one'll be a real{nl}good fighter for{nl}you, yup!{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1706,7 +1706,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ヘルファーは{nl}帝国との同盟に{nl}成功したノロ。{nl}{page}これで争いも　一応{nl}終結したらしいノロが{nl}何か　納得いかないノロ。{nl}",
-  "en": "Helfer's got his{nl}alliance with the{nl}Empire.{page}{nl}So the fighting's over,{nl}they say, but it doesn't{nl}sit right with me, nope.{nl}",
+  "en": "Helfer's got his{nl}alliance with{nl}the Empire.{page}{nl}So the fighting's over,{nl}they say, but it doesn't{nl}sit right with me, nope.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2186,7 +2186,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "息子たちを助けてくれて、{nl}本当にありがとうノロ。{nl}{player_s:0000}には、{nl}心から感謝してるノロよ。",
-  "en": "Thank you kindly for{nl}saving my boy and the{nl}others.{page}{nl}I'm grateful from the{nl}bottom of my heart,{nl}{player_s:0000}, yup.",
+  "en": "Thank you kindly for{nl}saving my boy and{nl}the others.{page}{nl}I'm grateful from the{nl}bottom of my heart,{nl}{player_s:0000}, yup.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3914,7 +3914,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6890,7 +6890,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9066,7 +9066,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

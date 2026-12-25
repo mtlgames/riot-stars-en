@@ -410,7 +410,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おや？　ジュエルが{nl}足りない　ようだぞ。{nl}またの　機会に{nl}するがいい。",
-  "en": "Oh? You seem to be short{nl}of Jewels. Another time,{nl}then.",
+  "en": "Oh? You seem to be short{nl}of Jewels. Another{nl}time, then.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -650,7 +650,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ムムッ、若者よ。{nl}そなたの手にあるのは{nl}もしや『かげの石版』では{nl}あるまいか。{page}{nl}その石版を持つ者だけが{nl}鏡の神殿に入ることを{nl}許されることを{nl}知っておろう。{page}{nl}行くがよい、若者よ！{nl}鏡の神殿に眠る{nl}リースの化身を{nl}見事、打ち倒すがいい。{page}{nl}そして　その石版を{nl}神殿に掲げるのだ。{nl}しからば、{nl}何かが起こるだろう。",
-  "en": "Hrm! Young one, could{nl}that be the 'Shadow{nl}Tablet' in your hand?{page}{nl}Only the bearer of that{nl}tablet may enter the{nl}Mirror Temple, as you{nl}surely know.{page}{nl}Go, young one! Strike{nl}down the avatar of Lys{nl}that sleeps in the{nl}Mirror Temple!{page}{nl}Then hold the tablet{nl}high in the temple. If{nl}you do, something will{nl}happen.",
+  "en": "Hrm! Young one, could{nl}that be the 'Shadow{nl}Tablet' in your hand?{page}{nl}Only the bearer of that{nl}tablet may enter the{nl}Mirror Temple, as you{nl}surely know.{page}{nl}Go, young one! Strike{nl}down the avatar of Lys{nl}that sleeps in the{nl}Mirror Temple!{page}{nl}Then hold the tablet{nl}high in the temple. If{nl}you do, something{nl}will happen.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -746,7 +746,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "行くがよい、若者よ！{nl}鏡の神殿に眠る{nl}リースの化身を{nl}見事、打ち倒すがいい。{page}{nl}そして　その石版を{nl}神殿に掲げるのだ。{nl}しからば、{nl}何かが起こるだろう。",
-  "en": "Go, young one! Strike{nl}down the avatar of Lys{nl}that sleeps in the{nl}Mirror Temple!{page}{nl}Then hold the tablet{nl}high in the temple. If{nl}you do, something will{nl}happen.",
+  "en": "Go, young one! Strike{nl}down the avatar of Lys{nl}that sleeps in the{nl}Mirror Temple!{page}{nl}Then hold the tablet{nl}high in the temple. If{nl}you do, something{nl}will happen.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2890,7 +2890,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5866,7 +5866,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8042,7 +8042,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

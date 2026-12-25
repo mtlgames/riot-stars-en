@@ -50,6 +50,18 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - item, class, person and number names inserted in a line may look out of place ("The -Healing it is"): the test chose no item;
 - prices and levels in wide digits beside narrow letters; full-width `INTRO` / `6-1 END` in the save list: the original's;
 - test placeholders the game never shows: `Class 41`, `Dummy`, `Mystery (199)`, `No Data`, `8th Army` in an item list;
+- a one-word last line that is a sentence of its own ("Brother!?"), that holds the player's name, or that stands under a row
+  with no word to spare; the fixed rows `learned.` and `Jewels.` (the game writes the number). Otherwise the wrapper moves
+  a word down, so any other one is an `issue`;
+- a page that ends mid-sentence when the sentence is longer than the box (4 rows; `dialogue` scrolls or clears, both ok);
+- battle dialogue with a portrait but no text, text with no box behind it, or (battle30 e14) a box half off the screen: played
+  the same way, the Japanese game shows the same. Two speakers may share one box, one after the other;
+- Yes/No: the cursor stands in the blank right before the word and may touch it; the hand cursor on the first letter of the
+  System menu: the original's places;
+- battle menu names (`cards_battle_menu`) are centred to the nearest half cell (4 px);
+- `cards_graphics` popups: both attack popups are forced over a menu here, so units and window parts cross them;
+- `cards_movies`: single frames of a wipe, where the picture itself slides or turns, keep the old letters (docs/re/graphics.md);
+- battle36: Eurus's machine code (`>OPERATION`, `CONFIRMED`, rows of signs) is broken text on purpose;
 - small fixed labels in capitals (UNIT SET, MERIT, STR, `Combat Ability`, `SuperStar Ability`, `Jwls`) are the original's art.
 
 ## Verdicts

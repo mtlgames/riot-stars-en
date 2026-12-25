@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そこは　てーこく軍に{nl}占領されてるから、{nl}近づくと　あぶないよ。",
-  "en": "The Empire took over{nl}that place, so don't get{nl}too close! It's{nl}dangerous!",
+  "en": "The Empire took over{nl}that place, so don't get{nl}too close!{nl}It's dangerous!",
   "max": null,
   "status": "done",
   "notes": ""

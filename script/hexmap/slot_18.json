@@ -218,7 +218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ここは、{nl}私と１号機がいれば、{nl}何とかなる。{page}{nl}それよりも、すぐに{nl}紅の騎士団を連れて{nl}博士のもとに{nl}向かってほしい。{page}{nl}博士の身に何かあっては、{nl}帝国にとって{nl}ただならぬ損失だからな。{nl}",
-  "en": "Unit 1 and I can handle{nl}things here.{page}{nl}Better that you take the{nl}Crimson Knights to the{nl}doctor right away.{page}{nl}If anything were to{nl}happen to him, it would{nl}be a grave loss for the{nl}Empire.",
+  "en": "Unit 1 and I can handle{nl}things here.{page}{nl}Better that you take the{nl}Crimson Knights to the{nl}doctor right away.{page}{nl}If anything were to{nl}happen to him, it would{nl}be a grave loss for{nl}the Empire.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -314,7 +314,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、わかった。{nl}すぐにクロスリーに{nl}向かうとしよう。",
-  "en": "No, I understand. I will{nl}leave for Crossley at{nl}once.",
+  "en": "No, I understand. I will{nl}leave for Crossley{nl}at once.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル！リムルは{nl}どこへ行ったのだ！{page}{nl}ギルフォードも{nl}姿が見えんではないか！{nl}ええい、この非常時に。{nl}",
-  "en": "Rimul! Where has Rimul{nl}gone!?{page}{nl}And there's no sign of{nl}Gilford either! Blast{nl}it, at a time like this!{nl}",
+  "en": "Rimul! Where has{nl}Rimul gone!?{page}{nl}And there's no sign of{nl}Gilford either! Blast{nl}it, at a time like this!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -490,7 +490,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル様なら、{nl}先ほど{nl}ギルフォード将軍に{nl}促されて、外へ・・・。",
-  "en": "Lady Rimul left just{nl}now, sir. General{nl}Gilford urged her to{nl}go...",
+  "en": "Lady Rimul left just{nl}now, sir. General{nl}Gilford urged her{nl}to go...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クッ、ネズミども！{nl}かかってくるがいい。{nl}帝国の力のすべてを{nl}お前たちに見せてやる！",
-  "en": "Ngh, you rats! Come on,{nl}then! I'll show you{nl}everything the Empire's{nl}got!",
+  "en": "Ngh, you rats! Come on,{nl}then! I'll show you{nl}everything the{nl}Empire's got!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォードめ・・・{nl}許しはせぬぞ・・・{nl}",
-  "en": "Damn you, Gilford...{nl}I'll never forgive{nl}you...{nl}",
+  "en": "Damn you, Gilford...{nl}I'll never{nl}forgive you...{nl}",
   "max": null,
   "status": "done",
   "notes": ""

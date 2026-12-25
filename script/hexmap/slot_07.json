@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "隊長！{nl}カーライン軍です！！{nl}この村を{nl}目指しているようです！",
-  "en": "Captain! It's the{nl}Carline army! They seem{nl}to be heading for this{nl}village!",
+  "en": "Captain! It's the{nl}Carline army! They seem{nl}to be heading for{nl}this village!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何ッ！？{nl}なぜ　こんな所へ{nl}カーライン軍が・・・{nl}{page}",
-  "en": "What!? What's the{nl}Carline army doing out{nl}here...?{page}{nl}",
+  "en": "What!? What's the{nl}Carline army doing{nl}out here...?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -346,7 +346,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "体中の血が{nl}騒ぎだして来たぞ。",
-  "en": "I can feel my blood{nl}stirring.",
+  "en": "I can feel my{nl}blood stirring.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -490,7 +490,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前らは・・・{nl}黒の騎士団か。{page}{nl}傭兵あがりの若造どもが、{nl}こんなところへ{nl}何の用だ。{nl}",
-  "en": "You are... the Black{nl}Knights?{page}{nl}What do you jumped-up{nl}mercenary whelps want{nl}here?{nl}",
+  "en": "You are... the{nl}Black Knights?{page}{nl}What do you jumped-up{nl}mercenary whelps{nl}want here?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -698,7 +698,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "貴様、何をする！？",
-  "en": "You! What are you{nl}doing!?",
+  "en": "You! What are{nl}you doing!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -794,7 +794,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれが、{nl}黒の騎士団・・・",
-  "en": "So those are the Black{nl}Knights...",
+  "en": "So those are the{nl}Black Knights...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -954,7 +954,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ホントにもういいの！{nl}これ以上は危険だから{nl}やめて、お願い！！{nl}",
-  "en": "I mean it, that's{nl}enough! It's too{nl}dangerous now! Please,{nl}stop!",
+  "en": "{nl}I mean it, that's{nl}enough! It's too{nl}dangerous now!{nl}Please, stop!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1002,7 +1002,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ククククク。{nl}この地形で挟撃を受けては{nl}ひとたまりもあるまい。{nl}王女の命、いただいたぞ。",
-  "en": "Heh heh heh. Caught in a{nl}pincer on ground like{nl}this, you won't last a{nl}moment.{page}{nl}The princess's life is{nl}ours.",
+  "en": "Heh heh heh. Caught in a{nl}pincer on ground like{nl}this, you won't last{nl}a moment.{page}{nl}The princess's life{nl}is ours.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1034,7 +1034,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おっと、{nl}そうはいかねえな。",
-  "en": "Whoa there. Not so fast,{nl}pal.",
+  "en": "Whoa there. Not so{nl}fast, pal.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1274,7 +1274,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クックックッ。{nl}わざわざ　殺されに{nl}やってくるとは、{nl}なんと　愚かな・・・。",
-  "en": "Heh heh heh. Coming all{nl}this way just to be{nl}killed... How very{nl}foolish.",
+  "en": "Heh heh heh. Coming all{nl}this way just to be{nl}killed... How{nl}very foolish.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ようこそ、プリンセス。{nl}極上の死のエチュードを{nl}お聞かせするよ。{nl}クックックッ・・・",
-  "en": "Welcome, Princess. Let{nl}me play you an exquisite{nl}etude of death. Heh heh{nl}heh...",
+  "en": "Welcome, Princess. Let{nl}me play you an exquisite{nl}etude of death. Heh{nl}heh heh...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1466,7 +1466,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お、王女様！？{nl}ゴホッ、ゴホッ・・・{nl}ど、どうしてここに？",
-  "en": "Y-Your Highness!?{nl}*cough* *cough*...{nl}Wh-What are you doing{nl}here?",
+  "en": "Y-Your Highness!?{nl}*cough* *cough*...{nl}Wh-What are you{nl}doing here?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1658,7 +1658,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様、私はこのとおり{nl}王女様の顔を見ただけで{nl}病気は治りました。{nl}だから・・・・・",
-  "en": "Your Highness, as you{nl}see, one look at your{nl}face and I'm cured. And{nl}so...",
+  "en": "Your Highness, as you{nl}see, one look at your{nl}face and I'm cured.{nl}And so...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1722,7 +1722,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "キャビア様！{nl}わがままを言うものでは{nl}ありません！！{nl}あなたは王女なんですよ。",
-  "en": "Lady Caviar! You mustn't{nl}be so selfish! You are a{nl}princess!",
+  "en": "Lady Caviar! You mustn't{nl}be so selfish! You are{nl}a princess!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1786,7 +1786,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さ、お父様たちも{nl}心配しておいででしょう。{nl}早く戻っておあげなさい。{nl}",
-  "en": "Come, your father and{nl}the others must be{nl}worried. Hurry back to{nl}them.",
+  "en": "Come, your father and{nl}the others must be{nl}worried. Hurry back{nl}to them.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1850,7 +1850,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "キャビア様、{nl}あなたは本当に{nl}おやさしい方です。{page}{nl}どうか、{nl}そのやさしい心を{nl}いつまでも{nl}忘れないで下さい。{page}{nl}そうすれば、{nl}あなたは　きっと{nl}素晴らしい{nl}王女様になれます。",
-  "en": "Lady Caviar, you are a{nl}truly kind person.{page}{nl}Please, never lose that{nl}kind heart of yours.{page}{nl}Keep it, and I know{nl}you'll make a wonderful{nl}princess.",
+  "en": "Lady Caviar, you are a{nl}truly kind person.{page}{nl}Please, never lose that{nl}kind heart of yours.{page}{nl}Keep it, and I know{nl}you'll make a{nl}wonderful princess.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1882,7 +1882,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ナコール・・・{nl}ありがとう。{page}{nl}ナコールをはげましに{nl}来たつもりなのに、{nl}何だか、私の方が{nl}元気付けられちゃったね。",
-  "en": "Nacor... Thank you.{page}{nl}I came here to cheer you{nl}up, but somehow you're{nl}the one who cheered me{nl}up.",
+  "en": "Nacor... Thank you.{page}{nl}I came here to cheer you{nl}up, but somehow you're{nl}the one who cheered{nl}me up.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2202,7 +2202,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ほら、雪だよ！{nl}雪が降ってきた！！",
-  "en": "Look, it IS snow! It's{nl}snowing!",
+  "en": "Look, it IS snow!{nl}It's snowing!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2250,7 +2250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ、雪？{nl}{player:0000}、{nl}雪よ、{nl}みぞれが降ってきたよ！",
-  "en": "Is that snow? {player:0000},{nl}it's snow! It's{nl}sleeting!",
+  "en": "Is that snow? {player:0000},{nl}it's snow!{nl}It's sleeting!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2282,7 +2282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "みぞれ？{nl}ティミー、今{nl}何月だと思ってる。{nl}みぞれなんて・・・。",
-  "en": "Sleet? Timmie, what{nl}month do you think this{nl}is? There's no way{nl}it's...",
+  "en": "Sleet? Timmie, what{nl}month do you think this{nl}is? There's no{nl}way it's...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2314,7 +2314,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "！！！{nl}",
-  "en": "...!{nl}",
+  "en": "{nl}...!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2346,7 +2346,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "星だよ！{nl}星が降ってるよ！！{nl}",
-  "en": "Stars! It's raining{nl}stars!{nl}",
+  "en": "{nl}Stars! It's{nl}raining stars!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2410,7 +2410,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "きれいだな、キャビア！{nl}嘘ツキ先生の{nl}星の花束だ！！{nl}",
-  "en": "Pretty, huh, Caviar? A{nl}bouquet of stars from{nl}your fibbing teacher!{nl}",
+  "en": "{nl}Pretty, huh, Caviar? A{nl}bouquet of stars from{nl}your fibbing teacher!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2506,7 +2506,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫。{nl}あなたたちは負けないわ。{nl}私が保証する。{nl}それじゃあね。{nl}また会いましょう。{nl}",
-  "en": "Don't worry. You won't{nl}lose. I guarantee it.{nl}Bye for now. We'll meet{nl}again.",
+  "en": "Don't worry. You won't{nl}lose. I guarantee it.{nl}Bye for now. We'll{nl}meet again.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2602,7 +2602,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2650,7 +2650,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""

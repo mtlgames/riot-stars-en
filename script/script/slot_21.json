@@ -90,7 +90,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この前は、ありがとう！{nl}人間て　いっても、{nl}悪いヤツばかりじゃ{nl}ないよね。",
-  "en": "Thanks for the other{nl}day! I guess not all{nl}humans are bad, are{nl}they?",
+  "en": "Thanks for the other{nl}day! I guess not all{nl}humans are bad,{nl}are they?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -138,7 +138,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この前は、助かりました。{nl}でも、私たちは　まだ{nl}あなたたち　人間を{nl}信用しては　いません。{page}{nl}少しでも{nl}おかしなことをしたら、{nl}ここから{nl}出ていってもらいます。",
-  "en": "You were a help the{nl}other day. However, we{nl}do not trust you humans{nl}yet.{page}{nl}Should you do anything{nl}the least bit strange,{nl}you will leave this{nl}place.",
+  "en": "You were a help the{nl}other day. However, we{nl}do not trust you{nl}humans yet.{page}{nl}Should you do anything{nl}the least bit strange,{nl}you will leave{nl}this place.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -826,7 +826,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "腕力が上がれば、{nl}攻撃力が　上がる。{nl}{page}１回の攻撃で　大きな{nl}ダメージを与えることが{nl}できるようになるぜ。{nl}",
-  "en": "Raise your Strength and{nl}your attack power goes{nl}up.{page}{nl}You'll be able to do big{nl}damage with a single{nl}attack.{nl}",
+  "en": "Raise your Strength and{nl}your attack power{nl}goes up.{page}{nl}You'll be able to do big{nl}damage with a{nl}single attack.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1018,7 +1018,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ユニットには、個別の{nl}ウエイト値が設定される。{nl}ウエイト値が少ないほど{nl}素早く動けて有利になる。",
-  "en": "Every unit has its own{nl}Wait value.{page}{nl}The lower it is, the{nl}faster the unit acts,{nl}which gives you the{nl}edge.",
+  "en": "Every unit has its own{nl}Wait value.{page}{nl}The lower it is, the{nl}faster the unit acts,{nl}which gives you{nl}the edge.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1114,7 +1114,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "機械兵は、物理的な{nl}打撃には{nl}めっぽう　強いんだ。{nl}{page}でも、魔法攻撃には{nl}案外　もろいらしいよ。",
-  "en": "Automatons are really{nl}tough against physical{nl}blows.{page}{nl}But they say magic{nl}attacks break them more{nl}easily than you'd think.",
+  "en": "Automatons are really{nl}tough against{nl}physical blows.{page}{nl}But they say magic{nl}attacks break them more{nl}easily than you'd think.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1258,7 +1258,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}！{nl}元気だった？{nl}私、村の人たちとすっかり{nl}仲良しになっちゃったの。{page}{nl}それで聞いたんだけど、{nl}この島には、{nl}たくさんの古代の遺跡が{nl}あるんですって。{page}{nl}いろんな話を聞いたけど{nl}中でも興味をひかれたのは{nl}東の森にある{nl}奇妙な聖堂の話ね。{page}{nl}森に隠されたその聖堂には{nl}魔術師しか{nl}入れないんですって。{nl}誰か住んでるのかしら？{page}{nl}興味があれば{nl}立ち寄ってみれば。",
-  "en": "{player_s:0000}! How've you{nl}been? I've made great{nl}friends with the{nl}villagers.{page}{nl}They told me this island{nl}has lots of ancient{nl}ruins.{page}{nl}I've heard all sorts of{nl}stories, and the one{nl}that really got me{nl}curious is about a{page}{nl}strange hall in the{nl}eastern woods.{page}{nl}It's hidden in the{nl}forest, and only Mages{nl}can enter. I wonder if{nl}someone lives there?{page}{nl}You should check it out{nl}if you're curious.",
+  "en": "{player_s:0000}! How've you{nl}been? I've made great{nl}friends with{nl}the villagers.{page}{nl}They told me this island{nl}has lots of{nl}ancient ruins.{page}{nl}I've heard all sorts of{nl}stories, and the one{nl}that really got me{nl}curious is about a{page}{nl}strange hall in the{nl}eastern woods.{page}{nl}It's hidden in the{nl}forest, and only Mages{nl}can enter. I wonder if{nl}someone lives there?{page}{nl}You should check it out{nl}if you're curious.",
   "max": null,
   "status": "done",
   "notes": ""

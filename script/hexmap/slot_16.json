@@ -298,7 +298,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しまった・・・{nl}敵の新型の{nl}機械兵の威力が{nl}ここまでとは・・・",
-  "en": "This is bad... I never{nl}thought their new{nl}automatons would be this{nl}powerful...",
+  "en": "This is bad... I never{nl}thought their new{nl}automatons would be{nl}this powerful...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれは・・・９軍か？{page}{nl}驚いたな。{nl}どうやら、僕は{nl}彼らの力を{nl}見くびっていたようだ。",
-  "en": "Is that... the 9th Army?{page}{nl}Well, I'm amazed. It{nl}seems I underestimated{nl}them.",
+  "en": "Is that... the 9th Army?{page}{nl}Well, I'm amazed. It{nl}seems I{nl}underestimated them.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -634,7 +634,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -730,7 +730,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -890,7 +890,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は・・・！{nl}あの時の小僧か。{page}{nl}なるほど、{nl}カーライン軍にしては{nl}思い切った作戦を{nl}とると　思ったが・・・{page}{nl}いいだろう、{nl}かかってこい。{nl}今度こそ{nl}とどめをさしてやる。",
-  "en": "You...! The kid from{nl}back then.{page}{nl}I see. I thought this{nl}plan was rather bold for{nl}the army of Carline...{page}{nl}Very well, come at me.{nl}This time I will finish{nl}you.",
+  "en": "You...! The kid from{nl}back then.{page}{nl}I see. I thought this{nl}plan was rather bold for{nl}the army of Carline...{page}{nl}Very well, come at me.{nl}This time I will{nl}finish you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -922,7 +922,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "危険な芽は{nl}早めに摘ませてもらおう。{nl}見事な奇襲だったよ。{nl}たいしたものだ。{nl}{page}しかし、{nl}私にかなうと{nl}思っているのか？{nl}",
-  "en": "I will nip this threat{nl}in the bud. That was a{nl}splendid ambush. I am{nl}impressed.{page}{nl}But do you really think{nl}you are a match for me?{nl}",
+  "en": "{nl}I will nip this threat{nl}in the bud. That was a{nl}splendid ambush. I{nl}am impressed.{page}{nl}But do you really think{nl}you are a match for me?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1002,7 +1002,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いいだろう。{nl}相手をしてやる。{nl}かかってこい！",
-  "en": "Very well. I will be{nl}your opponent. Come at{nl}me!",
+  "en": "Very well. I will be{nl}your opponent. Come{nl}at me!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1354,7 +1354,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、{nl}いつまでたっても{nl}お前は、甘すぎる。{page}{nl}そんなことでは、{nl}永遠に{nl}この私を超えることは{nl}できんぞ！{page}{nl}次に会う時までには、{nl}もう少しマシなことを{nl}しゃべれるように{nl}なっておくんだな。{page}{nl}その時を{nl}楽しみにしておるぞ。{nl}さらばだ！{nl}",
-  "en": "Hmph! You are as soft as{nl}ever.{page}{nl}At this rate you will{nl}never surpass me!{page}{nl}By the time we next{nl}meet, learn to say{nl}something a little more{nl}sensible.{page}{nl}I look forward to it.{nl}Farewell!{nl}",
+  "en": "Hmph! You are as soft{nl}as ever.{page}{nl}At this rate you will{nl}never surpass me!{page}{nl}By the time we next{nl}meet, learn to say{nl}something a little{nl}more sensible.{page}{nl}I look forward to it.{nl}Farewell!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1466,7 +1466,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・・{page}{nl}わかった。{nl}確かに{player:0000}には{nl}知っておいてもらった方が{nl}いいかもしれない。{page}",
-  "en": "...{page}{nl}All right. Maybe it's{nl}best that you know,{nl}{player:0000}.{page}{nl}",
+  "en": "...{page}{nl}All right. Maybe it's{nl}best that you{nl}know, {player:0000}.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1530,7 +1530,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}は、{nl}ハイランド文明って{nl}知ってるかい？",
-  "en": "{player:0000}, have you heard{nl}of the Highland{nl}civilization?",
+  "en": "{player:0000}, have you heard{nl}of the{nl}Highland civilization?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1594,7 +1594,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そう。でも、{nl}あれは神話じゃない。{nl}実在した国なんだ。",
-  "en": "Yes. But it isn't a{nl}myth. It was a real{nl}country.",
+  "en": "Yes. But it isn't a{nl}myth. It was a{nl}real country.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1658,7 +1658,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "今から１０年前、１人の{nl}男がハイランドの秘宝の{nl}ありかを記した古文書を{nl}帝国に持ち帰った。{page}{nl}周りは誰も{nl}取り合わなかったけど、{nl}その男は傭兵を雇って{nl}探索に乗り出した。{page}{nl}今から考えると、{nl}彼は、なぜか古文書が{nl}本物であることに{nl}確信があったらしい。{page}{nl}そして１年前、{nl}その男、ギルフォードは{nl}ついに、秘宝の発掘に{nl}成功したんだ。{page}{nl}機械兵という、{nl}恐ろしい力を持つ{nl}秘宝の発掘にね。{nl}",
-  "en": "Ten years ago, a man{nl}brought the Empire an{nl}old manuscript that told{nl}where Highland's{page}{nl}treasure lay.{page}{nl}Nobody took him{nl}seriously, but he hired{nl}mercenaries and set out{nl}to search.{page}{nl}Looking back, he somehow{nl}seemed certain that the{nl}old manuscript was{nl}genuine.{page}{nl}And one year ago that{nl}man, Gilford, finally{nl}succeeded in digging up{nl}that treasure.{page}{nl}A treasure of terrifying{nl}power: the automatons.{nl}",
+  "en": "Ten years ago, a man{nl}brought the Empire an{nl}old manuscript that told{nl}where Highland's{page}{nl}treasure lay.{page}{nl}Nobody took him{nl}seriously, but he hired{nl}mercenaries and set out{nl}to search.{page}{nl}Looking back, he somehow{nl}seemed certain that the{nl}old manuscript{nl}was genuine.{page}{nl}And one year ago that{nl}man, Gilford, finally{nl}succeeded in digging up{nl}that treasure.{page}{nl}A treasure of terrifying{nl}power: the automatons.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1786,7 +1786,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "じゃあ、{nl}オリジナルの機械兵って{nl}いうのは、{nl}もっと強いのか？",
-  "en": "So the original{nl}automatons are even{nl}stronger?",
+  "en": "So the original{nl}automatons are{nl}even stronger?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1818,7 +1818,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ、比べ物に{nl}ならないくらい、ね。{page}{nl}最初の発掘隊は、{nl}暴走した１号機に{nl}壊滅させられたんだ。{nl}{page}１個大隊が、{nl}たった１機の機械兵に。",
-  "en": "Yes. There's no{nl}comparison.{page}{nl}The first excavation{nl}team was wiped out when{nl}Unit 1 ran wild.{page}{nl}A whole battalion, by a{nl}single automaton.",
+  "en": "Yes. There's{nl}no comparison.{page}{nl}The first excavation{nl}team was wiped out when{nl}Unit 1 ran wild.{page}{nl}A whole battalion, by a{nl}single automaton.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1882,7 +1882,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "現在発掘されているのは、{nl}２台だ。{page}{nl}でも、古文書では{nl}あと２台、存在が{nl}確認されているらしい。{nl}",
-  "en": "So far they've dug up{nl}two.{page}{nl}But the old manuscript{nl}apparently says there{nl}are two more.{nl}",
+  "en": "So far they've dug{nl}up two.{page}{nl}But the old manuscript{nl}apparently says there{nl}are two more.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1946,7 +1946,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "要塞で、{nl}そのバケモノに{nl}はちあわせないことを{nl}祈るぜ。",
-  "en": "Let's hope we don't bump{nl}into one of those damn{nl}monsters in the{nl}fortress.",
+  "en": "Let's hope we don't bump{nl}into one of those damn{nl}monsters in{nl}the fortress.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2026,7 +2026,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アルフレッド、{nl}大丈夫か？",
-  "en": "Alfred, are you all{nl}right?",
+  "en": "Alfred, are you{nl}all right?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2058,7 +2058,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}でも、かなりの犠牲を{nl}出してしまった。{nl}{page}とにかく、{nl}あの新型の機械兵だ。{nl}あれを打ち破らなければ、{nl}勝ち目はない。",
-  "en": "Yes. But we've suffered{nl}heavy losses.{page}{nl}The problem is those new{nl}automatons. Unless we{nl}defeat them, we can't{nl}win.",
+  "en": "Yes. But we've suffered{nl}heavy losses.{page}{nl}The problem is those new{nl}automatons. Unless we{nl}defeat them, we{nl}can't win.",
   "max": null,
   "status": "done",
   "notes": ""

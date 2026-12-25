@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル様、あの神殿です。{nl}間違いありません。{nl}",
-  "en": "That's the temple, Lady{nl}Rimul. No doubt about{nl}it.{nl}",
+  "en": "That's the temple, Lady{nl}Rimul. No doubt{nl}about it.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -90,7 +90,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうか。{nl}よし。では、{nl}例のものを回収して、{nl}すぐに引き上げるぞ。{page}{nl}{player:0000}たちに{nl}見つかっては、{nl}やっかいだ。{nl}",
-  "en": "I see. Good. We recover{nl}the item and withdraw at{nl}once.{page}{nl}It would be trouble if{nl}{player:0000} and the others{nl}found us.{nl}",
+  "en": "I see. Good. We recover{nl}the item and withdraw{nl}at once.{page}{nl}It would be trouble if{nl}{player:0000} and the others{nl}found us.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -234,7 +234,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そんな・・・。{nl}せっかく、仲良くなれたと{nl}思ったのに・・・。{nl}",
-  "en": "Oh, no... And I thought{nl}we were finally{nl}friends...{nl}",
+  "en": "Oh, no... And I thought{nl}we were{nl}finally friends...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -266,7 +266,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "仲良く？{nl}どこまでおめでたいんだ、{nl}お前らは？{nl}{page}我々は、{nl}敵国の兵同士だぞ！{nl}どこから、仲良くなんて{nl}言葉が出てくる！",
-  "en": "Friends? How naive can{nl}you be?{page}{nl}We are soldiers of enemy{nl}nations! Where do you{nl}get a word like{nl}'friends'!?",
+  "en": "Friends? How naive can{nl}you be?{page}{nl}We are soldiers of enemy{nl}nations! Where do you{nl}get a word{nl}like 'friends'!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -298,7 +298,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "じゃあ、どうあっても{nl}戦うんだな？{nl}",
-  "en": "So we fight, no matter{nl}what?{nl}",
+  "en": "So we fight, no{nl}matter what?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -362,7 +362,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "レンドル、{nl}奴らは、私が相手をする。{nl}お前は神殿へ急げ。{nl}",
-  "en": "Lendl, I will deal with{nl}them. You hurry to the{nl}temple.{nl}",
+  "en": "Lendl, I will deal with{nl}them. You hurry to{nl}the temple.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -426,7 +426,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "心配は無用だ。{nl}",
-  "en": "There is no need to{nl}worry.{nl}",
+  "en": "There is no need{nl}to worry.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -506,7 +506,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "レンドル、{nl}奴らは、私が相手をする。{nl}お前は神殿へ急げ。{nl}",
-  "en": "Lendl, I will deal with{nl}them. You hurry to the{nl}temple.{nl}",
+  "en": "Lendl, I will deal with{nl}them. You hurry to{nl}the temple.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -538,7 +538,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかし、リムル様。{nl}リムル様は、{nl}まだ傷が・・・。{nl}",
-  "en": "But, Lady Rimul, your{nl}wounds have yet to{nl}heal...{nl}",
+  "en": "But, Lady Rimul, your{nl}wounds have yet{nl}to heal...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "心配は無用だ。{nl}",
-  "en": "There is no need to{nl}worry.{nl}",
+  "en": "There is no need{nl}to worry.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -650,7 +650,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル様、あの神殿です。{nl}間違いありません。{nl}",
-  "en": "That's the temple, Lady{nl}Rimul. No doubt about{nl}it.{nl}",
+  "en": "That's the temple, Lady{nl}Rimul. No doubt{nl}about it.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -682,7 +682,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし。では、{nl}例のものを回収して、{nl}すぐに引き上げるぞ。{nl}",
-  "en": "Good. We recover the{nl}item and withdraw at{nl}once.{nl}",
+  "en": "Good. We recover the{nl}item and withdraw{nl}at once.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -954,7 +954,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "レンドル、{nl}奴らは、私が相手をする。{nl}お前は神殿へ急げ。{nl}",
-  "en": "Lendl, I will deal with{nl}them. You hurry to the{nl}temple.{nl}",
+  "en": "Lendl, I will deal with{nl}them. You hurry to{nl}the temple.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1034,7 +1034,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ブヒ、何やら{nl}神殿の方が騒がしいブヒ。{nl}{page}あの神殿には、{nl}大したモノは{nl}無かったはずブヒが。{nl}",
-  "en": "Oink, awful noisy over{nl}by the temple.{page}{nl}I didn't think there was{nl}anything good in there,{nl}oink...{nl}",
+  "en": "Oink, awful noisy over{nl}by the temple.{page}{nl}I didn't think there was{nl}anything good in{nl}there, oink...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1066,7 +1066,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、きっと、{nl}あそこに祭ってある{nl}石版ブヒ。{page}{nl}あれは、実は{nl}価値のあるモノだったに{nl}ちがいないブヒ。{nl}",
-  "en": "Nah, gotta be that{nl}tablet enshrined in{nl}there.{page}{nl}That slab must be worth{nl}plenty after all, oink!{nl}",
+  "en": "Nah, gotta be that{nl}tablet enshrined{nl}in there.{page}{nl}That slab must be worth{nl}plenty after all, oink!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1098,7 +1098,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ブヒ！{nl}そうとわかれば、{nl}いただくブヒ。{nl}奴らには渡さんブヒ。",
-  "en": "Oink! Then it's ours! We{nl}ain't letting them have{nl}it!",
+  "en": "Oink! Then it's ours! We{nl}ain't letting them{nl}have it!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1402,7 +1402,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ここまでか・・・。",
-  "en": "So this is as far as I{nl}go...",
+  "en": "So this is as far as{nl}I go...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1626,7 +1626,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふっ、馬鹿なやつめ。{nl}好きにしろ。{nl}",
-  "en": "Heh, you fool. Do as you{nl}please.{nl}",
+  "en": "Heh, you fool. Do as{nl}you please.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1786,7 +1786,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル・・・。{nl}ふっ、お前たちのことだ、{nl}あの石版の正体は{nl}すぐに自力で{nl}解き明かすだろう。{nl}",
-  "en": "Heh. Knowing you, you{nl}will soon work out on{nl}your own what that{nl}tablet really is.",
+  "en": "{nl}Heh. Knowing you, you{nl}will soon work out on{nl}your own what that{nl}tablet really is.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2010,7 +2010,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "完敗か・・・{nl}さあ、早く{nl}とどめを差すがいい。",
-  "en": "A complete defeat... Go{nl}on, finish me off{nl}quickly.",
+  "en": "A complete defeat... Go{nl}on, finish me{nl}off quickly.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2074,7 +2074,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふっ、敗軍の将に{nl}選択の余地はない。{nl}好きにしろ。{nl}",
-  "en": "Heh. A beaten general{nl}has no say in the{nl}matter. Do as you{nl}please.",
+  "en": "Heh. A beaten general{nl}has no say in the{nl}matter. Do as{nl}you please.",
   "max": null,
   "status": "done",
   "notes": ""

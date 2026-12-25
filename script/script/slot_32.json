@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そこは　てーこく軍に{nl}占領されてるから、{nl}近づくと　あぶないよ。",
-  "en": "The Empire took over{nl}that place, so don't get{nl}too close! It's{nl}dangerous!",
+  "en": "The Empire took over{nl}that place, so don't get{nl}too close!{nl}It's dangerous!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そこは　てーこく軍に{nl}占領されてるから、{nl}近づくと　あぶないよ。",
-  "en": "The Empire took over{nl}that place, so don't get{nl}too close! It's{nl}dangerous!",
+  "en": "The Empire took over{nl}that place, so don't get{nl}too close!{nl}It's dangerous!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -538,7 +538,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、見て。{nl}誰か、{nl}こっちへ来るよ。{nl}",
-  "en": "{player_s:0000}, look.{nl}Somebody's coming this{nl}way.{nl}",
+  "en": "{player_s:0000}, look.{nl}Somebody's coming{nl}this way.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "９軍隊長の{nl}{player_s:0000}さん{nl}ですね？{nl}",
-  "en": "Are you {player_s:0000}-san,{nl}commander of the 9th{nl}Army?{nl}",
+  "en": "Are you {player_s:0000}-san,{nl}commander of the{nl}9th Army?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -698,7 +698,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それはここでは{nl}言えません。{nl}しかし、ご安心下さい。{nl}敵ではありません。",
-  "en": "I can't say here. But{nl}rest assured, they're no{nl}enemy.",
+  "en": "I can't say here. But{nl}rest assured, they're{nl}no enemy.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -730,7 +730,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どうするんだ、{nl}{player_s:0000}？{nl}宮廷軍のワナかも{nl}しれねぇぜ。",
-  "en": "What do we do,{nl}{player_s:0000}? For all we{nl}know, it's a Royal Army{nl}trap.",
+  "en": "What do we do,{nl}{player_s:0000}? For all we{nl}know, it's a Royal{nl}Army trap.",
   "max": null,
   "status": "done",
   "notes": ""

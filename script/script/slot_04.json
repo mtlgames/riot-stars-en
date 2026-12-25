@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ようこそ、妖精の森へ！{nl}",
-  "en": "Welcome to the fairy{nl}forest!{nl}",
+  "en": "Welcome to the{nl}fairy forest!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -202,7 +202,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どの妖精が　いいかしら？{nl}",
-  "en": "Which fairy would you{nl}like?{nl}",
+  "en": "Which fairy would{nl}you like?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あら、だいぶ{nl}お疲れのようね。{nl}私たちの森で、{nl}休んでいって。{page}",
-  "en": "Oh my, you look quite{nl}worn out. Do rest in our{nl}forest.{page}{nl}",
+  "en": "Oh my, you look quite{nl}worn out. Do rest in{nl}our forest.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -794,7 +794,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どの妖精が　いいかしら？{nl}",
-  "en": "Which fairy would you{nl}like?{nl}",
+  "en": "Which fairy would{nl}you like?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1386,7 +1386,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どの妖精が　いいかしら？{nl}",
-  "en": "Which fairy would you{nl}like?{nl}",
+  "en": "Which fairy would{nl}you like?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1514,7 +1514,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "彼女が{nl}あなた方に　幸運を{nl}もたらしますように！{nl}",
-  "en": "May she bring you good{nl}fortune!{nl}",
+  "en": "May she bring you{nl}good fortune!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1610,7 +1610,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "大昔、この大陸では{nl}魔族と　呼ばれる種族が{nl}今と　同じように{nl}争っていたと聞きます。{page}{nl}知に長けた者と{nl}力に長けた者の　争いは{nl}やがて　互いを滅ぼし、{nl}魔族は　消滅しました。{page}{nl}知に長けた者の{nl}末えいは　亡くなられた{nl}ファリーナの司教様{nl}らしいわ。",
-  "en": "Long ago, they say, a{nl}race called the demons{nl}fought on this{nl}continent, just as{page}{nl}people do now. Those{nl}gifted in wisdom and{nl}those gifted in strength{nl}fought until they{page}{nl}destroyed each other,{nl}and the demons vanished.{page}{nl}It seems the late bishop{nl}of Farina was a{nl}descendant of the wise{nl}ones.",
+  "en": "Long ago, they say, a{nl}race called the demons{nl}fought on this{nl}continent, just as{page}{nl}people do now. Those{nl}gifted in wisdom and{nl}those gifted in strength{nl}fought until they{page}{nl}destroyed each other,{nl}and the demons vanished.{page}{nl}It seems the late bishop{nl}of Farina was a{nl}descendant of the{nl}wise ones.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3658,7 +3658,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6634,7 +6634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8810,7 +8810,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

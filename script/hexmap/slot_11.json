@@ -74,7 +74,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら、お客様？{nl}帝国軍でも怖がって{nl}近寄らないこの森に{nl}珍しいわね。{page}{nl}マヤもちょっぴり{nl}退屈していたところだし、{nl}暇つぶしに{nl}遊んであげましょ。{page}{nl}さあ、私のかわいい{nl}マスコットたち。{nl}相手をしてあげなさい！{nl}",
-  "en": "Oh, visitors? How odd.{nl}Even the Imperial Army's{nl}too scared to come near{nl}these woods.{page}{nl}And Maya was getting a{nl}teeny bit bored, so{nl}let's play and kill some{nl}time.{page}{nl}Come, my cute little{nl}mascots. Go and{nl}entertain them!{nl}",
+  "en": "Oh, visitors? How odd.{nl}Even the Imperial Army's{nl}too scared to come near{nl}these woods.{page}{nl}And Maya was getting a{nl}teeny bit bored, so{nl}let's play and kill{nl}some time.{page}{nl}Come, my cute little{nl}mascots. Go and{nl}entertain them!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

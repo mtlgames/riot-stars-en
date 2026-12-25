@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "オ前ラ、イチバン。{nl}イチバン　ツヨイ奴、{nl}イチバン　エライ。{nl}{page}",
-  "en": "You number one.{nl}Strongest one is best{nl}one.{page}{nl}",
+  "en": "You number one.{nl}Strongest one is{nl}best one.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2858,7 +2858,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5834,7 +5834,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8010,7 +8010,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

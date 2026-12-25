@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前ら　９軍だな？{nl}こんな所で油売ってないで{nl}さっさと　任務に{nl}ついたら　どうだ？",
-  "en": "You're the 9th, right?{nl}Quit loafing around here{nl}and get on with your{nl}mission!",
+  "en": "You're the 9th, right?{nl}Quit loafing around here{nl}and get on with{nl}your mission!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -122,7 +122,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "聞いたかい？{nl}王女様が行方不明に{nl}なったって話。{nl}{page}見つけ出せば{nl}結構な額の報奨金が{nl}もらえるらしいけど、俺は{nl}砦の警備があるからなあ。{page}{nl}王女様、その辺にでも{nl}ひょっこり{nl}出てきてくれないかな。{nl}",
-  "en": "Did you hear? They say{nl}the princess has gone{nl}missing.{page}{nl}There's a pretty fat{nl}reward for finding her,{nl}but I'm stuck guarding{nl}the fort.{page}{nl}Wish she'd just pop up{nl}somewhere around here.{nl}",
+  "en": "Did you hear? They say{nl}the princess has{nl}gone missing.{page}{nl}There's a pretty fat{nl}reward for finding her,{nl}but I'm stuck guarding{nl}the fort.{page}{nl}Wish she'd just pop up{nl}somewhere around here.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -170,7 +170,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "王女様を誘拐した犯人は、{nl}ベルナールの教会に{nl}立てこもってたらしいな。{nl}{page}２軍のフェルナンド将軍が{nl}あと一歩の所まで{nl}追いつめたけど、{nl}取り逃したって話だ。",
-  "en": "I hear the guy who{nl}kidnapped the princess{nl}was holed up in Bernard{nl}Church.{page}{nl}General Fernando of the{nl}2nd Army almost had him,{nl}but they say he got{nl}away.",
+  "en": "I hear the guy who{nl}kidnapped the princess{nl}was holed up in{nl}Bernard Church.{page}{nl}General Fernando of the{nl}2nd Army almost had him,{nl}but they say he{nl}got away.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -266,7 +266,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どうしたんだ？{nl}お前ら、ずいぶん{nl}急いでるみたいだけど。{nl}",
-  "en": "What's up? You guys look{nl}like you're in a real{nl}hurry.{nl}",
+  "en": "What's up? You guys look{nl}like you're in a{nl}real hurry.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -298,7 +298,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、どうやら{nl}ここの守備兵には{nl}まだ　俺たちのことは{nl}伝わってないらしい。{page}{nl}ラッキーだぜ。{nl}今のうちに、{nl}早く　逃げよう。{nl}",
-  "en": "{player_s:0000}, looks like the{nl}guards here haven't got{nl}the word about us yet.{page}{nl}Damn lucky. Let's get{nl}out of here while we{nl}can.{nl}",
+  "en": "{player_s:0000}, looks like the{nl}guards here haven't got{nl}the word about us yet.{page}{nl}Damn lucky. Let's get{nl}out of here while{nl}we can.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -586,7 +586,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何でも、帝国との同盟は{nl}ヘルファーの{nl}陰謀だったらしいぜ。{nl}{page}俺たち兵隊は{nl}みんな　あいつに{nl}だまされてたんだってよ。{nl}",
-  "en": "Word is, the alliance{nl}with the Empire was all{nl}a plot of Helfer's.{page}{nl}He had every one of us{nl}soldiers fooled, they{nl}say.{nl}",
+  "en": "Word is, the alliance{nl}with the Empire was all{nl}a plot of Helfer's.{page}{nl}He had every one of us{nl}soldiers fooled,{nl}they say.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -634,7 +634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前たちはいつかの・・・{nl}カーラインと同盟を{nl}結んでから、俺が{nl}ここの警備をしてるのさ。{page}{nl}お前たちに{nl}一ついいことを{nl}教えてやるよ。{nl}{page}俺は　帝国の命令で{nl}機械兵を　探しに{nl}フェリスランドへ{nl}行ったんだが。{page}{nl}あそこで{nl}冒険者のコーネフって{nl}男と　知り合いに{nl}なったんだ。{page}{nl}奴は　今、{nl}アップミーズって{nl}新しくできた{nl}街にいるはずさ。{page}{nl}何でも、謎の神殿を{nl}発見するためだとか{nl}言ってたから、きっと{nl}いい話に　違いないぜ。",
-  "en": "Hey, you're the ones{nl}from back then...{page}{nl}Since the alliance with{nl}Carline, I've been on{nl}guard duty here. Let me{nl}give you a good tip.{page}{nl}The Empire sent me to{nl}Ferrisland to look for{nl}automatons.{page}{nl}There I got to know an{nl}adventurer named Konev.{page}{nl}He should be in a newly{nl}built town called{nl}Upmeads now.{page}{nl}Said he wants to find{nl}some mysterious temple,{nl}so I bet it's worth{nl}checking out.",
+  "en": "Hey, you're the ones{nl}from back then...{page}{nl}Since the alliance with{nl}Carline, I've been on{nl}guard duty here. Let me{nl}give you a good tip.{page}{nl}The Empire sent me to{nl}Ferrisland to look{nl}for automatons.{page}{nl}There I got to know an{nl}adventurer named Konev.{page}{nl}He should be in a newly{nl}built town called{nl}Upmeads now.{page}{nl}Said he wants to find{nl}some mysterious temple,{nl}so I bet it's worth{nl}checking out.",
   "max": null,
   "status": "done",
   "notes": ""

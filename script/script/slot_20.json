@@ -218,7 +218,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "面白いから、{nl}１度行ってみなよ。{nl}運がよければ、すごい{nl}アイテムが　もらえるよ。",
-  "en": "It's fun, so give it a{nl}try. With a bit of luck,{nl}you'll get an amazing{nl}item.",
+  "en": "It's fun, so give it a{nl}try. With a bit of luck,{nl}you'll get an{nl}amazing item.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -650,7 +650,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "なにやら　１０年ぶりに{nl}戦争が{nl}始まったらしいのう。{nl}{page}でも、この城下町は{nl}バウアーの砦に{nl}守られてるから{nl}安全じゃわい。",
-  "en": "Seems there's a war on,{nl}the first in ten years,{nl}eh?{page}{nl}But this castle town is{nl}guarded by Fort Bauer,{nl}so we're quite safe,{nl}sonny.",
+  "en": "Seems there's a war on,{nl}the first in ten{nl}years, eh?{page}{nl}But this castle town is{nl}guarded by Fort Bauer,{nl}so we're quite{nl}safe, sonny.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -698,7 +698,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "敵のユニットを倒すと、{nl}『功績レベル』が{nl}上がっていくんだ。{page}{nl}功績レベルが上がると、{nl}必殺技を修得しやすく{nl}なるし、能力値も上昇{nl}しやすくなる。{page}{nl}だから、{nl}ジュエルをつぎ込んで{nl}レベルを上げるのも{nl}大事だけど、{page}{nl}実戦で{nl}功績を得ることも、{nl}やっぱり大切だよ。{nl}",
-  "en": "Beat enemy units and{nl}your 'Merit Level' goes{nl}up.{page}{nl}With a higher Merit{nl}Level, it's easier to{nl}learn specials and to{nl}raise your stats. So{page}{nl}sure, it's important to{nl}put Jewels into leveling{nl}up, but earning merit in{nl}real battles matters{page}{nl}just as much.{nl}",
+  "en": "Beat enemy units and{nl}your 'Merit Level'{nl}goes up.{page}{nl}With a higher Merit{nl}Level, it's easier to{nl}learn specials and to{nl}raise your stats. So{page}{nl}sure, it's important to{nl}put Jewels into leveling{nl}up, but earning merit in{nl}real battles matters{page}{nl}just as much.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1210,7 +1210,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{nl}キャッシュで{nl}５０００ジュエルですか！{nl}確かに　いただきますぞ。{page}",
-  "en": "Oh, 5000 Jewels, cash in{nl}hand! Thank you kindly,{nl}sir.{page}{nl}",
+  "en": "Oh, 5000 Jewels, cash in{nl}hand! Thank you{nl}kindly, sir.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1434,7 +1434,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よっ、{player_s:0000}。{nl}俺だ。コーネフだ。{page}{nl}お前が　探してた{nl}極上のワイン、{nl}レバークの広場で{nl}商人が売ってたぜ。{page}{nl}まだ{nl}いるかもしれねえから、{nl}急いで　行ってみな。{nl}{page}じゃ、俺は　急ぎの用が{nl}あるんで、またな。",
-  "en": "Hi, {player_s:0000}. It's me,{nl}Konev.{page}{nl}That Finest Wine you{nl}were after? A merchant{nl}was selling it in the{nl}square at Rebaque.{page}{nl}He might still be there,{nl}so get a move on, pal.{page}{nl}Me, I've got urgent{nl}business. See you{nl}around!",
+  "en": "Yo, {player_s:0000}. It's{nl}me, Konev.{page}{nl}That Finest Wine you{nl}were after? A merchant{nl}was selling it in the{nl}square at Rebaque.{page}{nl}He might still be there,{nl}so get a move on, pal.{page}{nl}Me, I've got urgent{nl}business. See{nl}you around!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1498,7 +1498,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "この国は　貧しいが、{nl}民たちは　みな{nl}ひたむきに　働いている。{nl}{page}私は　命にかえても、{nl}この国を　守るつもりだ。",
-  "en": "This country is poor,{nl}but its people all work{nl}with a will.{page}{nl}I mean to protect it,{nl}even at the cost of my{nl}life.",
+  "en": "This country is poor,{nl}but its people all work{nl}with a will.{page}{nl}I mean to protect it,{nl}even at the cost of{nl}my life.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1706,7 +1706,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ねえ、しってる？{nl}そこの建物で、{nl}すごいモノ{nl}作ってるんだよ。{page}{nl}でっかい人形がね、{nl}魔法もかかってないのに{nl}自分で　うごくんだ。{nl}{page}ぼく、いつか{nl}あれに{nl}のせてもらうんだ！{nl}",
-  "en": "Hey, know what? They're{nl}making something amazing{nl}in that building!{page}{nl}It's a great big doll,{nl}and it moves all by{nl}itself, without any{nl}magic!{page}{nl}Someday they're gonna{nl}let me ride it!{nl}",
+  "en": "Hey, know what? They're{nl}making something amazing{nl}in that building!{page}{nl}It's a great big doll,{nl}and it moves all by{nl}itself, without{nl}any magic!{page}{nl}Someday they're gonna{nl}let me ride it!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2010,7 +2010,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そう？{nl}じゃ、戻ろうか。",
-  "en": "No? Let's head back,{nl}then.",
+  "en": "No? Let's head{nl}back, then.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2266,7 +2266,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "知ってるかい？{nl}帝国の要塞を{nl}叩きつぶしたのは、{nl}第９軍らしいぜ。{page}{nl}穀潰しだの、{nl}ガラクタ部隊だの、{nl}ろくな噂聞かなかったけど{nl}大したもんだよな。",
-  "en": "Heard the news? They say{nl}it was the 9th Army that{nl}crushed the Empire's{nl}fortress.{page}{nl}All I ever heard was{nl}freeloaders this, junk{nl}squad that. But they're{nl}really something!",
+  "en": "Heard the news? They say{nl}it was the 9th Army that{nl}crushed the{nl}Empire's fortress.{page}{nl}All I ever heard was{nl}freeloaders this, junk{nl}squad that. But they're{nl}really something!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2314,7 +2314,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何でも、第９軍が　反乱を{nl}起こしたらしいな。{page}{nl}やっと　戦争が{nl}終わろうって時に、{nl}まったく{nl}何考えてんだか。",
-  "en": "I hear the 9th Army's{nl}started a rebellion.{page}{nl}Just when the war's{nl}finally about to end.{nl}What on earth are they{nl}thinking?",
+  "en": "I hear the 9th Army's{nl}started a rebellion.{page}{nl}Just when the war's{nl}finally about to end.{nl}What on earth are{nl}they thinking?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2378,7 +2378,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "戒厳令だなんて、{nl}嫌な世の中に{nl}なったもんだねえ。{nl}{page}昔のカーラインが{nl}懐かしいよ。",
-  "en": "Martial law! What a{nl}nasty world it's become.{page}{nl}I miss the old Carline,{nl}dearie.",
+  "en": "Martial law! What a{nl}nasty world it's become.{page}{nl}I miss the old{nl}Carline, dearie.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2602,7 +2602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ヘルファーの親衛隊は{nl}かつての{nl}カーライン宮廷軍より{nl}強いんだって。{page}{nl}なにしろ　帝国の力が{nl}加わったんだもんな。",
-  "en": "They say Helfer's guard{nl}is stronger than{nl}Carline's old Royal{nl}Army.{page}{nl}Well, they've got the{nl}Empire's might behind{nl}them, too.",
+  "en": "They say Helfer's guard{nl}is stronger than{nl}Carline's old{nl}Royal Army.{page}{nl}Well, they've got the{nl}Empire's might behind{nl}them, too.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2650,7 +2650,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "はあ、ホアグ王子様が{nl}お城の玉座に{nl}お座りになるのは{nl}いつのことかしら・・・{page}{nl}おっと、こんなこと言って、{nl}ヘルファーの親衛隊に{nl}聞かれでもしたら{nl}大変だわ。",
-  "en": "Oh, when will Prince{nl}Foag ever sit on the{nl}castle throne...?{page}{nl}Oops! If Helfer's guard{nl}heard me talking like{nl}that, I'd be in real{nl}trouble.",
+  "en": "Oh, when will Prince{nl}Foag ever sit on the{nl}castle throne...?{page}{nl}Oops! If Helfer's guard{nl}heard me talking like{nl}that, I'd be in{nl}real trouble.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2714,7 +2714,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "いや、これはこれは。{nl}いつも　おつとめ{nl}ご苦労様です。{page}{nl}ん？何だ、{nl}親衛隊じゃないのか。{nl}ちぇっ、{nl}機嫌とって損したぜ。",
-  "en": "Well, well, good day to{nl}you, sirs. Always hard{nl}at work, I see!{page}{nl}Hm? What, you're not{nl}Helfer's guard? Tch! All{nl}that flattery for{nl}nothing.",
+  "en": "Well, well, good day to{nl}you, sirs. Always hard{nl}at work, I see!{page}{nl}Hm? What, you're not{nl}Helfer's guard? Tch! All{nl}that flattery{nl}for nothing.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2762,7 +2762,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "まったく、親衛隊だか{nl}何だか知らねえが、{nl}偉そうに　しやがって。{nl}だいたい、あいつらの",
-  "en": "Helfer's guard or{nl}whatever, they sure{nl}think they're something.{page}{nl}If you ask me, that lot{nl}are",
+  "en": "Helfer's guard or{nl}whatever, they sure{nl}think they're something.{page}{nl}If you ask me, that{nl}lot are",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2938,7 +2938,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "このフェリスランドには{nl}強い魔力を秘めた{nl}何かが　眠っているのを{nl}感じます。{page}{nl}それが　何かは{nl}わからないのですが・・・",
-  "en": "I can feel it. Something{nl}with powerful magic is{nl}sleeping here on{nl}Ferrisland.{page}{nl}What it is, though, I{nl}can't tell...",
+  "en": "I can feel it. Something{nl}with powerful magic is{nl}sleeping here{nl}on Ferrisland.{page}{nl}What it is, though, I{nl}can't tell...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2986,7 +2986,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "広場には　誰もいない。{nl}さわやかな風が{nl}吹き渡り、草花が{nl}咲き乱れている・・・。{page}",
-  "en": "The square is empty. A{nl}fresh breeze blows, and{nl}flowers bloom all{nl}around...{page}{nl}",
+  "en": "The square is empty. A{nl}fresh breeze blows, and{nl}flowers bloom{nl}all around...{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3082,7 +3082,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "広場は　今日も{nl}たくさんの　人たちで{nl}にぎわっている。{page}",
-  "en": "The square is as crowded{nl}and lively as ever{nl}today.{page}{nl}",
+  "en": "The square is as crowded{nl}and lively as{nl}ever today.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3114,7 +3114,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{nl}太陽に　反射して{nl}何かが　光っている。{page}{nl}拾い上げてみると{nl}何かの{nl}木の実のようだ！{nl}",
-  "en": "Something glints in the{nl}sunlight.{page}{nl}You pick it up. It seems{nl}to be some kind of{nl}fruit!{nl}",
+  "en": "Something glints in{nl}the sunlight.{page}{nl}You pick it up. It seems{nl}to be some kind{nl}of fruit!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3162,7 +3162,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おにーさんは{nl}突然　逃げ出した！{page}",
-  "en": "Suddenly, the guy ran{nl}away!{page}{nl}",
+  "en": "Suddenly, the guy{nl}ran away!{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3402,7 +3402,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "フン。{nl}カーラインの奴らにも{nl}情け心は　あるようだな。{nl}後悔するなよ！！",
-  "en": "Hmph. So even you{nl}Carline lot have a{nl}heart. Don't come crying{nl}later!",
+  "en": "Hmph. So even you{nl}Carline lot have a{nl}heart. Don't come{nl}crying later!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3610,7 +3610,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "兵隊さんのくせに{nl}勇気のない　野郎だな。{nl}しょうがねえ。{nl}ほか　探すか。あばよ！",
-  "en": "Some soldier you are. No{nl}guts at all. Fine, I'll{nl}find somebody else. So{nl}long!",
+  "en": "Some soldier you are. No{nl}guts at all. Fine, I'll{nl}find somebody else.{nl}So long!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3706,7 +3706,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何々、この石と{nl}武器を{nl}交換してくれだって？{nl}どれどれ？{page}{nl}フーム・・・・。{nl}こいつは　大した{nl}石じゃないね。{nl}どっかで　拾ったんだろ。{page}{nl}何！！{nl}そりゃ、あんた{nl}その男に　だまされたね。{page}{nl}まあ、賭けに{nl}負けなかっただけ{nl}不幸中の幸いだと{nl}考えるんだね。{page}{nl}こいつは　確かに{nl}武器の材料には　なるが{nl}それほど{nl}珍しいもの　でもない。{page}{nl}まあ、{nl}２０ジュエルで{nl}引き取ってやっても{nl}いいが、どうだね？{page}",
-  "en": "What's this? You want me{nl}to trade you a weapon{nl}for this stone? Let's{nl}have a look.{page}{nl}Hmm... This stone's{nl}nothing much. You just{nl}picked it up somewhere,{nl}right?{page}{nl}What!? Well, then that{nl}fellow took you for a{nl}ride.{page}{nl}You didn't lose the bet,{nl}at least. Be glad it{nl}wasn't worse.{page}{nl}It can be made into a{nl}weapon, sure, but it's{nl}not all that rare.{page}{nl}Tell you what, I'll take{nl}it off your hands for 20{nl}Jewels. How about it?{page}{nl}",
+  "en": "What's this? You want me{nl}to trade you a weapon{nl}for this stone? Let's{nl}have a look.{page}{nl}Hmm... This stone's{nl}nothing much. You just{nl}picked it up{nl}somewhere, right?{page}{nl}What!? Well, then that{nl}fellow took you for{nl}a ride.{page}{nl}You didn't lose the bet,{nl}at least. Be glad it{nl}wasn't worse.{page}{nl}It can be made into a{nl}weapon, sure, but it's{nl}not all that rare.{page}{nl}Tell you what, I'll take{nl}it off your hands for 20{nl}Jewels. How about it?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3882,7 +3882,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あっ！　{nl}すまん、勘弁してくれ！{nl}だますつもりは{nl}なかったんだよ！！{page}{nl}ほら、これ。{nl}この前の石で　つくった{nl}アルテミスの弓だ！{nl}これを　やるから。",
-  "en": "Ah! Sorry! Have mercy! I{nl}never meant to cheat{nl}you!{page}{nl}Here, look. It's{nl}Artemis's Bow, made from{nl}that stone of yours! You{nl}can have it!",
+  "en": "Ah! Sorry! Have mercy! I{nl}never meant to{nl}cheat you!{page}{nl}Here, look. It's{nl}Artemis's Bow, made from{nl}that stone of yours! You{nl}can have it!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4090,7 +4090,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "仕方ない。{nl}１度、カーライン城に{nl}戻ろうか。{nl}",
-  "en": "Oh well. Let's head back{nl}to Carline Castle for{nl}now.{nl}",
+  "en": "Oh well. Let's head back{nl}to Carline Castle{nl}for now.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

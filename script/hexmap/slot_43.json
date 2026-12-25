@@ -74,7 +74,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファー！{nl}追いつめたぞ！",
-  "en": "Helfer! We've got you{nl}cornered!",
+  "en": "Helfer! We've got{nl}you cornered!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -202,7 +202,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フハハ、{nl}教えてやろう。{nl}周りをようく見るがいい。{nl}{page}この島には、地上の反乱を{nl}鎮圧するための{nl}レーザー兵器が{nl}備え付けてある。{page}{nl}そして　ここは、{nl}そのコントロール室だ。{page}{nl}お前たちの行動しだいでは{nl}フェリスランドが{nl}吹き飛ぶことになるが、{nl}それでもよいのか？",
-  "en": "Bwa ha ha, allow me to{nl}explain. Take a good{nl}look around you.{page}{nl}This island is fitted{nl}with a laser weapon,{nl}built to crush revolts{nl}on the ground.{page}{nl}And this is its control{nl}room.{page}{nl}Depending on what you do{nl}next, Ferrisland will be{nl}blown to bits. Would you{nl}like that?",
+  "en": "Bwa ha ha, allow me to{nl}explain. Take a good{nl}look around you.{page}{nl}This island is fitted{nl}with a laser weapon,{nl}built to crush revolts{nl}on the ground.{page}{nl}And this is its{nl}control room.{page}{nl}Depending on what you do{nl}next, Ferrisland will be{nl}blown to bits. Would you{nl}like that?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -298,7 +298,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おっと、動くなよ。{page}{nl}照準はセット済みだ。{nl}お前が私に斬りつけるのと{nl}私がこのボタンを押すのと{nl}どちらが早いかな？",
-  "en": "Now, now, don't move.{page}{nl}It is already locked on{nl}target. You cut me down,{nl}or I press this button.{page}{nl}Which will be faster, I{nl}wonder?",
+  "en": "Now, now, don't move.{page}{nl}It is already locked on{nl}target. You cut me down,{nl}or I press this button.{page}{nl}Which will be faster,{nl}I wonder?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -410,7 +410,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フハハハ、どうだ{nl}手も足も出まい。{nl}結局、最後は頭の良い者が{nl}勝つということだ。",
-  "en": "Bwa ha ha, helpless,{nl}aren't you? In the end,{nl}you see, brains always{nl}win.",
+  "en": "Bwa ha ha, helpless,{nl}aren't you? In the end,{nl}you see, brains{nl}always win.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -538,7 +538,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうした。{nl}早くせんか！",
-  "en": "What is it? Get on with{nl}it!",
+  "en": "What is it? Get on{nl}with it!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -762,7 +762,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "今さら、{nl}何を言っておるのだ。{nl}だからこそ、今こうして{nl}我々がこの島に・・・。{page}{nl}ちょっと待て。{nl}お前は、{nl}いったい・・・！？{nl}",
-  "en": "Why ask me that now?{nl}That is the very reason{nl}we are here on this{nl}island...{page}{nl}Wait a moment. Who...{nl}are you...!?{nl}",
+  "en": "Why ask me that now?{nl}That is the very reason{nl}we are here on{nl}this island...{page}{nl}Wait a moment. Who...{nl}are you...!?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -906,7 +906,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "我が友、{nl}ギルフォードの無念・・・{nl}そして、{nl}我が部下たちの恨み・・・{page}{nl}今こそ{nl}思い知るがいい！！",
-  "en": "For my friend Gilford,{nl}who died in{nl}bitterness...{page}{nl}And for my soldiers, who{nl}died cursing you...{page}{nl}Now you will pay!",
+  "en": "For my friend Gilford,{nl}who died{nl}in bitterness...{page}{nl}And for my soldiers, who{nl}died cursing you...{page}{nl}Now you will pay!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1130,7 +1130,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうしてここへ！？",
-  "en": "What are you doing{nl}here!?",
+  "en": "What are you{nl}doing here!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1338,7 +1338,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何の騒ぎだ、これは？",
-  "en": "What the hell's all that{nl}racket?",
+  "en": "What the hell's all{nl}that racket?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1418,7 +1418,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "自爆って、{nl}・・・・それじゃあ！？",
-  "en": "Self-destruct...? You{nl}mean...!?",
+  "en": "Self-destruct...?{nl}You mean...!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1738,7 +1738,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そんな・・・・。{nl}わたしたち、{nl}死んじゃうの・・・？{nl}",
-  "en": "Oh no... Are we going to{nl}die...?{nl}",
+  "en": "Oh no... Are we going{nl}to die...?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1818,7 +1818,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "イヤだよ！{nl}みんなを残して{nl}逃げるなんて{nl}あたし、できないよ！",
-  "en": "No! I can't just run{nl}away and leave you all{nl}behind!",
+  "en": "No! I can't just run{nl}away and leave you{nl}all behind!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2106,7 +2106,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ギルフォードの仇は{nl}討った・・・・。{page}{nl}これ以上、生き恥を{nl}さらすつもりはない。{nl}・・・・さらばだ。{nl}",
-  "en": "I have avenged{nl}Gilford...{page}{nl}I have no wish to live{nl}on in shame.{nl}...Farewell.{nl}",
+  "en": "I have{nl}avenged Gilford...{page}{nl}I have no wish to live{nl}on in shame.{nl}...Farewell.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2186,7 +2186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それだけの腕があるんだ。{nl}生きてても、恥をさらす{nl}ことなんて、ないさ。{nl}",
-  "en": "With skills like yours,{nl}there's no shame in{nl}living.{nl}",
+  "en": "With skills like yours,{nl}there's no shame{nl}in living.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2298,7 +2298,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それに、お前には{nl}もう少し{nl}働いてもらわねえと{nl}困るんだ。{page}{nl}帝国とカーラインの{nl}停戦のためにはな。",
-  "en": "Besides, we still need a{nl}bit more work out of{nl}you.{page}{nl}For a ceasefire between{nl}the Empire and Carline.",
+  "en": "Besides, we still need a{nl}bit more work out{nl}of you.{page}{nl}For a ceasefire between{nl}the Empire and Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2506,7 +2506,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうだ、驚いたか？{page}{nl}特別に教えてやろう。{nl}この島は古代ハイランドの{nl}生み出した、{nl}最強の空中要塞だ。{page}{nl}ハイランドの{nl}指導者たちは、{nl}この空の要塞に乗り、{nl}世界を支配したのだ。",
-  "en": "Well? Surprised?{page}{nl}Allow me to enlighten{nl}you.{page}{nl}This island is the{nl}mightiest sky fortress{nl}ancient Highland ever{nl}made.{page}{nl}From up here, Highland's{nl}leaders ruled the world.",
+  "en": "Well? Surprised?{page}{nl}Allow me to{nl}enlighten you.{page}{nl}This island is the{nl}mightiest sky fortress{nl}ancient Highland{nl}ever made.{page}{nl}From up here, Highland's{nl}leaders ruled the world.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2714,7 +2714,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "死んでいった{nl}仲間たちのためにも、{nl}俺たちの未来のためにも、{page}{nl}ヘルファー、{nl}お前は、{nl}ここで倒させてもらう！{nl}",
-  "en": "For our friends who{nl}died, and for our own{nl}future...{page}{nl}Helfer, we're taking you{nl}down right here!{nl}",
+  "en": "For our friends who{nl}died, and for our{nl}own future...{page}{nl}Helfer, we're taking you{nl}down right here!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2938,7 +2938,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さんの{nl}研究ノートの中に、{nl}浮遊島のことが{nl}書いてあったんだ。{page}{nl}それで、もしかしたら{nl}この船が必要になる{nl}かもしれないと思って。{nl}大急ぎで、なんとかね。",
-  "en": "Father's research notes{nl}mentioned the floating{nl}island.{page}{nl}So I thought this ship{nl}might be needed. I{nl}rushed to get it ready,{nl}and only just made it.",
+  "en": "Father's research notes{nl}mentioned the{nl}floating island.{page}{nl}So I thought this ship{nl}might be needed. I{nl}rushed to get it ready,{nl}and only just made it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3322,7 +3322,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "命の恩人に対して、{nl}そういうことをゆーかな。",
-  "en": "Is that any way to talk{nl}to the person who saved{nl}your life?",
+  "en": "{nl}Is that any way to talk{nl}to the person who saved{nl}your life?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3434,7 +3434,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "父さんの{nl}研究ノートの中に、{nl}浮遊島のことが{nl}書いてあったんだ。{page}{nl}それで、もしかしたら{nl}この船が必要になる{nl}かもしれないと思って。{nl}大急ぎで、なんとかね。",
-  "en": "Father's research notes{nl}mentioned the floating{nl}island.{page}{nl}So I thought this ship{nl}might be needed. I{nl}rushed to get it ready,{nl}and only just made it.",
+  "en": "Father's research notes{nl}mentioned the{nl}floating island.{page}{nl}So I thought this ship{nl}might be needed. I{nl}rushed to get it ready,{nl}and only just made it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3594,7 +3594,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええっ・・・{nl}じゃあ、もしかして、{nl}この船、落ちるの？{nl}",
-  "en": "Whaaat...? You mean this{nl}ship might be going{nl}down?{nl}",
+  "en": "Whaaat...? You mean this{nl}ship might be{nl}going down?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

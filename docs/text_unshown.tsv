@@ -1,0 +1,10 @@
+kousei_save_clear_fmt_clear_fmt	memory-card block title of a cleared stage: written to the card, shown only by the console's own card manager
+kousei_save_clear_fmt_prologue_clear	memory-card block title, as above
+kousei_suspend_titles_000	memory-card block title of a suspended battle: written to the card, shown only by the console's own card manager
+kousei_suspend_titles_001	as kousei_suspend_titles_000
+kousei_suspend_titles_002	as kousei_suspend_titles_000
+kousei_suspend_titles_003	as kousei_suspend_titles_000
+kousei_suspend_titles_004	as kousei_suspend_titles_000
+kousei_suspend_titles_005	as kousei_suspend_titles_000
+main1_small_can	copied to the stack at MAIN1 80018b10 and never read
+main1_small_cannot	copied to the stack at MAIN1 80018b10 and never read

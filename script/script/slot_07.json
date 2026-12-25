@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}殿。{nl}我ら　ルクレールの民は{nl}みんな　あなた方に{nl}感謝しておりますぞ。{page}{nl}ご用が　あれば{nl}遠慮せずに　申されよ。{nl}",
-  "en": "Ah, {player_s:0000}-dono. All{nl}of us in Leclere are{nl}grateful to you, my{nl}friend.{page}{nl}Whatever you need, ask.{nl}",
+  "en": "Ah, {player_s:0000}-dono. All{nl}of us in Leclere are{nl}grateful to you,{nl}my friend.{page}{nl}Whatever you need, ask.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -586,7 +586,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうですか。{nl}では、お気をつけて！{nl}",
-  "en": "I see. Safe travels,{nl}then!{nl}",
+  "en": "I see. Safe{nl}travels, then!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2794,7 +2794,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5770,7 +5770,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7946,7 +7946,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

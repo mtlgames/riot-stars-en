@@ -394,7 +394,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どうした？{nl}気に入らないか。{nl}では、仕方がない。{nl}{page}",
-  "en": "What's wrong? Not to{nl}your liking? No matter,{nl}then.{page}{nl}",
+  "en": "What's wrong? Not to{nl}your liking? No{nl}matter, then.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おや？　ジュエルが{nl}足りない　ようだぞ。{nl}またの　機会に{nl}するがいい。",
-  "en": "Oh? You seem to be short{nl}of Jewels. Another time,{nl}then.",
+  "en": "Oh? You seem to be short{nl}of Jewels. Another{nl}time, then.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -698,7 +698,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "南東の小島に　古びた館を{nl}見つけたのだが、{nl}少し　妙なことが{nl}あってな。{page}{nl}完全な空き家なのにも{nl}関わらず、{nl}時折　獣のうなり声が{nl}聞こえるというのだ。{page}{nl}よかったら、{nl}調査してみてくれないか。{nl}",
-  "en": "We found an old mansion{nl}on an islet to the{nl}southeast, but there's{nl}something strange about{page}{nl}it.{page}{nl}The place is completely{nl}empty, yet now and then{nl}people hear a beast{nl}growling.{page}{nl}If you don't mind, could{nl}you look into it?{nl}",
+  "en": "We found an old mansion{nl}on an islet to the{nl}southeast, but there's{nl}something strange about{page}{nl}it.{page}{nl}The place is completely{nl}empty, yet now and then{nl}people hear a{nl}beast growling.{page}{nl}If you don't mind, could{nl}you look into it?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -778,7 +778,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうか、{nl}引き受けてくれるか。{nl}では、よろしく　頼む。{page}",
-  "en": "You'll take it on? Then{nl}I leave it in your{nl}hands.{page}{nl}",
+  "en": "You'll take it on? Then{nl}I leave it in{nl}your hands.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -826,7 +826,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうか。いや、{nl}忙しい時に　悪かった。{nl}こちらで{nl}調べてみるとしよう。{page}",
-  "en": "I see. No, forgive me{nl}for asking when you're{nl}busy. We'll look into it{nl}ourselves.{page}{nl}",
+  "en": "I see. No, forgive me{nl}for asking when you're{nl}busy. We'll look into{nl}it ourselves.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -954,7 +954,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "なるほど。{nl}参考にさせてもらうよ。{page}",
-  "en": "I see. I'll keep that in{nl}mind.{page}{nl}",
+  "en": "I see. I'll keep that{nl}in mind.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1002,7 +1002,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "なるほど。{nl}参考にさせてもらうよ。{page}",
-  "en": "I see. I'll keep that in{nl}mind.{page}{nl}",
+  "en": "I see. I'll keep that{nl}in mind.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1050,7 +1050,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、{player_s:0000}！{nl}元気であったか！！{nl}どうだ、戦況の方は？{nl}",
-  "en": "Ah, {player_s:0000}! Have you{nl}been well!? How goes the{nl}fighting?{nl}",
+  "en": "Ah, {player_s:0000}! Have you{nl}been well!? How goes{nl}the fighting?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3210,7 +3210,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6186,7 +6186,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8362,7 +8362,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

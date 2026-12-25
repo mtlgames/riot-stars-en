@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "読みを誤った・・・。{nl}まさか、フェルナンドが{nl}これほど早く事を{nl}起こすとは。{page}{nl}せめて、もう少し{nl}城に駐留部隊を{nl}残しておけば・・・{nl}",
-  "en": "I misjudged... I never{nl}thought Fernando would{nl}act this soon.{page}{nl}If only I had left a few{nl}more troops at the{nl}castle...{nl}",
+  "en": "I misjudged... I never{nl}thought Fernando would{nl}act this soon.{page}{nl}If only I had left a few{nl}more troops at{nl}the castle...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -122,7 +122,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったくだ。{nl}リオンの奴め、{nl}いい気味だ。{page}",
-  "en": "Indeed! Serves that Lyon{nl}right!{page}{nl}",
+  "en": "Indeed! Serves that{nl}Lyon right!{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -250,7 +250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はっ！{nl}『船』・・・ですか？{nl}",
-  "en": "Yes, sir! The... 'ship',{nl}sir?{nl}",
+  "en": "Yes, sir! The...{nl}'ship', sir?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -362,7 +362,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ここ数日、城の周りでは{nl}争いごとばかりじゃ。{nl}早く　この騒ぎを{nl}終らせてくれんかのう。{page}{nl}終らせてくれるんなら{nl}これをやってもいいぞ。{nl}ワシが　昔{nl}使っていたものじゃ。",
-  "en": "It's been nothing but{nl}fighting around the{nl}castle these past few{nl}days.{page}{nl}Won't somebody put an{nl}end to it, eh?{page}{nl}If you'll do that for{nl}me, you can have this. I{nl}used it myself in the{nl}old days, sonny.",
+  "en": "It's been nothing but{nl}fighting around the{nl}castle these past{nl}few days.{page}{nl}Won't somebody put an{nl}end to it, eh?{page}{nl}If you'll do that for{nl}me, you can have this. I{nl}used it myself in the{nl}old days, sonny.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -410,7 +410,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1066,7 +1066,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それでは、早速{nl}本国へ向かいます。{nl}ギルフォード将軍が{nl}お待ちですよ。",
-  "en": "Then we'll head straight{nl}for the Empire. General{nl}Gilford is waiting for{nl}you.",
+  "en": "Then we'll head straight{nl}for the Empire. General{nl}Gilford is waiting{nl}for you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1098,7 +1098,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうか、よろしく頼む。",
-  "en": "Is he? Good, do carry{nl}on.",
+  "en": "Is he? Good, do{nl}carry on.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1194,7 +1194,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとう、{nl}フェルナンド将軍！{nl}",
-  "en": "Oh, thank you, General{nl}Fernando!{nl}",
+  "en": "Oh, thank you,{nl}General Fernando!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1434,7 +1434,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお、リオン。{nl}ひどいことになったな。",
-  "en": "Lyon! Hell of a mess,{nl}this.",
+  "en": "Lyon! Hell of a{nl}mess, this.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1498,7 +1498,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だが、リオン。{nl}俺には、このシナリオが{nl}フェルナンドひとりの手で{nl}仕組まれたとは思えない。",
-  "en": "Thing is, Lyon, I can't{nl}believe Fernando wrote{nl}this whole script on his{nl}own.",
+  "en": "Thing is, Lyon, I can't{nl}believe Fernando wrote{nl}this whole script on{nl}his own.",
   "max": null,
   "status": "done",
   "notes": ""

@@ -74,7 +74,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムローズが{nl}焼け野原に・・・・。{nl}",
-  "en": "Limrose is burnt to the{nl}ground...{nl}",
+  "en": "Limrose is burnt to{nl}the ground...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -186,7 +186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ！？{nl}無事だったのか！！",
-  "en": "Seneca!? You're all{nl}right!",
+  "en": "Seneca!? You're{nl}all right!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -218,7 +218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この街も{nl}ほぼ占拠された。{nl}民衆は戦いをやめ{nl}各地に避難している。{page}{nl}各地の反乱軍も{nl}苦戦していると聞く。{nl}んっ・・・！？{nl}まずい、帝国軍だ！！",
-  "en": "Most of this town's been{nl}occupied too.{page}{nl}The people have stopped{nl}fighting and evacuated{nl}to other areas.{page}{nl}I hear the rebels are{nl}struggling everywhere.{nl}Hm...!? Oh no, Imperial{nl}troops!",
+  "en": "Most of this town's been{nl}occupied too.{page}{nl}The people have stopped{nl}fighting and evacuated{nl}to other areas.{page}{nl}I hear the rebels are{nl}struggling everywhere.{nl}Hm...!? Oh no,{nl}Imperial troops!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -250,7 +250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "久しぶりだな！！{nl}反乱となれば{nl}お前たちの姿が{nl}あると思ったわ！！{page}{nl}このマラナ、{nl}お前たちと再会するために{nl}地獄の底から{nl}帰ってきたのだ！！",
-  "en": "It's been a while! A{nl}rebellion, eh? I knew{nl}I'd find you lot in it!{page}{nl}I, Marana, have come{nl}back from the depths of{nl}hell just to see you{nl}again!",
+  "en": "It's been a while! A{nl}rebellion, eh? I knew{nl}I'd find you lot in it!{page}{nl}I, Marana, have come{nl}back from the depths of{nl}hell just to see{nl}you again!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なにを、{nl}そんなおっさん相手に{nl}てこずってんのよ。{page}{nl}あんたは、{nl}わたしたちに{nl}勝ったんだからね、{nl}{page}そんな奴くらい、{nl}一撃で決めなきゃ、{nl}ダメでしょ。{nl}",
-  "en": "What's taking you so{nl}long with a geezer like{nl}that?{page}{nl}You beat us, remember?{page}{nl}You ought to be{nl}finishing a guy like{nl}that in one blow!{nl}",
+  "en": "What's taking you so{nl}long with a geezer{nl}like that?{page}{nl}You beat us, remember?{page}{nl}You ought to be{nl}finishing a guy like{nl}that in one blow!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -490,7 +490,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちょうど退屈してた{nl}ところだ、{nl}少し手伝ってやるか。",
-  "en": "I was bored anyway.{nl}Guess I'll help out a{nl}little.",
+  "en": "I was bored anyway.{nl}Guess I'll help out{nl}a little.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン。{nl}悪運の強い奴め！{nl}一度目で死んでいれば{nl}いいものを！！",
-  "en": "Hmph. You've got the{nl}devil's own luck! You{nl}should've died the first{nl}time!",
+  "en": "Hmph. You've got the{nl}devil's own luck! You{nl}should've died the{nl}first time!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -698,7 +698,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、強がりおって。{nl}このマラナにとっては{nl}お前たちなど{nl}まだまだヒヨッ子だ！{page}{nl}今、降伏するなら{nl}死罪だけは無きよう{nl}進言してやってもよいぞ。{nl}",
-  "en": "Hmph, big words. To me,{nl}Marana, you're still wet{nl}behind the ears!{page}{nl}Surrender now, and I{nl}might just put in a word{nl}to spare you the death{nl}penalty.",
+  "en": "Hmph, big words. To me,{nl}Marana, you're still wet{nl}behind the ears!{page}{nl}Surrender now, and I{nl}might just put in a word{nl}to spare you the{nl}death penalty.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -810,7 +810,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "確かに{nl}そのしぶとさには{nl}恐れ入ったぜ。",
-  "en": "Got to admit, you're{nl}impressively hard to{nl}kill.",
+  "en": "I give up. You really{nl}are hard to kill.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -906,7 +906,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おのれっー！？{nl}もう許さん！！",
-  "en": "Why, youuu! That does{nl}it!",
+  "en": "Why, youuu! That{nl}does it!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1066,7 +1066,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "このまま、北上するなら{nl}僕も一緒に{nl}連れてってくれないか！{nl}{page}僕の父が、この先で{nl}新しい機械兵を連れて{nl}反乱軍を{nl}抑えているらしいんだ。",
-  "en": "If you're heading north,{nl}please take me with you!{page}{nl}They say my father is up{nl}ahead, suppressing the{nl}rebels with new{nl}automatons.",
+  "en": "If you're heading north,{nl}please take me with you!{page}{nl}They say my father is up{nl}ahead, suppressing the{nl}rebels with{nl}new automatons.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1146,7 +1146,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何っ？{nl}カーライン宮廷軍だって？{nl}そんなもの{nl}まだ　あったのかい。{page}{nl}今じゃ　この国も帝国と{nl}ヘルファーの　独裁国さ。{nl}そりゃ、俺だって{nl}昔の方がよかったがね。{page}{nl}でも　抵抗する奴なんて{nl}誰もいねえよ。{nl}殺されに行くような{nl}もんだからな。{page}{nl}それでも　あんたらが{nl}昔のカーラインに　戻して{nl}くれるって　言うんなら{nl}協力してやっていいぜ。{page}{nl}こいつを持ってけよ。{nl}まあ、協力するといっても{nl}俺たちにはこれくらいの{nl}ことしか出来ないがね。",
-  "en": "What? Carline's Royal{nl}Army? That's still{nl}around?{page}{nl}These days this{nl}country's a{nl}dictatorship, run by the{nl}Empire and Helfer.{page}{nl}Sure, I liked the old{nl}days better too.{page}{nl}But nobody's fighting{nl}back. You'd just be{nl}walking to your death.{page}{nl}Still, if you say you'll{nl}bring back the old{nl}Carline, I'll pitch in.{page}{nl}Here, take this. It's{nl}not much of a help, but{nl}it's about all folks{nl}like us can do.",
+  "en": "What? Carline's Royal{nl}Army? That's{nl}still around?{page}{nl}These days this{nl}country's a{nl}dictatorship, run by the{nl}Empire and Helfer.{page}{nl}Sure, I liked the old{nl}days better too.{page}{nl}But nobody's fighting{nl}back. You'd just be{nl}walking to your death.{page}{nl}Still, if you say you'll{nl}bring back the old{nl}Carline, I'll pitch in.{page}{nl}Here, take this. It's{nl}not much of a help, but{nl}it's about all folks{nl}like us can do.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1194,7 +1194,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""

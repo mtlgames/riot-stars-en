@@ -74,7 +74,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あの奥の船だ。{nl}あの船で、家臣たちが{nl}待っているはずなんだ。{nl}",
-  "en": "It's that ship at the{nl}far end. My retainers{nl}should be waiting{nl}aboard.",
+  "en": "It's that ship at the{nl}far end. My retainers{nl}should be{nl}waiting aboard.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -170,7 +170,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "やけに騒がしいけど{nl}何かあったのかい？{nl}この辺も、戦争が多くて{nl}イヤになっちまうぜ。{page}{nl}こんな国、{nl}早いとこ出ちまって{nl}コーカサスの{nl}兄貴んとこへ帰るかな。",
-  "en": "Awful noisy. Something{nl}going on? All this{nl}fighting around here,{nl}I'm sick of it.{page}{nl}Maybe I should get out{nl}of this country and go{nl}home to my brother in{nl}Caucasus.",
+  "en": "Awful noisy. Something{nl}going on? All this{nl}fighting around here,{nl}I'm sick of it.{page}{nl}Maybe I should get out{nl}of this country and go{nl}home to my brother{nl}in Caucasus.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -394,7 +394,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "兄さん、{nl}兄さんが僕の命を{nl}狙ってるというのは{nl}本当なのか？{page}{nl}僕は王位なんか{nl}狙ってはいない。{nl}それでも、僕が邪魔なら{nl}今ここで・・・・",
-  "en": "Brother, is it true? Are{nl}you trying to have me{nl}killed?{page}{nl}I don't want the throne.{nl}But if I'm still in your{nl}way, then here and{nl}now...",
+  "en": "Brother, is it true? Are{nl}you trying to have{nl}me killed?{page}{nl}I don't want the throne.{nl}But if I'm still in your{nl}way, then here{nl}and now...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -618,7 +618,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "君は、{nl}あの時の踊り子・・・",
-  "en": "You're the dancer from{nl}before...",
+  "en": "You're the dancer{nl}from before...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -682,7 +682,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヘルファーが張本人よ。{nl}二人をだましたのも、{nl}フェルナンドを{nl}そそのかしたのも。{page}{nl}そして、{nl}フェルナンドを操り、{nl}我が一族を{nl}滅ぼしたのも。",
-  "en": "Helfer is behind it all.{nl}He tricked you both, and{nl}he goaded Fernando into{nl}this.{page}{nl}And he used Fernando to{nl}destroy my family.",
+  "en": "Helfer is behind it all.{nl}He tricked you both, and{nl}he goaded Fernando{nl}into this.{page}{nl}And he used Fernando to{nl}destroy my family.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -810,7 +810,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は、リムル・・・！？{nl}どうして帝国が・・・。{nl}{page}司令官、これは{nl}一体どういうことですか？{nl}まさか・・・・！？{nl}",
-  "en": "You... Rimul...!? What's{nl}the Empire doing{nl}here...?{page}{nl}Commander, what's all{nl}this about? Don't tell{nl}me...!?{nl}",
+  "en": "You... Rimul...!? What's{nl}the Empire{nl}doing here...?{page}{nl}Commander, what's all{nl}this about? Don't{nl}tell me...!?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -842,7 +842,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、すべては{nl}その小娘の言うとおり。{nl}だが、もう手遅れだ。{nl}何もかも動き始めた。{page}{nl}お前たち野ネズミには{nl}思わぬ番狂わせで{nl}随分楽しませてもらったが{nl}それもここまでだ。{page}{nl}王子もろとも{nl}あの世へ送ってやる。",
-  "en": "Hmph. It is all just as{nl}that little girl says.{nl}But you are too late.{page}{nl}Everything is already in{nl}motion.{page}{nl}You field rats upset the{nl}game now and then, and{nl}most amusing it was. But{nl}it ends here.{page}{nl}I'll send you to the{nl}next world, princes and{nl}all.",
+  "en": "Hmph. It is all just as{nl}that little girl says.{nl}But you are too late.{page}{nl}Everything is already{nl}in motion.{page}{nl}You field rats upset the{nl}game now and then, and{nl}most amusing it was. But{nl}it ends here.{page}{nl}I'll send you to the{nl}next world, princes{nl}and all.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -906,7 +906,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アリエス、君は・・・？{nl}",
-  "en": "Aries, what about{nl}you...?{nl}",
+  "en": "Aries, what{nl}about you...?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -970,7 +970,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おっと、そうはさせん。",
-  "en": "Oh no, I can't allow{nl}that.",
+  "en": "Oh no, I can't{nl}allow that.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しかし、トリフまで{nl}逃がしたのは{nl}計算違いだった。{page}{nl}すまぬことをしたな、{nl}ギルフォード。{nl}　{nl}",
-  "en": "Still, letting Truffe{nl}escape as well was a{nl}miscalculation.{page}{nl}I owe you an apology,{nl}Gilford.{nl}",
+  "en": "Still, letting Truffe{nl}escape as well was{nl}a miscalculation.{page}{nl}I owe you an{nl}apology, Gilford.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1402,7 +1402,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前たちに恨みはないが、{nl}悪く思うなよ。{nl}これも、任務なんでな。{nl}",
-  "en": "I've got nothing against{nl}you, so don't hold it{nl}against me. A job's a{nl}job.",
+  "en": "I've got nothing against{nl}you, so don't hold it{nl}against me. A job's{nl}a job.",
   "max": null,
   "status": "done",
   "notes": ""

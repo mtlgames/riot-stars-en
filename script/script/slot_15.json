@@ -58,7 +58,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{nl}「本日、棚卸しのため{nl}　　　　休業いたします」",
-  "en": "\"Closed today for{nl}inventory.\"",
+  "en": "\"Closed today{nl}for inventory.\"",
   "max": null,
   "status": "done",
   "notes": ""
@@ -506,7 +506,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "でも、それ以上は{nl}持ちきれないみたいね。{page}",
-  "en": "But it looks like you{nl}can't carry any more,{nl}dear.{page}{nl}",
+  "en": "But it looks like you{nl}can't carry any{nl}more, dear.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -858,7 +858,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "でも、買い取れそうな{nl}ものは　持ってない{nl}みたいね。{page}",
-  "en": "But you don't seem to{nl}have anything I could{nl}buy.{page}{nl}",
+  "en": "But you don't seem to{nl}have anything I{nl}could buy.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -954,7 +954,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ありがとう。{nl}また　来てね！{nl}",
-  "en": "Thank you. Do come{nl}again!{nl}",
+  "en": "Thank you. Do{nl}come again!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1002,7 +1002,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ごめんなさい。{nl}うちは　会員さんしか{nl}入れないの。{page}{nl}メンバーカードを{nl}手に入れたら、{nl}また　来てね。{nl}",
-  "en": "I'm sorry. We only let{nl}members in.{page}{nl}Once you get a Member{nl}Card, do come again,{nl}dear.{nl}",
+  "en": "I'm sorry. We only let{nl}members in.{page}{nl}Once you get a Member{nl}Card, do come{nl}again, dear.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3114,7 +3114,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6090,7 +6090,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8266,7 +8266,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

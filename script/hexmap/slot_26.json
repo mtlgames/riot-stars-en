@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おかしいな。{nl}確か、ここだと{nl}思ったんだが。",
-  "en": "That's odd. I coulda{nl}sworn this was the{nl}place.",
+  "en": "That's odd. I coulda{nl}sworn this was{nl}the place.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうやら、敵のようだな。",
-  "en": "Enemies, by the look of{nl}it.",
+  "en": "Enemies, by the look{nl}of it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -362,7 +362,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "見ろよ。俺たちは{nl}大歓迎されてるようだぜ！",
-  "en": "Look at that. They're{nl}givin' us a right royal{nl}welcome!",
+  "en": "Look at that. They're{nl}givin' us a right{nl}royal welcome!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -394,7 +394,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "魔族とやらの歓迎、{nl}受けてやろうじゃねぇか！",
-  "en": "A welcome from these{nl}so-called demons? Then{nl}let's not keep them{nl}waiting!",
+  "en": "A welcome from these{nl}so-called demons? Then{nl}let's not keep{nl}them waiting!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -826,7 +826,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はい。{nl}魔族のしわざです。{page}{nl}１年前、{nl}彼らが　突然島に現れ、{nl}村は　瞬く間に{nl}滅ぼされました。{page}{nl}本当に、あっと言う間の{nl}できごとでした。{page}{nl}村を守ろうと{nl}立ち向かった人たちも、{nl}まるで豆粒でもつぶすかの{nl}ように、次々と・・・",
-  "en": "The demons did this.{page}{nl}A year ago they suddenly{nl}appeared on the island{nl}and wiped out our{nl}village in no time.{page}{nl}It really was over in a{nl}flash.{page}{nl}Those who stood up to{nl}protect the village were{nl}crushed like insects,{nl}one after another...",
+  "en": "The demons did this.{page}{nl}A year ago they suddenly{nl}appeared on the island{nl}and wiped out our{nl}village in no time.{page}{nl}It really was over in{nl}a flash.{page}{nl}Those who stood up to{nl}protect the village were{nl}crushed like insects,{nl}one after another...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -858,7 +858,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アネットさん、{nl}もう　大丈夫だよ。{page}{nl}さっきの奴らなら、{nl}私たちが{nl}やっつけてあげたから。{nl}",
-  "en": "It's OK now,{nl}Annette-san.{page}{nl}We just beat up those{nl}guys for you!{nl}",
+  "en": "It's OK{nl}now, Annette-san.{page}{nl}We just beat up those{nl}guys for you!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -922,7 +922,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "じゃあ、{nl}ドルガンは{nl}生きてるんだな？",
-  "en": "Then Dorgan's alive, is{nl}he?",
+  "en": "Then Dorgan's alive,{nl}is he?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -954,7 +954,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "はい。{nl}生き残った人たちとともに{nl}山あいの小さな集落に{nl}隠れ住んでいます。",
-  "en": "Yes. He's hiding with{nl}the other survivors in a{nl}tiny settlement in the{nl}mountains.",
+  "en": "Yes. He's hiding with{nl}the other survivors in a{nl}tiny settlement in{nl}the mountains.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -986,7 +986,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、とにかく、{nl}そこへ行こう。{nl}アネットさん、{nl}案内してもらえませんか？",
-  "en": "All right, let's head{nl}there. Annette-san,{nl}could you show us the{nl}way?",
+  "en": "All right, let's head{nl}there. Annette-san,{nl}could you show us{nl}the way?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1018,7 +1018,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかりました。{nl}私についてきて下さい。",
-  "en": "Of course. Please follow{nl}me.",
+  "en": "Of course. Please{nl}follow me.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1290,7 +1290,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うっ・・・{nl}な、何をするっ！？{nl}",
-  "en": "Ugh... Wh-What are you{nl}doing!?{nl}",
+  "en": "Ugh... Wh-What are{nl}you doing!?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "安心しな、{nl}あんたの仇は{nl}ちゃんととってやるよ。{page}",
-  "en": "Don't you worry. We'll{nl}avenge you, good and{nl}proper.{page}{nl}",
+  "en": "Don't you worry. We'll{nl}avenge you, good{nl}and proper.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1450,7 +1450,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "オッケー。{nl}楽しい狩りの始まりね。",
-  "en": "Okay! Time for a fun{nl}little hunt.",
+  "en": "{nl}Okay! Time for a fun{nl}little hunt.",
   "max": null,
   "status": "done",
   "notes": ""

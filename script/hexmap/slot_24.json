@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええい、どういうことだ！{nl}あの船は、{nl}見せかけだけの{nl}オンボロかッ！！{page}{nl}こんなところで{nl}落ちるなどとは{nl}聞いておらんぞ！！{nl}",
-  "en": "Blast it, what is this!?{nl}Is that ship just an{nl}all-show hunk of junk!?{page}{nl}Nobody told me we'd{nl}crash in a place like{nl}this!{nl}",
+  "en": "Blast it, what is this!?{nl}Is that ship just an{nl}all-show hunk of junk!?{page}{nl}Nobody told me we'd{nl}crash in a place{nl}like this!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そ、それが、{nl}何者かが{nl}細工をしたようで・・・{nl}",
-  "en": "W-Well, sir, it seems{nl}someone tampered with{nl}it...{nl}",
+  "en": "W-Well, sir, it seems{nl}someone tampered{nl}with it...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -138,7 +138,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あれは、{nl}{player:0000}さんたち？{nl}もう、来たのか・・・。{nl}{page}ここは、ひとまず{nl}隠れておいた方が{nl}いいか・・・。{nl}",
-  "en": "Is that {player:0000}-san and{nl}the others? Here{nl}already...{page}{nl}Maybe I'd better hide{nl}for now...{nl}",
+  "en": "Is that {player:0000}-san and{nl}the others?{nl}Here already...{page}{nl}Maybe I'd better hide{nl}for now...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -186,7 +186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、まさか{nl}穀潰しのお前たちに{nl}追われることに{nl}なろうとはな・・・。",
-  "en": "Hmph! To think I'd be{nl}hunted by you{nl}freeloaders, of all{nl}people...",
+  "en": "Hmph! To think I'd be{nl}hunted by you{nl}freeloaders, of{nl}all people...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -234,7 +234,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ま、まだだ！{nl}私は、こんなところでは{nl}まだ　死なんぞ・・・。{nl}",
-  "en": "N-Not yet! I refuse to{nl}die in a place like{nl}this...{nl}",
+  "en": "N-Not yet! I refuse to{nl}die in a place{nl}like this...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こ、ここまでか・・・{nl}話が違いますぞ、{nl}・・ル・・・様・・・",
-  "en": "S-So this is the end...{nl}This isn't what you{nl}promised... Lord{nl}...lf...",
+  "en": "S-So this is the end...{nl}This isn't what{nl}you promised...{nl}Lord ...lf...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -410,7 +410,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どけっ、邪魔だてすると{nl}女とて容赦せんぞ！",
-  "en": "Out of my way! Woman or{nl}not, I'll show you no{nl}mercy!",
+  "en": "Out of my way! Woman or{nl}not, I'll show you{nl}no mercy!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "容赦しない・・・？{nl}それは、{nl}こっちのセリフだ。{page}{nl}お前に殺された{nl}一族の恨み、{nl}味わうがいいっ！{nl}",
-  "en": "No mercy...? That's my{nl}line.{page}{nl}Taste the wrath of the{nl}family you slaughtered!{nl}",
+  "en": "No mercy...? That's{nl}my line.{page}{nl}Taste the wrath of the{nl}family you slaughtered!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -698,7 +698,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}君、{nl}すまない。{page}{nl}急な話だが、{nl}私と妹を連れて{nl}すぐにカッフィの港に{nl}向かってくれないか。",
-  "en": "{player:0000}-kun, forgive{nl}me.{page}{nl}This is sudden, but{nl}could you take my sister{nl}and me to the port of{nl}Caffi at once?",
+  "en": "{player:0000}-kun,{nl}forgive me.{page}{nl}This is sudden, but{nl}could you take my sister{nl}and me to the port of{nl}Caffi at once?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -858,7 +858,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "トリフ王子は{nl}ホアグ王子を討つと{nl}兵を挙げられた。{nl}{page}このままでは、{nl}ホアグ王子派と{nl}トリフ王子派との間で、{nl}争いが起こるのだ。{page}{nl}帝国との戦争の只中、{nl}それだけは{nl}避けねばならん。{nl}{page}私がトリフ王子の{nl}居所を突き止め、{nl}説得してくる。{nl}{page}それまでの間、{nl}王子の身柄を{nl}よろしく頼む。{nl}",
-  "en": "Prince Truffe has raised{nl}troops to strike down{nl}Prince Foag.{page}{nl}At this rate the two{nl}princes' factions will{nl}come to blows.{page}{nl}In the midst of a war{nl}with the Empire, that{nl}must not happen.{page}{nl}I will track down Prince{nl}Truffe and reason with{nl}him.{page}{nl}Until then, I leave{nl}Prince Foag in your{nl}care.{nl}",
+  "en": "Prince Truffe has raised{nl}troops to strike down{nl}Prince Foag.{page}{nl}At this rate the two{nl}princes' factions will{nl}come to blows.{page}{nl}In the midst of a war{nl}with the Empire, that{nl}must not happen.{page}{nl}I will track down Prince{nl}Truffe and reason{nl}with him.{page}{nl}Until then, I leave{nl}Prince Foag in{nl}your care.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -970,7 +970,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "アリエス、{nl}君はいったい、{nl}何者なんだ？",
-  "en": "Aries, who are you,{nl}really?",
+  "en": "Aries, who are{nl}you, really?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1034,7 +1034,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えっ、でも、{nl}クレウス司教の孫って{nl}男だったんじゃ・・・",
-  "en": "Huh? But wasn't Bishop{nl}Creus's grandchild a{nl}boy...?",
+  "en": "Huh? But wasn't Bishop{nl}Creus's grandchild{nl}a boy...?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1066,7 +1066,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・{nl}そうだ、僕は男だ。",
-  "en": "...That's right. I'm a{nl}man.",
+  "en": "...That's right. I'm{nl}a man.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1162,7 +1162,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "でも、どうして{nl}君がフェルナンドを{nl}狙うんだ？",
-  "en": "But why are you after{nl}Fernando?",
+  "en": "But why are you{nl}after Fernando?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "止めるつもりはない。{nl}でも、１人で突っ込んでも{nl}返り討ちにあうだけだ。{page}{nl}それは、{nl}君のじいさんも{nl}望んじゃいないだろ？{nl}",
-  "en": "I'm not going to stop{nl}you. But charge in alone{nl}and you'll just get{nl}killed.{page}{nl}Your grandfather{nl}wouldn't want that,{nl}would he?{nl}",
+  "en": "I'm not going to stop{nl}you. But charge in alone{nl}and you'll just{nl}get killed.{page}{nl}Your grandfather{nl}wouldn't want that,{nl}would he?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

@@ -426,7 +426,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "これ以上{nl}砂は増やしたくないな。",
-  "en": "Rather not add to the{nl}sand.",
+  "en": "Rather not add to{nl}the sand.",
   "max": null,
   "status": "done",
   "notes": ""

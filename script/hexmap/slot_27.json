@@ -90,7 +90,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、間違いない。{nl}あの旗印、{nl}紅の騎士団だ。{nl}",
-  "en": "No, I'm sure of it. That{nl}banner's the Crimson{nl}Knights'.{nl}",
+  "en": "No, I'm sure of it. That{nl}banner's the{nl}Crimson Knights'.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -266,7 +266,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・わかった。{nl}だが、今回だけだ。{page}{nl}魔族との戦いが終れば、{nl}我々はまた敵同士だ。{nl}よいな？{nl}",
-  "en": "...Very well. But only{nl}this once.{page}{nl}When the battle with the{nl}demons is over, we are{nl}enemies again. Is that{nl}clear?",
+  "en": "...Very well. But only{nl}this once.{page}{nl}When the battle with the{nl}demons is over, we are{nl}enemies again. Is{nl}that clear?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -522,7 +522,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "人間にしちゃ、{nl}がんばった方じゃないの？{nl}ひと汗かいたし、{nl}根城にもどりましょ。",
-  "en": "Not bad, for humans,{nl}don't you think? Well,{nl}I've had my workout.{page}{nl}Let's head back to the{nl}lair.",
+  "en": "Not bad, for humans,{nl}don't you think? Well,{nl}I've had my workout.{page}{nl}Let's head back to{nl}the lair.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -634,7 +634,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あとは、坊やたちが{nl}のこってるけど、{nl}どうする？{page}{nl}こいつらも、ついでに{nl}かたずけちゃう？",
-  "en": "That still leaves the{nl}little boys. What do we{nl}do?{page}{nl}Should we finish them{nl}off too, while we're at{nl}it?",
+  "en": "That still leaves the{nl}little boys. What do{nl}we do?{page}{nl}Should we finish them{nl}off too, while we're{nl}at it?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "もう、こいつらの{nl}隠れ家はわかった。{page}{nl}あせってかたずけても、{nl}楽しみが減るだけだ。{nl}１度、根城に帰ろう。{nl}",
-  "en": "We know where they hide{nl}now.{page}{nl}Rush it and we only{nl}spoil the fun. Back to{nl}the lair.{nl}",
+  "en": "We know where they{nl}hide now.{page}{nl}Rush it and we only{nl}spoil the fun. Back to{nl}the lair.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -698,7 +698,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうね。{nl}どうせ、こいつらは{nl}袋のネズミ。{nl}あせることないわね。{page}{nl}じゃあね、坊や。{nl}次に会う時は、{nl}もう少し楽しませて{nl}くれなきゃ、ダメよ。",
-  "en": "True. They're rats in a{nl}trap anyway. No need to{nl}hurry.{page}{nl}Bye-bye, little boy.{nl}Next time, you'll have{nl}to show me a better{nl}time, OK?",
+  "en": "True. They're rats in a{nl}trap anyway. No need{nl}to hurry.{page}{nl}Bye-bye, little boy.{nl}Next time, you'll have{nl}to show me a better{nl}time, OK?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -842,7 +842,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・だが、{nl}確実にダメージは{nl}受けている。{page}{nl}１度戻った方が{nl}よさそうだな。{nl}　{nl}",
-  "en": "...You did take damage,{nl}though.{page}{nl}We'd better go back for{nl}now.{nl}",
+  "en": "...You did take{nl}damage, though.{page}{nl}We'd better go back{nl}for now.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -890,7 +890,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫！？{nl}ユイティ！！{nl}",
-  "en": "Yuiti! Are you all{nl}right!?{nl}",
+  "en": "Yuiti! Are you{nl}all right!?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

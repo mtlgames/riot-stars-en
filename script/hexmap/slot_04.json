@@ -74,7 +74,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったく{nl}気が早いな、ティミーは。{nl}まだ解隊された{nl}わけじゃないんだぞ。",
-  "en": "Don't get ahead of{nl}yourself, Timmie. They{nl}haven't disbanded us{nl}yet.",
+  "en": "Don't get ahead of{nl}yourself, Timmie. They{nl}haven't disbanded{nl}us yet.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -154,7 +154,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あんたと{nl}一緒にしないで、リッジ。{nl}あーあ、なんか{nl}いい方法ないかなあ・・。",
-  "en": "Don't lump us in with{nl}you, Ridge! Ugh, isn't{nl}there anything we can{nl}do...?",
+  "en": "Don't lump us in with{nl}you, Ridge! Ugh, isn't{nl}there anything we{nl}can do...?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -650,7 +650,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "森までは近いから{nl}大丈夫だとは思うが、{nl}送ってやろうか？{nl}",
-  "en": "It's not far, so you{nl}should be all right, but{nl}want us to take you{nl}there?",
+  "en": "It's not far, so you{nl}should be all right, but{nl}want us to take{nl}you there?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -682,7 +682,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、{nl}ひとりで大丈夫。{nl}いろいろと{nl}お世話になりました！",
-  "en": "No, I'll be fine by{nl}myself. Thank you for{nl}everything!",
+  "en": "No, I'll be fine by{nl}myself. Thank you{nl}for everything!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -826,7 +826,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私、キライなの。{nl}辺境の警備にきてる{nl}兵隊さんて。{nl}弱いくせに粋がるから。{page}{nl}姉さんも姉さんだわ。{nl}こんな指輪のために{nl}よりによって　この私を{nl}探しによこすなんて。{page}{nl}まあ、いいわ。{nl}辺境の警備兵なんて{nl}私の相手じゃないけど{nl}お望みなら殺してあげる。",
-  "en": "I can't stand soldiers{nl}sent to guard the{nl}border. So weak, and{nl}such swagger.{page}{nl}And my sister's no{nl}better. Sending me, of{nl}all people, to look for{nl}some silly ring.{page}{nl}Oh, fine. Border guards{nl}are no match for me, but{nl}if you insist, I'll kill{nl}you.",
+  "en": "I can't stand soldiers{nl}sent to guard the{nl}border. So weak, and{nl}such swagger.{page}{nl}And my sister's no{nl}better. Sending me, of{nl}all people, to look for{nl}some silly ring.{page}{nl}Oh, fine. Border guards{nl}are no match for me, but{nl}if you insist, I'll{nl}kill you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -874,7 +874,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "こんな辺境で{nl}死ぬなんて・・・{nl}姉さん、助けて・・・・",
-  "en": "To die out here in the{nl}sticks... Sister, help{nl}me...",
+  "en": "To die out here in the{nl}sticks... Sister,{nl}help me...",
   "max": null,
   "status": "done",
   "notes": ""

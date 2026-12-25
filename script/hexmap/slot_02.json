@@ -42,7 +42,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私が、宮廷第２軍隊長、{nl}フェルナンドだ。{page}{nl}我々２軍はこれより{nl}南側の街道の守備につく。{nl}９軍は、{nl}この街道を死守しろ。{page}{nl}よいか、{nl}どのようなことが{nl}あっても、{nl}敵を通してはならん。{page}{nl}たとえ、９軍が全滅しても{nl}ここは　守り抜くのだ。{nl}わかっておるな！{nl}",
-  "en": "I am Fernando, commander{nl}of the Royal 2nd Army!{page}{nl}My 2nd will now take up{nl}the defense of the south{nl}road. The 9th will hold{nl}this one to the death.{page}{nl}Listen well. Whatever{nl}happens, no enemy gets{nl}through!{page}{nl}Even if the 9th is wiped{nl}out, this road must{nl}hold! Is that{nl}understood!?",
+  "en": "I am Fernando, commander{nl}of the Royal 2nd Army!{page}{nl}My 2nd will now take up{nl}the defense of the south{nl}road. The 9th will hold{nl}this one to the death.{page}{nl}Listen well. Whatever{nl}happens, no enemy{nl}gets through!{page}{nl}Even if the 9th is wiped{nl}out, this road must{nl}hold! Is{nl}that understood!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -106,7 +106,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "仕方ないさ。{nl}宮廷２軍といえば、{nl}カーラインで２番めに{nl}強い軍隊だからな。",
-  "en": "Can't blame him. The{nl}Royal 2nd is the second{nl}strongest army in{nl}Carline.",
+  "en": "Can't blame him. The{nl}Royal 2nd is the second{nl}strongest army{nl}in Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -138,7 +138,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "えーっ、じゃあ、{nl}９軍は９番めってこと？{nl}",
-  "en": "Whaaat? So the 9th is{nl}ninth?{nl}",
+  "en": "Whaaat? So the 9th{nl}is ninth?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -266,7 +266,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}おそらく、{nl}敵さんは　騎兵を{nl}最初に突っ込ませてくる。{page}{nl}騎兵が突出して孤立したら{nl}包囲攻撃をしかけるんだ。{nl}そうすれば、楽に戦いを{nl}進めることができる。",
-  "en": "{player:0000}, odds are{nl}they'll send their{nl}cavalry charging in{nl}first.{page}{nl}Once the horsemen are{nl}out in front on their{nl}own, surround 'em and{nl}attack.{page}{nl}That makes the fight a{nl}whole lot easier.",
+  "en": "{player:0000}, odds are{nl}they'll send their{nl}cavalry charging{nl}in first.{page}{nl}Once the horsemen are{nl}out in front on their{nl}own, surround 'em{nl}and attack.{page}{nl}That makes the fight a{nl}whole lot easier.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -314,7 +314,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}僕たち重剣士は、{nl}弓の攻撃を{nl}はね返すことができる。{page}{nl}北側の弓兵は{nl}僕たちに任せてくれ。{nl}　{nl}",
-  "en": "{player:0000}, we Heavy{nl}Blades can deflect{nl}arrows.{page}{nl}Leave the archers to the{nl}north to us.{nl}",
+  "en": "{player:0000}, we Heavy{nl}Blades can{nl}deflect arrows.{page}{nl}Leave the archers to the{nl}north to us.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -378,7 +378,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふう、{nl}終ったみたいだな。{nl}",
-  "en": "Phew. Looks like that's{nl}that.{nl}",
+  "en": "Phew. Looks like{nl}that's that.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -410,7 +410,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。２軍より{nl}ひとあし早く、{nl}城へ戻らせてもらうと{nl}しようぜ。",
-  "en": "Yeah. Let's head back to{nl}the castle ahead of the{nl}2nd.",
+  "en": "Yeah. Let's head back to{nl}the castle ahead of{nl}the 2nd.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちょっと待って、{nl}{player:0000}。{nl}あれは？{nl}",
-  "en": "Wait, {player:0000}. What's{nl}that?{nl}",
+  "en": "Wait, {player:0000}.{nl}What's that?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -650,7 +650,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする、{nl}{player:0000}？{nl}",
-  "en": "What do we do,{nl}{player:0000}?{nl}",
+  "en": "What do we{nl}do, {player:0000}?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -810,7 +810,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おや？{nl}フェルナンド隊長、{nl}どうやら、９軍の方も{nl}カタがついたようです。",
-  "en": "Oh? Captain Fernando, it{nl}seems the 9th is done as{nl}well.",
+  "en": "Oh? Captain Fernando, it{nl}seems the 9th is done{nl}as well.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -874,7 +874,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・ん？{page}{nl}ぬぬッ、奴ら、{nl}おなごと和やかに話など{nl}しておるではないか。",
-  "en": "...Hm?{page}{nl}Grrr! They're having a{nl}cozy little chat with a{nl}girl!",
+  "en": "...Hm?{page}{nl}Grrr! They're having a{nl}cozy little chat with{nl}a girl!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -938,7 +938,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "当然だ！奴らだけに{nl}おいしい思いを{nl}させてなるものか。",
-  "en": "Naturally! Why should{nl}that lot have all the{nl}fun?",
+  "en": "Naturally! Why should{nl}that lot have all{nl}the fun?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -970,7 +970,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・ん？{nl}いや、待てよ・・・・。{page}{nl}この場は　奴らだけに{nl}行かせた方が　かえって{nl}おもしろいことに{nl}なるかもしれん・・・。{page}{nl}よし、アルベール、{nl}城に戻るぞ！！{nl}　{nl}",
-  "en": "...Hm? No, wait...{page}{nl}It might be far more{nl}amusing to let them go{nl}alone...{page}{nl}Right, Albert, back to{nl}the castle!{nl}",
+  "en": "...Hm? No, wait...{page}{nl}It might be far more{nl}amusing to let them{nl}go alone...{page}{nl}Right, Albert, back to{nl}the castle!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1114,7 +1114,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンド隊長、{nl}９軍の方も、{nl}カタが{nl}ついたようですね。",
-  "en": "Captain Fernando, it{nl}seems the 9th is done as{nl}well.",
+  "en": "Captain Fernando, it{nl}seems the 9th is done{nl}as well.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1178,7 +1178,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・ん？{page}{nl}ぬぬッ、奴ら、{nl}おなごと和やかに話など{nl}しておるではないか。",
-  "en": "...Hm?{page}{nl}Grrr! They're having a{nl}cozy little chat with a{nl}girl!",
+  "en": "...Hm?{page}{nl}Grrr! They're having a{nl}cozy little chat with{nl}a girl!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1242,7 +1242,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "当然だっ。{nl}奴らにばかり{nl}おいしい思いを{nl}させてはならん。{page}{nl}・・・いや、待てよ。{nl}この場は奴らに{nl}行かせておいた方が{nl}おもしろいことになるか。{page}{nl}よし、アルベール。{nl}我々は城に戻るぞ。",
-  "en": "Naturally! I won't have{nl}that lot getting all the{nl}fun!{page}{nl}...No, wait. Letting{nl}them go might prove more{nl}amusing.{page}{nl}Right, Albert. We're{nl}going back to the{nl}castle.",
+  "en": "Naturally! I won't have{nl}that lot getting all{nl}the fun!{page}{nl}...No, wait. Letting{nl}them go might prove{nl}more amusing.{page}{nl}Right, Albert. We're{nl}going back to{nl}the castle.",
   "max": null,
   "status": "done",
   "notes": ""

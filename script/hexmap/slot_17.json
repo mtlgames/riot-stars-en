@@ -42,7 +42,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "リムル様、奇襲です！{nl}西から、{nl}カーライン軍が{nl}現われました！",
-  "en": "Lady Rimul, a surprise{nl}attack! Carline's army{nl}has appeared from the{nl}west!",
+  "en": "Lady Rimul, a surprise{nl}attack! Carline's army{nl}has appeared from{nl}the west!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -74,7 +74,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何？{nl}クロスリーの守備隊は{nl}何をしていた！",
-  "en": "What? What was the{nl}garrison at Crossley{nl}doing!?",
+  "en": "What? What was the{nl}garrison at{nl}Crossley doing!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -202,7 +202,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "レンドル、{nl}バージェスからの{nl}定期連絡は{nl}どうなっている！",
-  "en": "Lendl, what of the{nl}regular report from{nl}Burgess!?",
+  "en": "Lendl, what of the{nl}regular report{nl}from Burgess!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -346,7 +346,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、クロスリーまで{nl}伝令を送っていては、{nl}間にあわん。{nl}{page}ここにいる兵だけで、{nl}迎え撃つぞ。{page}{nl}クリッペン司令官に、{nl}兵士の招集と配備を{nl}要請しろ。{nl}{page}それから、{nl}オリジナル１号機、{nl}起動準備！{nl}",
-  "en": "No. If we send a{nl}messenger to Crossley,{nl}it will be too late.{page}{nl}We will meet them with{nl}the soldiers we have{nl}here.{page}{nl}Ask Commander Crippen to{nl}muster and deploy his{nl}men.{page}{nl}And prepare the original{nl}Unit 1 for activation!{nl}",
+  "en": "No. If we send a{nl}messenger to Crossley,{nl}it will be too late.{page}{nl}We will meet them with{nl}the soldiers we{nl}have here.{page}{nl}Ask Commander Crippen to{nl}muster and deploy{nl}his men.{page}{nl}And prepare the original{nl}Unit 1 for activation!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -554,7 +554,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうよ。{nl}カーライン第９軍・・・{nl}まちがいない。{nl}",
-  "en": "Yes. Carline's 9th{nl}Army... There's no{nl}mistake.{nl}",
+  "en": "Yes. Carline's 9th{nl}Army... There's{nl}no mistake.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1018,7 +1018,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ダメです！{nl}まだ戦力が{nl}整っていません！{nl}",
-  "en": "It's no good, my lady!{nl}Our forces aren't ready{nl}yet!{nl}",
+  "en": "It's no good, my lady!{nl}Our forces aren't{nl}ready yet!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1082,7 +1082,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "全軍、直ちに要塞へ帰還！{nl}戦力を立て直して、{nl}迎撃態勢に入れ！！{nl}",
-  "en": "All troops, return to{nl}the fortress at once!{nl}Regroup and man the{nl}defenses!",
+  "en": "All troops, return to{nl}the fortress at once!{nl}Regroup and man{nl}the defenses!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1146,7 +1146,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くっ、リムル様・・・{nl}これ以上は　もちません！",
-  "en": "Ngh, Lady Rimul... We{nl}can't hold out any{nl}longer!",
+  "en": "Ngh, Lady Rimul... We{nl}can't hold out{nl}any longer!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1274,7 +1274,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "カーラインの兵隊さん？{nl}帝国以外の兵隊さんを{nl}見かけるなんて{nl}何年ぶりだろうね。{page}{nl}村のもんは　{nl}要塞が出来ちまってから{nl}すっかり{nl}気を落としちまってね。{page}{nl}期待してるよ、{nl}がんばっておくれ。{nl}あ、そうそう{nl}こいつ、持ってきな。{page}{nl}役に立つか分からないけど{nl}私たちに　出来ることと{nl}いったら{nl}これくらいだからね。",
-  "en": "Carline soldiers, are{nl}you? It must be years{nl}since we saw any but the{nl}Empire's.{page}{nl}Folks in the village{nl}have been so down ever{nl}since that fortress went{nl}up.{page}{nl}We're counting on you,{nl}so give it your best,{nl}dearies!{page}{nl}Oh, that's right, take{nl}this with you.{page}{nl}I don't know if it'll{nl}help, but it's about all{nl}we can do for you.",
+  "en": "Carline soldiers, are{nl}you? It must be years{nl}since we saw any but{nl}the Empire's.{page}{nl}Folks in the village{nl}have been so down ever{nl}since that fortress{nl}went up.{page}{nl}We're counting on you,{nl}so give it your{nl}best, dearies!{page}{nl}Oh, that's right, take{nl}this with you.{page}{nl}I don't know if it'll{nl}help, but it's about all{nl}we can do for you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1370,7 +1370,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちッ・・・{nl}やるじゃねえか・・・{nl}",
-  "en": "Tch... You're not half{nl}bad...{nl}",
+  "en": "Tch... You're not{nl}half bad...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1594,7 +1594,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、要塞へ{nl}乗り込むぞ！！",
-  "en": "All right, into the{nl}fortress!",
+  "en": "All right, into{nl}the fortress!",
   "max": null,
   "status": "done",
   "notes": ""

@@ -426,7 +426,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ソノ事、モウ気ニシナイ。{nl}オ前タチ、強イカラ{nl}我ラ、オ前タチ歓迎スル。{nl}イツデモ立チ寄ルトイイ。",
-  "en": "That, we not mind now.{nl}You strong, so we{nl}welcome you. Come any{nl}time.",
+  "en": "That, we not mind now.{nl}You strong, so we{nl}welcome you. Come{nl}any time.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -522,7 +522,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ソノ事、モウ気ニシナイ。{nl}オ前タチ、強イカラ{nl}我ラ、オ前タチ歓迎スル。{nl}イツデモ立チ寄ルトイイ。",
-  "en": "That, we not mind now.{nl}You strong, so we{nl}welcome you. Come any{nl}time.",
+  "en": "That, we not mind now.{nl}You strong, so we{nl}welcome you. Come{nl}any time.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -586,7 +586,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・・・{nl}龍人って、ゲロゲロなんて{nl}しゃべりかたしたっけ？{nl}",
-  "en": "...Do dragonfolk really{nl}go \"ribbit\" when they{nl}talk?{nl}",
+  "en": "...Do dragonfolk really{nl}go \"ribbit\" when{nl}they talk?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

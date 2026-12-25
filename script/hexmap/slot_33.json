@@ -410,7 +410,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ふふ、ここまで{nl}よくたどりついたわね。{page}{nl}さあ、{nl}私との勝負が{nl}最後の試練よ。{nl}かかってきなさい。",
-  "en": "Heh heh, well done{nl}getting this far.{page}{nl}Now, your last test is a{nl}match against me. Come{nl}on!",
+  "en": "Heh heh, well done{nl}getting this far.{page}{nl}Now, your last test is a{nl}match against me.{nl}Come on!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど、この腕なら、{nl}上級の魔術師に{nl}なれるだけの{nl}資格はあるわね。{page}{nl}いいわ。{nl}後で、もう１度{nl}聖堂へいらっしゃい。{nl}{page}あなたの求めているもの、{nl}『知識の書』を{nl}授けてあげるわ。{nl}",
-  "en": "I see. With skills like{nl}these, you've earned the{nl}right to become a higher{nl}mage.{page}{nl}Good. Drop by the hall{nl}again later.{page}{nl}I'll give you what{nl}you're after, the 'Tome{nl}of Lore'.{nl}",
+  "en": "I see. With skills like{nl}these, you've earned the{nl}right to become a{nl}higher mage.{page}{nl}Good. Drop by the hall{nl}again later.{page}{nl}I'll give you what{nl}you're after, the 'Tome{nl}of Lore'.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

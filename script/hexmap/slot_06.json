@@ -122,7 +122,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "身の程を{nl}思い知らせてやると{nl}するか。{nl}",
-  "en": "Let's teach them their{nl}place.{nl}",
+  "en": "Let's teach them{nl}their place.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -266,7 +266,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は・・・{nl}リッジ！！{nl}よう、サイクスか。{nl}久しぶりだな。{nl}王国一の弓使い、{nl}リッジ様が助太刀してやるぜ{nl}どうして{nl}お前が　こんな所に。{nl}匿名希望のリオンって{nl}おっさんに頼まれてね。{nl}リオンが？{nl}・・・おせっかいな男だ。{nl}ということで{nl}隊長さん、{nl}世話になるぜ。{nl}",
-  "en": "You... Ridge!{page}{nl}Hey, Sykes. Been a{nl}while. The great Ridge,{nl}best bow in the kingdom,{nl}is here to lend a hand!{page}{nl}What the hell are you{nl}doing here?{page}{nl}Some guy named Lyon,{nl}who'd like to stay{nl}anonymous, asked me to.{page}{nl}Lyon did? ...That damn{nl}busybody.{page}{nl}So there you have it,{nl}Captain. Guess I'm{nl}tagging along.{nl}",
+  "en": "You... Ridge!{page}{nl}Hey, Sykes. Been a{nl}while. The great Ridge,{nl}best bow in the kingdom,{nl}is here to lend a hand!{page}{nl}What the hell are you{nl}doing here?{page}{nl}Some guy named Lyon,{nl}who'd like to stay{nl}anonymous, asked me to.{page}{nl}Lyon did? ...That{nl}damn busybody.{page}{nl}So there you have it,{nl}Captain. Guess I'm{nl}tagging along.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -362,7 +362,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{nl}教会へ向かおう。{nl}",
-  "en": "All right, on to the{nl}church.{nl}",
+  "en": "All right, on to{nl}the church.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお、キャビア王女！！{nl}{page}お城を　飛び出したと{nl}聞いておりましたが、{nl}なるほど、ナコール様に{nl}会いに・・・。{page}{nl}しかし、残念ながら、{nl}ナコール様は　ここには{nl}いらっしゃいません。{nl}",
-  "en": "Oh, Princess Caviar!{page}{nl}I had heard you ran away{nl}from the castle. So it{nl}was to see Father{nl}Nacor...{page}{nl}But I'm sorry to say{nl}that Father Nacor is not{nl}here.{nl}",
+  "en": "Oh, Princess Caviar!{page}{nl}I had heard you ran away{nl}from the castle. So it{nl}was to see{nl}Father Nacor...{page}{nl}But I'm sorry to say{nl}that Father Nacor is{nl}not here.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -506,7 +506,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "病を患わされて、{nl}ファリーナの南、{nl}カペラの村で{nl}静養しておられます。",
-  "en": "He fell ill, and is{nl}resting in the village{nl}of Capella, south of{nl}Farina.",
+  "en": "He fell ill, and is{nl}resting in the village{nl}of Capella, south{nl}of Farina.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "すいません。{nl}ナコール様というのは・・",
-  "en": "Excuse me, who is Father{nl}Nacor...?",
+  "en": "Excuse me, who is{nl}Father Nacor...?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "先代の神父様です。{nl}王女様のご幼少のみぎり、{nl}世話役をして{nl}いらっしゃいました。",
-  "en": "The priest here before{nl}me. He looked after the{nl}princess when she was{nl}small.",
+  "en": "The priest here before{nl}me. He looked after the{nl}princess when she{nl}was small.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -634,7 +634,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ナコールが　倒れたって{nl}聞いたから、私・・・。{nl}{page}{nl}妖精の森で{nl}お花だって{nl}つんできたのに・・・。",
-  "en": "I heard Nacor had{nl}collapsed, so I...{page}{nl}I even picked flowers{nl}for him in the fairy{nl}forest...",
+  "en": "I heard Nacor had{nl}collapsed, so I...{page}{nl}I even picked flowers{nl}for him in the{nl}fairy forest...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -730,7 +730,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ん？{nl}お前は、９軍の・・・。{nl}さては、お前らが{nl}王女様を。{page}",
-  "en": "Hm? You're from the{nl}9th... Aha, so you're{nl}the ones with the{nl}princess...{page}{nl}",
+  "en": "Hm? You're from the{nl}9th... Aha, so you're{nl}the ones with{nl}the princess...{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -762,7 +762,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "王女様、こいつらは、{nl}宮廷軍とは　名ばかり。{nl}恥さらしの　第９軍です。{nl}{page}こんな奴らとつきあっては{nl}いけません。{nl}さあ、{nl}お城へ　急ぎましょう。",
-  "en": "Your Highness, these{nl}people are Royal Army in{nl}name only. They are the{nl}9th Army, our disgrace.{page}{nl}You mustn't mix with the{nl}likes of them. Now, let{nl}us hurry back to the{nl}castle.",
+  "en": "Your Highness, these{nl}people are Royal Army in{nl}name only. They are the{nl}9th Army, our disgrace.{page}{nl}You mustn't mix with the{nl}likes of them. Now, let{nl}us hurry back to{nl}the castle.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -794,7 +794,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "イヤよ！{nl}私の用事は　まだ{nl}終わってないもの。{nl}{page}{player:0000}、{nl}一緒に　逃げて！",
-  "en": "No! I'm not finished{nl}with what I came to do.{page}{nl}{player:0000}, run away with{nl}me!",
+  "en": "No! I'm not finished{nl}with what I came to do.{page}{nl}{player:0000}, run away{nl}with me!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -890,7 +890,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ま、待て！{nl}誰か！{nl}９軍が　王女を{nl}さらって逃げるぞ！{page}{nl}誰かっ！{nl}奴らを{nl}取り押さえろっ！{nl}",
-  "en": "H-Halt! Somebody! The{nl}9th is kidnapping the{nl}princess!{page}{nl}Somebody! Seize them!{nl}",
+  "en": "H-Halt! Somebody! The{nl}9th is kidnapping{nl}the princess!{page}{nl}Somebody! Seize them!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -954,7 +954,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ～ん、{nl}報奨金　どかーんがぁ・・{nl}",
-  "en": "Waaah, my big fat{nl}reward...{nl}",
+  "en": "Waaah, my big{nl}fat reward...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1050,7 +1050,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が　襲われました。{nl}",
-  "en": "The village was{nl}attacked.{nl}",
+  "en": "The village{nl}was attacked.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1130,7 +1130,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "敵を２体倒していません。{nl}",
-  "en": "You have not defeated 2{nl}enemies.{nl}",
+  "en": "You have not defeated{nl}2 enemies.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1178,7 +1178,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "敵を２体倒しています。{nl}",
-  "en": "You have defeated 2{nl}enemies.{nl}",
+  "en": "You have defeated{nl}2 enemies.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1258,7 +1258,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}ファリーナの南、{nl}カペラの村か。{page}{nl}くくく、{nl}まったく、{nl}無鉄砲な王女様だぜ。{nl}{page}向こうから飛び込んで{nl}きてくれるとは、{nl}ありがたくて、涙が出る。{nl}",
-  "en": "Yeah. The village of{nl}Capella, south of{nl}Farina.{page}{nl}Heh heh heh. What a{nl}reckless princess.{page}{nl}She's jumping right into{nl}our arms. I'm so{nl}grateful I could cry.{nl}",
+  "en": "Yeah. The village of{nl}Capella, south{nl}of Farina.{page}{nl}Heh heh heh. What a{nl}reckless princess.{page}{nl}She's jumping right into{nl}our arms. I'm so{nl}grateful I could cry.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1354,7 +1354,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "サイクスのおっさんか。{nl}げっ、つ、強えじゃねえか。{nl}しかたねえ。{nl}マーティン、パーシバル、{nl}退くぞ！{nl}甘く見ない方がいいぞ。{nl}あいつが本気になったら、{nl}こんなもんじゃない。{nl}知ってるのか？サイクス。{nl}ああ。カーラインきっての弓使いと呼ばれた男だ。{nl}・・・{nl}",
-  "en": "Old Sykes, is it? Whoa,{nl}h-he's tough! Oh well.{nl}Martin, Percival, fall{nl}back!{page}{nl}Better not underestimate{nl}him. When he gets{nl}serious, he's a damn{nl}sight tougher than that.{page}{nl}You know him, Sykes?{page}{nl}Yeah. They used to call{nl}him the finest archer in{nl}Carline.{page}{nl}...{nl}",
+  "en": "Old Sykes, is it? Whoa,{nl}h-he's tough! Oh well.{nl}Martin, Percival,{nl}fall back!{page}{nl}Better not underestimate{nl}him. When he gets{nl}serious, he's a damn{nl}sight tougher than that.{page}{nl}You know him, Sykes?{page}{nl}Yeah. They used to call{nl}him the finest archer{nl}in Carline.{page}{nl}...{nl}",
   "max": null,
   "status": "done",
   "notes": ""

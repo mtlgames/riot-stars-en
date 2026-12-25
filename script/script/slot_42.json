@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お待たせっ！！{nl}さあ、何して遊ぶ？{page}",
-  "en": "Sorry for the wait! So,{nl}what do you want to{nl}play?{page}{nl}",
+  "en": "Sorry for the wait! So,{nl}what do you want{nl}to play?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -490,7 +490,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ブラックジャックは、{nl}カードの点数の合計を{nl}競うゲームよ！{nl}{page}合計点がディーラーよりも{nl}大きければ、勝ち。{nl}ただし、２１点を超えると{nl}無条件で負けになるの。{page}{nl}カードの点数は、{nl}絵札は全部１０点。{nl}Ａは　１点か１１点{nl}どちらで計算してもＯＫ。{page}{nl}ディーラーに勝ったら、{nl}賭けたメダルの倍の配当が{nl}もらえるわ。{nl}",
-  "en": "In blackjack, it's all{nl}about the total of your{nl}cards!{page}{nl}Beat the dealer's total{nl}and you win. But go over{nl}21 and you lose, no{nl}matter what.{page}{nl}Face cards are all worth{nl}10. An ace counts as 1{nl}or 11, whichever you{nl}like.{page}{nl}Beat the dealer and you{nl}win double the tokens{nl}you bet.{nl}",
+  "en": "In blackjack, it's all{nl}about the total of{nl}your cards!{page}{nl}Beat the dealer's total{nl}and you win. But go over{nl}21 and you lose, no{nl}matter what.{page}{nl}Face cards are all worth{nl}10. An ace counts as 1{nl}or 11, whichever{nl}you like.{page}{nl}Beat the dealer and you{nl}win double the tokens{nl}you bet.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ここでは、メダルの購入と{nl}メダルから景品への交換を{nl}やってるの。{page}",
-  "en": "Here you can buy tokens{nl}or trade them for{nl}prizes.{page}{nl}",
+  "en": "Here you can buy tokens{nl}or trade them{nl}for prizes.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1146,7 +1146,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "またのお越しを{nl}お待ちしてます！！{nl}",
-  "en": "Come back and see us{nl}soon!{nl}",
+  "en": "Come back and see{nl}us soon!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1290,7 +1290,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前らも、気を付けた方がいいぜ。{nl}あ～っ、またスッちまった。{nl}ついてねえなあ、まったく。{nl}私、景品のが欲しいの。{nl}{player_s:0000}、取ってきて。{nl}私のいうことが{nl}聞けないというのですか？{nl}・・・{nl}ありがとう！{nl}{player_s:0000}、私、喉がかわいたわ。{nl}何か飲む物を持ってきなさい。{nl}{player_s:0000}、{nl}これを使え。{nl}サイクス、これ、{nl}いったい、どこから？{nl}・・・・聞くな。{nl}それよりも、早く{nl}王女のところへ{nl}持っていけ。{nl}えっ、王女様が{nl}さ、王女様、{nl}城へ帰りましょう。{nl}",
-  "en": "You guys had better{nl}watch out too.{nl}Argh, cleaned out again.{nl}Just my damn luck.{page}{nl}I want that prize.{nl}{player_s:0000}, go and get it.{page}{nl}Are you saying you won't{nl}do as I tell you?{nl}...Thank you!{nl}{player_s:0000}, I'm thirsty.{page}{nl}Bring me a drink.{nl}{player_s:0000}, use this.{page}{nl}Sykes, where on earth{nl}did you get this?{nl}...Don't ask.{page}{nl}Just hurry up and take{nl}it to the princess.{nl}What? The princess is...{page}{nl}Come, Your Highness,{nl}let's go back to the{nl}castle.{nl}",
+  "en": "You guys had better{nl}watch out too.{nl}Argh, cleaned out again.{nl}Just my damn luck.{page}{nl}I want that prize.{nl}{player_s:0000}, go and get it.{page}{nl}Are you saying you won't{nl}do as I tell you?{nl}...Thank you!{nl}{player_s:0000}, I'm thirsty.{page}{nl}Bring me a drink.{nl}{player_s:0000}, use this.{page}{nl}Sykes, where on earth{nl}did you get this?{nl}...Don't ask.{page}{nl}Just hurry up and take{nl}it to the princess.{nl}What? The princess is...{page}{nl}Come, Your Highness,{nl}let's go back to{nl}the castle.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3258,7 +3258,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6234,7 +6234,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8410,7 +8410,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

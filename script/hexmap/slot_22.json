@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クレス隊長、来ました！{nl}",
-  "en": "Captain Cress, they're{nl}here!{nl}",
+  "en": "Captain Cress,{nl}they're here!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -122,7 +122,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フン、{nl}クレスは９軍と{nl}仲がよいらしいからな。{nl}{page}まあよいわ。{nl}これで、{nl}手柄を１人占め{nl}できるというものだ。{page}{nl}全軍、攻撃開始！{nl}奴らを血祭りに{nl}あげるのだ！！{nl}",
-  "en": "Hmph! I hear Cress is on{nl}good terms with the 9th.{page}{nl}Well, never mind. That{nl}means the glory is all{nl}mine.{page}{nl}All troops, attack! Make{nl}a bloody example of{nl}them!{nl}",
+  "en": "Hmph! I hear Cress is on{nl}good terms with the 9th.{page}{nl}Well, never mind. That{nl}means the glory is{nl}all mine.{page}{nl}All troops, attack! Make{nl}a bloody example{nl}of them!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -218,7 +218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}お前が帝国とつるんでいる{nl}という話は、本当なのか？",
-  "en": "{player:0000}, is it true{nl}what they say? That you{nl}are in league with the{nl}Empire?",
+  "en": "{player:0000}, is it true{nl}what they say? That you{nl}are in league with{nl}the Empire?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンドを？{nl}どういうことだ。{nl}",
-  "en": "Fernando? What do you{nl}mean?{nl}",
+  "en": "Fernando? What do{nl}you mean?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -506,7 +506,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ジェイク、{nl}砦を開けてやれ。",
-  "en": "Jake, open the fort for{nl}them.",
+  "en": "Jake, open the fort{nl}for them.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}の話、{nl}思い当たる節がある。{page}{nl}それに、こいつらは{nl}こんな念の入った{nl}嘘をつくような{nl}奴らではない。",
-  "en": "{player:0000}'s story fits{nl}with a few things I have{nl}noticed.{page}{nl}Besides, this lot could{nl}never come up with such{nl}an elaborate lie.",
+  "en": "{player:0000}'s story fits{nl}with a few things I{nl}have noticed.{page}{nl}Besides, this lot could{nl}never come up with such{nl}an elaborate lie.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "た、大変です！{nl}カーライン城が、{nl}フェルナンド将軍率いる{nl}２軍に占拠されました！",
-  "en": "T-Terrible news! General{nl}Fernando and the 2nd{nl}Army have seized Carline{nl}Castle!",
+  "en": "T-Terrible news! General{nl}Fernando and the 2nd{nl}Army have seized{nl}Carline Castle!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -794,7 +794,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェルナンドのことだ。{nl}取り巻きの連中に招集を{nl}かけているだろう。{nl}{page}{player:0000}、{nl}そいつらは{nl}私が食い止める。{nl}{page}９軍は、城に残っている{nl}リオン将軍と{nl}アルフレッドを{nl}援護してくれ。",
-  "en": "Knowing Fernando, he{nl}will have called in all{nl}his hangers-on.{page}{nl}{player:0000}, I will hold{nl}them off.{page}{nl}The 9th is to support{nl}General Lyon and Alfred.{nl}They are still at the{nl}castle.",
+  "en": "Knowing Fernando, he{nl}will have called in all{nl}his hangers-on.{page}{nl}{player:0000}, I will hold{nl}them off.{page}{nl}The 9th is to support{nl}General Lyon and Alfred.{nl}They are still at{nl}the castle.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -826,7 +826,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかった。{nl}クレス、{nl}ありがとう。",
-  "en": "Got it. Thank you,{nl}Cress.",
+  "en": "Got it. Thank{nl}you, Cress.",
   "max": null,
   "status": "done",
   "notes": ""

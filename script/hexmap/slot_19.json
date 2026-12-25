@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "随分と小さい国だな。",
-  "en": "Pretty small country,{nl}huh?",
+  "en": "Pretty small{nl}country, huh?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -186,7 +186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "森から、兵士が・・・！{nl}",
-  "en": "Soldiers, from the{nl}woods...!{nl}",
+  "en": "Soldiers, from{nl}the woods...!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ヒューゴー様、{nl}先発隊は、{nl}すでに位置についている{nl}ようです。",
-  "en": "Lord Hugo, it seems the{nl}vanguard is already in{nl}position.",
+  "en": "Lord Hugo, it seems the{nl}vanguard is already{nl}in position.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "できることなら{nl}隠れてやりすごしたいが、{nl}そうもいかんようだ。{page}{nl}後ろの部隊には、{nl}帝国兵が混じってやがる。{page}{nl}ここは、ファリーナの{nl}守備兵と協力して、{nl}奴らを撃退した方が{nl}よさそうだな。",
-  "en": "I'd love to hide and sit{nl}it out, but no such{nl}luck.{page}{nl}There's Imperial{nl}soldiers mixed in with{nl}that lot behind us.{page}{nl}I say we team up with{nl}Farina's guards and beat{nl}'em back.",
+  "en": "I'd love to hide and sit{nl}it out, but no{nl}such luck.{page}{nl}There's Imperial{nl}soldiers mixed in with{nl}that lot behind us.{page}{nl}I say we team up with{nl}Farina's guards and beat{nl}'em back.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -538,7 +538,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなた達は、{nl}カーラインの宮廷軍の{nl}方たちですね？{nl}{page}よかった・・・{nl}私は、ファリーナの{nl}自治官の使いの者です。{nl}{page}見ての通り、{nl}ファリーナには{nl}ほとんど守備兵が{nl}残っていません。{page}{nl}お願いです。{nl}あなた達のお力を{nl}貸していただけませんか？{nl}",
-  "en": "You are from the Royal{nl}Army of Carline, aren't{nl}you?{page}{nl}Thank goodness... I{nl}serve the Governor of{nl}Farina.{page}{nl}As you can see, Farina{nl}has hardly any guards{nl}left.{page}{nl}I beg you, would you{nl}lend us your strength?{nl}",
+  "en": "You are from the Royal{nl}Army of Carline,{nl}aren't you?{page}{nl}Thank goodness... I{nl}serve the Governor{nl}of Farina.{page}{nl}As you can see, Farina{nl}has hardly any{nl}guards left.{page}{nl}I beg you, would you{nl}lend us your strength?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "では、俺たちの指揮下に{nl}入ってもらえますか？{nl}",
-  "en": "Then will you put{nl}yourselves under our{nl}command?{nl}",
+  "en": "Then will you put{nl}yourselves under{nl}our command?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -650,7 +650,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あなた達は、{nl}カーラインの宮廷軍の{nl}方たちですね？{nl}{page}私は、{nl}ファリーナの衛兵隊長、{nl}ウルフと申します。{nl}{page}見ての通り、{nl}ファリーナには{nl}ほとんど守備兵が{nl}残っていません。{page}{nl}お願いです。{nl}あなた達のお力を{nl}貸していただけませんか？{nl}",
-  "en": "You are from the Royal{nl}Army of Carline, right?{page}{nl}I'm Wolf, captain of the{nl}guard here in Farina.{page}{nl}As you can see, Farina{nl}has hardly any guards{nl}left.{page}{nl}Please, will you lend us{nl}your strength?{nl}",
+  "en": "You are from the Royal{nl}Army of Carline, right?{page}{nl}I'm Wolf, captain of the{nl}guard here in Farina.{page}{nl}As you can see, Farina{nl}has hardly any{nl}guards left.{page}{nl}Please, will you lend us{nl}your strength?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -682,7 +682,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "では、俺たちの指揮下に{nl}入ってもらえますか？{nl}",
-  "en": "Then will you put{nl}yourselves under our{nl}command?{nl}",
+  "en": "Then will you put{nl}yourselves under{nl}our command?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -762,7 +762,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待ってください。{nl}あなた達は、{nl}カーラインの宮廷軍の{nl}方たちですね？{page}{nl}我々は、あなた達と{nl}戦う気はありません。{page}{nl}お願いです。{nl}傭兵団を撃退するために{nl}お力を{nl}貸していただけませんか？",
-  "en": "Please, wait. You are{nl}from the Royal Army of{nl}Carline, aren't you?{page}{nl}We have no wish to fight{nl}you.{page}{nl}I beg you, would you{nl}lend us your strength to{nl}drive off the{nl}mercenaries?",
+  "en": "Please, wait. You are{nl}from the Royal Army of{nl}Carline, aren't you?{page}{nl}We have no wish to{nl}fight you.{page}{nl}I beg you, would you{nl}lend us your strength to{nl}drive off{nl}the mercenaries?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -794,7 +794,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "では、俺たちの指揮下に{nl}入ってもらえますか？{nl}",
-  "en": "Then will you put{nl}yourselves under our{nl}command?{nl}",
+  "en": "Then will you put{nl}yourselves under{nl}our command?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1082,7 +1082,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あのカーライン兵は{nl}どうする？{nl}",
-  "en": "What about those Carline{nl}soldiers?{nl}",
+  "en": "What about those{nl}Carline soldiers?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1258,7 +1258,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ありがとうございました。{nl}私は、ファリーナの自治官{nl}フェリクスと申します。{nl}{page}本当に、あなたがたの{nl}援軍がなければ、{nl}今ごろはどうなって{nl}いたことか。",
-  "en": "Thank you so much. I am{nl}Felix, Governor of{nl}Farina.{page}{nl}Truly, without your{nl}reinforcements, I{nl}shudder to think where{nl}we would be now.",
+  "en": "Thank you so much. I am{nl}Felix, Governor{nl}of Farina.{page}{nl}Truly, without your{nl}reinforcements, I{nl}shudder to think where{nl}we would be now.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1290,7 +1290,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いえ、実を言うと、{nl}俺たち{nl}援軍に来たわけでは{nl}ないんです。{page}{nl}実は、ちょっと、{nl}別の用事があって・・・{nl}　{nl}",
-  "en": "Well, to be honest, we{nl}didn't actually come as{nl}reinforcements.{page}{nl}We were kind of here on{nl}other business...{nl}",
+  "en": "Well, to be honest, we{nl}didn't actually come{nl}as reinforcements.{page}{nl}We were kind of here on{nl}other business...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1418,7 +1418,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "名前は知らないのですが、{nl}燃えるように赤い宝石だと{nl}聞いています。{nl}",
-  "en": "I don't know its name,{nl}but I hear it's a jewel{nl}as red as a burning{nl}flame.",
+  "en": "I don't know its name,{nl}but I hear it's a jewel{nl}as red as a{nl}burning flame.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1450,7 +1450,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど、火の水晶を・・{page}{nl}しかし、申し訳ない。{nl}あれは、帝国の兵士が{nl}盗み出してしまって、{nl}ここにはないのです。{page}{nl}聞いた話では、{nl}その兵士も{nl}金の工面のために{nl}売り払ってしまったとか。{page}{nl}今ははたして、{nl}誰の手に{nl}渡っていることか・・・{nl}",
-  "en": "I see, the Fire{nl}Crystal...{page}{nl}But I am sorry. An{nl}Imperial soldier stole{nl}it, and it is no longer{nl}here.{page}{nl}From what I hear, that{nl}soldier was short of{nl}money and sold it off.{page}{nl}Who knows whose hands it{nl}is in now...{nl}",
+  "en": "I see, the{nl}Fire Crystal...{page}{nl}But I am sorry. An{nl}Imperial soldier stole{nl}it, and it is no{nl}longer here.{page}{nl}From what I hear, that{nl}soldier was short of{nl}money and sold it off.{page}{nl}Who knows whose hands it{nl}is in now...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1482,7 +1482,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "フェリクス様、{nl}火の水晶のことなら、{nl}わたくし、噂を聞いた{nl}ことがございます。",
-  "en": "Lord Felix, I have heard{nl}a rumor about the Fire{nl}Crystal.",
+  "en": "Lord Felix, I have heard{nl}a rumor about the{nl}Fire Crystal.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1546,7 +1546,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "火の水晶は、帝国兵が{nl}売り払った後、流れ流れて{nl}カバラという盗賊の{nl}手に渡ったと聞きます。{page}{nl}カバラという盗賊は{nl}珍しい物を盗んでは{nl}どこかに隠していた{nl}そうなのですが、{page}{nl}そのカバラも帝国に{nl}追われて、もう　{nl}この世にいないそうです。{nl}{page}マーベラスの街に{nl}このカバラの財宝を{nl}捜しているトレジャー{nl}ハンターがおります。{page}{nl}コーネフというのですが{nl}彼なら何か手がかりを{nl}知っていることと{nl}思います。",
-  "en": "They say that after it{nl}was sold, the Fire{nl}Crystal passed from hand{nl}to hand, and ended up{page}{nl}with a thief named{nl}Cabala.{page}{nl}Cabala stole rare things{nl}and hid them away{nl}somewhere.{page}{nl}But the Empire hunted{nl}him down, and it seems{nl}he is no longer alive.{page}{nl}In the town of Marvelas,{nl}there is a Treasure{nl}Hunter searching for{nl}Cabala's hoard.{page}{nl}His name is Konev. I'm{nl}sure he knows something{nl}that could help you.",
+  "en": "They say that after it{nl}was sold, the Fire{nl}Crystal passed from hand{nl}to hand, and ended up{page}{nl}with a thief{nl}named Cabala.{page}{nl}Cabala stole rare things{nl}and hid them{nl}away somewhere.{page}{nl}But the Empire hunted{nl}him down, and it seems{nl}he is no longer alive.{page}{nl}In the town of Marvelas,{nl}there is a Treasure{nl}Hunter searching for{nl}Cabala's hoard.{page}{nl}His name is Konev. I'm{nl}sure he knows something{nl}that could help you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1642,7 +1642,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ええ。何度か{nl}会ったことがあります。{nl}",
-  "en": "Yes. We've met a few{nl}times.{nl}",
+  "en": "Yes. We've met a{nl}few times.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1786,7 +1786,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ソロン！？{nl}ソロンじゃねぇか！！",
-  "en": "Solon!? Solon, is that{nl}you!?",
+  "en": "Solon!? Solon, is{nl}that you!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1850,7 +1850,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ソロン、探したぜ。{nl}まさか、帝国の兵士に{nl}なっているとはな。{nl}{page}俺が来たからには、{nl}もう、帝国なんかに{nl}義理立てする必要はねえ。{nl}{page}また、{nl}昔みたいに{nl}一緒に戦おう。{nl}",
-  "en": "I've been looking all{nl}over for you, Solon.{nl}Never figured you'd be{nl}an Imperial soldier.{page}{nl}Well, I'm here now. You{nl}don't owe the Empire a{nl}thing anymore.{page}{nl}Let's fight side by side{nl}again, like the old{nl}days.{nl}",
+  "en": "I've been looking all{nl}over for you, Solon.{nl}Never figured you'd be{nl}an Imperial soldier.{page}{nl}Well, I'm here now. You{nl}don't owe the Empire a{nl}thing anymore.{page}{nl}Let's fight side by side{nl}again, like the{nl}old days.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

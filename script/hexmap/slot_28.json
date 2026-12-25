@@ -122,7 +122,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うふふふ。{nl}見つけた・・・・。{page}{nl}あれが、トレーズを{nl}倒した人間どもね。{nl}どれほどの力を持ってるか{nl}見せてもらおうじゃない。",
-  "en": "Hee hee hee. Found{nl}them...{page}{nl}So those are the humans{nl}who beat Treize. Let's{nl}see just how strong they{nl}are.",
+  "en": "{nl}Hee hee hee.{nl}Found them...{page}{nl}So those are the humans{nl}who beat Treize. Let's{nl}see just how strong{nl}they are.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -186,7 +186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "地面が・・・{nl}崩れていく・・・。",
-  "en": "The ground... It's{nl}crumbling...",
+  "en": "The ground...{nl}It's crumbling...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -218,7 +218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "空間融合の魔法よ。{nl}この渓谷は、{nl}もうすぐ亜空間に{nl}飲み込まれるの。",
-  "en": "It's space fusion magic.{nl}Pretty soon subspace{nl}will swallow this whole{nl}gorge.",
+  "en": "It's space fusion magic.{nl}Pretty soon subspace{nl}will swallow this{nl}whole gorge.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ティミー、時間は？{nl}",
-  "en": "Timmie, how long have we{nl}got?{nl}",
+  "en": "Timmie, how long have{nl}we got?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あと、２０分って{nl}ところね。{nl}",
-  "en": "About twenty minutes{nl}left!{nl}",
+  "en": "About twenty{nl}minutes left!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -714,7 +714,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ざぁーんねん、{nl}タイムアウトよ。{page}{nl}でも、あんたたち、{nl}最高だったわ。{nl}必死な顔しちゃって、{nl}おかしいったらなかった。{page}{nl}じゃあね。{nl}お眠りなさい、{nl}永遠の闇の中でね。{nl}",
-  "en": "Aww, too bad! Time's up!{page}{nl}But you were just{nl}wonderful. Those{nl}desperate little faces!{page}{nl}I couldn't stop{nl}laughing.{page}{nl}Bye-bye, now. Sleep{nl}tight, in the dark,{nl}forever.{nl}",
+  "en": "Aww, too bad! Time's up!{page}{nl}But you were just{nl}wonderful. Those{nl}desperate little faces!{page}{nl}I couldn't{nl}stop laughing.{page}{nl}Bye-bye, now. Sleep{nl}tight, in the{nl}dark, forever.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -842,7 +842,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あちゃ、ほんとに{nl}逃げちゃったじゃない。{nl}ちょっと{nl}条件が甘すぎたかな？{page}{nl}まあいいわ。{nl}どうせ、あいつらは{nl}この島から{nl}逃げられないんだもの。{page}{nl}楽しみは、あとに{nl}とっておかなくっちゃね。{nl}　{nl}",
-  "en": "Whoops, they really did{nl}get away. Was I too easy{nl}on them?{page}{nl}Oh well. It's not like{nl}they can get off this{nl}island.{page}{nl}A girl should save the{nl}best for last.{nl}",
+  "en": "Whoops, they really did{nl}get away. Was I too easy{nl}on them?{page}{nl}Oh well. It's not like{nl}they can get off{nl}this island.{page}{nl}A girl should save the{nl}best for last.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

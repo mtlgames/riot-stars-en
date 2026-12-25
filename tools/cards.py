@@ -81,10 +81,11 @@ def terrain(boxes, out):
 
 
 def victory(boxes, out):
-    item = "801c0d1c=0b,80115934=0000,801157f8=01,80115ddc=00,80116130=01,80115924=05"
+    item = "801c0d1c=0b,80115934=0000,801157f8=01,80115ddc=00,80116130=01,80115f30=ff,80115924="
     got = [(t, p) for t, p in window(boxes, "victory_cond") if not t.startswith("Victory{nl}")]
-    yield "battle", [], closing([(f"v{i:03d}", f"{table(0x800F3998, 45)},{poke},{item}", [], 70, [t])
-                                 for i, (t, poke) in enumerate(got)])
+    stage = {t: int(e["id"][-3:]) for t, e in boxes["victory_cond"].items()}  # its bonus prizes are drawn beside the text
+    yield "battle", [], closing([(f"v{stage[t]:03d}", f"{table(0x800F3998, 45)},{poke},{item}{stage[t]:02x}", [], 70, [t])
+                                 for t, poke in got])
 
 
 def skill(boxes, out):

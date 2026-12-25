@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あなた方に　神の恵みの{nl}あらんことを。",
-  "en": "May God's grace be with{nl}you.",
+  "en": "May God's grace be{nl}with you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -122,7 +122,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何か　様子がおかしいよ。{nl}早く　行った方が{nl}いいみたい。",
-  "en": "Something's funny here.{nl}I think we'd better{nl}hurry!",
+  "en": "Something's funny here.{nl}I think we'd{nl}better hurry!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2442,7 +2442,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どのフラグを{nl}操作しますか？{nl}{page}",
-  "en": "Which flag will you{nl}change?{page}{nl}",
+  "en": "Which flag will{nl}you change?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""

@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "扉に札がかかっている・・{page}",
-  "en": "There's a sign on the{nl}door...{page}{nl}",
+  "en": "There's a sign on{nl}the door...{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -266,7 +266,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかしながら、{nl}保険金の対象となった方は{nl}いらっしゃらない{nl}ようですね。{page}",
-  "en": "However, it would appear{nl}that nobody qualifies{nl}for a payment at{nl}present.{page}{nl}",
+  "en": "However, it would appear{nl}that nobody qualifies{nl}for a payment{nl}at present.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -346,7 +346,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0001}ジュエルと{nl}スーパージュエル{player_s:0002}個に{nl}なります。{nl}お確かめ下さいませ。",
-  "en": "That comes to{nl}{player_s:0001} Jewels and{nl}{player_s:0002} Super{nl}Jewel(s).{page}{nl}Kindly check the amount.",
+  "en": "That comes to{nl}{player_s:0001} Jewels{nl}and {player_s:0002}{nl}Super Jewel(s).{page}{nl}Kindly check the amount.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "こちらでは、{nl}王国宮廷軍との{nl}提携により、{nl}{page}不幸にもこの世を去られた{nl}兵士の方々の　慰霊金を{nl}お支払いさせて{nl}いただいております。{page}{nl}金額は、{nl}その方のレベルに合わせて{nl}こちらの方で　自動的に{nl}算定いたします。{page}{nl}複数の方が　なくなられた{nl}場合には、合計金額のみを{nl}呈示させていただきます。{nl}ご了承下さい。{page}",
-  "en": "Here, in partnership{nl}with the kingdom's Royal{nl}Army, we pay condolence{nl}money for those soldiers{page}{nl}who have so sadly{nl}departed this world.{page}{nl}We calculate the amount{nl}automatically, according{nl}to the level of the{nl}departed.{page}{nl}Should more than one{nl}have passed away, we{nl}present only the total.{page}{nl}We beg your{nl}understanding.{page}{nl}",
+  "en": "Here, in partnership{nl}with the kingdom's Royal{nl}Army, we pay condolence{nl}money for those soldiers{page}{nl}who have so sadly{nl}departed this world.{page}{nl}We calculate the amount{nl}automatically, according{nl}to the level of{nl}the departed.{page}{nl}Should more than one{nl}have passed away, we{nl}present only the total.{page}{nl}We beg{nl}your understanding.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -474,7 +474,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お分かり{nl}いただけましたか？{nl}",
-  "en": "Was that quite clear,{nl}sir?{nl}",
+  "en": "Was that quite{nl}clear, sir?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -650,7 +650,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ありがとうございました。{nl}世の中、一寸先は闇。{nl}またの　お越しを{nl}お待ちしております。",
-  "en": "Thank you very much. One{nl}never knows what{nl}tomorrow brings, does{nl}one?{page}{nl}We look forward to your{nl}next visit.",
+  "en": "Thank you very much. One{nl}never knows what{nl}tomorrow brings,{nl}does one?{page}{nl}We look forward to your{nl}next visit.",
   "max": null,
   "status": "done",
   "notes": ""

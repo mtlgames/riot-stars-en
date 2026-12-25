@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "館の中は{nl}静まりかえっている・・・。{nl}",
-  "en": "The mansion is dead{nl}quiet...{nl}",
+  "en": "The mansion is{nl}dead quiet...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -202,7 +202,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どの子に　する？{nl}",
-  "en": "Which cutie would you{nl}like?{nl}",
+  "en": "Which cutie would{nl}you like?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -586,7 +586,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あら、欲張りね。{nl}もう　これ以上は{nl}仲間を　加えられない{nl}みたいよ。{page}{nl}残念だけど、{nl}またの機会にね！",
-  "en": "My, aren't you greedy?{nl}It looks like you can't{nl}take on any more{nl}companions.{page}{nl}Too bad. Some other{nl}time, boys!",
+  "en": "My, aren't you greedy?{nl}It looks like you can't{nl}take on any{nl}more companions.{page}{nl}Too bad. Some other{nl}time, boys!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -634,7 +634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ありがと。{nl}また来てね。{nl}",
-  "en": "Thanks. Come again,{nl}cutie.{nl}",
+  "en": "Thanks. Come{nl}again, cutie.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -682,7 +682,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よう、兄さん。{nl}ハッピーかい？{nl}ハハッ。この不景気じゃ{nl}ハッピーなわけ　ねえか。{page}{nl}ここは　オイラの{nl}ネグラさ！{nl}なあ、なんか{nl}いい仕事　ねえかな？{page}{nl}ハハッ。この不景気じゃ{nl}いい仕事なんて{nl}あるわけ　ねえか。{nl}",
-  "en": "Hey there, pal! You{nl}happy? Haha! In a slump{nl}like this, who would be?{page}{nl}This is my den! Say,{nl}know of any good jobs{nl}going?{page}{nl}Haha! In a slump like{nl}this, as if there'd be{nl}any good jobs!{nl}",
+  "en": "Hey there, pal! You{nl}happy? Haha! In a slump{nl}like this, who would be?{page}{nl}This is my den! Say,{nl}know of any good{nl}jobs going?{page}{nl}Haha! In a slump like{nl}this, as if there'd be{nl}any good jobs!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -730,7 +730,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "館の中は{nl}静まりかっている・・・。{nl}{page}",
-  "en": "The mansion is dead{nl}quiet...{page}{nl}",
+  "en": "The mansion is{nl}dead quiet...{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1066,7 +1066,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "暗闇に　何かが光る。{page}{nl}『おどりこの指輪』を{nl}発見した！！{nl}",
-  "en": "Something gleams in the{nl}dark.{page}{nl}You found the 'Dancer's{nl}Ring'!{nl}",
+  "en": "Something gleams in{nl}the dark.{page}{nl}You found the{nl}'Dancer's Ring'!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1114,7 +1114,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "館の中は{nl}静まりかっている・・・。。{nl}見たところ{nl}何もなさそうだ。",
-  "en": "The mansion is dead{nl}quiet... There doesn't{nl}seem to be anything{nl}here.",
+  "en": "The mansion is dead{nl}quiet... There doesn't{nl}seem to be{nl}anything here.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1162,7 +1162,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "館の中は{nl}静寂に　包まれている・・。{page}",
-  "en": "Silence hangs over the{nl}mansion...{page}{nl}",
+  "en": "Silence hangs over{nl}the mansion...{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1194,7 +1194,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ねえ、{player_s:0000}、{nl}何だか、とっても{nl}不気味なんだけど・・・。{nl}{page}引き返さない？{nl}",
-  "en": "Look, {player_s:0000}, this{nl}place is giving me the{nl}creeps...{page}{nl}Can't we turn back?{nl}",
+  "en": "Um, {player_s:0000}, this place{nl}is giving me{nl}the creeps...{page}{nl}Can't we turn back?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ううっ・・・。{nl}そう答えるような{nl}気は　してたけど・・・。{nl}{page}好奇心のつよい仲間を{nl}もつと、ふこうよね。{page}",
-  "en": "Urgh... I had a feeling{nl}you'd say that...{page}{nl}It's such bad luck,{nl}having overly curious{nl}friends.{page}{nl}",
+  "en": "Urgh... I had a feeling{nl}you'd say that...{page}{nl}It's such bad luck,{nl}having overly{nl}curious friends.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1418,7 +1418,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あんまり、{nl}めぼしい物は{nl}ないみたい。{nl}{page}鍵のかかってる　とびらが{nl}多いから、{nl}何か　あるとしたら{nl}その中だと思うんだけど。{page}{nl}今のところ、{nl}どうしようも　ないわね。",
-  "en": "Doesn't look like{nl}there's much worth{nl}taking.{page}{nl}Lots of the doors are{nl}locked. If there is{nl}something, I bet it's{nl}behind one of those.{page}{nl}Nothing we can do about{nl}it for now, though.",
+  "en": "Doesn't look like{nl}there's much{nl}worth taking.{page}{nl}Lots of the doors are{nl}locked. If there is{nl}something, I bet it's{nl}behind one of those.{page}{nl}Nothing we can do about{nl}it for now, though.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1466,7 +1466,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}、{nl}指輪が　落ちてたよ。{nl}{page}あら？この指輪、{nl}星の紋章がある・・・。{nl}これって、踊り子さんの{nl}指輪だよ、きっと！{page}{nl}急いで、リムローズに{nl}返しに行かなきゃ！",
-  "en": "{player_s:0000}, there was a{nl}ring on the floor.{page}{nl}Huh? This ring has a{nl}star crest... It's gotta{nl}be that dancer's ring!{page}{nl}We've gotta hurry to{nl}Limrose and give it{nl}back!",
+  "en": "{player_s:0000}, there was a{nl}ring on the floor.{page}{nl}Huh? This ring has a{nl}star crest... It's gotta{nl}be that dancer's ring!{page}{nl}We've gotta hurry to{nl}Limrose and give{nl}it back!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1594,7 +1594,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "館の中は{nl}静寂に　包まれている・・。{page}",
-  "en": "Silence hangs over the{nl}mansion...{page}{nl}",
+  "en": "Silence hangs over{nl}the mansion...{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1626,7 +1626,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ねえ、{player_s:0000}、{nl}何だか、とっても{nl}不気味なんだけど・・・。{nl}{page}引き返さない？{nl}",
-  "en": "Look, {player_s:0000}, this{nl}place is giving me the{nl}creeps...{page}{nl}Can't we turn back?{nl}",
+  "en": "Um, {player_s:0000}, this place{nl}is giving me{nl}the creeps...{page}{nl}Can't we turn back?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1754,7 +1754,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ううっ・・・。{nl}そう答えるような{nl}気は　してたけど・・・。{nl}{page}好奇心のつよい仲間を{nl}もつと、ふこうよね。{page}",
-  "en": "Urgh... I had a feeling{nl}you'd say that...{page}{nl}It's such bad luck,{nl}having overly curious{nl}friends.{page}{nl}",
+  "en": "Urgh... I had a feeling{nl}you'd say that...{page}{nl}It's such bad luck,{nl}having overly{nl}curious friends.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1850,7 +1850,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あんまり、{nl}めぼしい物は{nl}ないみたい。{nl}{page}鍵のかかってる　とびらが{nl}多いから、{nl}何か　あるとしたら{nl}その中だと思うんだけど。{page}{nl}今のところ、{nl}どうしようも　ないわね。",
-  "en": "Doesn't look like{nl}there's much worth{nl}taking.{page}{nl}Lots of the doors are{nl}locked. If there is{nl}something, I bet it's{nl}behind one of those.{page}{nl}Nothing we can do about{nl}it for now, though.",
+  "en": "Doesn't look like{nl}there's much{nl}worth taking.{page}{nl}Lots of the doors are{nl}locked. If there is{nl}something, I bet it's{nl}behind one of those.{page}{nl}Nothing we can do about{nl}it for now, though.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1994,7 +1994,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あら、アイテムが{nl}いっぱいだよ。{nl}少し減らしてから{nl}また　来ようね。",
-  "en": "Oh, we can't carry any{nl}more items. Let's get{nl}rid of a few and come{nl}back.",
+  "en": "Oh, we can't carry any{nl}more items. Let's get{nl}rid of a few and{nl}come back.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3882,7 +3882,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6858,7 +6858,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9034,7 +9034,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

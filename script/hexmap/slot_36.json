@@ -250,7 +250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "とりあえず{nl}倒したのはいいけど、{nl}この後、どうすりゃ{nl}いいんだろう。",
-  "en": "OK, we beat it. But what{nl}are we supposed to do{nl}now?",
+  "en": "OK, we beat it. But what{nl}are we supposed to{nl}do now?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ、{player:0000}！{nl}『かげの石版』から、{nl}光が・・・",
-  "en": "Oh, {player:0000}! The{nl}'Shadow Tablet' is{nl}glowing...",
+  "en": "Oh, {player:0000}! The{nl}'Shadow Tablet'{nl}is glowing...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -538,7 +538,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ティミー、{nl}わかるのか？{nl}",
-  "en": "Timmie, you understand{nl}it?{nl}",
+  "en": "Timmie, you{nl}understand it?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ごめんなさい。{nl}今のは、ウソだけど。{page}{nl}でも、きっと{nl}そういう風なことを{nl}言ってるんだよ。{nl}{page}だって、さっきより{nl}目の光が{nl}やさしくなったもん。{nl}",
-  "en": "Sorry. I made that up.{page}{nl}But I bet it's saying{nl}something like that!{page}{nl}I mean, its eyes look{nl}sooo much kinder than{nl}before.{nl}",
+  "en": "Sorry. I made that up.{page}{nl}But I bet it's saying{nl}something like that!{page}{nl}I mean, its eyes look{nl}sooo much kinder{nl}than before.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

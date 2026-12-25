@@ -282,7 +282,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}{nl}ノロね？{nl}{page}{player_s:0001}ジュエル{nl}になるが、いいノロか？{nl}",
-  "en": "You want the{nl}{player_s:0003} then,{nl}eh?{page}{nl}That is {player_s:0001}{nl}Jewels. All right, eh?{nl}",
+  "en": "You want{nl}the {player_s:0003}{nl}then, eh?{page}{nl}That is {player_s:0001}{nl}Jewels. All right, eh?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -362,7 +362,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "大事にするノロよ！！{nl}{page}",
-  "en": "Take good care of it,{nl}yup!{page}{nl}",
+  "en": "Take good care of{nl}it, yup!{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -554,7 +554,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どの品を{nl}売ってくれるノロ？{nl}",
-  "en": "What are you selling me,{nl}eh?{nl}",
+  "en": "What are you selling{nl}me, eh?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}{nl}ノロか？{nl}{page}そいつなら、{nl}{player_s:0001}ジュエルで{nl}引き取るけど{nl}いいノロか？{nl}",
-  "en": "Selling the{nl}{player_s:0003} then?{nl}I'll take that off your{nl}hands.{page}{nl}{player_s:0001} Jewels.{nl}All right, eh?{nl}",
+  "en": "Selling the{nl}{player_s:0003} then?{nl}I'll take that off{nl}your hands.{page}{nl}{player_s:0001} Jewels.{nl}All right, eh?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -826,7 +826,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ノロ？{nl}売れるものを　持ってない{nl}みたいノロよ？{page}",
-  "en": "Eh? Looks like you've{nl}got nothing to sell,{nl}yup.{page}{nl}",
+  "en": "Eh? Looks like you've{nl}got nothing to{nl}sell, yup.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3050,7 +3050,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6026,7 +6026,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8202,7 +8202,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

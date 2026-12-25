@@ -330,7 +330,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "効果音のＯＮ・ＯＦＦを{nl}切り替えます",
-  "en": "Turn the sound effects on or{nl}off.",
+  "en": "Turn the sound effects on{nl}or off.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1098,7 +1098,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ユニットリーダーを{nl}削除することはできません。",
-  "en": "A unit leader cannot be{nl}dismissed.",
+  "en": "A unit leader cannot{nl}be dismissed.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1450,7 +1450,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このキャラクターは{nl}ユニットリーダーになれません。",
-  "en": "This character cannot be a unit{nl}leader.",
+  "en": "This character cannot be a{nl}unit leader.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1866,7 +1866,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このキャラクターは{nl}回復する必要がありません。",
-  "en": "This character does not need{nl}healing.",
+  "en": "This character does not{nl}need healing.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1962,7 +1962,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "機械兵をレベルアップすることは{nl}できません。",
-  "en": "You cannot level up an{nl}automaton.",
+  "en": "You cannot level up{nl}an automaton.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2250,7 +2250,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "キャラクターのクラスチェンジを{nl}行います。",
-  "en": "Perform a class change for a{nl}character.",
+  "en": "Perform a class change for{nl}a character.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2410,7 +2410,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "耐久力。物理防御力に関係する。",
-  "en": "Vitality. Affects physical{nl}defense.",
+  "en": "Vitality. Affects{nl}physical defense.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3114,7 +3114,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このキャラクターには、{nl}使用できません。",
-  "en": "It cannot be used on this{nl}character.",
+  "en": "It cannot be used on{nl}this character.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3178,7 +3178,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "これ以上、ＳＳ技能は{nl}修得できません。",
-  "en": "No more SS skills can be{nl}learned.",
+  "en": "No more SS skills can{nl}be learned.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3306,7 +3306,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "アイテムストックに{nl}アイテムがありません。",
-  "en": "There are no items in your item{nl}stock.",
+  "en": "There are no items in your{nl}item stock.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3370,7 +3370,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "このキャラクターは{nl}クラスチェンジできません。",
-  "en": "This character cannot change{nl}class.",
+  "en": "This character cannot{nl}change class.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4970,7 +4970,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7946,7 +7946,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -10122,7 +10122,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13850,7 +13850,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "街や土地の　情報が{nl}知りたいときは、{nl}△ボタンを押してね。{nl}私が教えてあげる。",
-  "en": "When you want to know{nl}about a town or a place,{nl}press the Triangle{nl}button.{page}{nl}I'll tell you all about{nl}it!",
+  "en": "When you want to know{nl}about a town or a place,{nl}press the{nl}Triangle button.{page}{nl}I'll tell you all{nl}about it!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13898,7 +13898,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここには、{nl}ホビット族の村があるの。{nl}静かでのんびりした所ね。{page}{nl}てーこく軍も{nl}こんなところには{nl}来ないんじゃないかな。{nl}",
-  "en": "There's a hobbit village{nl}here. It's nice and{nl}quiet and sooo{nl}laid-back.{page}{nl}I bet even the Empire{nl}won't bother with a{nl}place like this.{nl}",
+  "en": "There's a hobbit village{nl}here. It's nice and{nl}quiet and{nl}sooo laid-back.{page}{nl}I bet even the Empire{nl}won't bother with a{nl}place like this.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14234,7 +14234,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "リムローズって言えば{nl}カジノよ、カジノ。{nl}明るくて　にぎやかで{nl}わたし、だあーいすき！",
-  "en": "Limrose means casino!{nl}Casino! It's bright and{nl}it's lively and I looove{nl}it!",
+  "en": "Limrose means casino!{nl}Casino! It's bright and{nl}it's lively and I{nl}looove it!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14378,7 +14378,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "川と山に　囲まれた、{nl}なんこーふらくの砦よ。{nl}ここが　落ちるようだと{nl}カーラインも危ないよね。",
-  "en": "A fort with rivers and{nl}mountains all around.{nl}It's im-preg-na-ble!{page}{nl}If this one falls,{nl}Carline's in trouble{nl}too.",
+  "en": "A fort with rivers and{nl}mountains all around.{nl}It's im-preg-na-ble!{page}{nl}If this one falls,{nl}Carline's in{nl}trouble too.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14522,7 +14522,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "おおきな港があってねー、{nl}毎日　たくさんの商品が{nl}運ばれて来るんだ。{nl}買い物するなら、ここね。",
-  "en": "There's a great big{nl}port, and tons of goods{nl}come in every day.{page}{nl}If you wanna shop, shop{nl}here!",
+  "en": "There's a great big{nl}port, and tons of goods{nl}come in every day.{page}{nl}If you wanna shop,{nl}shop here!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14570,7 +14570,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ホビットくんたちの村ね。{nl}あの子たち　器用だから、{nl}時々　すごい武器を{nl}作ってたりするよ。",
-  "en": "It's the hobbits'{nl}village.{page}{nl}They're good with their{nl}hands, so sometimes they{nl}make amazing weapons!",
+  "en": "It's the{nl}hobbits' village.{page}{nl}They're good with their{nl}hands, so sometimes they{nl}make amazing weapons!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14666,7 +14666,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "変な　おじいさんが{nl}住み着いてる　ほこらよ。{nl}「生き返りの秘法」なんて{nl}本当に　あるのかなあ。",
-  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}\"Art of Revival\".",
+  "en": "It's a shrine where some{nl}weird old man's{nl}moved in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}\"Art of Revival\".",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14810,7 +14810,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ホントに　行っちゃうの？{nl}やっぱり　{nl}トカゲは　いやだな。",
-  "en": "Are you really gonna go?{nl}I still can't stand{nl}lizards...",
+  "en": "Are you really gonna go?{nl}I still can't{nl}stand lizards...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15242,7 +15242,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの城下町って、{nl}必要なお店が　とりあえず{nl}一通り　そろってるから、{nl}便利だよ。",
-  "en": "The castle town here is{nl}handy. It's got pretty{nl}much every shop you{nl}need.",
+  "en": "The castle town here is{nl}handy. It's got pretty{nl}much every shop{nl}you need.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15530,7 +15530,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここに　ほーせきが{nl}あるんだって。",
-  "en": "They say there's a jewel{nl}here!",
+  "en": "They say there's a{nl}jewel here!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15578,7 +15578,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "たからさがしって、{nl}わくわくするよね！",
-  "en": "Treasure hunts are sooo{nl}exciting!",
+  "en": "Treasure hunts are{nl}sooo exciting!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15626,7 +15626,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "それにしても、{nl}わたしたちって、{nl}よく　味方に{nl}追いかけられるよね。",
-  "en": "You know, we sure do get{nl}chased by our own side a{nl}lot.",
+  "en": "You know, we sure do get{nl}chased by our own side{nl}a lot.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15866,7 +15866,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "リムローズって言えば{nl}カジノよ、カジノ。{nl}明るくて　にぎやかで{nl}わたし、だあーいすき！",
-  "en": "Limrose means casino!{nl}Casino! It's bright and{nl}it's lively and I looove{nl}it!",
+  "en": "Limrose means casino!{nl}Casino! It's bright and{nl}it's lively and I{nl}looove it!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16010,7 +16010,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "川と山に　囲まれた、{nl}なんこーふらくの砦よ。{nl}ここが　落ちるようだと{nl}カーラインも危ないよね。",
-  "en": "A fort with rivers and{nl}mountains all around.{nl}It's im-preg-na-ble!{page}{nl}If this one falls,{nl}Carline's in trouble{nl}too.",
+  "en": "A fort with rivers and{nl}mountains all around.{nl}It's im-preg-na-ble!{page}{nl}If this one falls,{nl}Carline's in{nl}trouble too.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16154,7 +16154,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "おおきな港があってねー、{nl}毎日　たくさんの商品が{nl}運ばれて来るんだ。{nl}買い物するなら、ここね。",
-  "en": "There's a great big{nl}port, and tons of goods{nl}come in every day.{page}{nl}If you wanna shop, shop{nl}here!",
+  "en": "There's a great big{nl}port, and tons of goods{nl}come in every day.{page}{nl}If you wanna shop,{nl}shop here!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16202,7 +16202,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ホビットくんたちの村ね。{nl}あの子たち　器用だから、{nl}時々　すごい武器を{nl}作ってたりするよ。",
-  "en": "It's the hobbits'{nl}village.{page}{nl}They're good with their{nl}hands, so sometimes they{nl}make amazing weapons!",
+  "en": "It's the{nl}hobbits' village.{page}{nl}They're good with their{nl}hands, so sometimes they{nl}make amazing weapons!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16298,7 +16298,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "変な　おじいさんが{nl}住み着いてる　ほこらよ。{nl}「生き返りの秘法」なんて{nl}本当に　あるのかなあ。",
-  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}\"Art of Revival\".",
+  "en": "It's a shrine where some{nl}weird old man's{nl}moved in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}\"Art of Revival\".",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16634,7 +16634,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "魔族たちの根城ね。{nl}それにしても、{nl}あいつら　強すぎるよぉ。{nl}勝てっこないよ！",
-  "en": "It's the demons' lair.{nl}But they're way too{nl}strong! We'll never beat{nl}them!",
+  "en": "It's the demons' lair.{nl}But they're way too{nl}strong! We'll never{nl}beat them!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17114,7 +17114,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "何だか、みょうに{nl}静かな街だよ。",
-  "en": "This town's weirdly{nl}quiet.",
+  "en": "This town's{nl}weirdly quiet.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17210,7 +17210,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あー、なつかしいな。{nl}わたしたちの国よ！{nl}ヘルファーなんかに{nl}ぜったいに渡さないから！",
-  "en": "Aah, this takes me back.{nl}It's our country! No way{nl}are we giving it to{nl}Helfer!",
+  "en": "Aah, this takes me back.{nl}It's our country! No way{nl}are we giving it{nl}to Helfer!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17258,7 +17258,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "久しぶりの、{nl}リムローズの街ね。{nl}みんな、無事だと{nl}いいけど・・・。",
-  "en": "Limrose! It's been so{nl}long. I hope everyone's{nl}safe...",
+  "en": "Limrose! It's been so{nl}long. I hope{nl}everyone's safe...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17498,7 +17498,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ついに　ヘルファーを{nl}追いつめたわ！！",
-  "en": "We've finally got Helfer{nl}cornered!",
+  "en": "We've finally got{nl}Helfer cornered!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17546,7 +17546,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "リムローズって言えば{nl}カジノよ、カジノ。{nl}明るくて　にぎやかで{nl}わたし、だあーいすき！",
-  "en": "Limrose means casino!{nl}Casino! It's bright and{nl}it's lively and I looove{nl}it!",
+  "en": "Limrose means casino!{nl}Casino! It's bright and{nl}it's lively and I{nl}looove it!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17834,7 +17834,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ここの港に着いた品物は、{nl}ぜーんぶ{nl}ヘルファーの　親衛隊が{nl}持ってっちゃうんだって。",
-  "en": "They say Helfer's guard{nl}grabs every last thing{nl}that comes into this{nl}harbor.",
+  "en": "They say Helfer's guard{nl}grabs every last thing{nl}that comes into{nl}this harbor.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17866,7 +17866,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "{nl}ゆるせないよね！",
-  "en": "That's just{nl}unforgivable!",
+  "en": "{nl}That's{nl}just unforgivable!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17914,7 +17914,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "ホビットくんたちの村ね。{nl}あの子たち　器用だから、{nl}時々　すごい武器を{nl}作ってたりするよ。",
-  "en": "It's the hobbits'{nl}village.{page}{nl}They're good with their{nl}hands, so sometimes they{nl}make amazing weapons!",
+  "en": "It's the{nl}hobbits' village.{page}{nl}They're good with their{nl}hands, so sometimes they{nl}make amazing weapons!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18010,7 +18010,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "変な　おじいさんが{nl}住み着いてる　ほこらよ。{nl}「生き返りの秘法」なんて{nl}本当に　あるのかなあ。",
-  "en": "It's a shrine where some{nl}weird old man's moved{nl}in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}\"Art of Revival\".",
+  "en": "It's a shrine where some{nl}weird old man's{nl}moved in.{page}{nl}I wonder if there really{nl}is such a thing as the{nl}\"Art of Revival\".",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18058,7 +18058,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "そこは　てーこく軍に{nl}占領されてるから、{nl}近づくと　あぶないよ。",
-  "en": "The Empire took over{nl}that place, so don't get{nl}too close! It's{nl}dangerous!",
+  "en": "The Empire took over{nl}that place, so don't get{nl}too close!{nl}It's dangerous!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18106,7 +18106,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、西の森を{nl}抜けなきゃね。",
-  "en": "First we've gotta get{nl}through the woods to the{nl}west.",
+  "en": "First we've gotta get{nl}through the woods to{nl}the west.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18490,7 +18490,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "今、お城に戻るのは、{nl}危険だよ。",
-  "en": "It's dangerous to go{nl}back to the castle right{nl}now.",
+  "en": "It's dangerous to go{nl}back to the castle{nl}right now.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18682,7 +18682,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "We've gotta get ashore{nl}first!{nl}",
+  "en": "We've gotta get{nl}ashore first!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18778,7 +18778,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "We've gotta get ashore{nl}first!{nl}",
+  "en": "We've gotta get{nl}ashore first!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18826,7 +18826,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "We've gotta get ashore{nl}first!{nl}",
+  "en": "We've gotta get{nl}ashore first!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18922,7 +18922,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "We've gotta get ashore{nl}first!{nl}",
+  "en": "We've gotta get{nl}ashore first!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18970,7 +18970,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "We've gotta get ashore{nl}first!{nl}",
+  "en": "We've gotta get{nl}ashore first!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19018,7 +19018,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "We've gotta get ashore{nl}first!{nl}",
+  "en": "We've gotta get{nl}ashore first!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19066,7 +19066,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "We've gotta get ashore{nl}first!{nl}",
+  "en": "We've gotta get{nl}ashore first!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19114,7 +19114,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "We've gotta get ashore{nl}first!{nl}",
+  "en": "We've gotta get{nl}ashore first!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19162,7 +19162,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "We've gotta get ashore{nl}first!{nl}",
+  "en": "We've gotta get{nl}ashore first!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19210,7 +19210,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "まずは、上陸しなきゃね。{nl}",
-  "en": "We've gotta get ashore{nl}first!{nl}",
+  "en": "We've gotta get{nl}ashore first!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19354,7 +19354,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "あーら、お元気？{nl}レバークのお城はダメよ、{nl}いい男が来ないから。{nl}ここに場所がえしたの！{page}{nl}マヤのお店、{nl}今後とも{nl}ごひいきに。{nl}",
-  "en": "Well, how have you been?{nl}Rebaque Castle was no{nl}good. No cute guys ever{nl}come!{page}{nl}So Maya moved here! Keep{nl}coming to Maya's shop,{nl}boys.{nl}",
+  "en": "Well, how have you been?{nl}Rebaque Castle was no{nl}good. No cute guys{nl}ever come!{page}{nl}So Maya moved here! Keep{nl}coming to Maya's{nl}shop, boys.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19402,7 +19402,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "{player_s:0000}！{nl}９軍のみんな！{page}{nl}この前は　ありがとう。{nl}おかげで　立派な工房が{nl}できたよ。{nl}{page}みんなにも{nl}見てもらいたいから、{nl}後で{nl}寄っていっておくれ。",
-  "en": "{player_s:0000}! Everyone from{nl}the 9th!{page}{nl}Thank you for the other{nl}day. With your help,{nl}I've got a great{nl}workshop now.{page}{nl}I'd like you all to see{nl}it, so please stop by{nl}later.",
+  "en": "{player_s:0000}! Everyone from{nl}the 9th!{page}{nl}Thank you for the other{nl}day. With your help,{nl}I've got a great{nl}workshop now.{page}{nl}I'd like you all to see{nl}it, so please stop{nl}by later.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19530,7 +19530,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "Gather information and recruit{nl}soldiers.",
+  "en": "Gather information and{nl}recruit soldiers.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19562,7 +19562,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "Gather information and recruit{nl}soldiers.",
+  "en": "Gather information and{nl}recruit soldiers.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19594,7 +19594,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "Gather information and recruit{nl}soldiers.",
+  "en": "Gather information and{nl}recruit soldiers.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19626,7 +19626,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "Gather information and recruit{nl}soldiers.",
+  "en": "Gather information and{nl}recruit soldiers.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19658,7 +19658,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "Gather information and recruit{nl}soldiers.",
+  "en": "Gather information and{nl}recruit soldiers.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19690,7 +19690,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "Gather information and recruit{nl}soldiers.",
+  "en": "Gather information and{nl}recruit soldiers.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19722,7 +19722,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "Gather information and recruit{nl}soldiers.",
+  "en": "Gather information and{nl}recruit soldiers.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19754,7 +19754,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "Gather information and recruit{nl}soldiers.",
+  "en": "Gather information and{nl}recruit soldiers.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19818,7 +19818,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "情報の収集と{nl}兵士の補充を行います。",
-  "en": "Gather information and recruit{nl}soldiers.",
+  "en": "Gather information and{nl}recruit soldiers.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19850,7 +19850,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "武器・防具の購入と{nl}アイテムの売却を行います。",
-  "en": "Buy weapons and armor, and sell{nl}items.",
+  "en": "Buy weapons and armor, and{nl}sell items.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19882,7 +19882,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "武器・防具の購入と{nl}アイテムの売却を行います。",
-  "en": "Buy weapons and armor, and sell{nl}items.",
+  "en": "Buy weapons and armor, and{nl}sell items.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19914,7 +19914,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "武器・防具の購入と{nl}アイテムの売却を行います。",
-  "en": "Buy weapons and armor, and sell{nl}items.",
+  "en": "Buy weapons and armor, and{nl}sell items.",
   "max": null,
   "status": "done",
   "notes": ""

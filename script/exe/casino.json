@@ -20658,7 +20658,7 @@
   "pad": "8140",
   "term": null,
   "jp": "フォーマットに失敗しました。　　メモリーカードの接続を確認して　操作をやり直して下さい。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-  "en": "Formatting failed.{nl}Check that the Memory Card is{nl}inserted properly, then try{nl}again.",
+  "en": "Formatting failed.{nl}Check that the Memory Card is{nl}inserted properly, then{nl}try again.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20676,7 +20676,7 @@
   "pad": "8140",
   "term": null,
   "jp": "このメモリーカードは　　　　　　フォーマットされていません。　　フォーマットを行なっても　　　　よろしいですか？　　　　　　　　　　　　　　はい　　　いいえ　　",
-  "en": "This Memory Card is not{nl}formatted.{nl}Do you want to format it?{nl}{nl}            Yes       No",
+  "en": "This Memory Card{nl}is not formatted.{nl}Do you want to format it?{nl}{nl}            Yes       No",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20766,7 +20766,7 @@
   "pad": "8140",
   "term": null,
   "jp": "読み込みに失敗しました。　　　　メモリーカードの接続を確認して　操作をやり直して下さい。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-  "en": "Loading failed.{nl}Check that the Memory Card is{nl}inserted properly, then try{nl}again.",
+  "en": "Loading failed.{nl}Check that the Memory Card is{nl}inserted properly, then{nl}try again.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20856,7 +20856,7 @@
   "pad": "8140",
   "term": null,
   "jp": "データの書き込みに失敗しました　メモリーカードの接続を確認して　操作をやり直して下さい。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-  "en": "Saving failed.{nl}Check that the Memory Card is{nl}inserted properly, then try{nl}again.",
+  "en": "Saving failed.{nl}Check that the Memory Card is{nl}inserted properly, then{nl}try again.",
   "max": null,
   "status": "done",
   "notes": ""

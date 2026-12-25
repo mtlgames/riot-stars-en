@@ -137,7 +137,19 @@ def fold(text, size):
             out.append(word)
         else:
             out[-1] = one
-    return out
+    return out[:-2] + balance(out[-2:], size)
+
+
+def balance(rows, size):
+    """No single word on the last row where the row above can spare one. Letters before a name stay even in number: an odd
+    run gets a blank of its own (docs/re/text.md)."""
+    if len(rows) < 2 or " " in rows[-1] or " " not in rows[-2] or not rows[-1] or re.search(r"[.!?][\"')]*$", rows[-2]):
+        return rows  # a one-word sentence of its own is fine
+    above, moved = rows[-2].rsplit(" ", 1)
+    last = f"{moved} {rows[-1]}"
+    if len(lines(last)[0]) > size or "{player" in rows[-1] and len(moved) % 2 == 0:
+        return rows
+    return [*rows[:-2], above, last]
 
 
 def fixed(entry):
@@ -226,7 +238,9 @@ def prose(entry, en):
         rows = re.sub(r"^(\{nl\})+|(\{nl\})+$", "", page.strip()).split("{nl}")
         text = rows[0]
         for row, after in zip(rows, rows[1:]):  # a break where the next word had room was meant
-            text += ("{nl}" if len(fold(f"{row} {after.split(' ')[0]}", size)) == 1 else " ") + after
+            first, *more = after.split(" ")
+            room = len(fold(f"{row} {first}", size)) == 1 and not (len(more) == 1 and len(fold(f"{row} {after}", size)) > 1)
+            text += ("{nl}" if room else " ") + after  # (two words left alone: balance() put the first one there)
         pages.append(text)
     out = "{nl}" * en.startswith("{nl}") + pages[0]
     for page, after in zip(pages, pages[1:]):  # a wait that boxfuls() would put there itself is left out

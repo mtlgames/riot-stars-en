@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前ら　９軍だな？{nl}こんな所で油売ってないで{nl}さっさと　任務に{nl}ついたら　どうだ？",
-  "en": "You're the 9th, right?{nl}Quit loafing around here{nl}and get on with your{nl}mission!",
+  "en": "You're the 9th, right?{nl}Quit loafing around here{nl}and get on with{nl}your mission!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -154,7 +154,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ、こんな大変な時に{nl}９軍しか{nl}いないとは・・・{nl}",
-  "en": "Ugh, a crisis like this,{nl}and all we've got is the{nl}9th...{nl}",
+  "en": "Ugh, a crisis like this,{nl}and all we've got is{nl}the 9th...{nl}",
   "max": null,
   "status": "done",
   "notes": ""

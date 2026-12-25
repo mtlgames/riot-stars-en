@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "館の中は、{nl}静まり返っている。",
-  "en": "The mansion is dead{nl}quiet.",
+  "en": "The mansion is{nl}dead quiet.",
   "max": null,
   "status": "done",
   "notes": ""

@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお！{nl}よく　来てくれたノロ。{nl}最近、オークに襲われて{nl}困ってたノロよ。{page}{nl}さっそくノロが、{nl}食料庫の警備を{nl}よろしく　頼むノロ。{nl}",
-  "en": "Oh! Glad you came. Orcs{nl}have been at us lately,{nl}yup.{page}{nl}Hate to rush you, but{nl}please guard our food{nl}store.{nl}",
+  "en": "Oh! Glad you came. Orcs{nl}have been at us{nl}lately, yup.{page}{nl}Hate to rush you, but{nl}please guard our{nl}food store.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "初仕事が　ホビットくんの{nl}食料庫の　けーびぃ？{nl}何か　さえないなあ。",
-  "en": "Our first job is{nl}guarding a hobbit's{nl}pantry? How lame is{nl}that?",
+  "en": "Our first job is{nl}guarding a hobbit's{nl}pantry? How lame{nl}is that?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -90,7 +90,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "言ったろう。{nl}９軍の任務なんて{nl}こんなもんだ。{nl}",
-  "en": "Told you. That's the{nl}sort of job the 9th{nl}gets.{nl}",
+  "en": "Told you. That's the{nl}sort of job the{nl}9th gets.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -330,7 +330,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "分隊長が上官を殴って、{nl}謹慎処分を受けてる。{nl}",
-  "en": "Their leader's{nl}suspended. Punched a{nl}superior.{nl}",
+  "en": "Their leader's{nl}suspended. Punched{nl}a superior.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "分隊長が上官を殴って、{nl}謹慎処分を受けてる。{nl}",
-  "en": "Their leader's{nl}suspended. Punched a{nl}superior.{nl}",
+  "en": "Their leader's{nl}suspended. Punched{nl}a superior.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -858,7 +858,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ブヒ。{nl}この俺様に手向かおうとは{nl}バカなやつらめ。{nl}",
-  "en": "Oink! Only fools pick a{nl}fight with the likes of{nl}me!{nl}",
+  "en": "Oink! Only fools pick a{nl}fight with the likes{nl}of me!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -986,7 +986,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いやいや、助かったノロ。{page}{nl}前々から　宮廷軍に{nl}出動を　頼んでたけど、{nl}全然　来てくれなくて{nl}ほとほと困ってたノロよ。{page}{nl}お前たちは、{nl}よくやってくれたノロ。{nl}また　いつでも{nl}遊びに来てくれノロ。",
-  "en": "My, what a help you{nl}were.{page}{nl}We've been asking the{nl}Royal Army to come for{nl}ages, but nobody ever{nl}did.{page}{nl}We were at our wits'{nl}end, yup.{page}{nl}You folks did a fine{nl}job. Come back and visit{nl}anytime.",
+  "en": "My, what a help{nl}you were.{page}{nl}We've been asking the{nl}Royal Army to come for{nl}ages, but nobody{nl}ever did.{page}{nl}We were at our wits'{nl}end, yup.{page}{nl}You folks did a fine{nl}job. Come back and{nl}visit anytime.",
   "max": null,
   "status": "done",
   "notes": ""

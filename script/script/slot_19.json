@@ -586,7 +586,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "でも、{nl}これ以上は{nl}仲間を　加えられない{nl}みたいだね。{page}",
-  "en": "But it seems you can't{nl}take on any more{nl}companions.{page}{nl}",
+  "en": "But it seems you can't{nl}take on any{nl}more companions.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -634,7 +634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ありがとう。{nl}また　いつでも{nl}寄っていっておくれ。{nl}",
-  "en": "Thank you. Stop by any{nl}time.{nl}",
+  "en": "Thank you. Stop by{nl}any time.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -794,7 +794,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "へ～、ずいぶん{nl}軽くて丈夫な素材だね。{nl}いい材料になりそうだ。{nl}{page}{player_s:0001}ジュエルで{nl}売ってくれないかい？{nl}",
-  "en": "Oh, that's a very light,{nl}sturdy material. It{nl}should be good to work{nl}with.{page}{nl}Won't you sell it to me{nl}for {player_s:0001} Jewels?{nl}",
+  "en": "Oh, that's a very light,{nl}sturdy material. It{nl}should be good to{nl}work with.{page}{nl}Won't you sell it to me{nl}for {player_s:0001} Jewels?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -842,7 +842,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "これは・・・{nl}オリジナルと同じ素材だ。{nl}こんなもの、{nl}いったい　どこで・・・{page}{nl}{player_s:0001}ジュエル出すから{nl}譲ってくれないかい？{nl}",
-  "en": "This is... the same{nl}material as the{nl}originals.{page}{nl}Where on earth did you{nl}get something like{nl}this...?{page}{nl}Would you part with it{nl}for {player_s:0001} Jewels?{nl}",
+  "en": "This is... the same{nl}material as{nl}the originals.{page}{nl}Where on earth did you{nl}get something{nl}like this...?{page}{nl}Would you part with it{nl}for {player_s:0001} Jewels?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -890,7 +890,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}だね。{nl}これがあれば、{nl}新しい機械兵が作れるよ。{nl}{page}{player_s:0001}ジュエルで{nl}売ってくれないかい？{nl}",
-  "en": "The {player_s:0003}{nl}then, right? With this,{nl}I can build a new{nl}automaton.{page}{nl}Would you sell it to me{nl}for {player_s:0001} Jewels?{nl}",
+  "en": "The {player_s:0003}{nl}then, right? With this,{nl}I can build a{nl}new automaton.{page}{nl}Would you sell it to me{nl}for {player_s:0001} Jewels?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1162,7 +1162,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "へえ、立派な工房が{nl}できたんだね。{nl}",
-  "en": "Wow, that's a fine{nl}workshop you've got{nl}here.{nl}",
+  "en": "Wow, that's a fine{nl}workshop you've{nl}got here.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1194,7 +1194,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ああ。市長さんが{nl}ずいぶん乗り気でね、{nl}結構、援助して{nl}もらったんだ。",
-  "en": "Yes. The mayor was very{nl}keen on it, and he gave{nl}me quite a bit of{nl}support.",
+  "en": "Yes. The mayor was very{nl}keen on it, and he gave{nl}me quite a bit{nl}of support.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ごめんよ。{nl}いろいろと経費が{nl}かさんで、{nl}苦しいところなんだ。{page}{nl}それと、{nl}ちょっとお願いが{nl}あるんだけど・・・。{nl}",
-  "en": "Sorry. The costs have{nl}piled up, and money's{nl}tight.{page}{nl}Also, there's a small{nl}favor I'd like to ask...{nl}",
+  "en": "Sorry. The costs have{nl}piled up, and{nl}money's tight.{page}{nl}Also, there's a small{nl}favor I'd like to ask...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1386,7 +1386,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "前に話したかも{nl}しれないけど、{nl}機械兵の心臓部は、{nl}ブラックボックスなんだ。{page}{nl}この部分は、{nl}今の科学力じゃ作れない。{nl}だから、すでにあるものを{nl}再利用するしかないんだ。{page}{nl}僕も、父さんの所から{nl}出て来た時に、いくつか{nl}持って来たんだけど、{nl}数が足りなくて。{page}{nl}もしも、{nl}『コアプラント』を{nl}手に入れることがあったら{nl}持って来てくれないかな。{page}{nl}そうすれば、{nl}新しい機械兵を作ることが{nl}できるんだけど・・・{nl}",
-  "en": "I may have told you this{nl}before, but the heart of{nl}an automaton is a black{nl}box.{page}{nl}Today's science can't{nl}make that part. All we{nl}can do is reuse the ones{nl}that already exist.{page}{nl}I took a few with me{nl}when I left my father's{nl}place, but they're not{nl}enough.{page}{nl}If you ever get hold of{nl}a 'Core Plant', could{nl}you bring it to me?{page}{nl}Then I could build new{nl}automatons...{nl}",
+  "en": "I may have told you this{nl}before, but the heart of{nl}an automaton is a{nl}black box.{page}{nl}Today's science can't{nl}make that part. All we{nl}can do is reuse the ones{nl}that already exist.{page}{nl}I took a few with me{nl}when I left my father's{nl}place, but they're{nl}not enough.{page}{nl}If you ever get hold of{nl}a 'Core Plant', could{nl}you bring it to me?{page}{nl}Then I could build{nl}new automatons...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1450,7 +1450,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "あと、装甲の材料に{nl}なりそうなものも{nl}持ってきてくれると、{nl}助かるな。",
-  "en": "It would also help if{nl}you brought me things I{nl}could use for armor{nl}plating.",
+  "en": "It would also help if{nl}you brought me things I{nl}could use for{nl}armor plating.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1578,7 +1578,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "うん、{nl}手間をかけてすまない。{nl}",
-  "en": "Yes. Sorry for the{nl}trouble.{nl}",
+  "en": "Yes. Sorry for{nl}the trouble.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1642,7 +1642,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "すまない、{nl}よろしく頼む。{nl}",
-  "en": "Sorry. I'm counting on{nl}you.{nl}",
+  "en": "Sorry. I'm counting{nl}on you.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1706,7 +1706,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "やあ、{player_s:0000}、{nl}いらっしゃい！{page}{nl}今、ボネット平原に{nl}落ちた飛行船を解体して、{nl}研究してるんだ。{nl}{page}さすがに、父さんが{nl}作ったものだけあって、{nl}よく考えて作ってる。{nl}参考になるよ。",
-  "en": "Oh, {player_s:0000}, hello,{nl}welcome!{page}{nl}I'm taking apart the{nl}airship that came down{nl}on the Bonetto plains{nl}and studying it.{page}{nl}My father built it,{nl}after all, so it's very{nl}well thought out. I'm{nl}learning a lot.",
+  "en": "Oh, {player_s:0000},{nl}hello, welcome!{page}{nl}I'm taking apart the{nl}airship that came down{nl}on the plain of Bonetto{nl}and studying it.{page}{nl}My father built it,{nl}after all, so it's very{nl}well thought out. I'm{nl}learning a lot.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3850,7 +3850,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6826,7 +6826,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9002,7 +9002,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

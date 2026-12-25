@@ -330,7 +330,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いたぞ、捕まえろ！{nl}",
-  "en": "There they are! Seize{nl}them!{nl}",
+  "en": "There they are!{nl}Seize them!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺たちがファリーナの{nl}事件で追われてる所へ、{nl}ファリーナ出身の神父の{nl}元に宮廷軍が現れた・・{page}{nl}偶然とは思えん。{nl}できれば、立ち寄って{nl}いきたいが、現状では、{nl}逃げることが最優先だ。{page}{nl}{player:0000}、{nl}判断はお前に任せるぜ。{nl}　{nl}",
-  "en": "They're hunting us over{nl}that business in Farina,{nl}and now the Royal Army{nl}turns up at the door of{page}{nl}a priest from Farina...{page}{nl}That's no damn{nl}coincidence.{page}{nl}I'd like to stop by if{nl}we can, but as things{nl}stand, getting away{nl}comes first.{page}{nl}{player:0000}, it's your{nl}call.{nl}",
+  "en": "They're hunting us over{nl}that business in Farina,{nl}and now the Royal Army{nl}turns up at the door of{page}{nl}a priest from Farina...{page}{nl}That's no{nl}damn coincidence.{page}{nl}I'd like to stop by if{nl}we can, but as things{nl}stand, getting away{nl}comes first.{page}{nl}{player:0000}, it's{nl}your call.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -714,7 +714,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ライアン少尉、{nl}待ってください！{page}{nl}俺たちは、{nl}戦うつもりなんて{nl}ありません！{nl}なのに、どうして・・・？",
-  "en": "Lieutenant Ryan, please{nl}wait!{page}{nl}We don't want to fight{nl}you! So why are you{nl}doing this...?",
+  "en": "Lieutenant Ryan,{nl}please wait!{page}{nl}We don't want to fight{nl}you! So why are you{nl}doing this...?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -890,7 +890,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "神父、俺です。{nl}９軍の{nl}{player:0000}です。{nl}",
-  "en": "Father, it's me.{nl}{player:0000}, from the 9th{nl}Army.{nl}",
+  "en": "Father, it's me.{nl}{player:0000}, from the{nl}9th Army.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1114,7 +1114,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いいでしょう。{nl}同行しましょう。",
-  "en": "Very well. I'll go with{nl}you.",
+  "en": "Very well. I'll go{nl}with you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1258,7 +1258,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "チッ・・・・{nl}取り逃がしたか。{nl}フェルナンド将軍に{nl}報告せねば・・・",
-  "en": "Tch... They got away? I{nl}must report to General{nl}Fernando...",
+  "en": "Tch... They got away? I{nl}must report to{nl}General Fernando...",
   "max": null,
   "status": "done",
   "notes": ""

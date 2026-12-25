@@ -234,7 +234,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうかい。{nl}じゃ、またな！{nl}",
-  "en": "No? See you around,{nl}then!{nl}",
+  "en": "No? See you{nl}around, then!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

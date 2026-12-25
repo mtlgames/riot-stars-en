@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そこには　もう{nl}誰も　いないわよ。",
-  "en": "There's nobody there{nl}anymore.",
+  "en": "There's nobody{nl}there anymore.",
   "max": null,
   "status": "done",
   "notes": ""

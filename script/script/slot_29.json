@@ -42,7 +42,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "家の中は{nl}静まり返っている・・・。{page}",
-  "en": "The house is dead{nl}quiet...{page}{nl}",
+  "en": "The house is{nl}dead quiet...{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "どうやら、{nl}留守みたいね。",
-  "en": "Looks like nobody's{nl}home.",
+  "en": "Looks like{nl}nobody's home.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -106,7 +106,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}{nl}あら？{nl}でも、{nl}鍵が　あいてる・・・。{nl}不用心ね～。{page}{nl}ね、{player_s:0000}、{nl}家探し　してみようか？{nl}",
-  "en": "{page}{nl}Huh? But it's{nl}unlocked... How{nl}careless!{page}{nl}Wanna search the place,{nl}{player_s:0000}?{nl}",
+  "en": "{page}{nl}Huh? But{nl}it's unlocked...{nl}How careless!{page}{nl}Wanna search the place,{nl}{player_s:0000}?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -426,7 +426,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よう　{player_s:0000}、{nl}よく来たな。{page}",
-  "en": "Hi, {player_s:0000}, good to{nl}see you.{page}{nl}",
+  "en": "Yo, {player_s:0000}, good to{nl}see you.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -650,7 +650,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "何を　探してるんだ？{page}",
-  "en": "What are you looking{nl}for?{page}{nl}",
+  "en": "What are you{nl}looking for?{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -938,7 +938,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それなら、昨日乗った船に{nl}積んでたぞ。{nl}今　港に行けば、{nl}まだ　あるんじゃねえか？",
-  "en": "The ship I took{nl}yesterday had some{nl}aboard.{page}{nl}Head to the harbor now{nl}and it might still be{nl}there.",
+  "en": "The ship I took{nl}yesterday had{nl}some aboard.{page}{nl}Head to the harbor now{nl}and it might still{nl}be there.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1210,7 +1210,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "確か、川辺の小さな森の中{nl}に埋めてあるって話だ。{nl}俺が知ってるのは、{nl}そんなところだな。",
-  "en": "I heard it's buried in a{nl}small wood by the river.{nl}That's about all I've{nl}got.",
+  "en": "I heard it's buried in a{nl}small wood by the river.{nl}That's about all{nl}I've got.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1242,7 +1242,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "メルザリオの平原、{nl}川辺の小さな森の中、か。{nl}ありがとう、コーネフ。{nl}",
-  "en": "The plains of Merzario,{nl}a small wood by the{nl}river, huh? Thanks,{nl}Konev.",
+  "en": "The plains of Merzario,{nl}a small wood by the{nl}river, huh?{nl}Thanks, Konev.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『カルボナイト』とか{nl}『ジェムストーン』の{nl}ことか？{page}{nl}やっぱり　山の近くで{nl}採れることが　多いから、{nl}山岳での任務が　あったら{nl}探してみることだな。",
-  "en": "You mean stuff like{nl}'Carbonite' and{nl}'Gemstones'?{page}{nl}You mostly dig them up{nl}near mountains. If you{nl}get a mission up there,{nl}have a look around.",
+  "en": "You mean stuff{nl}like 'Carbonite'{nl}and 'Gemstones'?{page}{nl}You mostly dig them up{nl}near mountains. If you{nl}get a mission up there,{nl}have a look around.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1434,7 +1434,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『進化の木の実』って{nl}知ってるか？{page}{nl}モンスターに食わせると、{nl}レベルに関わらず{nl}上級のモンスターに{nl}進化させられるんだ。{page}{nl}めったにお目に{nl}かかれないような{nl}モンスターに進化する{nl}こともあるらしいぜ。",
-  "en": "Ever heard of 'Evolution{nl}Fruit'?{page}{nl}Feed it to a monster and{nl}it evolves into a higher{nl}monster, whatever its{nl}level.{page}{nl}Sometimes, they say, it{nl}even turns into a{nl}monster you hardly ever{nl}get to see.",
+  "en": "Ever heard of{nl}'Evolution Fruit'?{page}{nl}Feed it to a monster and{nl}it evolves into a higher{nl}monster, whatever{nl}its level.{page}{nl}Sometimes, they say, it{nl}even turns into a{nl}monster you hardly ever{nl}get to see.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1642,7 +1642,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ん～、特におもしろい話は{nl}ねえなあ。{nl}今度までに　ネタを{nl}仕入れとくよ。",
-  "en": "Hmm, nothing all that{nl}interesting. I'll dig{nl}something up for next{nl}time.",
+  "en": "Hmm, nothing all that{nl}interesting. I'll dig{nl}something up for{nl}next time.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1738,7 +1738,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "え、ケーキ？{nl}ごめんなさい。{nl}今、材料　切らしてるの。{nl}{page}あーあ、{nl}『北風のシロップ』が{nl}あればなあ・・・。{nl}",
-  "en": "Oh, a cake? Sorry, I'm{nl}out of ingredients right{nl}now.{page}{nl}Ahh, if only I had some{nl}'Northwind Syrup'...{nl}",
+  "en": "Oh, a cake? Sorry, I'm{nl}out of ingredients{nl}right now.{page}{nl}Ahh, if only I had some{nl}'Northwind Syrup'...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1818,7 +1818,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ほら　できた！！{nl}よーく　冷やして{nl}食べてね。{nl}",
-  "en": "There, all done! Chill{nl}it well before you eat{nl}it.{nl}",
+  "en": "There, all done! Chill{nl}it well before you{nl}eat it.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1930,7 +1930,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}{nl}あら？{nl}また{nl}材料持ってきてくれたの？{page}{nl}じゃ、今度は　かぜ薬を{nl}作ってあげるね。{nl}最近、{nl}はやってるらしいから。{page}",
-  "en": "{page}{nl}Oh? You brought me more{nl}ingredients?{page}{nl}Then I'll make you some{nl}Cold Medicine this time.{nl}I hear there's a cold{nl}going around.{page}{nl}",
+  "en": "{page}{nl}Oh? You brought me{nl}more ingredients?{page}{nl}Then I'll make you some{nl}Cold Medicine this time.{nl}I hear there's a cold{nl}going around.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1962,7 +1962,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "はい、どうぞ！！{nl}きっと{nl}役に立つ時がくるよ。{nl}",
-  "en": "Here you go! I'm sure{nl}it'll come in handy{nl}someday.{nl}",
+  "en": "Here you go! I'm sure{nl}it'll come in{nl}handy someday.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2426,7 +2426,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、今回は、{nl}戦闘の時の{nl}包囲効果と支援効果に{nl}ついてじゃ。{page}",
-  "en": "Now then, this time it's{nl}the encirclement bonus{nl}and support bonus in{nl}battle.{page}{nl}",
+  "en": "Now then, this time it's{nl}the encirclement bonus{nl}and support bonus{nl}in battle.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3242,7 +3242,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『ジェム』があれば、{nl}パーティアタックで{nl}敵に大ダメージを{nl}与えることができるし、{page}{nl}パワーストーンに変えて{nl}貯めておけば、{nl}いざという時に　必殺技を{nl}出すこともできる。{page}{nl}『ジェム』は、戦闘の中で{nl}非常に重要な役割を{nl}果たすのじゃ。{nl}",
-  "en": "With 'Gems', you can do{nl}big damage to the enemy{nl}with a Party Attack.{page}{nl}Or turn them into Power{nl}Stones, save those up,{nl}and use specials when it{nl}counts.{page}{nl}'Gems' play a very{nl}important part in{nl}battle, you see.{nl}",
+  "en": "With 'Gems', you can do{nl}big damage to the enemy{nl}with a Party Attack.{page}{nl}Or turn them into Power{nl}Stones, save those up,{nl}and use specials when{nl}it counts.{page}{nl}'Gems' play a very{nl}important part in{nl}battle, you see.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3290,7 +3290,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『ジェム』があれば、{nl}パーティアタックで{nl}敵に大ダメージを{nl}与えることができるし、{page}{nl}パワーストーンに変えて{nl}貯めておけば、{nl}いざという時に　必殺技を{nl}出すこともできる。{page}{nl}『ジェム』は、戦闘の中で{nl}非常に重要な役割を{nl}果たすのじゃ。{nl}{page}",
-  "en": "With 'Gems', you can do{nl}big damage to the enemy{nl}with a Party Attack.{page}{nl}Or turn them into Power{nl}Stones, save those up,{nl}and use specials when it{nl}counts.{page}{nl}'Gems' play a very{nl}important part in{nl}battle, you see.{page}{nl}",
+  "en": "With 'Gems', you can do{nl}big damage to the enemy{nl}with a Party Attack.{page}{nl}Or turn them into Power{nl}Stones, save those up,{nl}and use specials when{nl}it counts.{page}{nl}'Gems' play a very{nl}important part in{nl}battle, you see.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3322,7 +3322,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "さて、『ジェム』には、{nl}緑・赤・青の３色がある。{page}{nl}どの色のジェムを出すかは{nl}そのユニットのリーダーの{nl}『ジェムタイプ』によって{nl}決まるのじゃ。{page}{nl}『ジェムタイプ』は、{nl}編成画面でステータスを{nl}見ている時に、{nl}{page}さらに△ボタンを{nl}押すことによって、{nl}確認することができるぞ。{nl}{page}また、色による効果の違い{nl}じゃが、これは基本的に{nl}緑→赤→青の順で強くなる{nl}と考えておけばよい。{page}{nl}ただし、赤や青のジェムは{nl}緑のジェムよりも{nl}『貯まり』が遅いので、{nl}注意が必要じゃな。{page}{nl}あと、特殊な武器を{nl}装備することによって、{nl}ジェムタイプを変える{nl}ことも可能なのじゃが、{page}{nl}その辺のところは、{nl}おいおい覚えていけば{nl}よいじゃろう。{nl}",
-  "en": "Now, 'Gems' come in{nl}three colors: green, red{nl}and blue.{page}{nl}Which color a unit makes{nl}depends on the 'Gem{nl}Type' of its leader. To{nl}check a 'Gem Type', look{page}{nl}at a character's status{nl}on the Army screen, then{nl}press the triangle{nl}button.{page}{nl}As for how the colors{nl}differ, they basically{nl}get stronger from green{nl}to red to blue.{page}{nl}But mind you, red and{nl}blue Gems 'build up'{nl}slower than green ones.{nl}You can also change a{page}{nl}Gem Type by equipping{nl}certain special weapons,{nl}but you can pick that up{nl}as you go along, eh?",
+  "en": "Now, 'Gems' come in{nl}three colors: green, red{nl}and blue.{page}{nl}Which color a unit makes{nl}depends on the 'Gem{nl}Type' of its leader. To{nl}check a 'Gem Type', look{page}{nl}at a character's status{nl}on the Army screen, then{nl}press the{nl}triangle button.{page}{nl}As for how the colors{nl}differ, they basically{nl}get stronger from green{nl}to red to blue.{page}{nl}But mind you, red and{nl}blue Gems 'build up'{nl}slower than green ones.{nl}You can also change a{page}{nl}Gem Type by equipping{nl}certain special weapons,{nl}but you can pick that up{nl}as you go along, eh?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3402,7 +3402,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "では、次は、{nl}キャラクター育成のコツに{nl}ついてじゃ。{page}{nl}キャラクターの能力を上げ{nl}るには、レベルアップと{nl}パラメータの個別アップの{nl}２つの方法があるが、{page}{nl}パラメータの個別アップは{nl}通常のレベルアップよりも{nl}かなり　割高に{nl}なってしまうのじゃ。{page}{nl}だから、普段は{nl}通常のレベルアップ{nl}を使っておいて、{nl}{page}どうしても必要な時だけ{nl}パラメータの個別アップを{nl}使うのが、{nl}賢いやり方じゃな。{page}{nl}また、武器などの装備を{nl}買って攻撃力を上げるのも{nl}レベルアップに比べて{nl}割高になるから、{page}{nl}序盤は武器・防具の購入は{nl}少なめにして、{nl}レベルアップに費やした{nl}方がよいじゃろう。",
-  "en": "Next, the knack of{nl}training characters.{page}{nl}There are two ways to{nl}raise abilities: level{nl}up, or raise single{nl}parameters.{page}{nl}But raising single{nl}parameters costs a good{nl}deal more than a normal{nl}level-up. So the wise{page}{nl}way is to use normal{nl}level-ups most of the{nl}time, and raise single{nl}parameters only when you{page}{nl}really must.{page}{nl}Buying weapons and other{nl}gear to raise attack{nl}power also costs more{nl}than leveling up.{page}{nl}So early on, go easy on{nl}weapons and armor, and{nl}spend on leveling up{nl}instead.",
+  "en": "Next, the knack of{nl}training characters.{page}{nl}There are two ways to{nl}raise abilities: level{nl}up, or raise{nl}single parameters.{page}{nl}But raising single{nl}parameters costs a good{nl}deal more than a normal{nl}level-up. So the wise{page}{nl}way is to use normal{nl}level-ups most of the{nl}time, and raise single{nl}parameters only when you{page}{nl}really must.{page}{nl}Buying weapons and other{nl}gear to raise attack{nl}power also costs more{nl}than leveling up.{page}{nl}So early on, go easy on{nl}weapons and armor, and{nl}spend on leveling{nl}up instead.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3450,7 +3450,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "キャラクターには、{nl}相性がある。{nl}犬猿の仲と言うくらいで{nl}向き不向きがあるんじゃ。{page}{nl}例えば、{nl}騎兵は剣士には強いが、{nl}武闘家のように{nl}小回りがきく相手は苦手、{page}{nl}重剣士は弓兵の攻撃を{nl}ほとんど受け付けないが、{nl}魔術師には歯が立たない、{nl}といった具合だ。{page}",
-  "en": "Characters have good and{nl}bad matchups. Some just{nl}don't mix, like cats and{nl}dogs.{page}{nl}For example, cavalry{nl}beat a Swordsman, but{nl}not nimble foes like a{nl}Martial Artist.{page}{nl}A Heavy Blade hardly{nl}feels an archer's{nl}attacks, but is no match{nl}for a Mage, and so on.{page}{nl}",
+  "en": "Characters have good and{nl}bad matchups. Some just{nl}don't mix, like cats{nl}and dogs.{page}{nl}For example, cavalry{nl}beat a Swordsman, but{nl}not nimble foes like a{nl}Martial Artist.{page}{nl}A Heavy Blade hardly{nl}feels an archer's{nl}attacks, but is no match{nl}for a Mage, and so on.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3482,7 +3482,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "代表的な相性をまとめると{nl}次のようになる。{page}{nl}騎兵（ナイト）→　剣士{nl}剣士　　→　武闘家{nl}武闘家　→　騎兵{nl}{page}重剣士　→　弓兵{nl}弓兵　　→　魔術師{nl}魔術師　→　重剣士{nl}{page}相性がよければ、{nl}多少の能力の差は{nl}逆転することが可能だ。{nl}{page}特に、前衛同士の相性は{nl}重要じゃから、{nl}戦闘の時は　相性のことを{nl}心に留めておくとよいぞ。",
-  "en": "These are the main{nl}matchups.{page}{nl}Cavalry (Knight){nl}beats Swordsman.{nl}Swordsman{nl}beats Martial Artist.{page}{nl}Martial Artist{nl}beats Cavalry.{page}{nl}Heavy Blade{nl}beats Archer.{nl}Archer{nl}beats Mage.{page}{nl}Mage{nl}beats Heavy Blade.{page}{nl}With a good matchup, you{nl}can overcome a small gap{nl}in ability.{page}{nl}The matchups between the{nl}front rows matter most,{nl}so keep them in mind{nl}when you fight.",
+  "en": "These are the{nl}main matchups.{page}{nl}Cavalry (Knight){nl}beats Swordsman.{nl}Swordsman{nl}beats Martial Artist.{page}{nl}Martial Artist{nl}beats Cavalry.{page}{nl}Heavy Blade{nl}beats Archer.{nl}Archer{nl}beats Mage.{page}{nl}Mage{nl}beats Heavy Blade.{page}{nl}With a good matchup, you{nl}can overcome a small gap{nl}in ability.{page}{nl}The matchups between the{nl}front rows matter most,{nl}so keep them in mind{nl}when you fight.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3530,7 +3530,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ユニットには、{nl}『ウエイト値』と{nl}いうものがある。{page}{nl}これはユニットの{nl}「待ち時間」を{nl}示すもので、{nl}{page}この値が小さいほど、{nl}そのユニットは{nl}素早く行動できる{nl}ことを表すのじゃ。{page}{nl}ウエイトは、ユニットを{nl}構成するキャラクターが{nl}素早い（ＡＧＬが高い）{nl}ほど　短くなり、{page}{nl}また、ユニットを構成する{nl}人数が少ないほど{nl}短くなる。{nl}{page}「ＥＮＴＥＲ」地点の{nl}争奪などで{nl}敵よりも素早く行動する{nl}必要がある場合は、{page}{nl}素早いキャラクター{nl}１人だけで構成した{nl}ユニットを作ってみるのも{nl}１つの手じゃな。",
-  "en": "Every unit has something{nl}called a 'Wait value'.{page}{nl}It shows how long the{nl}unit has to \"wait\" for{nl}its turn.{page}{nl}The smaller it is, the{nl}sooner that unit can{nl}act.{page}{nl}The quicker the{nl}characters in a unit{nl}(the higher their AGL),{nl}the shorter its Wait.{page}{nl}And the fewer characters{nl}in the unit, the shorter{nl}its Wait.{page}{nl}Say you have to act{nl}faster than the enemy,{nl}as in a race for an{nl}\"ENTER\" spot.{page}{nl}One trick is to make a{nl}unit of just one quick{nl}character, eh?",
+  "en": "Every unit has something{nl}called a 'Wait value'.{page}{nl}It shows how long the{nl}unit has to \"wait\" for{nl}its turn.{page}{nl}The smaller it is, the{nl}sooner that unit{nl}can act.{page}{nl}The quicker the{nl}characters in a unit{nl}(the higher their AGL),{nl}the shorter its Wait.{page}{nl}And the fewer characters{nl}in the unit, the shorter{nl}its Wait.{page}{nl}Say you have to act{nl}faster than the enemy,{nl}as in a race for an{nl}\"ENTER\" spot.{page}{nl}One trick is to make a{nl}unit of just one quick{nl}character, eh?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3642,7 +3642,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "戦闘で、ＨＰが０になって{nl}しまったキャラクターは{nl}インターミッションで{nl}ジュエルを費やすことで{page}{nl}回復させることができるが、{nl}１回出撃を休ませれば、{nl}ジュエルを使わずとも{nl}回復させることができる。{page}{nl}だから、キャラクターの{nl}数に　余裕があれば、{nl}ローテーションを組んで{nl}出撃させればいい。{page}{nl}そうすると、{nl}回復の費用が{nl}かからなくて済むぞ。{nl}まさに棚からぼた餅じゃ。{page}{nl}それともう一つ、{nl}マップクリアー時に{nl}少しでも{nl}ＨＰが残っていれば、{page}{nl}インターミッションに{nl}戻ってきた時に{nl}ＨＰは全快するから、{nl}{page}村や泉などの回復ポイント{nl}があるマップでは、{nl}少しＨＰを回復させてから{nl}クリアするのも手じゃな。",
-  "en": "If a character's HP hits{nl}0 in battle, you can{nl}heal them with Jewels in{nl}the intermission.{page}{nl}But let them sit out one{nl}battle and they recover{nl}without costing you any{nl}Jewels.{page}{nl}So if you have{nl}characters to spare,{nl}send them out in{nl}rotation.{page}{nl}That way, healing costs{nl}you nothing. Like{nl}finding money in the{nl}street, eh?{page}{nl}And one more thing. If a{nl}character has any HP{nl}left at all when you{nl}clear the map, it's{page}{nl}fully restored once{nl}you're back at the{nl}intermission.{page}{nl}So if a map has recovery{nl}points, like villages or{nl}springs, heal a little{nl}before you clear it.",
+  "en": "If a character's HP hits{nl}0 in battle, you can{nl}heal them with Jewels in{nl}the intermission.{page}{nl}But let them sit out one{nl}battle and they recover{nl}without costing you{nl}any Jewels.{page}{nl}So if you have{nl}characters to spare,{nl}send them out{nl}in rotation.{page}{nl}That way, healing costs{nl}you nothing. Like{nl}finding money in the{nl}street, eh?{page}{nl}And one more thing. If a{nl}character has any HP{nl}left at all when you{nl}clear the map, it's{page}{nl}fully restored once{nl}you're back at{nl}the intermission.{page}{nl}So if a map has recovery{nl}points, like villages or{nl}springs, heal a little{nl}before you clear it.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3786,7 +3786,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "『ＧＵＥＳＴ　ＵＮＩＴ』{nl}と書かれたユニットは、{nl}マップをクリアしても、{nl}仲間にはならん。{page}{nl}しかし、マップ終了まで{nl}生き残らせれば、{nl}アイテムをもらえたり、{nl}{page}あとあと、有益な{nl}情報をもらえたりなど、{nl}何かと{nl}得なことがあるのじゃ。{page}{nl}また、ゲストが倒されると{nl}ゲームオーバーになる{nl}場合もあるから、{nl}気を付けることじゃな。",
-  "en": "Units marked 'GUEST{nl}UNIT' don't join you,{nl}even if you clear the{nl}map. But if they survive{page}{nl}to the end of the map,{nl}you may be given an{nl}item, or useful{nl}information later on,{page}{nl}and so forth. It pays{nl}off in all sorts of{nl}ways.{page}{nl}And sometimes it's game{nl}over if a guest is{nl}beaten, so take care.",
+  "en": "Units marked 'GUEST{nl}UNIT' don't join you,{nl}even if you clear the{nl}map. But if they survive{page}{nl}to the end of the map,{nl}you may be given an{nl}item, or useful{nl}information later on,{page}{nl}and so forth. It pays{nl}off in all sorts{nl}of ways.{page}{nl}And sometimes it's game{nl}over if a guest is{nl}beaten, so take care.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3834,7 +3834,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "「ＥＮＴＥＲ」と{nl}表示されてる地点に入れば{nl}アイテムがもらえたり、{nl}情報が聞けたりするぞ。{page}{nl}モンスターや機械兵が{nl}リーダーのユニットは、{nl}入ることができないから、{nl}注意した方がいい。{page}{nl}逆もしかりじゃ、{nl}敵の中でも、モンスターや{nl}機械兵がリーダーの{nl}ユニットには、{page}{nl}ＥＮＴＥＲ地点を{nl}取られることはないから、{nl}ケアしなくても{nl}いいということじゃな。",
-  "en": "Go into a spot marked{nl}\"ENTER\" and you may get{nl}an item or hear some{nl}information.{page}{nl}But a unit whose leader{nl}is a monster or an{nl}automaton can't go in,{nl}so take care.{page}{nl}It works the other way,{nl}too. Enemy units whose{nl}leader is a monster or{nl}an automaton can never{page}{nl}take an ENTER spot from{nl}you, so you needn't{nl}worry about those.",
+  "en": "Go into a spot marked{nl}\"ENTER\" and you may get{nl}an item or hear{nl}some information.{page}{nl}But a unit whose leader{nl}is a monster or an{nl}automaton can't go in,{nl}so take care.{page}{nl}It works the other way,{nl}too. Enemy units whose{nl}leader is a monster or{nl}an automaton can never{page}{nl}take an ENTER spot from{nl}you, so you needn't{nl}worry about those.",
   "max": null,
   "status": "done",
   "notes": ""

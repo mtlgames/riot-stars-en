@@ -282,7 +282,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ホアグ王子！{nl}これは{nl}ごぶさたしております。{nl}では、王子が娘を・・・",
-  "en": "Prince Foag! It has been{nl}far too long. Then it{nl}was you who saved my{nl}daughter...",
+  "en": "Prince Foag! It has been{nl}far too long. Then it{nl}was you who saved{nl}my daughter...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -378,7 +378,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうでしたか・・・。{nl}ありがとうございました。{nl}私は　この娘の父親で{nl}ドルガンと申します。{page}{nl}もう娘には{nl}会えないと諦めていた{nl}ところだったのです。{nl}",
-  "en": "So that's how it was...{nl}Thank you so much. I'm{nl}Dorgan, this girl's{nl}father.{page}{nl}I had given up hope of{nl}ever seeing her again.{nl}",
+  "en": "So that's how it was...{nl}Thank you so much. I'm{nl}Dorgan, this{nl}girl's father.{page}{nl}I had given up hope of{nl}ever seeing her again.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -410,7 +410,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかし、{nl}久しぶりに島に訪れたが{nl}こんなに恐ろしいことに{nl}なっていようとは・・・。",
-  "en": "I haven't visited the{nl}island in a long time. I{nl}never imagined such{nl}horrors...",
+  "en": "I haven't visited the{nl}island in a long time. I{nl}never imagined{nl}such horrors...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ええ・・・。{nl}私たちもこうして{nl}隠れ住むことが{nl}やっとの状態で・・・{page}{nl}東の島へ渡って{nl}助けを呼ぼうとも{nl}考えたんですが・・・{nl}",
-  "en": "Yes... It's all we can{nl}do to stay hidden like{nl}this...{page}{nl}We thought of crossing{nl}to the island in the{nl}east to call for help,{nl}but...",
+  "en": "Yes... It's all we can{nl}do to stay hidden{nl}like this...{page}{nl}We thought of crossing{nl}to the island in the{nl}east to call for{nl}help, but...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -506,7 +506,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "誠にありがたいが{nl}人間の力では、{nl}奴ら２人を倒すことは{nl}まず　できないでしょう。",
-  "en": "I'm truly grateful, but{nl}no human has the{nl}strength to beat those{nl}two.",
+  "en": "I'm truly grateful, but{nl}no human has the{nl}strength to beat{nl}those two.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかし、あの船は{nl}オークに襲われて、{nl}やつらの・・・{nl}",
-  "en": "But the orcs attacked{nl}it, and now it's in{nl}their...{nl}",
+  "en": "But the orcs attacked{nl}it, and now it's{nl}in their...{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -794,7 +794,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "島の中央にある{nl}大渓谷を抜けた所に{nl}東の海岸があります。{nl}そこに最後の１そうが。{page}{nl}しかし　オークどもが{nl}住み着いて　奴らの{nl}砦と化しています。{nl}",
-  "en": "Past the great gorge in{nl}the middle of the island{nl}lies the east coast. The{nl}last ship is there.{page}{nl}But orcs have moved in{nl}and made it their{nl}fortress.{nl}",
+  "en": "Past the great gorge in{nl}the middle of the island{nl}lies the east coast. The{nl}last ship is there.{page}{nl}But orcs have moved in{nl}and made it{nl}their fortress.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -858,7 +858,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "気をつけて下さい。{nl}魔族に会ったら、{nl}決して　相手にしては{nl}いけません。{page}{nl}人間では{nl}万に一つも{nl}勝ち目はありませんから。{nl}",
-  "en": "Please be careful. If{nl}you meet the demons, you{nl}must never fight them.{page}{nl}A human doesn't stand{nl}one chance in ten{nl}thousand.{nl}",
+  "en": "Please be careful. If{nl}you meet the demons, you{nl}must never fight them.{page}{nl}A human doesn't stand{nl}one chance in{nl}ten thousand.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -970,7 +970,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}{nl}ところで、{nl}東の森にあるという{nl}奇妙な聖堂のことは{nl}ご存じかな？{page}{nl}何でも、森に隠された{nl}その聖堂には、{nl}魔術師しか入れない{nl}ということです。",
-  "en": "{page}{nl}By the way, have you{nl}heard of the strange{nl}hall in the eastern{nl}forest?{page}{nl}They say it's hidden{nl}among the trees, and{nl}that only mages can{nl}enter.",
+  "en": "{page}{nl}By the way, have you{nl}heard of the strange{nl}hall in the{nl}eastern forest?{page}{nl}They say it's hidden{nl}among the trees, and{nl}that only mages{nl}can enter.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1018,7 +1018,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0000}君！{nl}戦況の方はどうだ？{nl}僕はときどき{nl}君たちが羨ましくなるよ。{page}{nl}父が亡くなって、{nl}カーラインは　今{nl}僕たち兄弟の手に{nl}かかっているというのに、{page}{nl}僕には、兄のような{nl}政治を動かす才能はない。{nl}僕にできることはないかと{nl}考えてはいるんだが・・・",
-  "en": "{player_s:0000}-kun! How's the{nl}fighting going? You{nl}know, sometimes I envy{nl}you all.{page}{nl}Father is dead, and now{nl}Carline's future rests{nl}with us brothers.{page}{nl}But I don't have my{nl}brother's gift for{nl}politics.{page}{nl}I keep wondering if{nl}there's anything I can{nl}do...",
+  "en": "{player_s:0000}-kun! How's the{nl}fighting going? You{nl}know, sometimes I envy{nl}you all.{page}{nl}Father is dead, and now{nl}Carline's future rests{nl}with us brothers.{page}{nl}But I don't have my{nl}brother's gift{nl}for politics.{page}{nl}I keep wondering if{nl}there's anything I{nl}can do...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1130,7 +1130,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}城を出てからというもの{nl}君たちにも辛い思いばかり{nl}させている。今しばらく{nl}頑張ってくれたまえ。{page}{nl}ところで、キャビアが{nl}何か話があるそうだぞ。{nl}広場にいると思うから{nl}声をかけてやってくれ。",
-  "en": "{page}{nl}Ever since we left the{nl}castle, I've put you{nl}through nothing but{nl}hardship.{page}{nl}Please bear with it a{nl}little longer.{page}{nl}By the way, Caviar wants{nl}a word with you. She{nl}should be in the square.{nl}Do go and talk to her.",
+  "en": "{page}{nl}Ever since we left the{nl}castle, I've put you{nl}through nothing{nl}but hardship.{page}{nl}Please bear with it a{nl}little longer.{page}{nl}By the way, Caviar wants{nl}a word with you. She{nl}should be in the square.{nl}Do go and talk to her.",
   "max": null,
   "status": "done",
   "notes": ""

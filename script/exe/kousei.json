@@ -3126,7 +3126,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "{nl}　教会へ「入る」{nl}{nl}{nl}　主人公の死亡{nl}{nl}{nl}　敵を全滅してクリア{nl}　０１：００：００以内{sep}",
-  "en": "{nl}Enter the church{nl}{nl}{nl}The hero dies{nl}{nl}{nl}Clear with all enemies defeated{nl}Clear within 01:00:00",
+  "en": "{nl}Enter the church{nl}{nl}{nl}The hero dies{nl}{nl}{nl}Defeat all enemies too{nl}Clear within 01:00:00",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3594,7 +3594,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "{nl}　マップ左下からの離脱{nl}{nl}{nl}　主人公の死亡{nl}{nl}{nl}　敵撃破数５体以内{nl}　敵撃破数２体以内{sep}",
-  "en": "{nl}Leave by the map's lower left{nl}{nl}{nl}The hero dies{nl}{nl}{nl}Defeat 5 enemies or fewer{nl}Defeat 2 enemies or fewer",
+  "en": "{nl}Leave by the map's lower left{nl}{nl}{nl}The hero dies{nl}{nl}{nl}Kill 5 enemies at most{nl}Kill 2 enemies at most",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3630,7 +3630,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "{nl}　クレスを説得する{nl}　砦に「入る」{nl}{nl}　主人公の死亡{nl}{nl}{nl}　敵撃破数５体以内{nl}　敵全員生存のままクリア{sep}",
-  "en": "{nl}Persuade Cress{nl}Enter the fort{nl}{nl}The hero dies{nl}{nl}{nl}Defeat 5 enemies or fewer{nl}Clear with every enemy alive",
+  "en": "{nl}Persuade Cress{nl}Enter the fort{nl}{nl}The hero dies{nl}{nl}{nl}Kill 5 enemies at most{nl}Kill no enemies",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4467,7 +4467,7 @@
   "pad": null,
   "term": null,
   "jp": "心配するな。{nl}戦場に立てなくても{nl}副官としての{nl}務めは果たす。{page}{nl}まだ　お前１人に{nl}まかせては{nl}おけんからな。{nl}{page}さあ、敵さんが{nl}待ってるぜ。",
-  "en": "Quit worrying. Off the{nl}field or not, I'll do my{nl}job as adjutant.{page}{nl}Can't leave it all to{nl}you just yet.{page}{nl}Come on, the enemy's{nl}waiting.",
+  "en": "Quit worrying. Off the{nl}field or not, I'll do my{nl}job as adjutant.{page}{nl}Can't leave it all to{nl}you just yet.{page}{nl}Come on, the{nl}enemy's waiting.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4880,7 +4880,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "主人公ユニットを必ず{nl}配置して下さい。{sep}",
-  "en": "The hero's unit must be{nl}deployed.",
+  "en": "The hero's unit must{nl}be deployed.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5312,7 +5312,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "このメモリーカードは{nl}フォーマットされていません。{nl}フォーマットを行っても{nl}よろしいですか？{nl}　　　　　はい　　いいえ{sep}",
-  "en": "This Memory Card is not{nl}formatted.{nl}Do you want to format it?{nl}{nl}          Yes     No",
+  "en": "This Memory Card{nl}is not formatted.{nl}Do you want to format it?{nl}{nl}          Yes     No",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5330,7 +5330,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "フォーマットに失敗しました。{nl}メモリーカードの接続を確認して{nl}操作をやり直して下さい。{sep}",
-  "en": "Formatting failed.{nl}Check that the Memory Card is{nl}inserted properly, then try{nl}again.",
+  "en": "Formatting failed.{nl}Check that the Memory Card is{nl}inserted properly, then{nl}try again.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5384,7 +5384,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "データの書き込みに失敗しました。メモリーカードの接続を確認して、操作をやり直して下さい。{sep}",
-  "en": "Saving failed.{nl}Check that the Memory Card is{nl}inserted properly, then try{nl}again.",
+  "en": "Saving failed.{nl}Check that the Memory Card is{nl}inserted properly, then{nl}try again.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5420,7 +5420,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "メモリーカードの空きブロック数が足りません。{nl}中断データの記録には、{nl}４ブロックの空き容量が必要です。{sep}",
-  "en": "Not enough free blocks on the{nl}Memory Card.{nl}Suspending the game needs 4 free{nl}blocks.",
+  "en": "Not enough free blocks on the{nl}Memory Card.{nl}Suspending the game needs 4{nl}free blocks.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5762,7 +5762,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "敵全体に対して、{nl}雨のように矢を浴びせかける。{nl}近距離・遠距離両用の技。{sep}",
-  "en": "Rains arrows down on all{nl}enemies.{nl}Close or ranged combat.",
+  "en": "Rains arrows down on{nl}all enemies.{nl}Close or ranged combat.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5798,7 +5798,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "敵１体を攻撃目標として、{nl}槍による連続技を行う。{nl}近距離戦闘専用の技。{sep}",
-  "en": "Hits one enemy with a spear{nl}combo.{nl}Close combat only.",
+  "en": "Hits one enemy with a{nl}spear combo.{nl}Close combat only.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6553,7 +6553,7 @@
   "pad": null,
   "term": null,
   "jp": "馬鹿な！！！{nl}４号機が敗れただとっ！？{nl}",
-  "en": "Impossible!! Unit 4,{nl}defeated!?{nl}",
+  "en": "Impossible!! Unit{nl}4, defeated!?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6588,7 +6588,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "このユニットのリーダーは{nl}ＳＳ技能を持っていません。{sep}",
-  "en": "This unit's leader has no SS{nl}skills.",
+  "en": "This unit's leader has no{nl}SS skills.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6660,7 +6660,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "近距離戦闘専用の技です。{nl}遠距離戦闘では使用できません。{sep}",
-  "en": "This skill is for close combat{nl}only. It can't be used in ranged{nl}combat.",
+  "en": "This skill is for close combat{nl}only. It can't be used in{nl}ranged combat.",
   "max": null,
   "status": "done",
   "notes": ""

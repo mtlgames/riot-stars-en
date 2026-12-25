@@ -138,7 +138,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}、{nl}貴官らの隊は兵力が{nl}少ない。{nl}あまり無理はするなよ。",
-  "en": "{player:0000}, your unit is{nl}short of men. Do not{nl}push yourselves too{nl}hard.",
+  "en": "{player:0000}, your unit is{nl}short of men. Do not{nl}push yourselves{nl}too hard.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -202,7 +202,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "仕方ねえだろ。{nl}活躍したとはいっても、{nl}この前の王女の一件を{nl}知ってるのはごく一部だ。{page}{nl}それに、９軍が{nl}戦力的に劣ってるってのは{nl}確かだしな。{nl}",
-  "en": "What do you expect?{page}{nl}We did well, but hardly{nl}anyone knows about that{nl}business with the{nl}princess.{page}{nl}And we ARE weaker than{nl}the rest. No way around{nl}that.{nl}",
+  "en": "What do you expect?{page}{nl}We did well, but hardly{nl}anyone knows about that{nl}business with{nl}the princess.{page}{nl}And we ARE weaker than{nl}the rest. No way{nl}around that.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -234,7 +234,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら？{nl}{player:0000}、来たわ！{nl}南から、帝国軍よ！{nl}",
-  "en": "Huh...? {player:0000},{nl}they're here! The{nl}Imperial Army, from the{nl}south!",
+  "en": "Look! {player:0000}, they're{nl}here! The Imperial Army,{nl}from the south!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -458,7 +458,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "俺たちは、{nl}カーラインの宮廷軍だ。{nl}",
-  "en": "We're the Royal Army of{nl}Carline.{nl}",
+  "en": "We're the Royal Army{nl}of Carline.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -618,7 +618,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "うん、帝国があそこに{nl}兵器工場を作ったんだ。{nl}そのおかげで、{nl}帝国軍が駐留している。",
-  "en": "Yes. The Empire built a{nl}weapons factory, so its{nl}troops are stationed{nl}there.",
+  "en": "Yes. The Empire built a{nl}weapons factory, so its{nl}troops are{nl}stationed there.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -746,7 +746,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あの・・・{nl}君たちは、{nl}ウエストバリーへ{nl}行くのかい？",
-  "en": "Um... Are you going to{nl}Westbury?",
+  "en": "Um... Are you going{nl}to Westbury?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -874,7 +874,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ウエストバリーには、{nl}僕の家族がいるんだ。{nl}でも、僕１人じゃ、{nl}とてもたどり着けない。{page}{nl}お願いだ、決して{nl}じゃまにはならない。{nl}僕を連れていってくれ。{nl}",
-  "en": "My family is in{nl}Westbury. But I could{nl}never get there on my{nl}own.{page}{nl}Please, I promise I{nl}won't be in the way.{nl}Take me with you.{nl}",
+  "en": "My family is in{nl}Westbury. But I could{nl}never get there on{nl}my own.{page}{nl}Please, I promise I{nl}won't be in the way.{nl}Take me with you.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -906,7 +906,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "どうする？{nl}{player:0000}。",
-  "en": "What do we do,{nl}{player:0000}?",
+  "en": "What do we{nl}do, {player:0000}?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -970,7 +970,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ああ。{nl}覚悟はしてるさ。",
-  "en": "Yes. I'm prepared for{nl}that.",
+  "en": "Yes. I'm prepared{nl}for that.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1066,7 +1066,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "だいじょうぶよ。{nl}セネカって悪い人の顔{nl}してないもん。{page}{nl}それに、{nl}仲間は１人でも多い方が{nl}楽しいじゃない。{nl}",
-  "en": "It's fine! Seneca{nl}doesn't look like a bad{nl}guy.{page}{nl}Besides, the more{nl}friends, the more fun!{nl}",
+  "en": "It's fine! Seneca{nl}doesn't look like a{nl}bad guy.{page}{nl}Besides, the more{nl}friends, the more fun!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1098,7 +1098,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・ま、いいか。{nl}９軍にスパイがついてきた{nl}ところで、大した被害は{nl}ねえだろうしな。",
-  "en": "...Ah, what the hell.{nl}Even if he is, a spy in{nl}the 9th can't do much{nl}damage.",
+  "en": "...Ah, what the hell.{nl}Even if he is, a spy in{nl}the 9th can't do{nl}much damage.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1210,7 +1210,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何？{nl}直るまで、{nl}どれくらいかかる？{nl}",
-  "en": "What? How long to fix{nl}it?{nl}",
+  "en": "What? How long to{nl}fix it?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1242,7 +1242,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "わかりません。{nl}カーゴの機構を知っている{nl}のは、ほんの一部の技術者{nl}だけですので・・・",
-  "en": "I don't know, sir. Only{nl}a few engineers{nl}understand how the Cargo{nl}works...",
+  "en": "I don't know, sir. Only{nl}a few engineers{nl}understand how the{nl}Cargo works...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1306,7 +1306,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "くーっ、俺も{nl}ほんとについてねえなあ。{page}{nl}よりによって、{nl}セネカの護送中に{nl}こんなことになるとはよ。{nl}",
-  "en": "Argh, just my luck! Of{nl}all the times, it had to{nl}be while I'm escorting{nl}Seneca.",
+  "en": "Argh, just my luck! Of{nl}all the times, it had to{nl}be while I'm{nl}escorting Seneca.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1338,7 +1338,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "仕方ない、迎え撃つぞ。{nl}{page}先発隊は森を迂回して{nl}敵の正面へ出ろ。{nl}本隊は森を抜けて、{nl}奴らの側面をたたく。{page}{nl}いざとなったら、{nl}プロキオンを{nl}出してもいい。{nl}{page}いいか。{nl}何がなんでも、{nl}セネカは守り抜けよ！{nl}",
-  "en": "No choice, we fight.{page}{nl}Vanguard, circle the{nl}woods and get in front{nl}of them.{page}{nl}Main force, go through{nl}the woods and hit their{nl}flank.{page}{nl}If it comes to that, you{nl}can send out the{nl}Procyon.{page}{nl}And listen, whatever{nl}happens, protect Seneca{nl}at all costs!{nl}",
+  "en": "No choice, we fight.{page}{nl}Vanguard, circle the{nl}woods and get in front{nl}of them.{page}{nl}Main force, go through{nl}the woods and hit{nl}their flank.{page}{nl}If it comes to that, you{nl}can send out{nl}the Procyon.{page}{nl}And listen, whatever{nl}happens, protect Seneca{nl}at all costs!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1610,7 +1610,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そういえば、{nl}あれを壊した時に{nl}中から誰か{nl}逃げ出したじゃない。{page}{nl}きっと、あの子、{nl}捕まってたんだよ。{page}{nl}まだその辺りに{nl}いるかもしれないから、{nl}探してみようよ。{nl}",
-  "en": "Hey, when we broke it,{nl}didn't somebody run out{nl}from inside?{page}{nl}I bet that boy was a{nl}prisoner!{page}{nl}He might still be around{nl}here. Let's look for{nl}him!{nl}",
+  "en": "Hey, when we broke it,{nl}didn't somebody run out{nl}from inside?{page}{nl}I bet that boy was{nl}a prisoner!{page}{nl}He might still be around{nl}here. Let's look{nl}for him!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1722,7 +1722,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "待って！{nl}私たちは、敵じゃないわ！{nl}",
-  "en": "Wait! We're not your{nl}enemies!{nl}",
+  "en": "Wait! We're not{nl}your enemies!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

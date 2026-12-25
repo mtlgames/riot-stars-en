@@ -1,4 +1,5 @@
 """layout() wraps prose to the box and prose() undoes it; every string has one translation key and a known box."""
+import struct
 import sys
 from pathlib import Path
 
@@ -31,6 +32,30 @@ def test_boxes_end_with_a_sentence():
     assert "less.{page}{nl}This one" in out
     out = batches.layout(e, "Fay! We came!{nl}Timmie!? What are you doing?")  # two speakers
     assert batches.prose(e, out) == "Fay! We came!{nl}Timmie!? What are you doing?"
+
+
+def test_no_single_word_on_the_last_row():
+    e = first("town_dialogue")
+    text = "This is a bad place to stop."
+    out = batches.layout(e, text)
+    assert out.endswith("place{nl}to stop.")
+    assert batches.layout(e, out) == out and batches.prose(e, out) == text
+    assert batches.fold("Can it really be you over there? Brother!?", 32)[-1] == "Brother!?"
+    # an odd run before a name would cost a blank: "We" + space may not go there, "You" + space may
+    assert batches.fold("I am so glad to see We {player:0000}.", 24)[-1] == "{player:0000}."
+    assert batches.fold("I am so glad to see You {player:0000}.", 24)[-1] == "You {player:0000}."
+
+
+def test_bonus_rows_leave_room_for_the_prizes():
+    kousei = (Path(__file__).resolve().parents[1] / "work/tree/KOUSEI.EXE").read_bytes()
+    seen = 0
+    for i, e in ENTRIES.items():
+        if i.startswith("kousei_victory_conds_") and e.get("en"):
+            prizes = struct.unpack_from("<2h", kousei, 0x800F3AA8 - 0x80010000 + 0x800 + 4 * int(i[-3:]))
+            for row, prize in zip(batches.lines(e["en"])[-2:] if len(batches.lines(e["en"])) == 9 else [], prizes):
+                assert not prize or len(row) <= 22, (i, row, prize)  # 800299B8 draws them on rows 8 and 9, from letter 23
+                seen += prize > 0
+    assert seen > 5
 
 
 def test_menu_rows():

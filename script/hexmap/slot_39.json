@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クリミア博士、{nl}反乱軍です・・・！！",
-  "en": "Dr. Crimea, it's the{nl}rebels...!",
+  "en": "Dr. Crimea, it's{nl}the rebels...!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -250,7 +250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "セネカ・・・・。{nl}それは無理だ。{nl}お前も{nl}気づいていただろう。{page}{nl}ここ何日か前から{nl}起こっている{nl}オリジナルエネルギー体の{nl}異常な活性化を・・・。{page}{nl}４体のオリジナル中、{nl}最高性能を持つ４号は{nl}発見されたのはいいが{nl}全く作動しなかった。{page}{nl}他の３体とは違う、{nl}人智では計り知れぬほどの{nl}強力なエネルギーが{nl}必要だからだ。{page}{nl}そしてヘルファーは{nl}ついに{nl}そのエネルギー源を{nl}手に入れたらしい。",
-  "en": "Seneca... That is{nl}impossible. You must{nl}have noticed it too.{page}{nl}For some days now, the{nl}originals' energy cores{nl}have been abnormally{nl}active...{page}{nl}Of the four originals,{nl}Unit 4 has the highest{nl}performance.{page}{nl}We found it, but it{nl}would not run at all.{nl}Unlike the other three,{nl}it needs a powerful{page}{nl}energy, beyond anything{nl}the human mind can{nl}fathom.{page}{nl}And now it seems Helfer{nl}has finally obtained{nl}that energy source.",
+  "en": "Seneca... That is{nl}impossible. You must{nl}have noticed it too.{page}{nl}For some days now, the{nl}originals' energy cores{nl}have been{nl}abnormally active...{page}{nl}Of the four originals,{nl}Unit 4 has the{nl}highest performance.{page}{nl}We found it, but it{nl}would not run at all.{nl}Unlike the other three,{nl}it needs a powerful{page}{nl}energy, beyond anything{nl}the human mind{nl}can fathom.{page}{nl}And now it seems Helfer{nl}has finally obtained{nl}that energy source.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まさか、{nl}父さんは・・・！？",
-  "en": "Father, you don't mean{nl}you...!?",
+  "en": "Father, you don't{nl}mean you...!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -346,7 +346,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "大丈夫よ、おじさん！{nl}あたしたちにまかせて！{nl}そりゃ、ちょっぴり{nl}恐いけど・・・・。{page}{nl}だから、もう{nl}機械兵の研究なんかやめて{nl}セネカと帰ってあげて。{nl}",
-  "en": "Don't worry, mister!{nl}Leave it to us! I mean,{nl}sure, it's a teensy bit{nl}scary...{page}{nl}So quit all that{nl}automaton research and{nl}go home with Seneca, OK?{nl}",
+  "en": "Don't worry, mister!{nl}Leave it to us! I mean,{nl}sure, it's a teensy{nl}bit scary...{page}{nl}So quit all that{nl}automaton research and{nl}go home with Seneca, OK?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -538,7 +538,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "村が襲われました。",
-  "en": "The village was{nl}attacked.",
+  "en": "The village{nl}was attacked.",
   "max": null,
   "status": "done",
   "notes": ""

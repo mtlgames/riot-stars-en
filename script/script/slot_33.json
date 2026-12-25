@@ -26,7 +26,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ほこらの中は{nl}静まり返っている・・・",
-  "en": "The shrine is dead{nl}quiet...",
+  "en": "The shrine is{nl}dead quiet...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ほっほっほっ。{nl}何じゃ？　ここは{nl}宮廷軍の兵隊さんの{nl}来るような所ではないぞ。{page}{nl}申し訳ないが、{nl}とりあえず{nl}お引き取り願・・・{nl}{page}ん？そうじゃ。{nl}せっかくじゃから、{nl}ひとつ、お使いを{nl}頼まれてくれんか。{page}{nl}実は、{nl}わしは　甘いものには{nl}目がなくての。{nl}{page}『ようせいのケーキ』{nl}というのを食べてみたいと{nl}前々から{nl}思っておったんじゃが。{page}",
-  "en": "Ho ho ho! What's this?{nl}This is no place for{nl}soldiers of the Royal{nl}Army.{page}{nl}I'm sorry, but I must{nl}ask you to lea...{page}{nl}Hm? I know. Since you're{nl}here, would you run an{nl}errand for me, sonny?{page}{nl}You see, I just can't{nl}resist sweets.{page}{nl}And I've been wanting to{nl}try a 'Fairy Cake' for a{nl}long, long time.{page}{nl}",
+  "en": "Ho ho ho! What's this?{nl}This is no place for{nl}soldiers of the{nl}Royal Army.{page}{nl}I'm sorry, but I must{nl}ask you to lea...{page}{nl}Hm? I know. Since you're{nl}here, would you run an{nl}errand for me, sonny?{page}{nl}You see, I just can't{nl}resist sweets.{page}{nl}And I've been wanting to{nl}try a 'Fairy Cake' for a{nl}long, long time.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -266,7 +266,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお！！{nl}それは　まさしく{nl}『ようせいのケーキ』！！{page}{nl}このケーキを{nl}見つけてくるとは、{nl}おぬしらも{nl}なかなかやるのう。{page}{nl}ところでの、{nl}お前さん、{nl}『ごくじょうのワイン』{nl}というのを知っとるか？{page}{nl}いや、このワインがまた{nl}とんでもなく{nl}うまいそうなんじゃ。{nl}{page}死ぬまでに、{nl}一口でいいから{nl}飲んでみたいん{nl}じゃがのう。",
-  "en": "Oh! Why, that's a real{nl}'Fairy Cake'!{page}{nl}You actually found one,{nl}eh? You folks are really{nl}something.{page}{nl}By the way, sonny, have{nl}you ever heard of the{nl}'Finest Wine'?{page}{nl}They say that one's out{nl}of this world, too.{page}{nl}If I could have just one{nl}sip of it before I{nl}die...",
+  "en": "Oh! Why, that's a real{nl}'Fairy Cake'!{page}{nl}You actually found one,{nl}eh? You folks are{nl}really something.{page}{nl}By the way, sonny, have{nl}you ever heard of the{nl}'Finest Wine'?{page}{nl}They say that one's out{nl}of this world, too.{page}{nl}If I could have just one{nl}sip of it before{nl}I die...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお！{nl}それは　まさしく{nl}『ごくじょうのワイン』！{page}{nl}それにしても、{nl}本気で探して来るとは{nl}親切というべきか、{nl}物好きというべきか・・。{page}{nl}お前さんらの{nl}行動力には{nl}頭が下がるわい。{nl}{page}",
-  "en": "Oh! Why, that's the real{nl}'Finest Wine'!{page}{nl}And you really went and{nl}found it. I don't know{nl}whether to call that{nl}kind or just odd...{page}{nl}I take my hat off to you{nl}folks and your{nl}get-up-and-go.{page}{nl}",
+  "en": "Oh! Why, that's the real{nl}'Finest Wine'!{page}{nl}And you really went and{nl}found it. I don't know{nl}whether to call that{nl}kind or just odd...{page}{nl}I take my hat off to you{nl}folks and{nl}your get-up-and-go.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -522,7 +522,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "・・・・・{page}{nl}おお！本当じゃ。{nl}裏の納屋に{nl}あったわい。{nl}いやー、すまんすまん。{page}{nl}それにしても、{nl}本気で探してくれるとは{nl}親切というべきか、{nl}物好きというべきか・・。{page}{nl}お前さんらの{nl}行動力には{nl}頭が下がるわい。{nl}{page}",
-  "en": "...{page}{nl}Oh! So I have. It was in{nl}the shed out back. Well,{nl}well, sorry about that.{page}{nl}And you really went{nl}looking for it. I don't{nl}know whether to call{nl}that kind or just odd...{page}{nl}I take my hat off to you{nl}folks and your{nl}get-up-and-go.{page}{nl}",
+  "en": "...{page}{nl}Oh! So I have. It was in{nl}the shed out back. Well,{nl}well, sorry about that.{page}{nl}And you really went{nl}looking for it. I don't{nl}know whether to call{nl}that kind or just odd...{page}{nl}I take my hat off to you{nl}folks and{nl}your get-up-and-go.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -554,7 +554,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ん？　その部隊章は・・。{nl}なるほど、お前さん達が{nl}あの　９軍じゃったか。{nl}ほっほっ、なるほどのう。{page}{nl}それでは、{nl}じじいのお使いに{nl}つきあってくれた、{nl}ささやかな　お礼じゃ。{page}{nl}もしも、お前さんが{nl}大事な戦友を失うことが{nl}あったなら、{nl}訪ねてくるがよい。{page}{nl}１人だけなら、{nl}わしの力で{nl}生き返らせてやろう。{nl}",
-  "en": "Hm? That badge... I see,{nl}so you folks are that{nl}9th Army. Ho ho, well,{nl}well.{page}{nl}Then here's a small{nl}thank-you for humoring{nl}an old man and his{nl}errands.{page}{nl}If you ever lose a dear{nl}comrade, come and see{nl}me.{page}{nl}I have the power to{nl}bring them back to life.{nl}But only one, mind.{nl}",
+  "en": "Hm? That badge... I see,{nl}so you folks are that{nl}9th Army. Ho ho,{nl}well, well.{page}{nl}Then here's a small{nl}thank-you for humoring{nl}an old man and{nl}his errands.{page}{nl}If you ever lose a dear{nl}comrade, come and{nl}see me.{page}{nl}I have the power to{nl}bring them back to life.{nl}But only one, mind.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -602,7 +602,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おお、お前さんたちか。{nl}いや、何も言わんでも、{nl}何の用かは{nl}わかっとる、わかっとる。",
-  "en": "Oh, it's you folks. No,{nl}no, don't say a word. I{nl}know why you're here, I{nl}know.",
+  "en": "Oh, it's you folks. No,{nl}no, don't say a word. I{nl}know why you're here,{nl}I know.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -906,7 +906,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "それではの。{nl}何かあったら、{nl}また　来るとええ。",
-  "en": "Take care, then. If{nl}anything comes up, come{nl}again.",
+  "en": "Take care, then. If{nl}anything comes up,{nl}come again.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1226,7 +1226,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ほっほっ、{nl}うまくいったようじゃ。{nl}{player_s:0005}は{nl}生き返ったぞ。",
-  "en": "Ho ho, that seems to{nl}have worked.{nl}{player_s:0005} is alive{nl}again.",
+  "en": "Ho ho, that seems to{nl}have worked.{nl}{player_s:0005} is{nl}alive again.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1274,7 +1274,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ふう、{nl}なかなか疲れるわい。{page}{nl}では、５０００ジュエルは{nl}いただいておくぞ。",
-  "en": "Phew, that does tire me{nl}out.{page}{nl}I'll be taking those{nl}5000 Jewels, then.",
+  "en": "Phew, that does tire{nl}me out.{page}{nl}I'll be taking those{nl}5000 Jewels, then.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1322,7 +1322,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "う～む・・・。{nl}約束したとおり一人しか{nl}生き返らせることは{nl}できんのじゃ。{page}{nl}残念じゃが、{nl}あきらめて{nl}くれんかのう。{nl}",
-  "en": "Hmm... As we agreed, I{nl}can only bring back one.{page}{nl}I'm sorry, sonny, but{nl}you'll have to let it{nl}go.{nl}",
+  "en": "Hmm... As we agreed, I{nl}can only bring back one.{page}{nl}I'm sorry, sonny, but{nl}you'll have to let{nl}it go.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1370,7 +1370,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ふ～む。{nl}１人だけの{nl}約束じゃったが・・・。{nl}{page}しかし、{nl}今はお前さん達にとって{nl}大変な時のようじゃ。{nl}{page}よかろう、{nl}協力してやると{nl}しようかの。{nl}{page}",
-  "en": "Hmm. I did promise only{nl}the one...{page}{nl}But these seem to be{nl}hard times for you{nl}folks.{page}{nl}Very well. I'll lend you{nl}a hand.{page}{nl}",
+  "en": "Hmm. I did promise only{nl}the one...{page}{nl}But these seem to be{nl}hard times for{nl}you folks.{page}{nl}Very well. I'll lend you{nl}a hand.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1610,7 +1610,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "しかし、お前さんの隊には{nl}戦死した者は{nl}おらんようじゃな。{nl}{page}わしの力は{nl}必要ないじゃろ。",
-  "en": "But nobody in your army{nl}has fallen in battle, it{nl}seems.{page}{nl}You won't be needing my{nl}powers, eh?",
+  "en": "But nobody in your army{nl}has fallen in battle,{nl}it seems.{page}{nl}You won't be needing my{nl}powers, eh?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1802,7 +1802,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ふむ、{nl}それが　いいかも{nl}しれんのう。{page}",
-  "en": "Hm, that may be for the{nl}best.{page}{nl}",
+  "en": "Hm, that may be for{nl}the best.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1946,7 +1946,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前さんらの噂は{nl}聞いておったよ。{nl}あちこちで騒ぎを{nl}巻き起こしとるらしいの。{page}{nl}しかし、{nl}流れの止まった大河は{nl}濁りゆくのみ。{nl}{page}カーラインのような{nl}年老いた国では、{nl}お前さんらのような奴は{nl}貴重なのじゃよ。",
-  "en": "I've heard the stories{nl}about you folks.{nl}Stirring up trouble all{nl}over the place, eh?{page}{nl}But a great river that{nl}stops flowing only turns{nl}muddy.{page}{nl}In an old country like{nl}Carline, folks like you{nl}are precious.",
+  "en": "I've heard the stories{nl}about you folks.{nl}Stirring up trouble all{nl}over the place, eh?{page}{nl}But a great river that{nl}stops flowing only{nl}turns muddy.{page}{nl}In an old country like{nl}Carline, folks like you{nl}are precious.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2138,7 +2138,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ほっほっほっ。戦いしか{nl}能のない　お前さんが、{nl}戦いに参加できぬような{nl}けがを負っとるんじゃ。{page}{nl}死んどるも同然じゃろ。{nl}ちょっと{nl}待っておれ。{nl}",
-  "en": "Ho ho ho! Fighting's all{nl}you're good for, and{nl}you're hurt too badly to{nl}fight.{page}{nl}That's as good as dead,{nl}eh? Wait there a moment.{nl}",
+  "en": "Ho ho ho! Fighting's all{nl}you're good for, and{nl}you're hurt too badly{nl}to fight.{page}{nl}That's as good as dead,{nl}eh? Wait there a moment.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2266,7 +2266,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "とゆーのは、嘘じゃ。{nl}ちゃんと{nl}生き返ったわい。{page}{nl}５０００ジュエルは{nl}いただいておくぞ。",
-  "en": "Just kidding, sonny!{nl}Alive and well, eh? Ho{nl}ho!{page}{nl}I'll be taking those{nl}5000 Jewels, then.",
+  "en": "Just kidding, sonny!{nl}Alive and well, eh?{nl}Ho ho!{page}{nl}I'll be taking those{nl}5000 Jewels, then.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3930,7 +3930,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6906,7 +6906,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9082,7 +9082,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

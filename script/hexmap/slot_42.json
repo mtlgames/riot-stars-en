@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "新生カーラインの{nl}兵士諸君、並びに{nl}帝国軍の同胞たちよ！{nl}{page}ギルフォード将軍が{nl}急の勅令で、{nl}本国へ戻られた。{nl}{page}これより{nl}新しいカーラインは{nl}このヘルファーが{nl}指揮することとなった。{page}{nl}さあ、{nl}皆で　新しい{nl}カーラインのために、{nl}乾杯しようではないか！",
-  "en": "Soldiers of the new{nl}Carline, and our{nl}brothers of the Imperial{nl}Army!{page}{nl}General Gilford has{nl}returned to his homeland{nl}by urgent imperial{nl}decree.{page}{nl}From this day on, I,{nl}Helfer, will lead the{nl}new Carline.{page}{nl}Come, let us all raise a{nl}toast to the new{nl}Carline!",
+  "en": "Soldiers of the new{nl}Carline, and our{nl}brothers of the{nl}Imperial Army!{page}{nl}General Gilford has{nl}returned to his homeland{nl}by urgent{nl}imperial decree.{page}{nl}From this day on, I,{nl}Helfer, will lead the{nl}new Carline.{page}{nl}Come, let us all raise a{nl}toast to the{nl}new Carline!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -154,7 +154,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "無礼だぞ、アンゼルモ！{nl}我が祝いの席に{nl}何事だっ！？{nl}",
-  "en": "How dare you, Anselmo!{nl}What is this, at my own{nl}celebration!?{nl}",
+  "en": "How dare you, Anselmo!{nl}What is this, at my{nl}own celebration!?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -186,7 +186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "きゅ、９軍です。{nl}９軍の奴らが・・・・！{nl}",
-  "en": "I-It's the 9th, sir.{nl}Those wretches from the{nl}9th...!{nl}",
+  "en": "I-It's the 9th, sir.{nl}Those wretches from{nl}the 9th...!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -218,7 +218,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "何事かと思えば{nl}たかが、ネズミの侵入か。{page}{nl}皆の者、聞いて欲しい！{nl}今、城の中に{nl}ネズミが数匹{nl}迷い込んだらしい。{page}{nl}祝杯の前に{nl}少々、ネズミ退治を行う。{nl}祝いの前の{nl}いい余興になるだろう。",
-  "en": "All this fuss, and it is{nl}only a few rats sneaking{nl}in?{page}{nl}Everyone, lend me your{nl}ears! It seems a few{nl}rats have strayed into{nl}the castle.{page}{nl}Before our toast, we{nl}will do a little rat{nl}catching.{page}{nl}It should make fine{nl}entertainment before the{nl}celebration.",
+  "en": "All this fuss, and it is{nl}only a few rats{nl}sneaking in?{page}{nl}Everyone, lend me your{nl}ears! It seems a few{nl}rats have strayed into{nl}the castle.{page}{nl}Before our toast, we{nl}will do a little{nl}rat catching.{page}{nl}It should make fine{nl}entertainment before{nl}the celebration.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -666,7 +666,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "船よ、{player:0000}！{nl}船で河を下ったわ！！",
-  "en": "A boat, {player:0000}! He{nl}went down the river by{nl}boat!",
+  "en": "A boat, {player:0000}! He{nl}went down the river{nl}by boat!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -730,7 +730,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "静粛に！{nl}ギルフォード将軍は、{nl}急の勅令で、{nl}本国へ戻られた。{nl}新しいカーラインのために、乾杯しようではないか。{nl}ヘルファー様、万歳！！{nl}おお、{player:0000}か。{nl}よく戻ってきたではないか。{nl}しかし、{nl}なるほど、カーラインに{nl}反旗を翻そうというのだな？{nl}はっ！{nl}トリフ王子も、保護している。{nl}「勝てば正義」という言葉を知っておるか？{nl}歴史など、いくらでも作り替えることができるのだ。{nl}知恵さえあればな。{nl}",
-  "en": "Silence! General Gilford{nl}has returned to his{nl}homeland by urgent{nl}imperial decree.{page}{nl}Let us raise a toast to{nl}the new Carline.{nl}Long live Lord Helfer!{nl}Ah, {player:0000}.{page}{nl}So you have come back to{nl}us. However... I see.{page}{nl}You mean to raise the{nl}flag of revolt against{nl}Carline? Yes, sir!{page}{nl}Prince Truffe is under{nl}my protection as well.{page}{nl}Do you know the saying{nl}\"the victor is always{nl}right\"?{page}{nl}History can be rewritten{nl}as often as one likes.{nl}All it takes is brains.{nl}",
+  "en": "Silence! General Gilford{nl}has returned to his{nl}homeland by urgent{nl}imperial decree.{page}{nl}Let us raise a toast to{nl}the new Carline.{nl}Long live Lord Helfer!{nl}Ah, {player:0000}.{page}{nl}So you have come back to{nl}us. However... I see.{page}{nl}You mean to raise the{nl}flag of revolt against{nl}Carline? Yes, sir!{page}{nl}Prince Truffe is under{nl}my protection as well.{page}{nl}Do you know the saying{nl}\"the victor is{nl}always right\"?{page}{nl}History can be rewritten{nl}as often as one likes.{nl}All it takes is brains.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

@@ -58,7 +58,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "シャスタさん、{nl}援軍を連れてきました。{nl}",
-  "en": "Shasta-san, I've brought{nl}reinforcements.{nl}",
+  "en": "Shasta-san, I've{nl}brought reinforcements.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -90,7 +90,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうですか。{nl}ありがとうございます、{nl}マーベルさん。{page}",
-  "en": "You did? Thank you,{nl}Marvel-san.{page}{nl}",
+  "en": "You did? Thank{nl}you, Marvel-san.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -122,7 +122,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ファイバーも、ご苦労様。",
-  "en": "Nice work to you too,{nl}Fiver.",
+  "en": "Nice work to you{nl}too, Fiver.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -186,7 +186,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "げっ、援軍って、{nl}もしかして、{nl}９軍のこと？{nl}",
-  "en": "Ack! Reinforcements...{nl}Don't tell me it's the{nl}9th?{nl}",
+  "en": "Ack! Reinforcements...{nl}Don't tell me it's{nl}the 9th?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -250,7 +250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "知り合いも何も、{nl}こいつだよ、{nl}例の謹慎中の{nl}９軍のメンバーってのは。",
-  "en": "Know him? He's the one I{nl}told you about. The{nl}suspended guy from the{nl}9th.",
+  "en": "Know him? He's the one I{nl}told you about. The{nl}suspended guy from{nl}the 9th.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -314,7 +314,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "いや、謹慎がとけたから{nl}合流しようと思ったら、{nl}途中で、村の人に{nl}お願いされちゃってさ。{page}{nl}それがまた{nl}女の子だったから、{nl}断れなかったんだ。{nl}",
-  "en": "So, yeah, my{nl}suspension's over and I{nl}was on my way to join{nl}you, but then a villager{page}{nl}asked me for help.{page}{nl}And, well, it was a{nl}girl, so I couldn't say{nl}no.{nl}",
+  "en": "So, yeah, my{nl}suspension's over and I{nl}was on my way to join{nl}you, but then a villager{page}{nl}asked me for help.{page}{nl}And, well, it was a{nl}girl, so I couldn't{nl}say no.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、じゃあ、{nl}ファイバーたちは、{nl}僕の隊に入ってくれ。{nl}",
-  "en": "All right, Fiver -- you{nl}and your pals join my{nl}squad.{nl}",
+  "en": "All right, Fiver -- you{nl}and your pals join{nl}my squad.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さあ、{player:0000}、{nl}行こうか！",
-  "en": "Let's go, {player:0000}! Come{nl}on!",
+  "en": "Let's go, {player:0000}!{nl}Come on!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1146,7 +1146,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ファイバーたちは{nl}これからどうする？",
-  "en": "What'll you guys do now,{nl}Fiver?",
+  "en": "What'll you guys do{nl}now, Fiver?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1210,7 +1210,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "それは助かるよ。{nl}よし、じゃ城に戻ろうか！",
-  "en": "That'd be a big help.{nl}All right, back to the{nl}castle!",
+  "en": "That'd be a big help.{nl}All right, back to{nl}the castle!",
   "max": null,
   "status": "done",
   "notes": ""

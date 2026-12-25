@@ -346,7 +346,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "じゃあ、今から{nl}作るノロ。{nl}ちょっと　待ってるノロ。{nl}{page}",
-  "en": "Then I'll get to work{nl}now. Wait there a bit,{nl}yup.{page}{nl}",
+  "en": "Then I'll get to work{nl}now. Wait there a{nl}bit, yup.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -410,7 +410,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "大切に　使うノロよ。{nl}{page}",
-  "en": "Take good care of it,{nl}yup.{page}{nl}",
+  "en": "Take good care of{nl}it, yup.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -634,7 +634,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "もし　武器の材料に{nl}なりそうなものを{nl}見つけたら、{nl}持ってくるといいノロ！{page}{nl}武器や防具を{nl}作ってやるノロよ。{page}",
-  "en": "If you find something{nl}that could be made into{nl}a weapon, bring it here,{nl}yup!{page}{nl}I'll make you weapons{nl}and armor.{page}{nl}",
+  "en": "If you find something{nl}that could be made into{nl}a weapon, bring it{nl}here, yup!{page}{nl}I'll make you weapons{nl}and armor.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -746,7 +746,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ここでは、持ってきて{nl}もらった材料から、{nl}武器や防具を{nl}作っているノロ。{page}{nl}どんな武器ができるかは、{nl}材料の種類と個数によって{nl}決まるノロ。{nl}{page}珍しい材料ほど{nl}いい武器が　できるし、{nl}同じ材料でも、多く使えば{nl}強い武器が　作れるノロ。{page}{nl}材料になるアイテムには{nl}『カルボナイト』や{nl}『ジェムストーン』などが{nl}あるノロ。{page}{nl}『カルボナイト』{nl}くらいなら、{nl}この辺でも　けっこう{nl}見つかるノロよ。{page}",
-  "en": "Here I make weapons and{nl}armor out of the{nl}materials folks bring{nl}me, yup.{page}{nl}What weapon you get{nl}depends on the kind of{nl}material and how many{nl}you use.{page}{nl}The rarer the material,{nl}the better the weapon.{page}{nl}And with the same{nl}material, the more you{nl}use, the stronger the{nl}weapon, yup.{page}{nl}The items you can use as{nl}materials are things{nl}like 'Carbonite' and{nl}'Gemstones'.{page}{nl}As for 'Carbonite', you{nl}can find a fair bit{nl}around here, yup.{page}{nl}",
+  "en": "Here I make weapons and{nl}armor out of the{nl}materials folks bring{nl}me, yup.{page}{nl}What weapon you get{nl}depends on the kind of{nl}material and how many{nl}you use.{page}{nl}The rarer the material,{nl}the better the weapon.{page}{nl}And with the same{nl}material, the more you{nl}use, the stronger the{nl}weapon, yup.{page}{nl}The items you can use as{nl}materials are things{nl}like 'Carbonite'{nl}and 'Gemstones'.{page}{nl}As for 'Carbonite', you{nl}can find a fair bit{nl}around here, yup.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -954,7 +954,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おや、それは{nl}＜アイテム名＞{nl}ノロね？{nl}それがあれば、{nl}すごい武器ができるノロ！{nl}腕がなるノロよ！{nl}何をつくるノロか？{nl}",
-  "en": "Oh, that's <item name>,{nl}eh? With that, I can{nl}make an amazing weapon!{page}{nl}I'm itching to get to{nl}work, yup! What'll I{nl}make?{nl}",
+  "en": "Oh, that's <item name>,{nl}eh? With that, I can{nl}make an amazing weapon!{page}{nl}I'm itching to get to{nl}work, yup! What'll{nl}I make?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3098,7 +3098,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "カーライン王国宮廷軍の司令官。",
-  "en": "Commander of the Royal Army of{nl}Carline.",
+  "en": "Commander of the Royal Army{nl}of Carline.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6074,7 +6074,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "エアシップです！サイクル",
-  "en": "This is the airship! Cycle",
+  "en": "The airship! Gem Type: Cycle",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8250,7 +8250,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "魔神ルシファの加護を得た闇の弓。{nl}攻撃力＋１０　ジェムタイプ：赤",
-  "en": "Dark bow of the dark god Lucifer{nl}Attack +10, Gem Type: Red",
+  "en": "Bow of the dark god Lucifer.{nl}Attack +10, Gem Type: Red",
   "max": null,
   "status": "done",
   "notes": ""

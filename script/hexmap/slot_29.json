@@ -42,7 +42,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "なるほど、あれが{nl}この島に残ってる{nl}最後の船か。",
-  "en": "Right. So that's the{nl}last ship left on the{nl}island.",
+  "en": "Right. So that's the{nl}last ship left on{nl}the island.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -346,7 +346,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}さん、{nl}挑発にのってはだめです。{page}{nl}あれが、魔族のもう１人の{nl}リーダー、ユイティ。{nl}奴の力は、{nl}セティをしのぎます。{page}{nl}私たちに{nl}勝ち目はありません。{nl}早く逃げましょう！{nl}",
-  "en": "{player:0000}-san, don't let{nl}him provoke you!{page}{nl}That's Yuiti, the{nl}demons' other leader.{nl}He's even stronger than{nl}Seti.{page}{nl}We can't win. Hurry, we{nl}have to run!{nl}",
+  "en": "{player:0000}-san, don't let{nl}him provoke you!{page}{nl}That's Yuiti, the{nl}demons' other leader.{nl}He's even stronger{nl}than Seti.{page}{nl}We can't win. Hurry, we{nl}have to run!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -490,7 +490,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "この程度か、つまらん。{nl}トレーズを{nl}倒したというから、{nl}期待したのだがな。{page}{nl}これなら、{nl}俺が相手をするまでも{nl}ないだろう。{nl}{page}後は、おまえたちで{nl}始末しておけ。{nl}　{nl}",
-  "en": "That's all? Boring. You{nl}beat Treize, so I{nl}expected more.{page}{nl}You're not even worth my{nl}time.{page}{nl}The rest of you, finish{nl}them.{nl}",
+  "en": "That's all? Boring. You{nl}beat Treize, so I{nl}expected more.{page}{nl}You're not even worth{nl}my time.{page}{nl}The rest of you,{nl}finish them.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

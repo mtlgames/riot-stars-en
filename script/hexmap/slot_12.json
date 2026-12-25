@@ -90,7 +90,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "まったく、{nl}たかだか町道場の師範{nl}ふぜいが粋がりおって。{nl}{page}よいか？{nl}あと３時間だ。{nl}３時の鐘と同時に、{nl}処刑を執行する。{page}{nl}それまで、せいぜい{nl}最後の人生を{nl}楽しんでおくことだ。{nl}",
-  "en": "Hah. All that swagger{nl}from a mere small-town{nl}dojo master.{page}{nl}Now listen. You have{nl}three hours. When the{nl}clock strikes three, you{nl}will be executed.{page}{nl}Until then, do enjoy{nl}what's left of your{nl}life.{nl}",
+  "en": "Hah. All that swagger{nl}from a mere small-town{nl}dojo master.{page}{nl}Now listen. You have{nl}three hours. When the{nl}clock strikes three, you{nl}will be executed.{page}{nl}Until then, do enjoy{nl}what's left of{nl}your life.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -138,7 +138,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "む？あれは、{nl}カーライン軍。{page}{nl}あの程度の軍勢で{nl}ここを落とすつもりか。{nl}なめおって。{nl}{page}シロン処刑の{nl}いい余興になるわ。{nl}叩き潰してやれ！{nl}",
-  "en": "Hm? That's Carline's{nl}army.{page}{nl}They mean to take this{nl}place with that puny{nl}force? The nerve!{page}{nl}It'll make a fine{nl}opening act for Shiron's{nl}execution. Crush them!{nl}",
+  "en": "Hm? That's{nl}Carline's army.{page}{nl}They mean to take this{nl}place with that puny{nl}force? The nerve!{page}{nl}It'll make a fine{nl}opening act for Shiron's{nl}execution. Crush them!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -234,7 +234,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "クソッ、無念だ・・・。",
-  "en": "Damn it... Not like{nl}this...",
+  "en": "Damn it... Not{nl}like this...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -362,7 +362,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "助かったぜ、あんちゃん！{nl}俺は　この街で{nl}道場を開いている{nl}武闘家のシロンってんだ。{page}{nl}助けられついでってわけ{nl}じゃないが、頼みがある。{nl}俺をあんた達の仲間に{nl}加えてくんねえか？{page}{nl}帝国にはちょっとした{nl}因縁があってな。{nl}奴らを許しちゃ{nl}おけねえんだ。{page}{nl}これでも、その道じゃ{nl}名の知れた武闘家だ。{nl}必ず役に立ってみせるぜ。{nl}",
-  "en": "You saved me, buddy!{nl}Name's Shiron. I'm a{nl}martial artist, got a{nl}dojo here in town.{page}{nl}Not to push my luck, but{nl}I've got a favor to ask.{nl}Let me join you, will{nl}you?{page}{nl}I've got a score to{nl}settle with the Empire.{nl}No way I'm letting them{nl}off.{page}{nl}I'm pretty well known in{nl}my line of work. You'll{nl}be glad you've got me.{nl}",
+  "en": "You saved me, buddy!{nl}Name's Shiron. I'm a{nl}martial artist, got a{nl}dojo here in town.{page}{nl}Not to push my luck, but{nl}I've got a favor to ask.{nl}Let me join you,{nl}will you?{page}{nl}I've got a score to{nl}settle with the Empire.{nl}No way I'm letting{nl}them off.{page}{nl}I'm pretty well known in{nl}my line of work. You'll{nl}be glad you've got me.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -410,7 +410,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おお、助かりました。{nl}私はこの街の市長です。{page}{nl}道場のシロンについては{nl}非常に残念なことに{nl}なりましたが、{nl}{page}とにかく{nl}街を取り戻して下さって、{nl}ありがとうございます。{nl}{page}私たちに出来ることが{nl}あれば、力になります。{nl}いつでも寄ってください。{nl}",
-  "en": "Ah, you've saved us. I{nl}am the mayor of this{nl}town.{page}{nl}It's a terrible shame{nl}about Shiron from the{nl}dojo.{page}{nl}But in any case, thank{nl}you for winning our town{nl}back.{page}{nl}If there's anything we{nl}can do, we will help.{nl}Drop in any time.{nl}",
+  "en": "Ah, you've saved us. I{nl}am the mayor of{nl}this town.{page}{nl}It's a terrible shame{nl}about Shiron from{nl}the dojo.{page}{nl}But in any case, thank{nl}you for winning our{nl}town back.{page}{nl}If there's anything we{nl}can do, we will help.{nl}Drop in any time.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

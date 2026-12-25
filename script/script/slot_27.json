@@ -74,7 +74,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "入場の手続きを{nl}してくるから、{nl}ちょっと　待っててね。{nl}",
-  "en": "I'll go get us checked{nl}in. Wait here a sec,{nl}okay?{nl}",
+  "en": "I'll go get us checked{nl}in. Wait here a{nl}sec, okay?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
