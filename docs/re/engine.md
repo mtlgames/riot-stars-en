@@ -39,6 +39,14 @@
   are 2048-byte video only (`tools/str2048.py`). Japanese on screen: see `graphics.md`. Whether the XA audio has
   speech was not listened to.
 
+## Opening any screen (verified; `tools/debug/poke.lua`, `tools/boxshots.py`)
+From a savestate, write the game's own state variables; `boxshots.py` holds a working recipe for every text box.
+- KOUSEI: screen = byte 80116130 (0 deployment, 1 map, 2 item list full, 3 leave the map, 0x28 status, 0x2A formation,
+  0x33 quote; switch in 8001631C). Battle menu item N: 801C0D1C=N, 80115934=0, 801157F8=1, 80115DDC=0, state 1.
+  Windows are set up by 80030390(kind): columns 80115FF0, rows 80115F44, text pointer 80115D34.
+- MAIN1: main loop 80043974, mode at `$gp+0x348` (8009A428): 0 menu/map, 5 stage name, 6 town. 800367D4(6) starts CASINO,
+  (7) starts KEIBA with the font sheet loaded; the `casino`/`keiba` warps skip that, so 8x8 text is blank there.
+
 ## Boot flow (verified, screenshots)
 Hector logo -> opening movie -> title (English logo) -> Start -> menu (4 items; 3rd = 最初から始める, new game) -> name entry
 (kana pages; Start, then circle on はい) -> chapter card with crossed swords -> first story scene.

@@ -4,7 +4,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-cmds = [[sys.executable, "-X", "utf8", "-m", "pytest", "-q", "tests"]]
+cmds = [[sys.executable, "-X", "utf8", "-m", "pytest", "-q", str(t)] for t in sorted((ROOT / "tests").glob("test_*.py"))]
 if (ROOT / "tools/batches.py").exists():
     cmds.append([sys.executable, "-X", "utf8", "tools/batches.py", "check"])
-sys.exit(max(subprocess.run(c, cwd=ROOT).returncode != 0 for c in cmds))
+procs = [subprocess.Popen(c, cwd=ROOT) for c in cmds]  # the test files are independent
+sys.exit(any([p.wait() != 0 for p in procs]))

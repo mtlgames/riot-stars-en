@@ -1,0 +1,43 @@
+# Every text box, measured in game on the marker build. Check: python -X utf8 tools/boxcheck.py; shots: tools/boxshots.py
+# box	wrap (self / stored / none / px, see the skill's boxes.py)	letters per line (px: pixels)	shot	note
+battle_dialogue	self	24	work/qa/shots/battle_dialogue.png	HEXMAP.BIN, quotes, item found. 4 lines a page; wraps at 24 mid-word, so break lines yourself
+town_dialogue	self	24	work/qa/shots/town_dialogue.png	SCRIPT.BIN. 4 lines a page; CUTS OFF past 24, no wrap (JP lines of 13 cells hang a full stop; slot 5 has debug text)
+narration	stored	36	work/qa/shots/narration.png	SCRIPT.BIN text at fixed speed 2: full screen from x=32 (36 letters reach the screen edge; JP runs to 32)
+help	stored	32	work/qa/shots/help.png	2 lines: help messages, class and item descriptions, places in town
+organise_heading	stored	26	work/qa/shots/organise_heading.png	one line; the text starts with two blank lines
+system_menu	self	30	work/qa/shots/system_menu.png	7 rows from 4 lines of two columns: letters 1-14 are rows 1-4, letters 17-30 are rows 5-7 on the same lines
+battle_menu	none	20	work/qa/shots/battle_menu.png	one centred line
+battle_options	self	14	work/qa/shots/battle_options.png	5 rows of 14 (wraps, no line breaks), on/off to the right
+battle_system	self	32	work/qa/shots/battle_system.png	suspend and memory card messages: 5 lines; yes/no cells are fixed
+victory_cond	stored	32	work/qa/shots/victory_cond.png	9 lines with the heading (battle_prompts_000) written over the conditions; reward drawn at the bottom right
+deploy_confirm	stored	26	work/qa/shots/deploy_confirm.png	3 lines
+deploy_hero	stored	24	work/qa/shots/deploy_hero.png	2 lines
+deploy_menu	none	6	work/qa/shots/deploy_menu.png	8x8 capitals in fixed columns (script/small)
+formation_confirm	stored	32	work/qa/shots/formation_confirm.png	2 lines
+item_full	self	20	work/qa/shots/item_full.png	3 lines, beside the item list
+leave_hero	self	28	work/qa/shots/leave_hero.png	6 lines
+leave_next	self	24	work/qa/shots/leave_next.png	5 lines, then unit names from row 6
+leave_confirm	stored	24	work/qa/shots/leave_confirm.png	3 lines
+leave_cargo	stored	28	work/qa/shots/leave_cargo.png	3 lines
+terrain_info	self	20	work/qa/shots/terrain_info.png	one 20-letter record drawn as 2 lines of 10: break the name after letter 10
+skill_help	self	32	work/qa/shots/skill_help.png	3 lines: skill descriptions and skill refusals (second shot: skill_prompt.png)
+status_label	none	7	work/qa/shots/status_label.png	8x8 capitals, 7 columns before the number (script/small)
+title_menu	none	24	work/qa/shots/title_menu.png	one row each
+name_prompt	none	24	work/qa/shots/name_prompt.png	prompt 20 letters, then the name; confirm 24; yes 6; no 10 (record sizes)
+name_entry_grid	none	40	work/qa/shots/name_prompt.png	20 cells a row, one letter a cell
+save_prompt	none	32	work/qa/shots/save_prompt.png	one line
+save_label	none	20	work/qa/shots/save_prompt.png	File 1 / File 2: 10 letters; no data: 10; damaged: 20
+save_title	none	64	work/qa/shots/save_title.png	memory card title, 32 full-width cells: stays full-width Latin. The load list shows name and progress on 2 rows
+memcard_msg	stored	30	work/qa/shots/memcard_msg.png	5 rows; the record holds 16 cells a row but the frame ends after 15
+map_place_name	none	18	work/qa/shots/map_place_name.png	-
+place_name	none	18	work/qa/shots/place_name.png	-
+stage_name	none	32	work/qa/shots/stage_name.png	centred by the inserter
+chapter_num	none	8	work/qa/shots/chapter_title.png	record size
+chapter_title	none	12	work/qa/shots/chapter_title.png	record size
+class_name	none	18	work/qa/shots/class_name.png	right-aligned in the character screen
+unit_name	px	56	work/qa/shots/status_label.png	8x8 font: the terrain icon covers the small panel after 56 px; 72 px elsewhere
+class_kana	px	72	work/qa/shots/status_label.png	8x8 font, 9 tiles
+weapon_name	px	72	work/qa/shots/shop_list.png	8x8 font, 9 tiles; also 18 letters in dialogue ({player_s:0003})
+item_name	px	72	work/qa/shots/item_full.png	8x8 font, 9 tiles; same list as weapons
+skill_name	px	72	work/qa/shots/status_label.png	8x8 font, 9 tiles, up to the Lv mark
+horse_name	px	72	work/qa/shots/horse_name.png	8x8 font, 9 tiles

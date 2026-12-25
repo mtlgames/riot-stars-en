@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import check_rom  # noqa: E402
+import insert  # noqa: E402
 
 ROM_CUE = ROOT / "rom/Riot Stars (Japan).cue"
 ROM_BIN = ROOT / "rom/Riot Stars (Japan).bin"
@@ -104,6 +105,7 @@ def main(argv=None):
         name=args.name,
         lang=args.lang,
         identity=args.identity,
+        patch_fn=insert.patch_tree,
         work_dir=args.work_dir,
     )
     print(f"built {out_bin.name} ({out_bin.stat().st_size} bytes) sha1={sha1_file(out_bin)}")

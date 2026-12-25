@@ -70,6 +70,22 @@ Translation replaces only runs of Shift-JIS characters and `FFFE`/`FCC0`; every 
 ## Rendering and font
 - **verified** (MAIN1 0x8003A578 -> 0x8004587C = B0:51): glyphs come from the BIOS kanji ROM via `Krom2RawAdd`
   (16x15, 1bpp). Every EXE links its own copy (`KOUSEI` 0x800BD688 etc.). MAIN1's glyph draw is 0x8003A51C.
-- A font texture also exists (`INICHR.BIN`+0, `INTER.BIN`+0x16000): kana/ASCII, likely the small in-battle
-  panel names (**guess**).
-- Dialogue box: about 10 full-width characters by 4 lines, beside a portrait.
+- An 8x8 font sheet (VRAM 960,0; `INICHR.BIN`+0, `INTER.BIN`+0x16000) draws the names in status panels and lists.
+- Boxes, their widths and wrap rules, all measured in game: `docs/boxes.tsv`.
+
+## English text (how the build draws it; `tools/insert.py`, `tools/asm/`)
+- **Dialogue font:** one 16-bit word holds two ASCII letters (first letter in the high byte) and is drawn in one 16x15 cell
+  as two 8x15 halves. The one `jal Krom2RawAdd` in each EXE's glyph draw is hooked (`glyph.asm`); any word with the
+  top bit set still takes the BIOS kanji path. An odd run of letters gets a trailing space.
+- **Name font:** English names are drawn proportionally (5x8 letters, up to 72 px) into the 116 tiles of the 8x8 sheet
+  that held kana, as a ring; a tile that a tile map still shows is never reused (`small.asm`). So kana can no longer be drawn
+  with that sheet: fixed labels made of kana tiles are listed in `script/small/`. Hooked: the kana converter (KOUSEI
+  800316F4, others `CONV` in `insert.py`), KOUSEI's two drawers (80030218, 8004BBF0), KEIBA's horse names (800279C0).
+- **Code space:** three unused library functions in every EXE (3028, 920 and 668 bytes; `tools/deadcode.py`). KOUSEI messages
+  that outgrow their table move to its unused code (`KOUSEI_SPILL`) and every pointer is updated (`tools/exeptrs.py`).
+- **Player's name:** the entry grid stores one letter a cell; when it is confirmed the hook packs it into pairs, so
+  a name is at most 7 letters and 8 columns wide with its padding.
+- **Memory card titles** (`save_title`) are read by the console's own menu: keep them in full-width Latin.
+- **Text inserted by code:** numbers are full-width digits (2 columns each). `{player_s:N}`: 0 player, 1/2/6 number, 3 weapon
+  or item, 4 class, 5 unit. The found-item message is copied as exactly 12 words (24 bytes with codes).
+- **Room:** SCRIPT.BIN slot 41 has 352 bytes free, by far the tightest; HEXMAP slots are at most 7122 of 8192 bytes.

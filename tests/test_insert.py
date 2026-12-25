@@ -1,0 +1,68 @@
+"""The English side of the build: letter pairs, fonts, code caves, and the box every string is assigned to."""
+import shutil
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import boxcheck  # noqa: E402
+import font  # noqa: E402
+import insert  # noqa: E402
+
+TREE = ROOT / "work/tree"
+needs_tree = pytest.mark.skipif(not (TREE / "KOUSEI.EXE").is_file() or not insert.ARMIPS.is_file(),
+                                reason="needs work/tree and armips")
+
+
+def test_encode_makes_letter_pairs():
+    assert insert.encode("AB", ">") == b"AB"
+    assert insert.encode("AB", "<") == b"BA"
+    assert insert.encode("ABC", ">") == b"ABC "  # an odd run takes a space
+    assert insert.encode("A{nl}B", ">") == b"A \xff\xfeB "
+
+
+def test_fonts_cover_printable_ascii():
+    big, small = font.dialogue_font(), font.small_font()
+    assert len(big) == 95 * 15 and len(small) == 95 * 8
+    assert not any(big[:15]) and all(any(big[i * 15:i * 15 + 15]) for i in range(1, 95))
+    assert font.small_width("Leather Armor") <= 72
+
+
+@needs_tree
+def test_patch_touches_only_known_places(tmp_path):
+    """With no English at all, the EXEs differ only in the hooks, the caves and the strings KOUSEI moves."""
+    for exe in insert.EXES.values():
+        shutil.copy(TREE / exe, tmp_path / exe)
+    files = insert.load_script()
+    insert.patch_exes(tmp_path, {**files, "small/main1.json": []}, {})
+    for key, exe in insert.EXES.items():
+        if key == "kousei":
+            continue
+        old, new = (TREE / exe).read_bytes(), (tmp_path / exe).read_bytes()
+        assert len(old) == len(new)
+        eq = {**insert.HOOKS[key], **insert.SMALL[key]}
+        ok = [(eq["CAVE"], insert.CAVE_SIZE), (eq["CAVE2"], 920), (eq["CAVE3"], 668), (eq["CALL1"], 4), (eq["CALL2"], 4),
+              (eq["CONV"], 8), (0x80026374, 8), (0x800279C0, 8)]
+        ok = [(a - insert.LOAD, a - insert.LOAD + n) for a, n in ok if a]
+        stray = [i for i in range(len(old)) if old[i] != new[i] and not any(a <= i < b for a, b in ok)]
+        assert not stray, f"{exe}: writes at {[hex(i + insert.LOAD) for i in stray[:5]]}"
+
+
+def test_overlong_fixed_text_is_refused():
+    e = {"id": "x", "table": "weapons", "len": 20, "jp": "剣\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000{nl}"}
+    assert len(insert.fixed(e, "Long Sword")) == 10
+    with pytest.raises(AssertionError):
+        insert.fixed(e, "A sword name over 18")
+
+
+def test_every_string_has_a_box():
+    rows = [r.split("\t") for r in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines() if r[:1] != "#"]
+    known = {r[0] for r in rows}
+    used = {box for _, box in boxcheck.boxes(insert.load_script())}
+    assert used == known and all(len(r) == 5 for r in rows)
+
+
+def test_drawn_expands_variables():
+    assert boxcheck.drawn("Hey{player:0000}!{nl}Yes", en=True) == "Hey ########!\nYes"

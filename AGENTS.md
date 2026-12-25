@@ -9,6 +9,9 @@ After cloning: `git config core.hooksPath tools/hooks`.
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/sk.py emu.py build/riot-stars_en.cue --out work/qa/smoke --route tools/routes/boot.txt --script tools/lua/skipmovie.lua --smoke`
 - Warp:     `python -X utf8 tools/sk.py emu.py "rom/Riot Stars (Japan).cue" --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='battle07'" --frames 6000 --sheet` (names, `VIEW=`: warp.lua header; all states: phase 2 check in `docs/status.json`)
+- Marker:   `python -X utf8 tools/marker.py` -> build/riot-stars_marker.cue, every string shows its id (`--set ID=TEXT`, `--only REGEX`)
+- Boxes:    `python -X utf8 tools/boxcheck.py` (width gate, `docs/boxes.tsv`); proof shots of every box: `tools/boxshots.py`
+- Shots:    `python -X utf8 tools/shots.py work/qa/x town00 "battle+80116130=28@200" --cue build/riot-stars_en.cue` (warps, or state + RAM poke; recipes in `boxshots.py`)
 - Unpack:   `tools/mkpsxiso/mkpsxiso-2.30-win64/dumpsxiso.exe -x work/tree -s work/layout.xml "rom/Riot Stars (Japan).cue"`
 - Disasm:   `python -X utf8 tools/psxdis.py work/tree/MAIN1.EXE 8003dd4c 60`
 - Release:  `python -X utf8 tools/release.py` (phase 9; patch + verify; never publish without the user)

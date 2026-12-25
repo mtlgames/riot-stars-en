@@ -5,5 +5,7 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `fonts/spleen-8x16.bdf` | https://github.com/fcambus/spleen, 2.3.0 | BSD-2-Clause (`fonts/spleen-LICENSE.txt`) | yes, with the notice | dialogue, menus | top row dropped (8x15) |
+| `fonts/spleen-5x8.bdf` | same | same | yes, with the notice | names in status panels and lists | drawn proportionally, with the game's shadow |
+
+The release README has to carry the BSD notice.

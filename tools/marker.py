@@ -38,13 +38,14 @@ def fill(tag, n):
 
 
 def marker(e):
-    if e["table_"] in KEEP or e["table_"] == "small":
+    plain = e["id"].endswith(("_file1", "_file2", "_no_data", "_corrupt"))  # save labels drawn as they are
+    if e["table_"] in KEEP and not plain or e["table_"] == "small":
         return e["en"]
     tag, jp = label(e), e["jp"]
     if "slot" not in e and e["table_"] not in insert.MOVABLE | insert.STREAMS:  # fixed record: bare text
         cells = len(TOKEN.sub("", jp))
         if e["table_"] == "memcard":
-            return "{nl}".join(fill(tag, 32) for _ in range(cells // 16))
+            return "{nl}".join(fill(tag, 30) for _ in range(cells // 16))
         return fill(tag, cells * 2)
     width, out, i, first = WIDTH.get(e["group"]), [], 0, True
     while i < len(jp):

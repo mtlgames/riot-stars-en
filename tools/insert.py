@@ -128,7 +128,7 @@ def fixed(e, text):
         w, codes = ROW_CELLS[e["table"]], []
         for row in text.split("{nl}"):
             c = codes_le(row)
-            assert len(c) <= w, f"{e['id']}: row {row!r} is over {w} cells"
+            assert len(c) < w, f"{e['id']}: row {row!r} is over {w - 1} cells, the frame"
             codes += c + [PAD] * (w - len(c))
     else:
         codes = codes_le(text)
@@ -179,6 +179,7 @@ def move_strings(data, es, en, small):
             blob = bytes(ord(c) + 0x40 * (e["shift"] and c != " ") for c in e["en"]) + b"\0"
         else:
             blob = encode(en.get(e["id"], e["jp"]), "<")
+            assert e["table"] != "item_get" or len(blob) <= 24, f"{e['id']}: the game copies 24 bytes, codes included"
         old = LOAD + int(e["offset"], 16)
         assert ptr[old] or pair[old], f"{e['id']}: nothing points at it"
         need = (len(blob) + 3) & ~3
@@ -220,6 +221,10 @@ def patch_exes(tree, files, en):
             if e["id"] in en and e.get("table") not in MOVABLE | STREAMS:
                 off = int(e["offset"], 16)
                 data[off:off + e["len"]] = pack(fixed(e, en[e["id"]]), "<")
+        for e in files.get("small/main1.json", []) if key == "main1" else []:  # 8x8 tile indexes, one halfword each
+            off, n = int(e["offset"], 16), e["len"] // 2
+            assert len(e["en"]) <= n, f"{e['id']}: over {n} tiles"
+            struct.pack_into(f"<{n}H", data, off, *(ord(c) - 0x20 for c in e["en"].ljust(n)))
         if key == "kousei":
             move_strings(data, es, en, files["small/kousei.json"])
         path.write_bytes(data)
@@ -227,6 +232,7 @@ def patch_exes(tree, files, en):
                str(work / "font.bin"), "-strequ", "SFONTBIN", str(work / "small.bin"), "-equ", "CAVESIZE", str(CAVE_SIZE)]
         # name entry (SLPS only): NAMEEND = its final `jr ra`, HERO = the 7-cell name in the shared block
         name = dict(NAMEEND=0x80026374, HERO=0x800F16CE) if key == "slps_008_29" else dict(NAMEEND=0, HERO=0)
+        name |= dict(HORSE=0x800279C0, HORSES=0x8005216C) if key == "keiba" else dict(HORSE=0, HORSES=0)
         for k, v in {**HOOKS[key], **SMALL[key], **name}.items():
             cmd += ["-equ", k, hex(v)]
         r = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT / "tools/asm")

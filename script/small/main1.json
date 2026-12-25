@@ -1,0 +1,41 @@
+[
+ {
+  "id": "main1_small_merit",
+  "container": "main1",
+  "table": "small",
+  "offset": "0xd62",
+  "len": 12,
+  "kind": "text",
+  "group": "status_label",
+  "jp": "ｺｳｾｷLV",
+  "en": "MERIT",
+  "status": "done",
+  "notes": "tile indexes (halfwords, letter - 0x20); organise status screen, under ATTACK / DEFENSE / RESIST"
+ },
+ {
+  "id": "main1_small_can",
+  "container": "main1",
+  "table": "small",
+  "offset": "0x8a8fc",
+  "len": 6,
+  "kind": "text",
+  "group": "status_label",
+  "jp": "ﾅﾚﾙ",
+  "en": "OK",
+  "status": "done",
+  "notes": "class change list: this character can become the class"
+ },
+ {
+  "id": "main1_small_cannot",
+  "container": "main1",
+  "table": "small",
+  "offset": "0x8a904",
+  "len": 8,
+  "kind": "text",
+  "group": "status_label",
+  "jp": "ﾅﾚﾅｲ",
+  "en": "NO",
+  "status": "done",
+  "notes": "class change list: this character cannot become the class"
+ }
+]

@@ -342,13 +342,14 @@ conv_hook:			; a0 = table, a1 = number -> OUTROW (marks above the letters, 10) a
 	lhu	t0, 0x10(sp)
 	lw	a0, 0x30(sp)
 	srl	t1, t0, 13
-	beqz	t1, @@kana
+	beqz	t1, conv_kana
 	srl	t1, t0, 15
-	bnez	t1, @@kana
+	bnez	t1, conv_kana
 	lw	a1, 0x34(sp)
 	addiu	a0, sp, 0x10
 	jal	small
 	move	a1, s0
+fill_row:
 	li	t0, OUTROW
 	addiu	t1, zero, 20
 @@zero:
@@ -371,13 +372,38 @@ conv_hook:			; a0 = table, a1 = number -> OUTROW (marks above the letters, 10) a
 	lw	s0, 0x3C(sp)
 	jr	ra
 	addiu	sp, sp, 0x40
-@@kana:
+conv_kana:
 	lw	ra, 0x38(sp)
 	lw	s0, 0x3C(sp)
 	addiu	sp, sp, 0x40
 	addiu	sp, sp, -0x38
 	j	CONV+8
 	sw	ra, 0x34(sp)
+.if HORSE
+horse_hook:			; KEIBA: a0 = horse number -> OUTROW, as conv_hook
+	sll	t0, a0, 16
+	srl	t1, t0, 12		; 20 bytes a name
+	srl	t0, t0, 14
+	addu	t0, t0, t1
+	li	t1, HORSES
+	addu	t2, t0, t1
+	lhu	t1, 0(t2)
+	nop
+	srl	t1, t1, 15
+	bnez	t1, @@kana
+	move	a1, zero
+	move	a0, t2
+	addiu	sp, sp, -0x40
+	sw	ra, 0x38(sp)
+	sw	s0, 0x3C(sp)
+	jal	small
+	addiu	a1, zero, 9
+	j	fill_row
+	nop
+@@kana:
+	j	HORSE+8
+	lui	t0, 0x8006
+.endif
 .if NAMEEND
 ; Name entry stores one letter per cell ("C ", "a ", ...). Once the name is confirmed (v0 = 1), pack it into letter pairs;
 ; the rest is blank cells (0x8140), where every reader of the name stops.
@@ -429,6 +455,11 @@ cave3_end:
 .org CONV
 	j	conv_hook
 	nop
+.if HORSE
+.org HORSE
+	j	horse_hook
+	nop
+.endif
 .if NAMEEND
 .org NAMEEND
 	j	name_hook
