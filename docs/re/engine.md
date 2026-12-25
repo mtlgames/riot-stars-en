@@ -10,6 +10,21 @@
 - **verified**: each EXE holds data file paths spaced 0x11C bytes apart (SLPS file offset 0x4F4F0 on). What the rest of
   each record holds (a stored LBA or size?) is unknown: check before any file moves or grows.
 
+## Stage number, shared block and debug warps
+- **verified** (disasm + warps): EXEs pass state through VRAM. A 0x3E00-byte block is uploaded to rect (896,256,64,124)
+  before `LoadExec` and read back by the next EXE: SLPS 0x80021D38 (buffer 0x800F16C4), MAIN1 0x8003FB28
+  (0x800E9790), KOUSEI 0x80053360 (0x801DC874). Block +0x4C = stage number 0-43 = HEXMAP slot. Stage names:
+  MAIN1 0x80071AA4, 44 entries of 17 halfwords.
+- **verified**: SLPS 0x8002C1C8 picks the EXE after new game (`s0`=0 KOUSEI, else MAIN1); path strings 0x80010xxx.
+- **verified**: MAIN1 0x80037B00(n) loads `SCRIPT.BIN` slot n (0xA000) to 0x800D8068, cached in 0x8009A380.
+  MAIN1 0x80037F04(n) loads `MISE.BIN` slot n (0x5800, shop/place art) to 0x8016CCE0. `$gp` = 0x8009A0E0.
+- The new game's first town scene is SCRIPT slot 41 whatever the stage number.
+- `tools/debug/warp.lua` patches these in RAM (scene names in its header; `VIEW=` shows any text range in the game's
+  dialogue box). `tools/debug/gen_scenes.py` rewrites `scenes.tsv`; rerun it after changing a warp.
+- **Not reached**: shops (town buildings are data-driven, table at 0x80195970; the first castle auto-plays), the 編成
+  (organize) screens, battle results/game over, endings. Endings and credits are the END01-10 movies (video only), so
+  QA reads their frames with ffmpeg, not the emulator.
+
 ## Movies hang the headless emulator
 - **verified** (PC samples + disassembly): after the Hector logo the game loops on what looks like `StGetNext`
   (SLPS 0x8004590C, called from 0x800209AC) and no frame ever arrives. Same under `--debugger`, with or without input.
