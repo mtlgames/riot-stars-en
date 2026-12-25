@@ -40,6 +40,7 @@ def unpack_disc(cue_path, stage_dir):
     res = subprocess.run(
         [str(DUMPSXISO), "-x", "tree", "-s", "layout.xml", str(Path(cue_path).resolve())],
         cwd=stage_dir,
+        stdin=subprocess.DEVNULL,  # a harness may hand us an invalid stdin handle (WinError 6)
         capture_output=True,
         text=True,
     )
@@ -62,6 +63,7 @@ def pack_disc(layout_xml, out_bin, out_cue):
     res = subprocess.run(
         [str(MKPSXISO), "-y", "-o", str(out_bin), "-c", str(out_cue), layout_xml.name],
         cwd=layout_xml.parent,
+        stdin=subprocess.DEVNULL,
         capture_output=True,
         text=True,
     )

@@ -282,7 +282,7 @@ def patch_exes(tree, files, en):
         name |= dict(HORSE=0x800279C0, HORSES=0x8005216C) if key == "keiba" else dict(HORSE=0, HORSES=0)
         for k, v in {**HOOKS[key], **SMALL[key], **name}.items():
             cmd += ["-equ", k, hex(v)]
-        r = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT / "tools/asm")
+        r = subprocess.run(cmd, stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=ROOT / "tools/asm")
         assert r.returncode == 0, r.stdout + r.stderr
 
 
