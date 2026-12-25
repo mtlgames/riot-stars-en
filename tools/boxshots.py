@@ -96,10 +96,12 @@ def main():
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--keep-states", action="store_true", help="reuse work/ms (same build as last time)")
     ap.add_argument("--states", action="store_true", help="make every state and no shot (for tour.py and cards.py)")
-    ap.add_argument("--intro", type=int, help="frame of the last story line before the first town: 16170 on the English build")
+    ap.add_argument("--intro", type=int, help="stop mashing here, a few pages before the first town: 15470 on the English build "
+                    "(±400; if longer intro text moves it further, tools/cards.py fails: look at work/qa/boxshots/inter)")
     a = ap.parse_args()
     if a.intro:
-        STATES[0]["inter"] = f"intermission@{a.intro + 1500}%{a.intro}:-200 cross6 -100 circle6 -100 circle6 -300 circle6 -200 square6 -200 cross6"
+        # cross ends each story page, then moves the town's cursor to Exit and stays there: any page count up to 8 works
+        STATES[0]["inter"] = f"intermission@{a.intro + 3000}%{a.intro}:{'-200 cross6 ' * 8}-100 circle6 -100 circle6 -300 circle6 -200 square6 -200 cross6"
         STATES[1]["map"] = "inter+@900:-20 circle6 -300 circle6 -250 circle6 -100 up6"  # one page more to press; end on a town
     (ROOT / a.out).mkdir(parents=True, exist_ok=True)
     (ROOT / "work/ms").mkdir(parents=True, exist_ok=True)

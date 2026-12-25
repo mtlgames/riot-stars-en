@@ -14,7 +14,8 @@ OUT = ROOT / "work/review"
 AGENT = "antigravity:gemini-4-neon-high"
 NOTE = """Everything you need is below; don't open files or run anything. Machine checks already passed: ids, codes, widths,
 glossary spellings. Line breaks are left out, the game wraps the text. {page} is a button press. Button presses that
-fall where a full box ends are in the game but left out here, so never report a missing {page}. English may be about
+fall where a full box ends are in the game but left out here, so never report a missing {page}. An English line that starts with {nl} goes on in a box that still
+shows the text before it (checked on screen): there is no blank row, so don't report it. English may be about
 twice as long as the Japanese at most, so it is subtitle style on purpose: report lost information, not brevity. Report
 only what you can prove from the Japanese, with the exact id and a suggested English line.
 """

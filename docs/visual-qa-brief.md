@@ -58,6 +58,8 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   the same way, the Japanese game shows the same. Two speakers may share one box, one after the other;
 - Yes/No: the cursor stands in the blank right before the word and may touch it; the hand cursor on the first letter of the
   System menu: the original's places;
+- `cards_names`: every kind of name (people, classes, items) in the shop's list, so the icons and prices do not fit them;
+  `cards_horses`: one name in all six rows; `cards_memcard`: a red cursor with no Yes/No under a message that has none;
 - battle menu names (`cards_battle_menu`) are centred to the nearest half cell (4 px);
 - `cards_graphics` popups: both attack popups are forced over a menu here, so units and window parts cross them;
 - `cards_movies`: single frames of a wipe, where the picture itself slides or turns, keep the old letters (docs/re/graphics.md);

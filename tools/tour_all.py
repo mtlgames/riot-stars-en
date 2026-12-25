@@ -24,7 +24,7 @@ def main():
     for part in ("events", "plain"):
         for old in [TOUR / part / s for s in slots] or [TOUR / part]:
             shutil.rmtree(old, ignore_errors=True)
-    run("tools/boxshots.py", "--states", "--cue", CUE, "--intro", "16170")
+    run("tools/boxshots.py", "--states", "--cue", CUE, "--intro", "15470")
     run("tools/tour.py", "work/qa/tour/events", *slots, "--jobs", "8")
     run("tools/tour.py", "work/qa/tour/plain", *slots, "--plain", "work/qa/tour/events", "--jobs", "8")
     if not slots:

@@ -6,12 +6,15 @@ text/log.txt ("TEXT <hex>", numbers of build/strings.tsv) for textcover.py. Ever
 replaces, so the game's own code reads, measures and draws it.
 """
 import argparse
+import hashlib
 import re
 import struct
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+from PIL import Image
 
 import boxcheck
 import insert
@@ -120,18 +123,6 @@ def filled(state, box, address, n, press, wait, prefix, live=None, poke=""):
         for part in [got] if live else [[c] for c in got]:
             yield state, [], part
     return cards
-
-
-def horses(boxes, out):
-    """the six runners of this savestate get six other names"""
-    es = [e for e in insert.load_script()["exe/keiba.json"] if e.get("table") == "horse_names"]
-    old = ["Mage McQueen", "Easy Miss", "Clean Grass", "Matiere", "Tetsuzanko", "Thousand Burst"]
-    at = [next(e for e in es if e["en"] == t) for t in old]
-    names_ = list(boxes["horse_name"])
-    for k in range(0, len(names_), 6):
-        part = names_[k:k + 6]
-        poke = ",".join(f"{insert.LOAD + int(e['offset'], 16):08x}={record(e, t).hex()}" for e, t in zip(at, part))
-        yield "keiba", [], [(f"k{k:03d}", poke, [("circle", 4), ("-", 56)] * 14, 60, part)]
 
 
 def heading(boxes, out):
@@ -279,9 +270,10 @@ MAIN1 = insert.LOAD
 SYSTEM = "-20 down6 -20 down6 -20 circle6 -200 circle6"
 SETS = {
     "names": names, "terrain": terrain, "victory": victory, "skill": skill, "battle_system": battle_system, "help": help_text,
-    "horses": horses, "heading": heading, "quotes": quotes, "battle_menu": battle_menu, "screens": screens, "army": army,
+    "horses": filled("keiba", "horse_name", MAIN1 + 0x4296C, 29, "circle4 -56 " * 14, 60, "k"),  # the runners are drawn by lot
+    "heading": heading, "quotes": quotes, "battle_menu": battle_menu, "screens": screens, "army": army,
     "chapter_cards": chapter_cards, "graphics": graphics,
-    "stages": filled("map", "stage_name", MAIN1 + 0x622A4, 44, "-20 circle6", 200, "g", poke=",80043ee8=05000324,!"),
+    "stages": filled("map", "stage_name", MAIN1 + 0x622A4, 44, "-20 circle12", 200, "g", poke=",80043ee8=05000324,!"),
     "map_places": filled("map", "map_place_name", MAIN1 + 0x62BC0, 87, "-20 up6", 60, "m", live="up6 -30 down6"),
     "places": filled("town", "place_name", MAIN1 + 0x6287C, 41, "-20 right6", 40, "p", live="right6"),
     "memcard": filled("inter", "memcard_msg", MAIN1 + 0x71D44, 18, SYSTEM + " -150 circle6", 250, "c"),
@@ -308,6 +300,15 @@ def run(job):
     return r.returncode, len(cards), got
 
 
+def unproven(got, pixels):
+    """(shots that count, names of those that don't): one picture under two different texts proves neither"""
+    texts = {}
+    for png, t in got:
+        texts.setdefault(pixels(png), set()).add(tuple(t))
+    bad = [png for png, _ in got if len(texts[pixels(png)]) > 1]
+    return [g for g in got if g[0] not in bad], bad
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("out")
@@ -327,8 +328,10 @@ def main():
         jobs = [(n, j, out, a.cue) for n, j in enumerate(SETS[name](boxes, out))]
         with ThreadPoolExecutor(a.jobs) as ex:
             res = list(ex.map(run, jobs))
-        got = [g for _, _, gs in res for g in gs]
         want = sum(w for _, w, _ in res)
+        got, same = unproven([g for _, _, gs in res for g in gs], lambda p: hashlib.sha1(Image.open(out / p).convert("RGB").tobytes()).digest())
+        if same:
+            print(f"{name}: {len(same)} shots look like another text's shot, not counted (wrong state? boxshots.py --intro):", *same[:5])
         (out / "shots.tsv").write_text("".join(f"{p}\t{' | '.join(t)}\n" for p, t in got), encoding="utf-8")
         tour.write_log(out, [number[t] for _, ts in got for t in ts])
         bad += want - len(got)

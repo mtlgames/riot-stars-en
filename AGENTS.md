@@ -12,7 +12,7 @@ After cloning: `git config core.hooksPath tools/hooks`.
 - Marker:   `python -X utf8 tools/marker.py` -> build/riot-stars_marker.cue, every string shows its id (`--set ID=TEXT`, `--only REGEX`)
 - Boxes:    `python -X utf8 tools/boxcheck.py` (width gate, `docs/boxes.tsv`); proof shots of every box: `tools/boxshots.py`
 - Shots:    `python -X utf8 tools/shots.py work/qa/x town00 "battle+80116130=28@200" --cue build/riot-stars_en.cue` (warps, or state + RAM poke; recipes in `boxshots.py`)
-- QA tour:  `python -X utf8 tools/boxshots.py --states --cue build/riot-stars_en.cue --intro 16170` (new build = new states), then `tools/tour.py` (events), `tools/cards.py` (all else), `tools/movieshots.py`, `tools/sheets.py` (order: `tools/tour_all.py`); check: `tools/qa_check.py`
+- QA tour:  `python -X utf8 tools/boxshots.py --states --cue build/riot-stars_en.cue --intro 15470` (new build = new states), then `tools/tour.py` (events), `tools/cards.py` (all else), `tools/movieshots.py`, `tools/sheets.py` (order: `tools/tour_all.py`); check: `tools/qa_check.py`
 - Text:     `python -X utf8 tools/batches.py lint` (also `split`, `merge`, `fix FILE.tsv` = `id<TAB>English`, `chapters`; it wraps lines itself). Who speaks: `tools/speakers.py`
 - Review:   `python -X utf8 tools/review.py batch b006` or `story [CHAPTER]` -> work/review/; then `tools/findings.py show|fix`
 - Graphics: `python -X utf8 tools/gfx.py` (sheets), `tools/gfx_cards.py`, `tools/movies.py` + `tools/mdec.py` (text in STR movies); the build runs them

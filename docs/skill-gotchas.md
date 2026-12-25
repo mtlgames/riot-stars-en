@@ -39,3 +39,7 @@
 - `pipeline.md` §Width gate: a centred row must be padded to the window the code sets up, not to the record's length in the table.
 - `translation.md` §Batches: `batches.py fix` reported OK for a text that `batches.py lint` then refused (the menu after it leaves 2 rows): run lint after every fix.
 - `platform-ps1.md`: ffmpeg 8 has no `-vsync`; use `-fps_mode passthrough` to pick single STR frames.
+- emulator-qa.md: a tour that logs the text it *meant* to show passes `textcover.py` on a frozen screen (here 8 card sets of one castle picture, coverage still "4555/4565"). Fail when one picture stands under two different texts (`tools/cards.py` `unproven`).
+- emulator-qa.md: states reached by presses at fixed frames break when text is re-wrapped (one page more or less). Use a button that also does nothing at the goal (cross ends pages, then rests on Exit), and look at every state's last frame after a rebuild.
+- translation.md: "no one-word last line" is cheapest in the wrapper (move one word down), not as review findings.
+- emulator-qa.md: before fixing odd joins or missing lines a reviewer reports, play the same event on the original disc: a line sent to a closed box is lost there too.
