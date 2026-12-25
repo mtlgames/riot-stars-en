@@ -3,8 +3,9 @@
 Unofficial English fan translation of **Riot Stars** (PlayStation, Hect, 1997): the source text and tools that build
 the patch.
 
-**Work in progress: there is no patch to download yet.** This repository holds no game data you can play; you need your
-own dump of the Japanese game.
+**The English patch is built; no release is published yet.** This repository holds no game data you can play; you need
+your own dump of the Japanese game. `python -X utf8 tools/release.py --version 1.0` builds, checks and packs the patch
+into `release/`.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -13,17 +14,25 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, items, skills, system messages | Not started |
-| Graphics with text | Not started (the title logo is already English) |
-| Name entry | Not started |
-| Movies and credits | Not started |
+| Dialogue / story | English |
+| Menus, items, skills, system messages | English |
+| Graphics with text | English (the title logo already was) |
+| Name entry | English |
+| Movies and credits | Text in them is English; voices are Japanese |
+
+Tested in PCSX-Redux, headless; movies were checked as decoded frames. Not tested on real hardware.
+
+| v1.0 patched `.bin` | |
+|---|---|
+| Size | 151,713,408 bytes |
+| SHA-1 | `c9fa8af65e045c966c54ffbe14ae76d8df856a7b` |
+| CRC-32 | `2163922d` |
 
 ## What's here
 
 | Path | What it is |
 |---|---|
-| `script/` | Every text block: original Japanese and English (not extracted yet). Translation fixes go here. |
+| `script/` | Every text block: original Japanese and English. Translation fixes go here. |
 | `glossary.md` | Binding names, terms and style rules. |
 | `tools/` | Python build chain and QA scripts. |
 | `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |

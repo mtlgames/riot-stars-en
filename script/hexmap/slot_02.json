@@ -42,7 +42,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "私が、宮廷第２軍隊長、{nl}フェルナンドだ。{page}{nl}我々２軍はこれより{nl}南側の街道の守備につく。{nl}９軍は、{nl}この街道を死守しろ。{page}{nl}よいか、{nl}どのようなことが{nl}あっても、{nl}敵を通してはならん。{page}{nl}たとえ、９軍が全滅しても{nl}ここは　守り抜くのだ。{nl}わかっておるな！{nl}",
-  "en": "I am Fernando, commander{nl}of the Royal 2nd Army!{page}{nl}My 2nd will now take up{nl}the defense of the south{nl}road. The 9th will hold{nl}this one to the death.{page}{nl}Listen well. Whatever{nl}happens, no enemy{nl}gets through!{page}{nl}Even if the 9th is wiped{nl}out, this road must{nl}hold! Is{nl}that understood!?",
+  "en": "I am Fernando, commander{nl}of the Royal 2nd Army!{page}{nl}My 2nd will now take up{nl}the defense of the south{nl}road. The 9th will hold{nl}this one to the death.{page}{nl}Listen well. Whatever{nl}happens, no enemy{nl}gets through!{page}{nl}Even if the 9th is wiped{nl}out, this road{nl}must hold!{nl}Is that understood!?",
   "max": null,
   "status": "done",
   "notes": ""

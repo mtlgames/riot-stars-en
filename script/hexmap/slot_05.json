@@ -122,7 +122,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "しまった。{nl}囲まれた・・・？{page}{nl}まずいわ。{nl}このままじゃ、{nl}王女様だけじゃなく、{nl}村まで襲われちゃう・・。{page}{nl}ティータ、合流して。{nl}戦うわよ。{nl}　{nl}",
-  "en": "Oh no. Are{nl}we surrounded...?{page}{nl}This is bad. At this{nl}rate they'll attack the{nl}village too, not just{nl}the princess...{page}{nl}Tita, join up with me.{nl}We're going to fight.{nl}",
+  "en": "Oh no.{nl}Are we surrounded...?{page}{nl}This is bad. At this{nl}rate they'll attack the{nl}village too, not just{nl}the princess...{page}{nl}Tita, join up with me.{nl}We're going to fight.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release next (phase 8 passed 2026-12-26). Last build: `build/riot-stars_en.bin`, SHA-1
-  `bb3d07e4a9057255dd7d175b7bb22656f3dc679d`, with all text, graphics and movie text in English; smoke ok.
+- **Phase:** 9. Release done, all phases passed (2026-12-26). `release/Riot-Stars_EN_v1.0.zip` (local, gitignored);
+  build `build/riot-stars_en.bin`, SHA-1 `c9fa8af65e045c966c54ffbe14ae76d8df856a7b`. Not published (D9).
 - **Done:**
   - Phases 1-5: recon in `docs/re/`; `tools/debug/warp.lua` + `scenes.tsv` (98 scenes); identity build; `script/` JSON;
     English drawn in all 5 EXEs (`docs/re/text.md` §English text); 41 measured boxes (`docs/boxes.tsv`).
@@ -19,9 +19,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     are pokes in `tools/cards.py` (`army`: level 99, 999,999 Jewels, full item list, widest names; events: a 7-letter hero).
     Found and fixed: narration cut at 32 letters in the scenes between battles, bonus text running into its prize, two
     speakers' lines joined in one box, one-word last rows, place names in small letters, a leftover test string ("123456789012") in two texts.
-- **Next (phase 9):** `tools/release.py`; agent playtest of every chapter on the release candidate; README hashes. A text change
-  needs `tour_all.py SLOT ..` + `cards.py`, `sheets.py`, `qa_gate.py init`, and a review of the changed sheets (battle sheets
-  always change: it rains).
+- **Next:** nothing; publishing is the owner's call. Playtest reports: `docs/bugs.md`. A text change needs
+  `tour_all.py SLOT ..`, `vqa.py` on the changed sheets, `review.py story` + `qa_gate.py verdict` for its chapter, the
+  new Minor items in `docs/polish.md` ticked, then `release.py` and the README hashes.
 - **Open bugs:** none known.
 - **The original's own faults, kept:** a line sent to a box the script has just closed is not shown, only its portrait
   (battle07 event 8, battle00 event 10); battle30 event 14 draws its box half off the screen. Compared by playing both discs.
@@ -32,5 +32,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Waiting on the user:** nothing blocking. Notes:
   - The game draws two letters a cell, so a hero name with an odd number of letters has a small blank in front of it.
   - The readings of some staff names are guesses (`docs/re/graphics.md` §Movies).
-  - About 8,600 movie sectors are encoded again, so the patch carries that much changed video; phase 9's `patchaudit.py`
-    may ask for a ruling on it.
+  - About 8,600 movie sectors are encoded again; the patch carries 8.4 MB of its own, under `patchaudit.py`'s 16 MB.
