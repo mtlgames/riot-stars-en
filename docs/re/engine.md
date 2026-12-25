@@ -4,8 +4,9 @@
 - **verified** (dumpsxiso listing): 5 PS-X EXEs, all loaded at 0x80010000 after an 0x800 header: `SLPS_008.29` (boot,
   title, name entry), `MAIN1.EXE`, `CASINO.EXE`, `KEIBA.EXE`, `KOUSEI.EXE`. The EXEs reference each other by
   `cdrom:\NAME.EXE`.
-- **guess** (from the file names each EXE holds): `MAIN1` = field/story, `KOUSEI` = battle (it alone lists `TACTICS/*`),
-  `CASINO`/`KEIBA` = mini-games.
+- **verified** (RAM dump at the first scene, `work/states/scene1.sstate` made with `tools/routes/scene1.txt`): `KOUSEI`
+  = battle, including the story scenes on the battle map; a HEXMAP slot loads at 0x8012FF40.
+- **guess** (from the file names each EXE holds): `MAIN1` = field/town, `CASINO`/`KEIBA` = mini-games.
 - **verified**: each EXE holds data file paths spaced 0x11C bytes apart (SLPS file offset 0x4F4F0 on). What the rest of
   each record holds (a stored LBA or size?) is unknown: check before any file moves or grows.
 
@@ -17,8 +18,9 @@
   "movie ended" flag: SLPS 0x80020908, flag `$gp+0x108`.
 - **guess**: MAIN1 has the same wrapper at 0x8003DD4C, flag `$gp+0x12C` (same first four words, same code shape); the
   stub there has not fired yet. No match for the pattern in CASINO, KEIBA or KOUSEI.
-- Movies: `MUSIC/*.STR` (OPENING, 3SHO_END, 4SHO_TOP, 4TO5, 5TO4, END01-10). Not viewed yet: check for voice or
-  Japanese text (extract them; they can't be watched headless).
+- Movies: `MUSIC/*.STR`. OPENING, 3SHO_END, 4SHO_TOP, 4TO5, 5TO4 are 2336-byte XA sectors (`str2352.py`); END01-10
+  are 2048-byte video only (`tools/str2048.py`). Japanese on screen: see `graphics.md`. Whether the XA audio has
+  speech was not listened to.
 
 ## Boot flow (verified, screenshots)
 Hector logo -> opening movie -> title (English logo) -> Start -> menu (4 items; 3rd = 最初から始める, new game) -> name entry

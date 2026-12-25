@@ -2,13 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon (setup finished 2026-12-25). Last build: none yet.
-- **Done:** repo wired (hooks, guard, tools, emulator); disc unpacks; boots to title, name entry and the first story scene
-  with `tools/lua/skipmovie.lua`; text encoding found. Notes: `docs/re/engine.md`, `docs/re/text.md`.
-- **Next (phase 1):** search for earlier patches (one web search found none); pointer format and record structure of
-  `SCRIPT.BIN` and `HEXMAP.BIN`; control words and argument counts; EXE string tables in all 5 EXEs (scan byte-swapped);
-  font source and draw routine; the 0x11C-byte file records; graphics-text survey into `docs/re/graphics.md`; look at the
-  STR movies for voice or text; free space.
+- **Phase:** 2. Debug tool (phase 1 recon passed 2026-12-25). Last build: none yet.
+- **Done:** repo wired; disc unpacks; boots to title, name entry and first battle scene with `tools/lua/skipmovie.lua`.
+  Recon in `docs/re/` (containers, pointers, free space, BIOS font, graphics list). No earlier patch (two web searches).
+- **Next (phase 2):** warp to any HEXMAP slot (battle) and SCRIPT slot (town), casino/keiba, endings and credits.
+  Start from `work/states/scene1.sstate` (KOUSEI, slot 0) and `name.sstate`; find where the slot number / chapter is
+  held and how MAIN1 is re-entered. `tools/ramfind.py`, `ramat.py`, `ramtext.py` locate data in RAM dumps.
+- **Later:** trace MAIN1's SCRIPT.BIN loader (pointer guess); English byte budget (`docs/re/text.md` §Free space).
 - **Open bugs:** none in a build. QA limit: movies can't play headless (`docs/re/engine.md`).
-- **Not checked:** keyboard input in the PCSX-Redux GUI (needs a person at the machine; scripted input works).
-- **Waiting on the user:** nothing.
+- **Not checked:** keyboard input in the PCSX-Redux GUI (needs a person at the machine; scripted input works); XA
+  movie audio for speech.
+- **Waiting on the user:** nothing blocking.
