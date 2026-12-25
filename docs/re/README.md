@@ -12,4 +12,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [engine.md](engine.md) | disc layout, EXEs, movie skip for QA, boot flow | partly verified |
+| [text.md](text.md) | encoding, control words, where the text is | encoding verified, controls guessed, pointers unknown |

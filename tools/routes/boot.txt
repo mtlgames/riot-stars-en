@@ -1,0 +1,10 @@
+# cold boot -> title -> 最初から始める -> name entry (needs tools/lua/skipmovie.lua)
+2100 -
+6 start
+200 -
+6 down
+20 -
+6 down
+20 -
+6 circle
+600 -

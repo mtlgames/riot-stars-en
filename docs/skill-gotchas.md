@@ -1,0 +1,6 @@
+# Skill gotchas
+
+- `platform-ps1.md`: PCSX-Redux qa-3 headless never delivers STR frames for Riot Stars (`StGetNext` spins, black screen, interpreter too). Stubbing the per-frame wrapper from `L.on_frame` to set the game's movie-ended flag skips it with no debugger (`tools/lua/skipmovie.lua`).
+- `platform-ps1.md`: Shift-JIS can be stored as 16-bit words in both byte orders on one disc (big-endian script file, little-endian EXE tables): scan both ways.
+- `emulator-qa.md`: `emu.py --selfcheck` at the default 900 frames fails on a game with a long logo; it accepts `--frames` and `--script`.
+- `SKILL.md` (stdlib names): `tools/dis.py` broke `import capstone` (via `inspect`).
