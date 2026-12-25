@@ -250,7 +250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "第９軍の{player:0000}{nl}隊長ですね？",
-  "en": "You're Captain {player:0000}{nl}of the 9th Army, right?",
+  "en": "Captain {player:0000} of the{nl}9th Army, right?",
   "max": null,
   "status": "done",
   "notes": ""

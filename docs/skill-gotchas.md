@@ -32,3 +32,10 @@
 - `translation.md` §Review: a reviewer always finds new Minors, and two rounds can ask for opposite wordings. Fix Critical/Important plus real defects, then rule on the rest in `docs/polish.md` once a chapter is `ok`; each extra edit costs that chapter another review.
 - `translation.md` §Batches: strings outside the batches (menus, prompts, `small/`) and name tables are easy to leave unreviewed: compare the reviewed ids with all ids before calling the pass done.
 - `graphics.md` §Survey: small labels can be tile numbers written by code or kept as data (race result: 1着, 払い戻し). When the font sheet's kana tiles are reused, look for those numbers in every EXE and force the screen with a poke.
+- `emulator-qa.md` §Hooks: PCSX-Redux applies `--state-in` only after frame 1: poke at frame 3, and call `PCSX.invalidateCache()` after poking code, or the recompiled old code runs on.
+- `emulator-qa.md` §Text coverage: forcing a map's events on another map: copy the text commands only. Effects cover the text, waits for units never end, and a button pressed on the map between events draws unit ranges over every later text.
+- `emulator-qa.md` §Stress saves: values out of the game's range (skill ids above the table) give blank names that look like bugs: check the table's length first.
+- `pipeline.md` §Checks: code that writes a number into a text at a fixed cell needs the English blanks at that cell, not just a run of blanks of the right length; only a forced screen showed "100wels".
+- `pipeline.md` §Width gate: a centred row must be padded to the window the code sets up, not to the record's length in the table.
+- `translation.md` §Batches: `batches.py fix` reported OK for a text that `batches.py lint` then refused (the menu after it leaves 2 rows): run lint after every fix.
+- `platform-ps1.md`: ffmpeg 8 has no `-vsync`; use `-fps_mode passthrough` to pick single STR frames.

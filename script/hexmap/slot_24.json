@@ -1354,7 +1354,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "・・・わかった。{nl}{player:0000}、{nl}君の指示に従おう。{nl}",
-  "en": "...Fine. {player:0000}, I'll{nl}follow your orders.{nl}",
+  "en": "...All right. {player:0000},{nl}I'll follow your orders.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

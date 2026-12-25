@@ -1770,7 +1770,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "回復に必要な費用は{nl}　　　　　　ジュエルになります。",
-  "en": "The cost of healing is{nl}            Jewels.",
+  "en": "Healing will cost{nl}             Jewels.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1834,7 +1834,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "回復に必要な費用が足りません。{nl}　　　　　　ジュエルが必要です。",
-  "en": "You cannot afford the healing.{nl}            Jewels needed.",
+  "en": "You cannot afford the healing.{nl}             Jewels needed.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1898,7 +1898,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "レベルアップに必要な費用は{nl}　　　　　　ジュエルになります。",
-  "en": "The cost to level up is{nl}            Jewels.",
+  "en": "The cost of leveling up is{nl}             Jewels.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1930,7 +1930,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "必要な費用が足りません。{nl}　　　　　　ジュエルが必要です。",
-  "en": "You cannot afford this.{nl}            Jewels needed.",
+  "en": "You cannot afford this.{nl}             Jewels needed.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3530,7 +3530,7 @@
   "group": "intermission_help",
   "ptr": null,
   "jp": "補償金として、　　　　　　　　{nl}　　　　　　ジュエルが戻ります。",
-  "en": "As compensation, you get back{nl}            Jewels.",
+  "en": "As compensation, you get back{nl}             Jewels.",
   "max": null,
   "status": "done",
   "notes": ""

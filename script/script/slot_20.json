@@ -1434,7 +1434,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よっ、{player_s:0000}。{nl}俺だ。コーネフだ。{page}{nl}お前が　探してた{nl}極上のワイン、{nl}レバークの広場で{nl}商人が売ってたぜ。{page}{nl}まだ{nl}いるかもしれねえから、{nl}急いで　行ってみな。{nl}{page}じゃ、俺は　急ぎの用が{nl}あるんで、またな。",
-  "en": "Hey, {player_s:0000}. It's me,{nl}Konev.{page}{nl}That Finest Wine you{nl}were after? A merchant{nl}was selling it in the{nl}square at Rebaque.{page}{nl}He might still be there,{nl}so get a move on, pal.{page}{nl}Me, I've got urgent{nl}business. See you{nl}around!",
+  "en": "Hi, {player_s:0000}. It's me,{nl}Konev.{page}{nl}That Finest Wine you{nl}were after? A merchant{nl}was selling it in the{nl}square at Rebaque.{page}{nl}He might still be there,{nl}so get a move on, pal.{page}{nl}Me, I've got urgent{nl}business. See you{nl}around!",
   "max": null,
   "status": "done",
   "notes": ""

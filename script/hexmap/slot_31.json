@@ -1082,7 +1082,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さあ、{player:0000}。{nl}村へ帰りましょう！{nl}",
-  "en": "Come on, {player:0000}.{nl}Let's go back to the{nl}village!{nl}",
+  "en": "Come along, {player:0000}.{nl}Let's go back to the{nl}village!{nl}",
   "max": null,
   "status": "done",
   "notes": ""

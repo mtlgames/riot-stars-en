@@ -282,7 +282,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}{nl}ノロね？{nl}{page}{player_s:0001}ジュエル{nl}になるが、いいノロか？{nl}",
-  "en": "You want the{nl}{player_s:0003} then,{nl}eh?{page}{nl}That'll be {player_s:0001}{nl}Jewels. All right, eh?{nl}",
+  "en": "You want the{nl}{player_s:0003} then,{nl}eh?{page}{nl}That is {player_s:0001}{nl}Jewels. All right, eh?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

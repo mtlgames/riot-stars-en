@@ -51,8 +51,10 @@ PAD = 0x8140
 # code that compares or writes text itself: address -> (old, new) low half of the instruction, or whole word (None: nop)
 TEXT_CODE = {
     "main1": {0x800250EC: (6, 8)},  # intermission header: show the 4th cell of "Chapter " (always blank in Japanese)
-    "kousei": {  # 80028404 reads letters 11-16 of the terrain text: 回避＄ = evade bonus, 待伏せ = ambush
-        0x80028478: (0x89F1, 0x4576), 0x80028488: (0x94F0, 0x6164), 0x8002849C: None,  # "Evad"; the 3rd cell varies
+    "kousei": {  # terrain window one cell wider (12 letters a line): frame 14 -> 16 tiles, text 5 -> 6 cells
+        0x80030BB4: (0xE, 0x10), 0x80030BD0: (0xE, 0x10), 0x80030BE4: (5, 6), 0x80030BF4: (5, 6),
+        # 80028404 reads the first letters of its second line: 回避＄ = evade bonus, 待伏せ = ambush
+        0x80028440: (0xA, 0xC), 0x80028478: (0x89F1, 0x4576), 0x80028488: (0x94F0, 0x6164), 0x8002849C: None,  # "Evad"; the 3rd cell varies
         0x800284B0: (0x91D2, 0x416D), 0x800284C0: (0x959A, 0x6275), 0x800284D4: (0x82B9, 0x7368)},  # "Ambush"
     "keiba": {  # race result, tile numbers: 1着 2着 -> 1ST 2ND, ー -> -, 払い戻し -> Paid, 枚 -> blank (tiles: gfx.py NAMES)
         0x8005F8CE: (0xDF, 0x27D), 0x8005F8D2: (0xDF, 0x27C), 0x80025ED8: (0x70, 0xDF),
@@ -80,7 +82,7 @@ MOVABLE = {"terrain_info", "victory_conds", "battle_prompts", "item_get", "kouse
 UNUSED = {"kousei_kousei_memcard_003"}  # no reference in the EXE: left as is
 CHOICE = re.compile("はい\u3000+いいえ")
 STREAMS = {"kousei_retreat_quote", "kousei_boss_quote_4"}
-CENTRED = {"stages", "battle_menu"}
+CENTRED = {"stages": 16, "battle_menu": 10}  # table -> cells the window shows (a menu record is 13)
 ROW_CELLS = {"memcard": 16}
 
 TABLES = {">": Table.load(ROOT / "tbl/jp_be.tbl"), "<": Table.load(ROOT / "tbl/jp_le.tbl")}
@@ -160,9 +162,8 @@ def fixed(e, text):
             assert len(c) < w, f"{e['id']}: row {row!r} is over {w - 1} cells, the frame"
             codes += c + [PAD] * (w - len(c))
     else:
-        codes = codes_le(text)
-        if e["table"] in CENTRED:
-            codes = [PAD] * ((room - len(codes)) // 2) + codes
+        lead = max(0, 2 * CENTRED.get(e["table"], 0) - len(text)) // 2  # in letters, 2 a cell
+        codes = [PAD] * (lead // 2) + codes_le(" " * (lead % 2) + text)
     assert len(codes) <= room, f"{e['id']}: {text!r} needs {len(codes)} cells, has {room}"
     return codes + [PAD] * (room - len(codes)) + tail
 

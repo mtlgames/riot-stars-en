@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "よし、{player:0000}。{nl}あとの指揮は{nl}お前に任せた！{nl}{page}私は　司令部に行って{nl}援軍を要請してくる。{nl}それまでここを守り抜け！{nl}いいな！！",
-  "en": "Right, {player:0000}. I'm{nl}leaving you in command!{page}{nl}I'm off to headquarters{nl}to ask for{nl}reinforcements. Hold{nl}this post till then!{page}{nl}Got it!?",
+  "en": "That's right, {player:0000}.{nl}I'm leaving you in{nl}command!{page}{nl}I'm off to headquarters{nl}to ask for{nl}reinforcements. Hold{nl}this post till then!{page}{nl}Got it!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -858,7 +858,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前・・・、{nl}{player:0000}とか{nl}言ったな・・・。{nl}",
-  "en": "You... {player:0000}, was{nl}it...?{nl}",
+  "en": "You're... {player:0000}, was{nl}it...?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

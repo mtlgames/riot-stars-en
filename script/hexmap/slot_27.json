@@ -26,7 +26,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、{player:0000}。{nl}あれは帝国軍だぜ。",
-  "en": "Hey, {player:0000}. Those{nl}are Imperials.",
+  "en": "Look, {player:0000}. Those{nl}are Imperials.",
   "max": null,
   "status": "done",
   "notes": ""

@@ -2170,7 +2170,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "彼の言うとおり{nl}かもないわ、兄さん。{nl}兄さんの身に{nl}もしもの事があったら。{page}{nl}だから、将軍のことは{nl}{player_s:0000}たちに{nl}任せましょう。{nl}きっと大丈夫よ。",
-  "en": "He may be right,{nl}Brother. What if{nl}something happened to{nl}you?{page}{nl}Let's leave the General{nl}to {player_s:0000} and the{nl}others. I'm sure it'll{nl}be all right.",
+  "en": "He may be right,{nl}Brother. What if{nl}something happened to{nl}you?{page}{nl}Let {player_s:0000} and the{nl}others handle the{nl}General. I'm sure it'll{nl}be all right.",
   "max": null,
   "status": "done",
   "notes": ""

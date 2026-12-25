@@ -1306,7 +1306,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0004}だな？{nl}{page}{player_s:0001}ジュエルに{nl}なるけど、いいかい？{nl}",
-  "en": "{player_s:0004} it{nl}is, then?{page}{nl}That's {player_s:0001}{nl}Jewels. OK with you?{nl}",
+  "en": "{player_s:0004} it{nl}is, then?{page}{nl}That is {player_s:0001}{nl}Jewels. OK with you?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

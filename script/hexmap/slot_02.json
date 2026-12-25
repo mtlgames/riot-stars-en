@@ -202,7 +202,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ううっ・・・{nl}いつか見返してやろうね、{nl}{player:0000}。{nl}",
-  "en": "Urgh... Let's show 'em{nl}all someday, {player:0000}.{nl}",
+  "en": "Urgh... Someday we'll{nl}show 'em all, {player:0000}.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -442,7 +442,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "ちょっと待って、{nl}{player:0000}。{nl}あれは？{nl}",
-  "en": "Hold on, {player:0000}.{nl}What's that?{nl}",
+  "en": "Wait, {player:0000}. What's{nl}that?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

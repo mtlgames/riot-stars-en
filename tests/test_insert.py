@@ -199,11 +199,28 @@ def test_window_messages_are_closed_and_full_rows_need_no_break():
 
 
 def test_terrain_effects_keep_their_keyword():
-    """KOUSEI 80028404 decides evade bonus and ambush by the letters 11-16 of this text (insert.TEXT_CODE)."""
+    """KOUSEI 80028404 decides evade bonus and ambush by the letters 13-18 of this text (insert.TEXT_CODE)."""
     for e in insert.load_script()["exe/kousei.json"]:
         if e.get("table") == "terrain_info" and e["en"]:
             for jp, en in (("回避", "Evad"), ("待伏せ", "Ambush")):
-                assert (jp in e["jp"][5:]) == e["en"][10:].startswith(en), e["id"]
+                assert (jp in e["jp"][5:]) == e["en"][12:].startswith(en), e["id"]
+
+
+def test_menu_rows_are_centred_in_their_window():
+    """The battle menu shows 10 of a record's 13 cells: 'Enter Building/Cave' once lost its last letter."""
+    for e in insert.load_script()["exe/kousei.json"]:
+        if e.get("table") == "battle_menu":
+            row = "".join("  " if c == insert.PAD else chr(c >> 8) + chr(c & 255) for c in insert.fixed(e, e["en"])[:-1])
+            left, right = len(row) - len(row.lstrip()), 20 - len(row.rstrip())
+            assert row.strip() == e["en"] and 0 <= right - left <= 1, row
+
+
+def test_prices_land_in_their_blanks():
+    """MAIN1 8002172c and 8001f778 write a price into the text itself: 6 cells from a fixed cell on (`{nl}` is a cell too)."""
+    es = {e["id"]: e for e in insert.load_script()["script/slot_40.json"]}
+    for k, at in {"0110": 10, "0114": 16, "0118": 14, "0120": 13, "0220": 16}.items():
+        blob = insert.encode(es[f"script_40_{k}"]["en"], ">")
+        assert blob[at * 2 - 2:at * 2 + 12] == b"\xff\xfe" + b" " * 12 and blob[at * 2 + 12:].startswith(b" J"), k
 
 
 def test_every_string_has_a_box():

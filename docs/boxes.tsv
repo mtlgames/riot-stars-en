@@ -19,7 +19,7 @@ leave_hero	self	28	work/qa/shots/leave_hero.png	6 lines
 leave_next	self	24	work/qa/shots/leave_next.png	5 lines, then unit names from row 6
 leave_confirm	stored	24	work/qa/shots/leave_confirm.png	3 lines
 leave_cargo	stored	28	work/qa/shots/leave_cargo.png	3 lines
-terrain_info	self	20	work/qa/shots/terrain_info.png	one 20-letter record drawn as 2 lines of 10: break the name after letter 10
+terrain_info	self	24	work/qa/shots/terrain_info.png	one record drawn as 2 lines of 12 (Japanese: 10; insert.TEXT_CODE widens it): the effect starts at letter 13
 skill_help	self	32	work/qa/shots/skill_help.png	3 lines: skill descriptions and skill refusals (second shot: skill_prompt.png)
 status_label	none	7	work/qa/shots/status_label.png	8x8 capitals, 7 columns before the number (script/small)
 title_menu	none	24	work/qa/shots/title_menu.png	one row each

@@ -26,6 +26,8 @@ STATES = [
      "map": "inter+@700:-20 circle6 -300 circle6"},
     {"town": "map+80043ee8=06000324,50_8009a42c=0100,800ecb76=0b00@600:-20 circle6",
      "keiba": "map+80043ee8=f5d9000c07000424@1600:-20 circle6"},
+    {"shop": "town+@320:-10 right6 -20 right6 -20 circle6",
+     "list": "town+@620:-10 right6 -20 right6 -20 circle6 -250 circle6 -120 circle6"},
 ]
 SYS = "-20 down6 -20 down6 -20 circle6 -200 circle6"
 SHOTS = {
@@ -93,6 +95,7 @@ def main():
     ap.add_argument("--out", default="work/qa/shots", help="another folder for shots of the English build")
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--keep-states", action="store_true", help="reuse work/ms (same build as last time)")
+    ap.add_argument("--states", action="store_true", help="make every state and no shot (for tour.py and cards.py)")
     ap.add_argument("--intro", type=int, help="frame of the last story line before the first town: 16170 on the English build")
     a = ap.parse_args()
     if a.intro:
@@ -102,7 +105,9 @@ def main():
     (ROOT / "work/ms").mkdir(parents=True, exist_ok=True)
     todo = {k: v for k, v in SHOTS.items() if not a.boxes or k in a.boxes}
     assert not a.boxes or len(todo) == len(set(a.boxes)), f"boxes are {', '.join(SHOTS)}"
-    need = {v.split("+")[0] for v in todo.values()}
+    if a.states:
+        todo = {}
+    need = {k for level in STATES for k in level} if a.states else {v.split("+")[0] for v in todo.values()}
     for level in reversed(STATES):
         need |= {v.split("+")[0] for k, v in level.items() if k in need}
     for level in [] if a.keep_states else STATES:

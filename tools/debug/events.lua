@@ -88,7 +88,8 @@ L.on_frame(function(n)
   end
   if inside and p ~= ptr then ptr, still = p, 0 else still = still + 1 end
   if inside and still == WAIT then shoot() end
-  if still >= WAIT and still % 12 == 6 and L.route_done() then L.press("circle", 4) end
+  -- never on the battle map (state 1): the button picks up a unit there, whose range is drawn over later texts
+  if still >= WAIT and still % 12 == 6 and L.route_done() and (not battle or st == 10) then L.press("circle", 4) end
   if still > (PATIENCE or 700) then
     L.log(string.format("HANG %d %x frame %d", s[1], p, n))
     L.stop()

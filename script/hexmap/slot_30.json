@@ -90,7 +90,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "そうか。{nl}よし。では、{nl}例のものを回収して、{nl}すぐに引き上げるぞ。{page}{nl}{player:0000}たちに{nl}見つかっては、{nl}やっかいだ。{nl}",
-  "en": "I see. Good. We recover{nl}the item and withdraw at{nl}once.{page}{nl}It would be troublesome{nl}if {player:0000} and the{nl}others found us.{nl}",
+  "en": "I see. Good. We recover{nl}the item and withdraw at{nl}once.{page}{nl}It would be trouble if{nl}{player:0000} and the others{nl}found us.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -762,7 +762,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "お前は・・・{nl}{player:0000}！{nl}{page}まさか、お前たちが{nl}ここに流れ着いて{nl}いたとは・・・。{nl}{page}どうやら、{nl}お前たちとはつくづく{nl}縁があるようだな。{nl}",
-  "en": "You are... {player:0000}!{page}{nl}I never thought you had{nl}washed up here...{page}{nl}It seems we keep running{nl}into each other.{nl}",
+  "en": "You're... {player:0000}!{page}{nl}I never thought you had{nl}washed up here...{page}{nl}It seems we keep running{nl}into each other.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

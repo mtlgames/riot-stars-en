@@ -2250,7 +2250,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あ、雪？{nl}{player:0000}、{nl}雪よ、{nl}みぞれが降ってきたよ！",
-  "en": "Ooh, snow? {player:0000},{nl}it's snow! It's{nl}sleeting!",
+  "en": "Is that snow? {player:0000},{nl}it's snow! It's{nl}sleeting!",
   "max": null,
   "status": "done",
   "notes": ""

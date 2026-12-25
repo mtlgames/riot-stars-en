@@ -106,7 +106,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{page}{nl}あら？{nl}でも、{nl}鍵が　あいてる・・・。{nl}不用心ね～。{page}{nl}ね、{player_s:0000}、{nl}家探し　してみようか？{nl}",
-  "en": "{page}{nl}Huh? But it's{nl}unlocked... How{nl}careless!{page}{nl}Hey, {player_s:0000}, wanna{nl}search the place?{nl}",
+  "en": "{page}{nl}Huh? But it's{nl}unlocked... How{nl}careless!{page}{nl}Wanna search the place,{nl}{player_s:0000}?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -426,7 +426,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "よう　{player_s:0000}、{nl}よく来たな。{page}",
-  "en": "Hey, {player_s:0000}, good to{nl}see you.{page}{nl}",
+  "en": "Hi, {player_s:0000}, good to{nl}see you.{page}{nl}",
   "max": null,
   "status": "done",
   "notes": ""

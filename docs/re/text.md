@@ -90,11 +90,13 @@ Translation replaces only runs of Shift-JIS characters and `FFFE`/`FCC0`; every 
 - **Player's name:** the entry grid stores one letter a cell; when it is confirmed the hook packs it into pairs, so
   a name is at most 7 letters and 8 columns wide with its padding.
 - An odd-length player's name is padded in FRONT, so `{player:N},` and `{player:N}-san` may follow it directly.
+  Keep the letters before it on its line even in number (count the space), or every name gets one more blank.
 - **More than 4 lines without a wait scroll past unread.** `tools/batches.py` lays the text out: it wraps, puts a wait
   between boxes, ends a box with a sentence where it can, and keeps the two cursor cells of menu rows.
 - **Numbers drawn over blanks:** the status help box (`script_40_0110`, `0114`, `0118`, `0120`, `0144`, `0220`) prints
-  numbers into runs of 5 or more full-width spaces: those rows keep their Japanese width.
-- **Code that reads displayed text:** KOUSEI compares letters 11-16 of the terrain text (patched to `Evad` / `Ambush`,
+  numbers at fixed cells of the text (`engine.md`), not at the blanks: the English keeps blanks at exactly those cells
+  (`test_prices_land_in_their_blanks`).
+- **Code that reads displayed text:** KOUSEI compares letters 13-18 (11-16 in Japanese) of the terrain text (patched to `Evad` / `Ambush`,
   `TEXT_CODE` in `insert.py`); one entered name is a cheat (わにさん, now `Wanisan`); the default test name is `Hero`.
 - `unit_names[455]` is one slot with two Japanese texts (レイス / ゴースト); both are `Wraith`.
 - **Memory card titles** (`save_title`) are read by the console's own menu: keep them in full-width Latin.

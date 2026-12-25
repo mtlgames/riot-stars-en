@@ -50,6 +50,24 @@ From a savestate, write the game's own state variables; `boxshots.py` holds a wo
 - MAIN1: main loop 80043974, mode at `$gp+0x348` (8009A428): 0 menu/map, 5 stage name, 6 town. 800367D4(6) starts CASINO,
   (7) starts KEIBA with the font sheet loaded; the `casino`/`keiba` warps skip that, so 8x8 text is blank there.
 
+## Forcing events and texts (verified; `tools/tour.py`, `tools/cards.py`)
+A savestate is in only after frame 1: poke at frame 3, and drop recompiled code (`PCSX.invalidateCache()`) after a code poke.
+- KOUSEI events: state 80116130 = 1, event number u16 801F74C4, pointer table 801DC784, read pointer 80115D34 (state 10
+  while a text shows). 8006314C -> 1 ("nobody moves") and 8006575C -> -1 ("whose turn") stop waits for units that
+  are not on this map. Play an event's text commands only: effects of another map cover the text or never end. Never press a
+  button in state 1, it picks up a unit and draws its range over later texts.
+- MAIN1 events: read pointer 8009A2F0, u16 8009A284 = 2 starts it; 8002E508 -> li v0,1 keeps the loop reading.
+  `FFCB n` shows chapter card n (IM.BIN).
+- KOUSEI tables of text pointers: terrain 800F2978 (256), victory 800F3998 (45), skill help 800FB400 (37), SS prompts
+  800FB67C (11), battle menu 800F5CB0 (16). Flags 801157D4 / 80115980 = Surround / Back Attack popup, drawn in state 0x1E.
+- MAIN1 slot-40 texts lie at 800D8068; 800133CC(n) finds text n. 8002172C writes a price into the text itself, at a fixed
+  cell (10, 16, 14, 13; 8001F778: 16), so the English keeps blanks there. 800277F4 / 8002B224 write skill and level into
+  `script_40_0144` ("learned").
+- MAIN1 records: character 0x78 bytes at 800E9F0C (+0 class, +2 level, +6 stats, +0x14/+0x30 HP, +0x16 weapon, +0x18
+  armour, +0x1C five skills, +0x26 their levels, +0x32 wound, +0x5A growth); money 800E97D8; items 200 x u16 800EC07E
+  (KOUSEI 8015F07E); hero name 800E979A; save header 800E97B0.
+- CASINO blackjack: step 80068D6C (7 = result), bet 80068D78, win 80068C84; a win of 1-10000 asks "Double or nothing?".
+
 ## Boot flow (verified, screenshots)
 Hector logo -> opening movie -> title (English logo) -> Start -> menu (4 items; 3rd = 最初から始める, new game) -> name entry
 (kana pages; Start, then circle on はい) -> chapter card with crossed swords -> first story scene.

@@ -81,7 +81,7 @@ class Slot:
             for i in range(len(w) - 2):
                 if w[i] == 0xFFF8 and w[i + 2] == 0xFFFF:
                     w[i:i + 2] = 0xFC30, 0xFC30  # FFFF would shift the event numbers
-        if plain:
+        if plain or self.kind == "battle":  # on another map the battle effects cover the text or wait for ever
             w, new = self.only_text(w)
             at = lambda a: self.base + new[(a - self.base) // 2] * 2
             self.spans = [(at(a), at(b), i) for a, b, i in self.spans]

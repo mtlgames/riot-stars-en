@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "さあ、{player:0000}、{nl}行こうか！",
-  "en": "Come on, {player:0000},{nl}let's go!",
+  "en": "Let's go, {player:0000}! Come{nl}on!",
   "max": null,
   "status": "done",
   "notes": ""

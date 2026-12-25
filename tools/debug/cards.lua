@@ -7,15 +7,18 @@ dofile(here .. "/../lua/skipmovie.lua")
 local function mem(a) return PCSX.getMemPtr() + (a % 0x200000) end
 
 local cur, due = 0, nil
+local function poke(pokes)
+  for a, v in pokes:gmatch("(8%x%x%x%x%x%x%x)=(%x+)") do
+    local p, i = mem(tonumber(a, 16)), 0
+    for b in v:gmatch("%x%x") do p[i] = tonumber(b, 16); i = i + 1 end
+  end
+  if pokes:find("!") then PCSX.invalidateCache() end  -- "!" in the pokes: they change code
+end
 local function card(n)
   cur = cur + 1
   local c = CARDS[cur]
   if not c then L.stop(); return end
-  for a, v in c[2]:gmatch("(8%x%x%x%x%x%x%x)=(%x+)") do
-    local p, i = mem(tonumber(a, 16)), 0
-    for b in v:gmatch("%x%x") do p[i] = tonumber(b, 16); i = i + 1 end
-  end
-  if c[2]:find("!") then PCSX.invalidateCache() end  -- "!" in the pokes: they change code
+  poke(c[2])
   for _, k in ipairs(c[3]) do L.press(k[1], k[2]) end
   due = nil
 end

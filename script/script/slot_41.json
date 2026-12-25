@@ -1498,7 +1498,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おい、{player_s:0000}、{nl}お話中　すまないが、{nl}そろそろ{nl}任務の話に入らねえか。",
-  "en": "Hey, {player_s:0000}, sorry to{nl}butt in, but let's talk{nl}about the job.",
+  "en": "Look, {player_s:0000}, sorry to{nl}butt in, but let's talk{nl}about the job.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2106,7 +2106,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "えっ・・・・？{page}{nl}・・・・どうして？{nl}私、{player_s:0000}たちに{nl}迷惑ばかりかけてるのよ。{nl}それなのに・・・",
-  "en": "What...?{page}{nl}...But why? I've been{nl}nothing but trouble to{nl}you, {player_s:0000}. And{nl}still...",
+  "en": "What...?{page}{nl}...But why, {player_s:0000}?{nl}I've been nothing but{nl}trouble to you. And{nl}still...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2906,7 +2906,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "そうだ、{player_s:0000}、{nl}王女様を{nl}探しに行かない？{page}{nl}王女様を{nl}お城に連れて帰れば、{nl}きっと　報奨金が{nl}どかーんともらえるよ。{page}{nl}解隊の話だって{nl}すぐに　立ち消えに{nl}なっちゃうって！{nl}",
-  "en": "Ooh, I know! {player_s:0000},{nl}let's go look for the{nl}princess!{page}{nl}If we bring her home,{nl}we'll get a big fat{nl}reward!{page}{nl}And they'll drop that{nl}disbanding talk right{nl}away!{nl}",
+  "en": "I know! {player_s:0000}, let's{nl}go look for the{nl}princess!{page}{nl}If we bring her home,{nl}we'll get a big fat{nl}reward!{page}{nl}And they'll drop that{nl}disbanding talk right{nl}away!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4442,7 +4442,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ほら、セネカ！{nl}話は　{player_s:0000}が{nl}つけてくれるから！{nl}",
-  "en": "See, Seneca? {player_s:0000}{nl}will talk him into it!{nl}",
+  "en": "See that, Seneca?{nl}{player_s:0000} will talk him{nl}into it!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5002,7 +5002,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "ほら、セネカ！{nl}話は　{player_s:0000}が{nl}つけてくれるから！{nl}",
-  "en": "See, Seneca? {player_s:0000}{nl}will talk him into it!{nl}",
+  "en": "See that, Seneca?{nl}{player_s:0000} will talk him{nl}into it!{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -9018,7 +9018,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "おい、{player_s:0000}。{nl}これからどうする？{nl}大陸の港は{nl}全て封鎖されてる。",
-  "en": "Hey, {player_s:0000}. What{nl}now? Every damn port on{nl}the continent's closed.",
+  "en": "Well, {player_s:0000}. What{nl}now? Every damn port on{nl}the continent's closed.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11898,7 +11898,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前は・・・{nl}確か{player_s:0000}と{nl}一緒にいた妖精・・・？{nl}{page}いったい、{nl}どういうことだ？{nl}私は、{nl}魔族にやられたはず・・・",
-  "en": "You are... the fairy who{nl}was with {player_s:0000}...?{page}{nl}What is going on? I was{nl}sure the demons had{nl}defeated me...",
+  "en": "You are... the fairy who{nl}traveled with{nl}{player_s:0000}...?{page}{nl}What is going on? I was{nl}sure the demons had{nl}defeated me...",
   "max": null,
   "status": "done",
   "notes": ""

@@ -1114,7 +1114,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}で{nl}いいですか？{nl}",
-  "en": "Will {player_s:0003}{nl}do?{nl}",
+  "en": "Would {player_s:0003}{nl}do?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

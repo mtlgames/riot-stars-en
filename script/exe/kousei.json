@@ -498,7 +498,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "森　　　　回避＄　　{sep}",
-  "en": "Forest    Evade UP",
+  "en": "Forest      Evade UP",
   "max": null,
   "status": "done",
   "notes": ""
@@ -534,7 +534,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "山　　　　回避＄　　{sep}",
-  "en": "Mountain  Evade UP",
+  "en": "Mountain    Evade UP",
   "max": null,
   "status": "done",
   "notes": ""
@@ -570,7 +570,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "険しい山　移動不可　{sep}",
-  "en": "Steep PeakNo Entry",
+  "en": "Steep Peak  No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -606,7 +606,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "火山　　　移動不可　{sep}",
-  "en": "Volcano   No Entry",
+  "en": "Volcano     No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -858,7 +858,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "虚空　　　移動不可　{sep}",
-  "en": "Void      No Entry",
+  "en": "Void        No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -894,7 +894,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "城　　　　待伏せ回復{sep}",
-  "en": "Castle    AmbushHeal",
+  "en": "Castle      Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -930,7 +930,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "砦　　　　待伏せ回復{sep}",
-  "en": "Fort      AmbushHeal",
+  "en": "Fort        Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -966,7 +966,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "街　　　　待伏せ回復{sep}",
-  "en": "Town      AmbushHeal",
+  "en": "Town        Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1002,7 +1002,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "教会　　　待伏せ回復{sep}",
-  "en": "Church    AmbushHeal",
+  "en": "Church      Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1038,7 +1038,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "要塞　　　待伏せ回復{sep}",
-  "en": "Fortress  AmbushHeal",
+  "en": "Fortress    Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1074,7 +1074,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "村　　　　待伏せ回復{sep}",
-  "en": "Village   AmbushHeal",
+  "en": "Village     Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1110,7 +1110,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "妖精の村　待伏せ回復{sep}",
-  "en": "Fairy HomeAmbushHeal",
+  "en": "Fairy Home  Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1146,7 +1146,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "泉　　　　回復　　　{sep}",
-  "en": "Spring    Heal",
+  "en": "Spring      Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1182,7 +1182,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "塔　　　　待伏せ回復{sep}",
-  "en": "Tower     AmbushHeal",
+  "en": "Tower       Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1218,7 +1218,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "塔　　　　待伏せ回復{sep}",
-  "en": "Tower     AmbushHeal",
+  "en": "Tower       Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1254,7 +1254,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "工場　　　待伏せ回復{sep}",
-  "en": "Factory   AmbushHeal",
+  "en": "Factory     Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1326,7 +1326,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "野営地　　回避＄回復{sep}",
-  "en": "Camp      Evade+Heal",
+  "en": "Camp        Evade+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1362,7 +1362,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "監視所　　待伏せ回復{sep}",
-  "en": "Lookout   AmbushHeal",
+  "en": "Lookout     Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1434,7 +1434,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "家　　　　移動不可　{sep}",
-  "en": "House     No Entry",
+  "en": "House       No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1470,7 +1470,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "洞窟　　　待伏せ　　{sep}",
-  "en": "Cave      Ambush",
+  "en": "Cave        Ambush",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1506,7 +1506,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "神殿　　　待伏せ回復{sep}",
-  "en": "Temple    AmbushHeal",
+  "en": "Temple      Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1578,7 +1578,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "城門　　　待伏せ　　{sep}",
-  "en": "Gate      Ambush",
+  "en": "Gate        Ambush",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1614,7 +1614,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "城門　　　待伏せ　　{sep}",
-  "en": "Gate      Ambush",
+  "en": "Gate        Ambush",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1650,7 +1650,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "教会　　　移動不可　{sep}",
-  "en": "Church    No Entry",
+  "en": "Church      No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1686,7 +1686,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "城壁　　　移動不可　{sep}",
-  "en": "Rampart   No Entry",
+  "en": "Rampart     No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1722,7 +1722,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "城壁　　　移動不可　{sep}",
-  "en": "Rampart   No Entry",
+  "en": "Rampart     No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1758,7 +1758,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "防御柵　　移動不可　{sep}",
-  "en": "Palisade  No Entry",
+  "en": "Palisade    No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1794,7 +1794,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "壊れた塔　移動不可　{sep}",
-  "en": "Tower RuinNo Entry",
+  "en": "Tower Ruin  No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2010,7 +2010,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "壁　　　　移動不可　{sep}",
-  "en": "Wall      No Entry",
+  "en": "Wall        No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2370,7 +2370,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "柱　　　　移動不可　{sep}",
-  "en": "Pillar    No Entry",
+  "en": "Pillar      No Entry",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2586,7 +2586,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "水場　　　回復　　　{sep}",
-  "en": "Water     Heal",
+  "en": "Water       Heal",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2910,7 +2910,7 @@
   "pad": null,
   "term": "FFFF",
   "jp": "小屋　　　待伏せ回復{sep}",
-  "en": "Hut       AmbushHeal",
+  "en": "Hut         Ambush+Heal",
   "max": null,
   "status": "done",
   "notes": ""

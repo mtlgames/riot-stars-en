@@ -234,7 +234,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "あら？{nl}{player:0000}、来たわ！{nl}南から、帝国軍よ！{nl}",
-  "en": "Huh? {player:0000}, they're{nl}here! The Imperial Army,{nl}from the south!{nl}",
+  "en": "Huh...? {player:0000},{nl}they're here! The{nl}Imperial Army, from the{nl}south!",
   "max": null,
   "status": "done",
   "notes": ""

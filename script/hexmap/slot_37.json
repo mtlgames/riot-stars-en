@@ -1514,7 +1514,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "敵がどれだけいようと{nl}俺たちには関係ない。{page}{nl}向かうところは{nl}初めから決まってる。{nl}そうだろ、{nl}{player:0000}？",
-  "en": "I don't give a damn how{nl}many of 'em there are.{page}{nl}We've known where we're{nl}headed from the start.{nl}Right, {player:0000}?",
+  "en": "I don't give a damn how{nl}many of 'em there are.{page}{nl}We've known where we're{nl}headed from the start.{nl}Am I right, {player:0000}?",
   "max": null,
   "status": "done",
   "notes": ""

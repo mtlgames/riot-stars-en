@@ -282,7 +282,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "気のせいだよ、ねえさん。{nl}魔族を目の前にして{nl}気が高ぶってるだけさ。{nl}{page}さあ、{nl}{player:0000}さん。{nl}行きましょう。{nl}",
-  "en": "You're imagining it,{nl}sis. We're right on the{nl}demons' doorstep. It's{nl}just nerves.{page}{nl}Come on, {player:0000}-san.{nl}Let's go.{nl}",
+  "en": "You're imagining it,{nl}sis. We're right on the{nl}demons' doorstep. It's{nl}just nerves.{page}{nl}Come, {player:0000}-san.{nl}Let's go.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1834,7 +1834,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "おい、{player:0000}。{nl}このまま逃がしてしまって{nl}本当にいいのか？{nl}",
-  "en": "Hey, {player:0000}. You sure{nl}it's OK to just let 'em{nl}go?{nl}",
+  "en": "Wait, {player:0000}. You sure{nl}it's OK to just let 'em{nl}go?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

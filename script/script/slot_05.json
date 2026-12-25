@@ -1466,7 +1466,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "くそっ・・・・{nl}{player_s:0000}、{nl}どうするんだ？{nl}",
-  "en": "Damn it... {player_s:0000},{nl}what do we do?{nl}",
+  "en": "Dammit... {player_s:0000}, what{nl}do we do?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

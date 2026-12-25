@@ -1018,7 +1018,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "{player_s:0003}で{nl}いい？{nl}",
-  "en": "Is {player_s:0003}{nl}okay?{nl}",
+  "en": "Would {player_s:0003}{nl}be okay?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1290,7 +1290,7 @@
   "group": "town_dialogue",
   "ptr": null,
   "jp": "お前らも、気を付けた方がいいぜ。{nl}あ～っ、またスッちまった。{nl}ついてねえなあ、まったく。{nl}私、景品のが欲しいの。{nl}{player_s:0000}、取ってきて。{nl}私のいうことが{nl}聞けないというのですか？{nl}・・・{nl}ありがとう！{nl}{player_s:0000}、私、喉がかわいたわ。{nl}何か飲む物を持ってきなさい。{nl}{player_s:0000}、{nl}これを使え。{nl}サイクス、これ、{nl}いったい、どこから？{nl}・・・・聞くな。{nl}それよりも、早く{nl}王女のところへ{nl}持っていけ。{nl}えっ、王女様が{nl}さ、王女様、{nl}城へ帰りましょう。{nl}",
-  "en": "You guys had better{nl}watch out too.{nl}Argh, cleaned out again.{nl}Just my damn luck.{page}{nl}I want that prize.{nl}{player_s:0000}, go and get it.{page}{nl}Are you saying you won't{nl}do as I tell you?{nl}...Thank you!{nl}{player_s:0000}, I'm thirsty.{page}{nl}Bring me something to{nl}drink. {player_s:0000}, use{nl}this.{page}{nl}Sykes, where on earth{nl}did you get this?{nl}...Don't ask.{page}{nl}Just hurry up and take{nl}it to the princess.{nl}What? The princess is...{page}{nl}Come, Your Highness,{nl}let's go back to the{nl}castle.{nl}",
+  "en": "You guys had better{nl}watch out too.{nl}Argh, cleaned out again.{nl}Just my damn luck.{page}{nl}I want that prize.{nl}{player_s:0000}, go and get it.{page}{nl}Are you saying you won't{nl}do as I tell you?{nl}...Thank you!{nl}{player_s:0000}, I'm thirsty.{page}{nl}Bring me a drink.{nl}{player_s:0000}, use this.{page}{nl}Sykes, where on earth{nl}did you get this?{nl}...Don't ask.{page}{nl}Just hurry up and take{nl}it to the princess.{nl}What? The princess is...{page}{nl}Come, Your Highness,{nl}let's go back to the{nl}castle.{nl}",
   "max": null,
   "status": "done",
   "notes": ""

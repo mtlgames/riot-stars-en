@@ -570,7 +570,7 @@
   "group": "battle_dialogue",
   "ptr": null,
   "jp": "{player:0000}の話、{nl}思い当たる節がある。{page}{nl}それに、こいつらは{nl}こんな念の入った{nl}嘘をつくような{nl}奴らではない。",
-  "en": "What {player:0000} says fits{nl}with a few things I have{nl}noticed.{page}{nl}Besides, this lot could{nl}never come up with such{nl}an elaborate lie.",
+  "en": "{player:0000}'s story fits{nl}with a few things I have{nl}noticed.{page}{nl}Besides, this lot could{nl}never come up with such{nl}an elaborate lie.",
   "max": null,
   "status": "done",
   "notes": ""
