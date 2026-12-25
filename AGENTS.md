@@ -5,9 +5,9 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 After cloning: `git config core.hooksPath tools/hooks`.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py` -> build/riot-stars_en.cue/.bin (written in phase 3; must call `tools/check_rom.py` first)
+- Build:    `python -X utf8 tools/build.py` -> build/riot-stars_en.cue/.bin (calls `tools/check_rom.py` first)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
-- Smoke:    `python -X utf8 tools/sk.py emu.py build/riot-stars_en.cue --out work/qa/smoke --route tools/routes/boot.txt --script tools/lua/skipmovie.lua --smoke` (until the first build: `"rom/Riot Stars (Japan).cue"`)
+- Smoke:    `python -X utf8 tools/sk.py emu.py build/riot-stars_en.cue --out work/qa/smoke --route tools/routes/boot.txt --script tools/lua/skipmovie.lua --smoke`
 - Warp:     `python -X utf8 tools/sk.py emu.py "rom/Riot Stars (Japan).cue" --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='battle07'" --frames 6000 --sheet` (names, `VIEW=`: warp.lua header; all states: phase 2 check in `docs/status.json`)
 - Unpack:   `tools/mkpsxiso/mkpsxiso-2.30-win64/dumpsxiso.exe -x work/tree -s work/layout.xml "rom/Riot Stars (Japan).cue"`
 - Disasm:   `python -X utf8 tools/psxdis.py work/tree/MAIN1.EXE 8003dd4c 60`
