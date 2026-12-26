@@ -3,9 +3,8 @@
 Unofficial English fan translation of **Riot Stars** (PlayStation, Hect, 1997): the source text and tools that build
 the patch.
 
-**The English patch is built; no release is published yet.** This repository holds no game data you can play; you need
-your own dump of the Japanese game. `python -X utf8 tools/release.py --version 1.0` builds, checks and packs the patch
-into `release/`.
+**Download:** the patch is on the [releases page](../../releases/latest); the `README.md` in the zip has the steps to
+apply it. This repository holds no game data you can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.

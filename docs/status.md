@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release done, all phases passed (2026-12-26). `release/Riot-Stars_EN_v1.0.zip` (local, gitignored);
-  build `build/riot-stars_en.bin`, SHA-1 `c9fa8af65e045c966c54ffbe14ae76d8df856a7b`. Not published (D9).
+- **Phase:** 9. Release done, all phases passed (2026-12-26). v1.0 published on GitHub (D10), copy in `release/`;
+  build `build/riot-stars_en.bin`, SHA-1 `c9fa8af65e045c966c54ffbe14ae76d8df856a7b`.
 - **Done:**
   - Phases 1-5: recon in `docs/re/`; `tools/debug/warp.lua` + `scenes.tsv` (98 scenes); identity build; `script/` JSON;
     English drawn in all 5 EXEs (`docs/re/text.md` §English text); 41 measured boxes (`docs/boxes.tsv`).
@@ -19,7 +19,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     are pokes in `tools/cards.py` (`army`: level 99, 999,999 Jewels, full item list, widest names; events: a 7-letter hero).
     Found and fixed: narration cut at 32 letters in the scenes between battles, bonus text running into its prize, two
     speakers' lines joined in one box, one-word last rows, place names in small letters, a leftover test string ("123456789012") in two texts.
-- **Next:** nothing; publishing is the owner's call. Playtest reports: `docs/bugs.md`. A text change needs
+- **Next:** nothing. After publishing, `tools/clean.py --yes` removed `build/`, most of `work/` and the downloaded tools:
+  fetch the tools, unpack, build and remake the states (AGENTS.md) before more QA. Playtest reports: `docs/bugs.md`. A text change needs
   `tour_all.py SLOT ..`, `vqa.py` on the changed sheets, `review.py story` + `qa_gate.py verdict` for its chapter, the
   new Minor items in `docs/polish.md` ticked, then `release.py` and the README hashes.
 - **Open bugs:** none known.

@@ -16,4 +16,5 @@ D1-D9 are the owner's standing answers, given in the run prompt.
 | D6 | 2026-12-25 | Specs and plans | need approval, pre-approved | Pre-approved; go through every checkpoint without asking |
 | D7 | 2026-12-25 | Existing saves or states | - | None provided; build the debug tool as usual |
 | D8 | 2026-12-25 | Review agent | agent[:model[:effort]] | `antigravity:gemini-4-neon-high`, run through the skill's `review_agent.py` |
-| D9 | 2026-12-25 | Publishing | - | Commit and push to main; never `gh release create`, never change the repo's visibility. The run ends at a verified release zip |
+| D9 | 2026-12-25 | Publishing | - | (replaced by D10) Commit and push to main; never `gh release create`, never change the repo's visibility. The run ends at a verified release zip |
+| D10 | 2026-12-26 | Publishing v1.0 | - | The owner asked to publish, then clean up: public repo, GitHub release v1.0, then `tools/clean.py --yes` |
