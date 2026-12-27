@@ -19,7 +19,7 @@ After cloning: `git config core.hooksPath tools/hooks`.
 - Unpack:   `tools/mkpsxiso/mkpsxiso-2.30-win64/dumpsxiso.exe -x work/tree -s work/layout.xml "rom/Riot Stars (Japan).cue"`
 - Disasm:   `python -X utf8 tools/psxdis.py work/tree/MAIN1.EXE 8003dd4c 60`
 - Release:  `python -X utf8 tools/release.py` (phase 9; patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original disc: `rom/Riot Stars (Japan).bin` + `.cue` (gitignored; SHA-1 in `rom.sha1`).
